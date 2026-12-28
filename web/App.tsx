@@ -78,7 +78,7 @@ export function App({ api }: { api: Api }) {
     setAt(i < 0 ? day.rounds.length : i);
   };
   return (
-    <main class={`stage ${size} ${stage.h < 430 ? "tight" : ""}`} style={style}>
+    <main class={`stage ${size} ${stage.h < 430 ? "tight" : size === "desk" && stage.h < 620 ? "short" : ""}`} style={style}>
       <nav class="hud" aria-label="Today's five">
         {day.rounds.map((r, i) => {
           const state = stateOf(r.round, i === at);

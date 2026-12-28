@@ -1,7 +1,7 @@
 import { useEffect, useState } from "preact/hooks";
 
 const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
-const STEPS = ["-12.png", "-22.png", "-44.png", ".webp"];
+const STEPS = ["-40.png", "-60.png", "-96.png", ".webp"];
 const still = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /** The picture is the pot: sharper with every right answer, whole once banked, in pieces when lost. */
@@ -35,7 +35,7 @@ export function Picture({ file, alt, stake, status, gain, shrug }: {
             return (
               <i style={{
                 left: `${c * 20}%`, top: `${r * 20}%`,
-                backgroundImage: `url(${asset(`art/${file}-44.png`)})`, backgroundPosition: `${c * 25}% ${r * 25}%`,
+                backgroundImage: `url(${asset(`art/${file}-60.png`)})`, backgroundPosition: `${c * 25}% ${r * 25}%`,
                 transform: `translate(${(c - 2) * 20 + j * 6}%, ${(r - 1) * 11 + r * r * 3 + j * 4}%) rotate(${j * 9}deg)`,
               }} />
             );

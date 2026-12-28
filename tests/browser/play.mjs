@@ -39,6 +39,8 @@ async function play(browser, viewport, calm) {
       });
     };
     if (i === 0) {
+      await page.waitForTimeout(800); // the camera settles
+      await onScreen(".land"); // the whole world is in view
       await page.focus("#country");
       await page.keyboard.type("a");
       await page.keyboard.press("Enter");
@@ -92,6 +94,7 @@ try {
     play(browser, { width: 390, height: 508 }), // keyboard open
     play(browser, { width: 360, height: 640 }),
     play(browser, { width: 1280, height: 800 }),
+    play(browser, { width: 1000, height: 498 }), // short, wide window
     play(browser, { width: 844, height: 390 }, true), // phone on its side
   ]);
   await browser.close();

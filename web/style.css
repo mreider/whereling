@@ -156,6 +156,12 @@ a { color: var(--level1); }
 .desk .play:not(.showing) .chips { grid-column: 2; }
 .desk .hud { gap: 20px; padding-top: 16px; }
 
+/* A short, wide window */
+.short .hud { padding: 6px 0 4px; }
+.short .play { gap: 8px 28px; padding-bottom: 20px; }
+.short .ask h1 { font-size: 26px; display: inline; margin-right: 14px; vertical-align: middle; }
+.short .tag { margin: 0; vertical-align: middle; }
+
 /* A phone on its side */
 .tight .hud { display: none; }
 .tight.phone .pot { --size: 84px; }

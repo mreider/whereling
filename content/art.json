@@ -1,6 +1,6 @@
 {
   "atlantic-puffin": { "crop": [0.0, 0.0, 0.9, 0.78], "sky": "sea", "bleed": "left" },
-  "lion": { "crop": [0.0, 0.0, 0.58, 1.0], "sky": "dusk", "bleed": "right" },
+  "lion": { "plate": "lion-lost", "crop": [0.0, 0.0, 0.52, 1.0], "sky": "sea", "bleed": "right", "vivid": 0.95, "tint": ["#2a0f1c", "#c4681c", "#ffd98a"] },
   "lion-lost": { "crop": [0.0, 0.0, 0.52, 1.0], "sky": "night", "bleed": "right", "tint": ["#1b1440", "#8f7be8", "#f1ecff"] },
   "baobab": { "crop": [0.0, 0.0, 1.0, 1.0], "sky": "dusk", "cut": "ink", "paper": 205, "bleed": "center", "tint": ["#12081f", "#5b2140", "#ffb469"] },
   "venus-flytrap": { "crop": [0.2, 0.6, 0.86, 1.0], "sky": "sea", "cut": "all", "bleed": "right" },

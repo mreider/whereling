@@ -9,7 +9,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 - After each one, **bank** the pot or name another, up to five. A wrong country loses the pot and ends the round.
 - A disputed or repeated country costs nothing. Naming every country and then banking earns 25 extra.
 - The game never says how many countries are left. That uncertainty is the game.
-- The picture is the pot: 12, 22, then 44 pixels wide as the pot grows, sharp when banked, in pieces when lost.
+- The picture is the pot: 40, 60, then 96 pixels wide, always recognizable as the pot grows, sharp when banked, in pieces when lost.
 - Five small characters, the **wherelings**, show progress along the top.
 
 ## Where things are
@@ -41,7 +41,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 9. **Plain writing.** Short, simple sentences. No em dashes anywhere, in the game, docs or commits.
 
 ## Working on it
-- `npm run check` (types, content, tests) and `npm run test:browser` (plays full days at five screen sizes) must pass before a push.
+- `npm run check` (types, content, tests) and `npm run test:browser` (plays full days at six screen sizes) must pass before a push.
 - Look at screenshots after any visual change, on a phone, a phone with the keyboard open (about 390x508), and a desktop.
 - To try it without a server, `npm run build:solo` and serve `dist-solo`.
 - A new question needs: a record, a plate in `content/plates`, an entry in `content/art.json`, then `python3 tools/art.py <name>` and `npm run validate`.

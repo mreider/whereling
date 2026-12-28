@@ -3,7 +3,7 @@
 
   python3 tools/art.py [name ...]      needs Pillow and numpy
 
-Each plate gives one sharp picture and three pixel versions (12, 22 and 44 blocks
+Each plate gives one sharp picture and three pixel versions (40, 60 and 96 blocks
 wide) that the game steps through as the pot grows. content/art.json says how to
 crop each plate, which backdrop to use, and how to lift the subject off its paper:
   cut  "paper" (default) removes white paper from the edges inward
@@ -14,6 +14,7 @@ crop each plate, which backdrop to use, and how to lift the subject off its pape
   paper how light paper is, 0 to 255 (default 226)
   bleed "right", "left" or "center" fills the height and lets the subject run off that side, or both
   vivid color strength of the pixel versions (default 1.2)
+  plate another plate to use, when two pictures share one
   tint recolors a black and white engraving: shadow, middle, light
 """
 import json, sys
@@ -23,7 +24,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "web/public/art"
-FULL, SIZES = 640, (12, 22, 44)
+FULL, SIZES = 640, (40, 60, 96)
 # Backdrops run from the top color to the bottom one in flat bands.
 SKIES = {
     "sea": ("#06304f", "#19b3c4"), "dusk": ("#2b1350", "#e8576b"), "night": ("#0a0f35", "#3b3f9e"),
@@ -85,7 +86,7 @@ def tinted(im, ramp):
 
 
 def make(name, spec):
-    im = Image.open(ROOT / f"content/plates/{name}.jpg").convert("RGB")
+    im = Image.open(ROOT / f"content/plates/{spec.get('plate', name)}.jpg").convert("RGB")
     w, h = im.size
     x0, y0, x1, y1 = spec["crop"]
     im = im.crop((int(x0 * w), int(y0 * h), int(x1 * w), int(y1 * h)))
@@ -107,12 +108,21 @@ def make(name, spec):
     at = (side, (FULL - size[1]) // 2 if how == "none" else min(FULL - size[1], (FULL - size[1]) * 3 // 4))
     pic = backdrop(spec["sky"])
     pic.paste(im, at, m)
+    whole = Image.new("L", pic.size)
+    whole.paste(m, at)
     pic = ImageEnhance.Color(ImageEnhance.Contrast(pic).enhance(1.08)).enhance(1.3)
     pic.save(OUT / f"{name}.webp", quality=84, method=6)
     for n in SIZES:
-        small = pic.resize((n, n), Image.BOX)
+        small = pic.resize((n, n), Image.BOX).filter(ImageFilter.UnsharpMask(0.8, 90, 0))
         small = ImageEnhance.Color(ImageEnhance.Contrast(small).enhance(1.15)).enhance(spec.get("vivid", 1.2))
-        small.quantize(20 if n > 12 else 12, dither=Image.Dither.NONE).save(OUT / f"{name}-{n}.png", optimize=True)
+        if how != "none":  # a dark outline, so the subject stands clear of the backdrop
+            body = np.asarray(whole.resize((n, n), Image.BOX)) > 110
+            near = np.zeros_like(body)
+            near[1:] |= body[:-1]; near[:-1] |= body[1:]; near[:, 1:] |= body[:, :-1]; near[:, :-1] |= body[:, 1:]
+            px = np.asarray(small).copy()
+            px[near & ~body] = (14, 10, 32)
+            small = Image.fromarray(px)
+        small.quantize({40: 28, 60: 36, 96: 48}[n], dither=Image.Dither.NONE).save(OUT / f"{name}-{n}.png", optimize=True)
 
 
 if __name__ == "__main__":

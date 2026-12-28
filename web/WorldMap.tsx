@@ -20,21 +20,34 @@ const shapes = new Map<string, string[]>();
 for (const s of map.shapes) if (s.code) shapes.set(s.code, [...(shapes.get(s.code) ?? []), s.d]);
 const land = <g class="land">{map.shapes.map((s) => <path d={s.d} />)}</g>;
 
-/** Frames the marked countries inside `view`, the part of the screen nothing else covers. */
-function camera(codes: string[], stage: { w: number; h: number }, view: Box, wide: boolean) {
-  const world = stage.w / map.width;
-  const pts = codes.map((c) => spots[c]!).filter(Boolean);
-  let x = map.width * 0.5, y = map.height * 0.5, zoom = world * (stage.w < 760 ? 1.5 : 1.02);
-  if (pts.length) {
-    const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
-    const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-    const pad = wide ? 40 : 28;
-    const near = world * (wide ? 2 : stage.w < 760 ? 3.8 : 1.9);
-    zoom = Math.max(world * 0.9, Math.min(near, view.w / (x1 - x0 + pad * 2), Math.max(view.h, 90) / (y1 - y0 + pad * 1.4)));
-    x = (x0 + x1) / 2;
-    y = (y0 + y1) / 2;
+/** The largest part of each country, so France is framed without French Guiana. */
+const extents = new Map<string, { x0: number; y0: number; x1: number; y1: number }>();
+for (const [code, paths] of shapes) {
+  let best = -1;
+  for (const ring of paths.join("").split("M").slice(1)) {
+    const pts = ring.replace("Z", "").split("L").map((p) => p.split(",").map(Number) as [number, number]);
+    const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+    const e = { x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) };
+    const size = (e.x1 - e.x0) * (e.y1 - e.y0);
+    if (size > best) { best = size; extents.set(code, e); }
   }
-  return { zoom, left: view.x + view.w / 2 - x * zoom, top: view.y + view.h / 2 - y * zoom };
+}
+
+/** Frames the marked countries, or the whole world, inside `view`: the part of the screen nothing else covers. */
+function camera(codes: string[], stage: { w: number; h: number }, view: Box, wide: boolean) {
+  // The world may pass behind the picture at the side, but never off the screen.
+  const roomy = { w: stage.w - 16, h: Math.max(view.h, 90) };
+  const whole = Math.min(roomy.w / map.width, roomy.h / map.height);
+  const boxes = codes.map((c) => extents.get(c) ?? (spots[c] && { x0: spots[c].x, x1: spots[c].x, y0: spots[c].y, y1: spots[c].y })).filter((b) => !!b);
+  if (boxes.length) {
+    const x0 = Math.min(...boxes.map((b) => b.x0)), x1 = Math.max(...boxes.map((b) => b.x1));
+    const y0 = Math.min(...boxes.map((b) => b.y0)), y1 = Math.max(...boxes.map((b) => b.y1));
+    const pad = wide ? 8 : 24;
+    const near = (stage.w / map.width) * (stage.w < 760 ? 3.8 : 1.9);
+    const zoom = Math.min(near, view.w / (x1 - x0 + pad * 2), roomy.h / (y1 - y0 + pad));
+    if (zoom > whole) return { zoom, left: view.x + view.w / 2 - ((x0 + x1) / 2) * zoom, top: view.y + roomy.h / 2 - ((y0 + y1) / 2) * zoom };
+  }
+  return { zoom: whole, left: (stage.w - map.width * whole) / 2, top: view.y + (roomy.h - map.height * whole) / 2 };
 }
 
 const LOOKS = {

@@ -18,7 +18,7 @@ for (const { path, wing, data } of loadRaw()) {
   if (!path.endsWith(`/${s.id}.json`)) problems.push(`${path}: file name does not match id "${s.id}"`);
   if (ids.has(s.id)) problems.push(`${path}: id "${s.id}" is used twice`);
   ids.add(s.id);
-  const art = [`content/plates/${s.image.file}.jpg`, ...[".webp", "-12.png", "-22.png", "-44.png"].map((end) => `web/public/art/${s.image.file}${end}`)];
+  const art = [`content/plates/${s.image.file}.jpg`, ...[".webp", "-40.png", "-60.png", "-96.png"].map((end) => `web/public/art/${s.image.file}${end}`)];
   for (const file of art) if (!existsSync(join(ROOT, file))) problems.push(`${path}: missing ${file}`);
   if (s.image.license.startsWith("CC BY") && !s.image.url) problems.push(`${path}: a CC BY image needs a link`);
   const single = s.countries.filter((c) => c.sources.length < 2).map((c) => countryName(c.code));
