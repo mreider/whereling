@@ -1,6 +1,6 @@
 /**
  * Packs the built site into the Worker as one script, in dist/pack.
- * Needed only when deploying from a place that cannot use Cloudflare's asset upload.
+ * A fallback for places that cannot use Cloudflare's asset upload. Releases use .github/workflows/release.yml.
  * It spends one Worker request per file, so use a normal `wrangler deploy` for a real launch.
  *
  *   npm run build && npx tsx tools/pack.ts && npx wrangler deploy --config dist/pack/wrangler.json

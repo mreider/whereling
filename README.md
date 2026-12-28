@@ -24,14 +24,12 @@ npm run dev
 | `python3 tools/art.py` | Remakes the game's pictures from the plates (needs Pillow and numpy) |
 | `npm run simulate` | Tests the points against players of different skill |
 
-## Deploy
-`npm run build && npx wrangler deploy` with a Cloudflare token. Run new migrations first with `npx wrangler d1 migrations apply whereling --remote`. The `DAILY_SEED` secret is already set; changing it reorders future days.
-
-Where Cloudflare's asset upload is not possible, `tools/pack.ts` packs the site into the Worker instead. The pilot was deployed that way.
-
-To let search engines in, remove `X-Robots-Tag` from `web/public/_headers`.
+## Release
+Merge to `main`, then push a tag such as `v0.2.0` or publish a GitHub release with it. GitHub Actions checks, builds and deploys it. This needs a `CLOUDFLARE_API_TOKEN` repository secret.
 
 ## How it fits together
+`AGENTS.md` has the rules that must stay true, and `docs/design.md` the reasons and the roadmap.
+
 - `content/specimens` holds one file per question. See `content/SOURCES.md` for the rules.
 - `shared` holds the game rules, used by both the server and the playtest build.
 - `worker` is a Cloudflare Worker with a D1 database. It scores every guess, and sends answers only after a round ends.
