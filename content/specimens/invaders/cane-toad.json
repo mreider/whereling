@@ -1,0 +1,455 @@
+{
+  "id": "cane-toad",
+  "specimen": "cane-toad",
+  "wing": "invaders",
+  "name": "Cane toad",
+  "scientific": "Rhinella marina",
+  "question": "Where has the cane toad invaded?",
+  "rule": "Anywhere people introduced it and it stayed, even if another part of that country is its natural home.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 2,
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "Brought in 1844 to eat rats. It did not help.",
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "One of the first places they were released, before the early 1840s.",
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 3,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "Found on Ishigaki, the Ogasawara Islands and the Daito Islands.",
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 3,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 3,
+      "why": "Released on Antigua, possibly before 1916.",
+      "sources": [
+        "griis",
+        "toad"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 3,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 3,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 3,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 3,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 4,
+      "why": "A population was found at Caotun.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "Not mainland France: Martinique has them.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "Not Britain: Montserrat has them, and they lived through the 1995 volcanic eruption.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 4,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "Introduced here, as on many islands, to eat crop pests.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 4,
+      "why": "Listed as introduced in the national register.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "Listed as invasive in the national register.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BE",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BS",
+      "why": "Listed in one register only, and we could not back it up.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MU",
+      "why": "Listed in one register only, and we could not back it up.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "WS",
+      "why": "Listed in one register only, and we could not back it up.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KI",
+      "why": "It may be here, but our sources do not say.",
+      "sources": []
+    },
+    {
+      "code": "NR",
+      "why": "It may be here, but our sources do not say.",
+      "sources": []
+    },
+    {
+      "code": "VU",
+      "why": "It may be here, but our sources do not say.",
+      "sources": []
+    },
+    {
+      "code": "TO",
+      "why": "It may be here, but our sources do not say.",
+      "sources": []
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CO",
+      "why": "This is part of its natural home, not an invasion.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "This is part of its natural home, not an invasion.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "GY",
+      "why": "This is part of its natural home, not an invasion.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "TT",
+      "why": "This is part of its natural home, not an invasion.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "This is part of its natural home, not an invasion.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "BZ",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "SV",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "NI",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "SR",
+      "why": "Its natural home covers mainland Central America and northern South America.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "It was released here but did not survive.",
+      "sources": [
+        "toad"
+      ]
+    },
+    {
+      "code": "DM",
+      "why": "It was released here but did not survive.",
+      "sources": [
+        "toad"
+      ]
+    }
+  ],
+  "story": "Sugar growers released cane toads to eat beetles. In Australia the beetles sat at the top of the cane, and the toads could not climb. The toads stayed, and their poison kills the native animals that try to eat them.",
+  "fact": {
+    "text": "Australia started with 102 toads from Hawaii in 1935. By March 1937, 62,000 young toads had been released.",
+    "source": "toad"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "toad",
+      "title": "Wikipedia: Cane toad",
+      "url": "https://en.wikipedia.org/wiki/Cane_toad",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cane-toad.jpg",
+    "alt": "A large warty cane toad",
+    "credit": "Vesque, in M. Phisalix, Animaux venimeux et venins, 1922, cropped",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Animaux_venimeux_et_venins-_la_fonction_venimeuse_chez_tous_les_animaux_%28Pl._III%29_%287461649844%29.jpg"
+  },
+  "review": "draft"
+}

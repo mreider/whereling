@@ -1,0 +1,564 @@
+{
+  "id": "amber",
+  "specimen": "amber",
+  "wing": "earth",
+  "name": "Amber",
+  "question": "Where has natural amber been found?",
+  "rule": "Fossil tree resin in the ground or washed out of it. Young resin, called copal, does not count.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "amber"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "amber"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "amber"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "amber"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "amber"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 3,
+      "why": "Some of the oldest amber with many insects inside, up to about 135 million years old.",
+      "sources": [
+        "pbdb",
+        "amber"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "The San Just site has amber more than 90 million years old.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "Grassy Lake, Alberta, has amber from the time of the dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "New Jersey has amber from the time of the dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Found at Archingeay, in the south-west.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "The Isle of Wight has amber about 125 million years old.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "Has the oldest amber with insects and mites inside, about 230 million years old.",
+      "sources": [
+        "pbdb",
+        "amber"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Found in the Fushun coal mines.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "Kuji amber is from the time of the dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "Found in lignite mines in the Cambay basin.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "Found near Kobryn.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Ajka has amber about 84 million years old.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "Jordan has amber over 100 million years old.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "Found in coal pits such as Roxburgh.",
+      "sources": [
+        "pbdb",
+        "amber"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "Washes up on Cape York.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Found in Borneo.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Found at Léau.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Found in Sumatra.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "Found at Golling, near Salzburg.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Found at Študlov in eastern Moravia.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Found at Horné Srnie.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Found around the Sibiciu valley.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "A fairly recent discovery, about 16 to 23 million years old.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "Found at Agdzhakend.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "Found at Tamshiyacu, in the Amazon.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 4,
+      "why": "Genoveva has amber about 110 million years old.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 4,
+      "why": "Found near Zarzar Lake.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TZ",
+      "why": "What is found here is copal: tree resin only thousands of years old, not yet amber.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "What is found here is copal: tree resin only thousands of years old, not yet amber.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "What is found here is copal: tree resin only thousands of years old, not yet amber.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "What is found here is copal: tree resin only thousands of years old, not yet amber.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BJ",
+      "why": "What is found here is copal: tree resin only thousands of years old, not yet amber.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "What is found here is copal: tree resin only thousands of years old, not yet amber.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "What is found here is copal: tree resin only thousands of years old, not yet amber.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "What is found here is copal: tree resin only thousands of years old, not yet amber.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AO",
+      "why": "What is found here is copal: tree resin only thousands of years old, not yet amber.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "The one record is young, and may be copal.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "Baltic amber probably washes ashore here, but our sources do not confirm it.",
+      "sources": []
+    },
+    {
+      "code": "EE",
+      "why": "Baltic amber probably washes ashore here, but our sources do not confirm it.",
+      "sources": []
+    },
+    {
+      "code": "NL",
+      "why": "Baltic amber probably washes ashore here, but our sources do not confirm it.",
+      "sources": []
+    },
+    {
+      "code": "FI",
+      "why": "Baltic amber probably washes ashore here, but our sources do not confirm it.",
+      "sources": []
+    },
+    {
+      "code": "NO",
+      "why": "Baltic amber probably washes ashore here, but our sources do not confirm it.",
+      "sources": []
+    },
+    {
+      "code": "CH",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "PT",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "BG",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "HR",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "SI",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "GR",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "TR",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "IL",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "IR",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "KZ",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "MN",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "TH",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "VN",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "KR",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "CL",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "AR",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "CR",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "NI",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "HT",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "CG",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "CD",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "NG",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "GA",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "ZA",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "EG",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "TN",
+      "why": "We found no record either way.",
+      "sources": []
+    },
+    {
+      "code": "MA",
+      "why": "We found no record either way.",
+      "sources": []
+    }
+  ],
+  "ruledOut": [],
+  "story": "The Baltic is the famous source, and most of the world's workable amber is still in Russia's Kaliningrad region. But trees have been making resin for a very long time, so amber turns up from Lebanon to New Zealand.",
+  "fact": {
+    "text": "The oldest amber known is from about 385 million years ago, well before the first dinosaurs.",
+    "source": "amber"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database: fossil collections in amber",
+      "url": "https://paleobiodb.org/data1.2/colls/list.json?all_records&lithology=amber&show=loc",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "amber",
+      "title": "Wikipedia: Amber",
+      "url": "https://en.wikipedia.org/wiki/Amber",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "amber.jpg",
+    "alt": "A rough piece of orange amber",
+    "credit": "James St. John",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Amber_%28resinite%29_%28Baltics%29_2.jpg"
+  },
+  "review": "draft"
+}

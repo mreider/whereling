@@ -1,0 +1,57 @@
+{
+  "id": "venus-flytrap",
+  "specimen": "venus-flytrap",
+  "wing": "plants",
+  "name": "Venus flytrap",
+  "scientific": "Dionaea muscipula",
+  "question": "Where do Venus flytraps grow natively?",
+  "rule": "Where the plant grows wild without help from people.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "why": "Only in the coastal bogs of North and South Carolina.",
+      "sources": [
+        "wcvp",
+        "fly"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "JM",
+      "why": "People brought it here.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "story": "One country, and only a small corner of it. Every known wild site is within about 90 km of Wilmington, North Carolina. If you stopped after one, you read it well.",
+  "fact": {
+    "text": "A trap closes only when its hairs are touched twice within about twenty seconds, which saves energy on false alarms.",
+    "source": "fly"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "fly",
+      "title": "Wikipedia: Venus flytrap",
+      "url": "https://en.wikipedia.org/wiki/Venus_flytrap",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "venus-flytrap.jpg",
+    "alt": "A Venus flytrap with red toothed traps and white flowers",
+    "credit": "John Ellis, 1769, cropped",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Dionaea_muscipula02.jpg"
+  },
+  "review": "draft"
+}

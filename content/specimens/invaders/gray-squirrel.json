@@ -1,0 +1,148 @@
+{
+  "id": "gray-squirrel",
+  "specimen": "gray-squirrel",
+  "wing": "invaders",
+  "name": "Eastern gray squirrel",
+  "scientific": "Sciurus carolinensis",
+  "question": "Where has the eastern gray squirrel invaded?",
+  "rule": "Anywhere people introduced it and it still lives, even if another part of that country is its natural home.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "griis",
+        "sq"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "griis",
+        "sq"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "Introduced here, where it threatens the native red squirrel.",
+      "sources": [
+        "griis",
+        "sq"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It is native to the east, but people took it to California, Oregon and Washington.",
+      "sources": [
+        "sq"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "It is native to the south-east, but was released on Vancouver Island in 1966.",
+      "sources": [
+        "sq"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "It lives only in the far south-west, among towns, farms and pine plantations.",
+      "sources": [
+        "griis",
+        "sq"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BE",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "A register lists it, but we could not confirm a population living wild.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "AU",
+      "why": "It was introduced, but was gone by 1973.",
+      "sources": [
+        "sq"
+      ]
+    }
+  ],
+  "story": "In the 1870s, gray squirrels were a fashionable addition to British country estates. In Britain they have since largely replaced the red squirrel.",
+  "fact": {
+    "text": "The European Union bans importing, breeding, transporting or releasing this squirrel.",
+    "source": "sq"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "sq",
+      "title": "Wikipedia: Eastern gray squirrel",
+      "url": "https://en.wikipedia.org/wiki/Eastern_gray_squirrel",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gray-squirrel.jpg",
+    "alt": "A gray squirrel digging among leaves",
+    "credit": "Ernest Seton Thompson, Four-footed Americans and Their Kin, 1898, cropped",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Four-footed_Americans_and_their_kin_%28Plate_28%29_BHL9418497.jpg"
+  },
+  "review": "draft"
+}

@@ -1,2 +1,28 @@
 # geopets
-A fun game to test your geography knowledge
+A daily game about where things on Earth are found: animals, plants, minerals and fossils, things that are gone, and invaders.
+
+Each day has five specimens. Name a country where one is found and points go in your pot, with more for a surprising answer. Then bank the pot or name another country. One wrong country loses it.
+
+**Status: pilot.** Ten draft records and one playable round. No collection, boards or deployment yet.
+
+## Run it
+Needs Node 22.
+
+```bash
+npm install
+cp .dev.vars.example .dev.vars
+npm run dev
+```
+
+| Command | What it does |
+|---|---|
+| `npm run check` | Types, content rules and tests |
+| `npm run test:browser` | Plays a full set in a real browser (needs Playwright) |
+| `npm run build:solo` | Playtest build with no server. It contains the answers, so never deploy it as the game |
+| `npm run simulate` | Tests the points against players of different skill |
+
+## How it fits together
+- `content/specimens` holds one file per question. See `content/SOURCES.md` for the rules.
+- `shared` holds the game rules, used by both the server and the playtest build.
+- `worker` is a Cloudflare Worker with a D1 database. It scores every guess, and sends answers only after a round ends.
+- `web` is the Preact interface. `web/map.json` is made by `tools/build-map.ts`.

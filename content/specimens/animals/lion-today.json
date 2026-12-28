@@ -1,0 +1,466 @@
+{
+  "id": "lion-today",
+  "specimen": "lion",
+  "wing": "animals",
+  "name": "Lion",
+  "scientific": "Panthera leo",
+  "question": "Where do lions still live wild?",
+  "rule": "A wild population today. Lions brought back to a park count. Zoos do not.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "north",
+        "south"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "The only wild lions outside Africa live in and around Gir forest in Gujarat. There were an estimated 891 in 2025.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "Small groups hold on in Bénoué and Waza National Parks.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "Lions live in Bamingui-Bangoran, Manovo-Gounda St. Floris and several hunting reserves.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "Zakouma National Park is one of their refuges.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "Surveys from 2015 to 2018 recorded lions around Dinder, near the Ethiopian border.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "Little is known about them, but Radom and Southern National Parks have lions.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "They live in Virunga and in forest clearings in the north.",
+      "sources": [
+        "north",
+        "south"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "An isolated group survives in Gashaka Gumti National Park.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "Lions declined sharply around the civil war of the 1990s. More were brought to Akagera National Park in 2015.",
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Numbers fell with illegal hunting, but lions remain in protected areas.",
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "Lions remain despite heavy poaching since the 1980s.",
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "Lions still live in the south.",
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "Niokolo-Koba National Park has a small group. A lioness there raised three cubs in 2023.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 4,
+      "why": "Pendjari is part of the largest lion refuge in West Africa, shared with Burkina Faso and Niger.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 4,
+      "why": "The south-east shares West Africa's largest lion refuge with Benin and Niger.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 4,
+      "why": "W National Park shares West Africa's largest lion refuge with Benin and Burkina Faso.",
+      "sources": [
+        "north"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GN",
+      "why": "Described as possibly extinct here.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "Described as possibly extinct here.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "Only a lone lion has been recorded in recent years.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "CG",
+      "why": "Our sources do not settle whether a wild population remains.",
+      "sources": []
+    },
+    {
+      "code": "SZ",
+      "why": "Our sources do not settle whether a wild population remains.",
+      "sources": []
+    },
+    {
+      "code": "BI",
+      "why": "Our sources do not settle whether a wild population remains.",
+      "sources": []
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "MR",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "GM",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "SL",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "GW",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "KW",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "Lions once lived here but are gone.",
+      "sources": [
+        "north"
+      ]
+    },
+    {
+      "code": "LS",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "DJ",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "south"
+      ]
+    },
+    {
+      "code": "ER",
+      "why": "Lions are gone from here.",
+      "sources": [
+        "south"
+      ]
+    }
+  ],
+  "story": "Most people place lions on the plains of East Africa, and most lions do live in eastern and southern Africa. But they also survive in a thin scatter of parks across West and Central Africa, and in one forest in India.",
+  "fact": {
+    "text": "Lions rest for about twenty hours a day.",
+    "source": "lion"
+  },
+  "sources": [
+    {
+      "id": "lion",
+      "title": "Wikipedia: Lion",
+      "url": "https://en.wikipedia.org/wiki/Lion",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "north",
+      "title": "Wikipedia: Panthera leo leo",
+      "url": "https://en.wikipedia.org/wiki/Panthera_leo_leo",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "south",
+      "title": "Wikipedia: Panthera leo melanochaita",
+      "url": "https://en.wikipedia.org/wiki/Panthera_leo_melanochaita",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lion.jpg",
+    "alt": "A male lion with a full mane",
+    "credit": "Iconographia Zoologica, University of Amsterdam, cropped",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Felis_leo_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22100019.tif"
+  },
+  "review": "draft"
+}

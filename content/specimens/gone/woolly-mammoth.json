@@ -1,0 +1,387 @@
+{
+  "id": "woolly-mammoth",
+  "specimen": "woolly-mammoth",
+  "wing": "gone",
+  "name": "Woolly mammoth",
+  "scientific": "Mammuthus primigenius",
+  "question": "Where have woolly mammoth remains been found?",
+  "rule": "Natural finds inside the country. Bones bought or displayed by a museum do not count, and neither do other mammoth species.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "why": "They were still here about 14,000 years ago.",
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Hundreds of finds are recorded.",
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Bones were found at Pavlov, in Moravia.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "A find in Shandong is the southernmost known anywhere.",
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "One of the steppe countries they crossed.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "About 100 finds are recorded.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "Finds are recorded in museum collections.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "Finds are recorded in museum collections.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "Finds are recorded in museum collections.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "Finds are recorded in museum collections.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "Recorded in fossil and museum databases.",
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Recorded in fossil and museum databases.",
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Found near Bratislava.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "Some of Europe's last mammoths lived here. Teeth from Puurmani are 10,000 to 12,600 years old.",
+      "sources": [
+        "wiki"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 4,
+      "why": "A find near Granada is the southernmost in Europe.",
+      "sources": [
+        "pbdb",
+        "gbif"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "Found on Hokkaido, at Cape Erimo.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 4,
+      "why": "Found by the Black Ernz river.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MX",
+      "why": "Most mammoths here were a different species, the Columbian mammoth.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "Listed in one database, but the species is uncertain.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "One tooth was dredged from Galway Bay.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "A single old museum record.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Recorded, but with no exact place.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "A single old museum record with an unclear location.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Old museum records with an unclear location.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "LT",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "BY",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "AT",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "MD",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "HR",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "SI",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "BA",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "BG",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "KR",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "KP",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "KG",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "UZ",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "LI",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "PT",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    },
+    {
+      "code": "TR",
+      "why": "Mammoths may have lived here, but we could not confirm a find.",
+      "sources": []
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "AU",
+      "why": "One museum record says Australia. Mammoths never got there, so it is a labeling mistake.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "story": "Woolly mammoths lived on a cold, dry grassland that ran from western Europe across Asia into North America. When the climate warmed and people spread, that world shrank.",
+  "fact": {
+    "text": "Woolly mammoths were not giants. They were roughly as big as modern African elephants.",
+    "source": "wiki"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database: Mammuthus primigenius",
+      "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Mammuthus%20primigenius&show=loc",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF: open occurrence records",
+      "url": "https://www.gbif.org/species/4825833",
+      "license": "CC0 and CC BY records only"
+    },
+    {
+      "id": "wiki",
+      "title": "Wikipedia: Woolly mammoth",
+      "url": "https://en.wikipedia.org/wiki/Woolly_mammoth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "woolly-mammoth.jpg",
+    "alt": "Four woolly mammoths with long curved tusks walking through patchy snow",
+    "credit": "Mauricio Antón, cropped",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_%28Mammuthus_primigenius%29_-_Mauricio_Ant%C3%B3n.jpg"
+  },
+  "review": "draft"
+}

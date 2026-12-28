@@ -1,0 +1,2 @@
+# Copy to .dev.vars for local play. Use a long random value in production.
+DAILY_SEED=local-only
