@@ -68,7 +68,7 @@ export function App({ api }: { api: Api }) {
   const start = () => { setError(""); return api.today().then(open, (e: Error) => setError(e.message)); };
   useEffect(() => void start(), []);
 
-  const size = stage.w >= 760 ? "desk" : stage.h < 600 ? "phone compact" : "phone";
+  const size = stage.w >= 760 ? "desk" : stage.h < 600 ? "phone compact" : stage.h < 760 ? "phone snug" : "phone";
   const style = { top: `${stage.top}px`, height: `${stage.h}px` };
   if (!day)
     return <main class={`stage ${size}`} style={style}>{error && <p class="wait" role="alert">{error}<button class="go" onClick={start}>Try again</button></p>}</main>;

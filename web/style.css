@@ -148,6 +148,10 @@ a { color: var(--level1); }
 .compact .slots { flex-wrap: nowrap; overflow-x: auto; justify-content: safe center; }
 .compact .slots li { flex: none; }
 
+/* A small phone: once the round ends, the picture moves beside the map */
+.snug .showing { gap: 8px; grid-template: "ask ask" auto "plate gap" 1fr "slots slots" auto "onward onward" auto / 126px minmax(0, 1fr); }
+.snug .showing .plate { --size: 112px; margin: 6px 6px 26px; align-self: center; }
+
 .desk .play { grid-template: "ask ask ask" auto "plate gap side" 1fr "plate slots side" auto "plate entry side" auto / 300px minmax(0, 1fr) 300px; gap: 14px 24px; padding: 0 32px 30px; }
 .desk .showing { grid-template: "ask ask ask" auto "plate gap side" 1fr "plate slots onward" auto / 300px minmax(0, 1fr) 300px; }
 .desk .bubble { min-width: 460px; max-width: 820px; padding: 14px 28px; }
@@ -167,6 +171,13 @@ a { color: var(--level1); }
 .short .bubble { padding: 6px 20px; margin-top: 20px; }
 .short .bubble h1, .short .fact { font-size: 23px; }
 .short .entry input { height: 54px; }
+
+.short .end { gap: 12px; padding-block: 8px 14px; }
+.short .troupe { padding-top: 18px; }
+.short .troupe .whereling { width: 45px; height: 45px; }
+.short .end h1 { font-size: 40px; }
+.short .card { padding: 12px 8px; gap: 8px; }
+.short .card li { gap: 3px; }
 
 /* A phone on its side */
 .tight .top { display: none; }

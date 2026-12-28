@@ -9,8 +9,11 @@ const names = Object.fromEntries(JSON.parse(readFileSync("content/countries.json
 const records = readdirSync("content/specimens", { recursive: true }).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(readFileSync("content/specimens/" + f, "utf8")));
 const PORT = 4188;
 
+let players = 0;
 async function play(browser, viewport, calm) {
-  const page = await (await browser.newContext({ viewport, reducedMotion: calm ? "reduce" : "no-preference" })).newPage();
+  // Each player has an address, because the server limits requests from any one.
+  const extraHTTPHeaders = { "cf-connecting-ip": `192.0.2.${++players}` };
+  const page = await (await browser.newContext({ viewport, extraHTTPHeaders, reducedMotion: calm ? "reduce" : "no-preference" })).newPage();
   const where = `${viewport.width}x${viewport.height}`;
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));

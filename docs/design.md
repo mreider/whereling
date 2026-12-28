@@ -37,4 +37,5 @@ Ten draft records, two per wing, so questions repeat every other day. Many count
 - Trademark and app store check for the name Whereling.
 - A privacy page.
 - Remove `X-Robots-Tag` from `web/public/_headers`, and add a share image.
+- The limit of 120 requests a minute per address could stop a class of 30 sharing one connection. Decide on a fairer one.
 - Estimate traffic against Cloudflare's free limits.
