@@ -52,7 +52,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 - The repo and local folder may still be called `geopets`, the first working name. The browser storage key `geopets-solo` keeps it on purpose.
 
 ## Releasing
-**"Release" means:** merge to `main`, then push a tag such as `v0.2.0`, or publish a GitHub release with that tag. `.github/workflows/release.yml` checks, builds, migrates the database, deploys, and tests the live site. Nothing else deploys. Release only when the owner asks.
+**"Release" means:** merge a new version number to `main`. Set it with `npm version 0.2.0 --no-git-tag-version`, which changes `package.json` and the lock file. `.github/workflows/release.yml` then checks, builds, migrates the database, deploys, tests the live site, and makes the tag and GitHub release. The owner can also publish a GitHub release by hand, which deploys its tag. No other merge deploys, so never change the version in ordinary work. Release only when the owner asks.
 
 It needs the repository secret `CLOUDFLARE_API_TOKEN`. To undo a bad release, run `npx wrangler rollback`. This does not undo migrations, so each migration must also work with the version before it.
 
