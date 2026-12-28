@@ -5,8 +5,12 @@
   "send_metrics": false,
   "compatibility_date": "2026-12-01",
   "assets": { "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
+  // Served only at the domain, not at workers.dev.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "wherel.ing", "custom_domain": true }],
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "4100", "simple": { "limit": 120, "period": 60 } }],
   "d1_databases": [
-    // Replace the id with the one from `wrangler d1 create whereling` before the first deploy.
-    { "binding": "DB", "database_name": "whereling", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "whereling", "database_id": "f20c4ccf-e42b-4fcf-b95d-c5913db26b81", "migrations_dir": "migrations" }
   ]
 }

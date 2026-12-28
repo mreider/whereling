@@ -58,6 +58,7 @@ test("guess, bank, and the answers appear only for that round", async () => {
 test("the same guess sent many times at once counts once", async () => {
   const go = client();
   const { data: t } = await go("today");
+  await go("guess", { day: t.day, id: t.rounds[0].question.id, code: "KI" }); // now a saved player
   const id = t.rounds[1].question.id;
   const c = answers(id).countries[0]!;
   await Promise.all(Array.from({ length: 6 }, () => go("guess", { day: t.day, id, code: c.code })));
@@ -92,6 +93,21 @@ test("a started day can be finished after midnight, but not started", async () =
   assert.equal((await late("guess", { day: t.day, id, code })).status, 409);
   assert.equal((await early("today")).data.day, "2027-01-11");
   assert.equal((await late("guess", { day: "2027-03-01", id, code })).status, 409);
+});
+test("looking or sending nonsense saves no player, a first guess saves one", async () => {
+  const count = async () => (await env.DB.prepare("SELECT COUNT(*) AS n FROM players").first<{ n: number }>())!.n;
+  const go = client(), start = await count();
+  const { data: t } = await go("today");
+  await go("nothing");
+  await go("guess", { day: t.day, id: "nope", code: "KE" });
+  assert.equal(await count(), start);
+  await go("guess", { day: t.day, id: t.rounds[0].question.id, code: "KI" });
+  await go("today");
+  assert.equal(await count(), start + 1);
+});
+test("too many requests are turned away", async () => {
+  const res = await app.fetch(new Request("https://game.test/api/today"), { ...env, LIMIT: { limit: async () => ({ success: false }) } });
+  assert.equal(res.status, 429);
 });
 test("bad requests are refused", async () => {
   const go = client();
