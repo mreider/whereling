@@ -2,9 +2,10 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/ho
 import { countryName, type Choice } from "../shared/countries";
 import { bonus, found, LEVELS, RULES, type Reveal, type Round, type RoundView } from "../shared/engine";
 import type { Wing } from "../shared/schema";
+import { About, Foot } from "./About";
 import type { Api, DayView } from "./api";
-import { CountryInput } from "./CountryInput";
-import { lookOf, Shape, Whereling, type Mood } from "./parts";
+import { CountryInput, hasMouse } from "./CountryInput";
+import { lookOf, Pencil, Shape, Whereling, type Mood } from "./parts";
 import { Picture } from "./Picture";
 import { Key, Showcase, wordOf } from "./Showcase";
 import { WorldMap, type Box, type Mark } from "./WorldMap";
@@ -45,6 +46,7 @@ export function App({ api }: { api: Api }) {
   const [error, setError] = useState("");
   /** Points already scored but not shown yet, while a round is being revealed. */
   const [hidden, setHidden] = useState<number | null>(null);
+  const [about, setAbout] = useState(location.hash === "#about");
 
   const open = (d: DayView) => {
     setDay(d);
@@ -82,12 +84,15 @@ export function App({ api }: { api: Api }) {
           })}
         </nav>
         <p class="total"><span class="unseen">Points today:</span>{day.score - (hidden ?? 0)}</p>
+        <button class="ask" aria-label="About Whereling" aria-haspopup="dialog" onClick={() => setAbout(true)}>?</button>
       </header>
       {view ? (
         <Play key={view.question.id} view={view} at={at} day={day} api={api} stage={stage} size={size} onDay={setDay} onHidden={setHidden} onNext={next} upNext={day.rounds.find((r) => r.round.status === "open")?.question.wing} />
       ) : (
         <End day={day} api={api} stage={stage} onReload={start} />
       )}
+      <Foot onAbout={() => setAbout(true)} />
+      {about && <About onClose={() => setAbout(false)} />}
     </main>
   );
 }
@@ -104,14 +109,16 @@ interface PlayProps {
   onHidden: (points: number | null) => void;
   onNext: () => void;
 }
-/** Picks not submitted yet, kept so that a reload does not lose them. */
+/** Picks not submitted yet, one for each place, with "" for an empty one. Kept so that a reload does not lose them. */
 const drafts = {
   key: (day: string, id: string) => `picks:${day}:${id}`,
   read(day: string, id: string): string[] {
-    try { return JSON.parse(sessionStorage.getItem(this.key(day, id)) ?? "[]"); } catch { return []; }
+    let old: string[] = [];
+    try { old = JSON.parse(sessionStorage.getItem(this.key(day, id)) ?? "[]"); } catch {}
+    return Array.from({ length: RULES.picks }, (_, i) => old[i] ?? "");
   },
   write(day: string, id: string, codes: string[]) {
-    try { codes.length ? sessionStorage.setItem(this.key(day, id), JSON.stringify(codes)) : sessionStorage.removeItem(this.key(day, id)); } catch {}
+    try { codes.some(Boolean) ? sessionStorage.setItem(this.key(day, id), JSON.stringify(codes)) : sessionStorage.removeItem(this.key(day, id)); } catch {}
   },
 };
 
@@ -128,7 +135,16 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
   /** After submitting, the points are shown off first. Then come the map and the fact. */
   const [settled, setSettled] = useState(!isOpen);
   const showing = !isOpen && settled;
-  const full = picks.length === RULES.picks;
+  /** The place the player chose to fill or change. Otherwise the first empty one is next. */
+  const [chosen, setChosen] = useState<number | null>(null);
+  const slot = chosen ?? picks.indexOf("");
+  const filled = picks.filter(Boolean);
+  /** All three are in and none is being changed. */
+  const full = isOpen && slot < 0;
+  const changing = isOpen && picks[slot] ? countryName(picks[slot]!) : "";
+  /** On a big screen a country can also be clicked on the map, which puts its name in the box. */
+  const [clicked, setClicked] = useState<{ name: string } | null>(null);
+  const canClick = isOpen && !busy && size === "desk";
   const extra = isOpen ? 0 : bonus(round);
   const finish = () => { onHidden(null); setSettled(true); };
   useEffect(() => () => onHidden(null), []);
@@ -144,14 +160,32 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
   };
   const pick = (c: Choice) => {
     const name = countryName(c.code), via = c.place ? `${c.place} counts for ${name}. ` : "";
+    setClicked(null);
+    if (picks[slot] === c.code) return keep();
     if (picks.includes(c.code)) return setSaid(`${via}You already picked ${name}.`);
-    const left = RULES.picks - picks.length - 1;
-    choose([...picks, c.code]);
+    const now = picks.map((x, i) => (i === slot ? c.code : x)), left = now.filter((x) => !x).length;
+    choose(now);
+    setChosen(null);
     setSaid(`${via}${name} picked. ${left ? `${left} more.` : "Submit, or change a pick."}`);
   };
-  const drop = (code: string) => {
-    choose(picks.filter((x) => x !== code));
-    setSaid(`${countryName(code)} removed. Pick another.`);
+  /** Stops changing a pick, and leaves it as it was. */
+  const keep = () => {
+    setChosen(null);
+    setClicked(null);
+    if (changing) setSaid(`${changing} stays.`);
+  };
+  /** A press on a place: fill it or change it. A second press leaves it alone. */
+  const press = (i: number) => {
+    if (picks[i] && i === chosen) return keep();
+    setChosen(i);
+    setClicked(null);
+    setSaid(picks[i] ? `Changing ${countryName(picks[i]!)}. Type another country.` : `Pick ${i + 1}.`);
+    document.getElementById("country")?.focus();
+  };
+  const click = (code: string) => {
+    const mine = picks.indexOf(code);
+    if (mine >= 0 && mine !== slot) press(mine);
+    else if (!full) setClicked({ name: countryName(code) });
   };
   const submit = async () => {
     if (busy) return;
@@ -173,7 +207,7 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
   };
 
   /** One card for each pick: empty, picked, or scored. */
-  const cards = isOpen ? picks.map((code) => ({ code, scored: undefined })) : round.guesses.map((g) => ({ code: g.code, scored: showing ? g : undefined }));
+  const cards = isOpen ? filled.map((code) => ({ code, scored: undefined })) : round.guesses.map((g) => ({ code: g.code, scored: showing ? g : undefined }));
   const marks = useMemo<Mark[]>(() => {
     const mine: Mark[] = cards.map((c) => ({ code: c.code, look: c.scored ? lookOf(c.scored) : "pick", mine: true }));
     const named = new Set(mine.map((m) => m.code));
@@ -198,35 +232,36 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
 
   return (
     <>
-      <WorldMap wing={q.wing} marks={marks} stage={stage} view={box} wide={showing} />
+      <WorldMap wing={q.wing} marks={marks} stage={stage} view={box} wide={showing} onClick={canClick ? click : undefined} />
       <article class={`play ${showing ? "showing" : isOpen ? "" : "away"}`}>
         <header class="bubble" key={showing ? "fact" : "ask"} style={{ "--at": at - 2 }}>
           <h1 id="question" class={showing ? "unseen" : ""}>{q.question}</h1>
           {showing ? <p class="fact">{reveal!.fact.text} <button class="read" aria-label="Read more about your answers" aria-haspopup="dialog" onClick={() => setMore(true)}>Read more</button></p> : <button class="tag" aria-expanded={rule} onClick={() => setRule(!rule)}>{q.tag}</button>}
           {!showing && <p id="rule" class={rule ? "rule" : "unseen"}>{q.rule}</p>}
         </header>
-        <Picture file={q.image.file} alt={q.image.alt} score={showing ? round.score : null} picks={isOpen ? picks.length : RULES.picks} done={showing} />
+        <Picture file={q.image.file} alt={q.image.alt} score={showing ? round.score : null} picks={isOpen ? filled.length : RULES.picks} done={showing} />
         <div class="gap" ref={gap} />
         <ul class="slots" aria-label="Your picks">
-          {cards.map(({ code, scored }) => (
-            <li key={code} class={scored ? lookOf(scored) : "picked"}>
-              {isOpen ? (
-                <button disabled={busy} aria-label={`Change ${countryName(code)}`} onClick={() => drop(code)}><span>{countryName(code)}</span><i aria-hidden="true">×</i></button>
-              ) : (
-                <>
-                  <span>{countryName(code)}</span>
-                  {scored && <b><Shape look={lookOf(scored)} />{scored.points ?? 0}<span class="unseen"> points, {wordOf(scored)}</span></b>}
-                </>
-              )}
+          {isOpen && picks.map((code, i) => (
+            <li key={`${i}${code}`} class={`${code ? "picked" : "free"} ${i === slot ? "now" : ""}`}>
+              <button disabled={busy} aria-pressed={i === slot} aria-label={code ? `Change ${countryName(code)}` : `Pick ${i + 1}`} onClick={() => press(i)}>
+                <span>{code ? countryName(code) : i + 1}</span>
+                {code && <Pencil />}
+              </button>
             </li>
           ))}
-          {isOpen && Array.from({ length: RULES.picks - picks.length }, (_, i) => <li key={`free${i}`} class={`free ${i ? "" : "now"}`}><span class="unseen">Pick </span>{picks.length + i + 1}</li>)}
+          {!isOpen && cards.map(({ code, scored }) => (
+            <li key={code} class={scored ? lookOf(scored) : "picked"}>
+              <span>{countryName(code)}</span>
+              {scored && <b><Shape look={lookOf(scored)} />{scored.points ?? 0}<span class="unseen"> points, {wordOf(scored)}</span></b>}
+            </li>
+          ))}
           {showing && extra > 0 && <li class="bonus">Every country found <b>+{extra}</b></li>}
         </ul>
         {showing && <Key />}
         {/* One spot for the next step: type, submit, go on. */}
-        {isOpen && !full && <CountryInput used={picks} busy={busy} onPick={pick} />}
-        {isOpen && full && <button class="go submit" ref={submitButton} aria-disabled={busy} onKeyDown={(e) => e.repeat && e.preventDefault()} onClick={submit}>Submit</button>}
+        {isOpen && !full && <CountryInput used={filled} busy={busy} slot={slot} changing={changing} clicked={clicked} hint={canClick && hasMouse() ? "Type or click a country" : "Type a country"} onPick={pick} onKeep={keep} />}
+        {full && <button class="go submit" ref={submitButton} aria-disabled={busy} onKeyDown={(e) => e.repeat && e.preventDefault()} onClick={submit}>Submit</button>}
         {showing && (
           <div class="onward">
             <button class="go next" ref={nextButton} aria-label={upNext ? `Next: ${WING[upNext].name}` : "See your score"} onClick={onNext}>

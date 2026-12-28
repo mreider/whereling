@@ -50,6 +50,10 @@ a { color: var(--level1); }
 @keyframes shine { to { filter: brightness(1.25); } }
 @keyframes light { from { opacity: 0; } }
 
+.live { touch-action: manipulation; }
+.aimed { cursor: pointer; }
+.over { opacity: 0.35; }
+
 /* The five */
 .top { position: relative; z-index: 3; flex: none; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: max(20px, env(safe-area-inset-top)) 32px 0; }
 .logo { font: 400 20px/1 var(--pixel); color: #fffc; }
@@ -101,9 +105,12 @@ a { color: var(--level1); }
 .slots .free { --c: #ffffff80; background: #0a0a2299; font: 400 16px/1 var(--arcade); color: #ffffffa6; border-style: dashed; }
 .slots .now { --c: var(--level1); color: #fff; border-style: solid; }
 .slots .picked { --c: #fff; animation: pop 0.3s; }
-.slots .picked button { position: absolute; inset: 0; padding: 4px; border: 0; background: none; line-height: inherit; }
-.slots .picked i { position: absolute; top: 1px; right: 5px; font: 400 20px/1 "Atkinson Hyperlegible", sans-serif; color: #ffffffb3; }
-.slots .picked button:hover i { color: #fff; }
+.slots button { position: absolute; inset: 0; padding: 4px; border: 0; background: none; line-height: inherit; }
+/* A tab in the corner, so it never covers the name. */
+.slots .pencil { position: absolute; top: -3px; right: -3px; width: 17px; height: 17px; padding: 2px; color: #14102e; background: var(--c); }
+.slots .picked button { padding-top: 10px; }
+.slots button:hover .pencil { background: var(--level1); }
+.slots .picked.now { --c: var(--level1); color: #ffffffb3; border-style: dashed; }
 .slots .level1, .slots .level2, .slots .level3, .slots .level4, .slots .disputed, .slots .miss { animation: pop 0.45s; }
 .slots li.disputed { border-style: dashed; }
 .slots .miss > span { text-decoration: line-through; }
@@ -189,7 +196,7 @@ a { color: var(--level1); }
 
 .phone .top { padding-inline: 16px; }
 .phone .logo, .phone .total { display: none; }
-.phone .hud, .phone .bubble { --pet: 45px; --space: 18px; }
+.phone .hud, .phone .bubble { --pet: 45px; --space: 13px; }
 .phone .bubble { width: calc(100% - 10px); }
 .phone .play { grid-template: "ask" auto "plate" auto "gap" 1fr "slots" auto "entry" auto / 100%; }
 .phone .showing { grid-template: "ask" auto "plate" auto "gap" 1fr "slots" auto "key" auto "entry" auto / 100%; }
@@ -276,10 +283,29 @@ a { color: var(--level1); }
 .yours span { display: block; }
 .more .mine { color: var(--level4); }
 
+/* What this is */
+.foot { position: absolute; z-index: 3; right: 24px; bottom: 14px; display: flex; gap: 12px; align-items: baseline; font-size: 15px; color: #ffffffb3; }
+.foot button { position: relative; padding: 0; border: 0; background: none; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.foot button::after { content: ""; position: absolute; inset: -12px; }
+.phone .foot { display: none; }
+.ask { display: none; }
+.phone .ask { display: block; position: absolute; right: 6px; bottom: 6px; width: 32px; height: 32px; padding: 0; border: 0; background: #0a0a2299; font: 400 14px/1 var(--arcade); color: #fff; }
+.ask::after { content: ""; position: absolute; inset: -6px -6px -6px 0; }
+.stage:has(.show) .foot, .stage:has(.show) .ask { visibility: hidden; }
+.about .key { grid-area: auto; justify-self: stretch; justify-content: space-between; background: #0a0a22; }
+.about .key li { margin: 0; }
+.about .key span { color: inherit; }
+.about .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 4px 0; }
+.about .go { display: grid; place-items: center; text-align: center; text-decoration: none; font-size: 14px; }
+.about .coffee { background: var(--level4); box-shadow: 0 6px 0 #9a6e00; }
+.about .version { font-size: 15px; color: var(--mist); }
+
 /* The end of the day */
 .end { position: relative; z-index: 2; margin: auto; padding: 8px 20px 24px; width: min(420px, 100%); max-height: 100%; overflow-y: auto; display: grid; gap: 20px; text-align: center; }
 .stage:has(.end) .top { display: none; }
 .stage:has(.end) .world { opacity: 0.45; }
+.phone:has(.end) .foot { display: flex; position: relative; right: auto; bottom: auto; flex: none; justify-content: center; padding: 8px 0 max(14px, env(safe-area-inset-bottom)); }
+.phone .end { flex: 0 1 auto; min-height: 0; padding-bottom: 14px; }
 .troupe { display: flex; justify-content: center; align-items: flex-end; gap: 10px; padding-top: 24px; }
 .troupe .whereling { width: 63px; height: 63px; }
 .troupe .done { animation: hop 1.6s ease-in-out infinite; }

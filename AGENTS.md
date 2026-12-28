@@ -5,7 +5,8 @@ A daily browser game about where things on Earth are found. Read this first, the
 ## The game in a minute
 - Five rounds a day, the same for everyone, one per **wing**: animals, plants, earth, gone, invaders. A new set starts at 00:00 UTC.
 - A round shows a picture and a question ("Where do Atlantic puffins nest?"). The player types three countries.
-- Until they submit, any **pick** can be changed, and nothing says whether it is right. Submitting scores all three and ends the round.
+- Until they submit, any **pick** can be changed, and nothing says whether it is right. Pressing a numbered place opens it for typing, and the old answer stays until a new one replaces it.
+- On a screen 760 pixels or wider, a click on the map puts that country in the type box, and Enter picks it. Submitting scores all three and ends the round.
 - A right country scores by how surprising it is: Familiar 5, Lesser known 15, Surprising 40, Astonishing 100. A disputed one earns 5. A wrong one earns nothing and takes nothing away. Naming every country there is earns 25 extra.
 - Then comes the **showcase**: each card opens with its level and points, the points fly into the character, and then up into the day's total. After it, the map shows every answer, with a key to the colors, and the character tells a fact.
 - The game never says how many countries there are.
@@ -22,7 +23,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `shared/countries.ts` | Country names, aliases, territories, search |
 | `worker/app.ts` | The API: `GET /api/today`, `POST /api/submit` |
 | `migrations/` | D1 tables. Add new files, never edit an applied one |
-| `web/App.tsx` | All screens. `Showcase`, `Picture`, `WorldMap` and `CountryInput` sit beside it, and `parts.tsx` holds the shapes and characters |
+| `web/App.tsx` | All screens. `Showcase`, `Picture`, `WorldMap`, `CountryInput` and `About` sit beside it, and `parts.tsx` holds the shapes and characters |
 | `web/style.css` | All styling. The colors and fonts are variables at the top |
 | `web/solo.ts` | Runs the whole game in the browser for playtests |
 | `content/specimens/<wing>/<id>.json` | The questions and answers |
@@ -52,6 +53,8 @@ A daily browser game about where things on Earth are found. Read this first, the
 - The repo and local folder may still be called `geopets`, the first working name. The browser storage key `geopets-solo` keeps it on purpose.
 
 ## Releasing
+The version shown in the footer and on the About page comes from `package.json`.
+
 **"Release" means:** merge a new version number to `main`. Set it with `npm version 0.2.0 --no-git-tag-version`, which changes `package.json` and the lock file. `.github/workflows/release.yml` then checks, builds, migrates the database, deploys, tests the live site, and makes the tag and GitHub release. The owner can also publish a GitHub release by hand, which deploys its tag. No other merge deploys, so never change the version in ordinary work. Release only when the owner asks.
 
 It needs the repository secret `CLOUDFLARE_API_TOKEN`. To undo a bad release, run `npx wrangler rollback`. This does not undo migrations, so each migration must also work with the version before it.

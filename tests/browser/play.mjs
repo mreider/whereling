@@ -28,7 +28,7 @@ async function play(browser, viewport, calm) {
 
   const focused = (part) => page.waitForFunction((x) => document.activeElement.matches(x), part, { timeout: 4000 }).catch(() => { throw new Error(`${part} does not take the focus at ${where}`); });
 
-  let expected = 0;
+  let expected = 0, clicks = 0;
   for (let i = 0; i < 5; i++) {
     await page.waitForSelector("#country");
     const title = await page.textContent("#question");
@@ -57,16 +57,50 @@ async function play(browser, viewport, calm) {
     const wrong = Object.keys(names).filter((c) => ![...s.countries, ...s.disputed].some((x) => x.code === c));
     const codes = [...right.map((c) => c.code), ...wrong].slice(0, 3);
     if (i === 1) {
-      // Fill up with a mistake, then change it.
+      // Fill up with a mistake, then change it in its place.
+      const inOrder = () => page.$$eval(".slots .picked button > span", (l) => l.map((x) => x.textContent));
       for (const [n, c] of [wrong[5], codes[1], codes[2]].entries()) await say(c, n + 1);
       await page.waitForSelector(".submit");
-      await page.focus(".slots .picked button");
-      await page.keyboard.press("Enter");
-      await picked(2);
-      assert.equal(await page.locator(".submit").count(), 0, "no submitting with an empty place");
-      await say(codes[1], 2).catch(() => {}); // a repeat adds nothing
-      assert.equal(await page.locator(".slots .picked").count(), 2);
+      const change = async (n) => { await page.focus(`.slots li:nth-child(${n}) button`); await page.keyboard.press("Enter"); await focused("#country"); };
+      await change(1);
+      assert.equal(await page.locator(".submit").count(), 0, "no submitting while a pick is being changed");
+      await onScreen("#country", ".slots");
+      await page.keyboard.press("Escape"); // leaves it as it was
+      await focused(".submit");
+      await change(1);
+      await say(codes[1], 3); // a repeat changes nothing
+      assert.deepEqual(await inOrder(), [wrong[5], codes[1], codes[2]].map((c) => names[c]));
       await say(codes[0], 3);
+      await focused(".submit");
+      assert.deepEqual(await inOrder(), codes.map((c) => names[c]), "the new pick takes the old one's place");
+    } else if (i === 2 && viewport.width >= 760) {
+      // On a big screen, a click on the map puts the country in the box, and Enter picks it.
+      const spots = JSON.parse(readFileSync("web/map.json", "utf8"));
+      const big = codes.filter((c) => !spots.spots[c].small);
+      for (const [n, c] of codes.entries()) {
+        if (!big.includes(c)) { await say(c, n + 1); continue; }
+        await page.waitForTimeout(800); // the camera settles
+        const at = spots.codes.indexOf(c), cols = spots.width / spots.cell;
+        // The block of this country with the most of it all around, and nothing on top.
+        const spot = await page.evaluate(({ at, cols, runs, rows }) => {
+          const g = []; for (let i = 0; i < runs.length; i += 2) for (let k = 0; k < runs[i]; k++) g.push(runs[i + 1]);
+          const r = document.querySelector(".land").getBoundingClientRect(), b = r.width / cols; let best = null;
+          g.forEach((id, i) => {
+            if (id !== at) return;
+            const x = i % cols, y = Math.floor(i / cols), X = r.x + (x + 0.5) * b, Y = r.y + (y + 0.5) * b;
+            let n = 0; for (let d = 1; d < 6; d++) for (const j of [i - d, i + d, i - d * cols, i + d * cols]) if (g[j] === at) n++;
+            if (document.elementFromPoint(X, Y)?.closest(".world") && (!best || n > best.n)) best = { X, Y, n };
+          });
+          return best;
+        }, { at, cols, runs: spots.runs });
+        if (!spot || spot.n < 8) { await say(c, n + 1); continue; }
+        await page.mouse.click(spot.X, spot.Y);
+        await page.waitForFunction((name) => document.querySelector("#country").value === name, names[c], { timeout: 4000 }).catch(() => { throw new Error(`a click on ${names[c]} did not fill the box at ${where}`); });
+        clicks++;
+        await focused("#country");
+        await page.keyboard.press("Enter");
+        await picked(n + 1);
+      }
     } else for (const [n, c] of codes.entries()) {
       await say(c, n + 1);
       if (i === 0 && n === 1) {
@@ -110,7 +144,12 @@ async function play(browser, viewport, calm) {
   await onScreen(".end h1", ".card", ".end .share");
   assert.deepEqual(await page.$$eval("img", (l) => l.filter((i) => !i.naturalWidth).map((i) => i.src)), []);
   assert.deepEqual(errors, []);
-  return `${where}: ${expected} points`;
+  await page.click(".foot button");
+  await page.waitForSelector("dialog.about[open]");
+  assert.match(await page.textContent(".about .version"), /^Version \d+\.\d+\.\d+$/);
+  await page.keyboard.press("Escape");
+  await page.waitForSelector("dialog", { state: "detached" });
+  return `${where}: ${expected} points${clicks ? `, ${clicks} clicked on the map` : ""}`;
 }
 
 const server = spawn("npx", ["vite", "--port", String(PORT), "--strictPort"], { stdio: ["ignore", "pipe", "inherit"], detached: true });

@@ -20,3 +20,8 @@ export function Whereling({ wing, mood, score = 0 }: { wing: Wing; mood: Mood; s
   const shine = mood === "done" ? (score >= 100 ? "gold" : score >= 40 ? "bright" : "") : "";
   return <img class={`whereling ${mood} ${shine}`} src={`${import.meta.env.BASE_URL}pets/${file}.png`} alt="" width="18" height="18" />;
 }
+
+/** Marks a pick that can be changed. */
+export const Pencil = () => (
+  <svg class="pencil" viewBox="0 0 8 8" aria-hidden="true" shape-rendering="crispEdges"><path d="M5 0h2v1h1v2H7v1H6v1H5v1H4v1H3v1H0V5h1V4h1V3h1V2h1V1h1z" fill="currentColor" /></svg>
+);

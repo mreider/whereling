@@ -95,6 +95,23 @@ function paintMark(c: CanvasRenderingContext2D, m: Mark) {
   }
 }
 
+/** The country at a point on the map, given in blocks. `near` is how many blocks a few screen pixels cover. */
+function countryAt(x: number, y: number, near: number): string | null {
+  const far = (code: string) => Math.hypot(spots[code]!.x / map.cell - x, spots[code]!.y / map.cell - y);
+  const tiny = map.codes.filter((c) => spots[c]?.small).sort((a, b) => far(a) - far(b))[0];
+  if (tiny && far(tiny) < near) return tiny;
+  const here = cell(Math.floor(x), Math.floor(y));
+  if (here) return spots[map.codes[here]!] ? map.codes[here]! : null;
+  if (tiny && far(tiny) < near * 3) return tiny;
+  // Just off the coast is close enough.
+  for (let r = 1; r <= Math.ceil(near * 1.5); r++)
+    for (const [dx, dy] of [[r, 0], [-r, 0], [0, r], [0, -r]] as const) {
+      const id = cell(Math.floor(x + dx), Math.floor(y + dy));
+      if (id && spots[map.codes[id]!]) return map.codes[id]!;
+    }
+  return null;
+}
+
 /** Frames the marked countries, or the whole world, inside `view`: the part of the screen nothing else covers. */
 function camera(codes: string[], stage: { w: number; h: number }, view: Box, wide: boolean) {
   // On a wide screen the world may pass behind the picture at the side, but never off the screen.
@@ -114,10 +131,22 @@ function camera(codes: string[], stage: { w: number; h: number }, view: Box, wid
 }
 const say = (m: Mark) => `${countryName(m.code)}: ${m.look === "pick" ? "your pick" : m.look === "miss" ? "wrong" : m.look === "disputed" ? "disputed" : LEVELS[Number(m.look.at(-1))]}`;
 
-export function WorldMap({ wing, marks, stage, view, wide }: { wing: Wing; marks: Mark[]; stage: { w: number; h: number }; view: Box; wide: boolean }) {
-  const codes = marks.map((m) => m.code).join();
+export function WorldMap({ wing, marks, stage, view, wide, onClick }: { wing: Wing; marks: Mark[]; stage: { w: number; h: number }; view: Box; wide: boolean; onClick?: (code: string) => void }) {
+  // While countries can be clicked, the whole world stays in view.
+  const codes = onClick ? "" : marks.map((m) => m.code).join();
   const cam = useMemo(() => camera(codes ? codes.split(",") : [], stage, view, wide), [codes, stage.w, stage.h, view.x, view.y, view.w, view.h, wide]);
-  const land = useRef<HTMLCanvasElement>(null), rest = useRef<HTMLCanvasElement>(null), mine = useRef<HTMLCanvasElement>(null);
+  const land = useRef<HTMLCanvasElement>(null), rest = useRef<HTMLCanvasElement>(null), mine = useRef<HTMLCanvasElement>(null), over = useRef<HTMLCanvasElement>(null);
+  const [aim, setAim] = useState<string | null>(null);
+  const at = (e: MouseEvent) => {
+    const r = land.current!.getBoundingClientRect(), block = r.width / COLS;
+    return countryAt((e.clientX - r.x) / block, (e.clientY - r.y) / block, 5 / block);
+  };
+  const aimed = onClick ? aim : null;
+  useEffect(() => {
+    const c = over.current!.getContext("2d")!;
+    c.clearRect(0, 0, COLS * P, ROWS * P);
+    if (aimed) paintMark(c, { code: aimed, look: "pick", mine: true });
+  }, [aimed]);
   useEffect(() => paintLand(land.current!.getContext("2d")!, wing), [wing]);
 
   // Answers the player missed light up one after another, west to east.
@@ -144,10 +173,16 @@ export function WorldMap({ wing, marks, stage, view, wide }: { wing: Wing; marks
   const scale = (cam.zoom * map.cell) / P;
   const size = { width: COLS * P, height: ROWS * P };
   return (
-    <div class="world" role="img" aria-label={marks.length ? `World map. ${marks.map(say).join(". ")}` : "World map"}>
+    <div
+      class={`world ${onClick ? "live" : ""} ${aimed ? "aimed" : ""}`} role="img"
+      onPointerDown={onClick && ((e) => e.preventDefault())} onPointerMove={onClick && ((e) => e.pointerType === "mouse" && setAim(at(e)))} onPointerLeave={() => setAim(null)}
+      onClick={onClick && ((e) => { const code = at(e); if (code) onClick(code); })}
+      aria-label={marks.length ? `World map. ${marks.map(say).join(". ")}` : "World map"}
+    >
       <div class={`camera ${scale >= 1 ? "crisp" : ""}`} style={{ width: `${size.width}px`, height: `${size.height}px`, transform: `translate(${cam.left}px, ${cam.top}px) scale(${scale})` }}>
         <canvas class="land" ref={land} {...size} />
         <canvas class="rest" ref={rest} {...size} />
+        <canvas class="over" ref={over} {...size} />
         <canvas class="mine" ref={mine} {...size} />
       </div>
     </div>
