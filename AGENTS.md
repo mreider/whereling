@@ -9,7 +9,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 - A right country scores by how surprising it is: Familiar 5, Lesser known 15, Surprising 40, Astonishing 100. A disputed one earns 5. A wrong one earns nothing and takes nothing away. Naming every country there is earns 25 extra.
 - Then comes the **showcase**: each card opens with its level and points, the points fly into the character, and then up into the day's total. After it, the map shows every answer, with a key to the colors, and the character tells a fact.
 - The game never says how many countries there are.
-- One spot at the bottom always holds the next step: type box, Submit, See the map, Next.
+- One spot at the bottom always holds the next step: type box, Submit, "Where else?" (or "So where?" with none right, "Tell me more" with all found), Next.
 - The picture sharpens with each pick, whether right or wrong: 40, 60, then 96 pixels wide, always recognizable, and full detail on the map screen.
 - Five small characters, the **wherelings**, show progress along the top. The current one asks the question in a speech bubble, then tells the fact.
 

@@ -134,8 +134,9 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
   useEffect(() => () => onHidden(null), []);
 
   const submitButton = useRef<HTMLButtonElement>(null), nextButton = useRef<HTMLButtonElement>(null);
-  useEffect(() => { if (showing) nextButton.current?.focus({ preventScroll: true }); }, [showing]);
-  useEffect(() => { if (full) submitButton.current?.focus({ preventScroll: true }); }, [full]);
+  // Before the screen is drawn, so that no key press can land in between.
+  useLayoutEffect(() => { if (showing) nextButton.current?.focus({ preventScroll: true }); }, [showing]);
+  useLayoutEffect(() => { if (full) submitButton.current?.focus({ preventScroll: true }); }, [full]);
 
   const choose = (codes: string[]) => {
     setPicks(codes);

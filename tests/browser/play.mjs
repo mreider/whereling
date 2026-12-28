@@ -79,8 +79,9 @@ async function play(browser, viewport, calm) {
     await focused(".submit"); // Enter submits
     await page.keyboard.press("Enter");
     const round = right.reduce((t, c) => t + [0, 5, 15, 40, 100][c.level], 0) + (right.length === s.countries.length ? 25 : 0);
-    await page.waitForFunction(() => document.querySelector(".onto")?.textContent === "See the map", null, { timeout: 12000 });
+    await page.waitForFunction(() => ![undefined, "Skip"].includes(document.querySelector(".onto")?.textContent), null, { timeout: 12000 });
     await page.waitForTimeout(600); // the total runs up
+    assert.equal(await page.textContent(".onto"), right.length === s.countries.length ? "Tell me more" : "Where else?");
     await onScreen(".bank", ".hero img", ".hero .score", ".cards", ".show .key", ".onto");
     assert.equal(Number(await page.textContent(".hero .score b")), round, `${s.id} points at ${where}`);
     expected += round;

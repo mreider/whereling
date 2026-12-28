@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "preact/hooks";
+import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { countryName } from "../shared/countries";
 import { bonus, LEVELS, RULES, type Guess, type Round } from "../shared/engine";
 import type { Wing } from "../shared/schema";
@@ -72,7 +72,7 @@ export function Showcase({ wing, round, before, onDone }: { wing: Wing; round: R
 
   const box = useRef<HTMLElement>(null), button = useRef<HTMLButtonElement>(null), skipped = useRef(false);
   const part = (s: string) => box.current!.querySelector(s);
-  useEffect(() => button.current!.focus({ preventScroll: true }), []);
+  useLayoutEffect(() => button.current!.focus({ preventScroll: true }), []);
   useEffect(() => {
     if (over) return;
     const opening = step % 2 === 0;
@@ -91,6 +91,8 @@ export function Showcase({ wing, round, before, onDone }: { wing: Wing; round: R
   }, [step]);
 
   const skip = () => { skipped.current = true; setStep(last); };
+  /** The map comes next. Its draw is what the player missed. */
+  const onward = extra ? "Tell me more" : round.guesses.some((g) => g.kind === "found") ? "Where else?" : "So where?";
   const chew = step > 0 && !over ? (now?.kind === "miss" ? "shake" : step % 2 === 0 ? "gulp" : "") : "";
   const size = 1 + Math.min(inside, 200) / 400;
   return (
@@ -113,7 +115,7 @@ export function Showcase({ wing, round, before, onDone }: { wing: Wing; round: R
         {extra > 0 && <li class={`bonus ${opened > order.length ? "open level4" : ""}`}>{opened > order.length && <><span>You found every country</span><b>+{extra}</b></>}</li>}
       </ol>
       <Key lit={now?.kind === "found" ? now.level : undefined} />
-      <button class="go onto" ref={button} onKeyDown={(e) => e.repeat && e.preventDefault()} onClick={(e) => { e.stopPropagation(); if (over) onDone(); else if (step > 0) skip(); }}>{over ? "See the map" : "Skip"}</button>
+      <button class="go onto" ref={button} onKeyDown={(e) => e.repeat && e.preventDefault()} onClick={(e) => { e.stopPropagation(); if (over) onDone(); else if (step > 0) skip(); }}>{over ? onward : "Skip"}</button>
     </section>
   );
 }
