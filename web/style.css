@@ -1,0 +1,147 @@
+:root {
+  --deep: #12303a;
+  --panel: #1a3e4a;
+  --line: #34606d;
+  --text: #eef4f3;
+  --soft: #a9c3c6;
+  --plate: #e4eef0;
+  --ink: #12303a;
+  /* One light-to-bright ramp for surprise. It stays readable without color vision, since lightness carries it. */
+  --l1: #5f9fc4;
+  --l2: #67c7b2;
+  --l3: #b9e069;
+  --l4: #ffe45c;
+  --miss: #ff8a70;
+  --land: #2c5764;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--deep);
+  color: var(--text);
+  font: 1.0625rem/1.5 "Atkinson Hyperlegible", system-ui, sans-serif;
+}
+h1, h2, h3, .brand, .total, .stake strong, .drawer span, button { font-family: "Bricolage Grotesque Variable", system-ui, sans-serif; }
+#app { max-width: 70rem; margin: 0 auto; padding: 0 1rem 3rem; }
+p, h1, h2, h3, ul, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: var(--l2); }
+:focus-visible { outline: 3px solid var(--l4); outline-offset: 2px; }
+h1:focus { outline: none; }
+
+button {
+  font-size: 1.0625rem;
+  font-weight: 650;
+  padding: 0.65rem 1.1rem;
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--text); }
+button:disabled { opacity: 0.45; cursor: default; }
+.primary { background: var(--text); border-color: var(--text); color: var(--ink); }
+.bank { border-color: var(--l4); color: var(--l4); min-width: 8rem; }
+.quiet { font-size: 0.9375rem; padding: 0.4rem 0.75rem; }
+
+.top { display: flex; justify-content: space-between; align-items: baseline; padding: 1rem 0 0.75rem; }
+.brand { font-size: 1.375rem; font-weight: 800; }
+.total { font-size: 1.375rem; font-weight: 700; }
+.total span { font-size: 0.9375rem; font-weight: 500; color: var(--soft); }
+
+/* The five wings, as a row of cabinet drawers. */
+.drawers { display: grid; grid-template-columns: repeat(5, 1fr); border: 2px solid var(--line); border-radius: 8px; overflow: hidden; margin-bottom: 1.25rem; }
+.drawer { border: 0; border-radius: 0; border-right: 2px solid var(--line); padding: 0.5rem 0.25rem; display: grid; text-align: center; min-width: 0; }
+.drawer:last-child { border-right: 0; }
+.drawer small { font: 0.8125rem "Atkinson Hyperlegible", sans-serif; color: var(--soft); }
+.drawer.banked { background: var(--panel); }
+.drawer.banked small { color: var(--l4); }
+.drawer.lost small { color: var(--miss); }
+.drawer[aria-current] { background: var(--plate); color: var(--ink); }
+.drawer[aria-current] small { color: var(--ink); }
+.drawer:focus-visible { outline-offset: -4px; }
+
+.round { display: grid; gap: 1.25rem; }
+.plate { background: var(--plate); color: var(--ink); border-radius: 8px; overflow: hidden; display: grid; grid-template-rows: 1fr auto; }
+.plate img { width: 100%; height: 13rem; object-fit: contain; padding: 0.75rem; mix-blend-mode: multiply; display: block; }
+.plate figcaption { padding: 0.6rem 1rem; border-top: 2px solid #b9cdd2; display: flex; flex-wrap: wrap; gap: 0 0.6rem; align-items: baseline; }
+.plate b { font: 700 1.125rem "Bricolage Grotesque Variable", sans-serif; }
+
+.ask h1 { font-size: clamp(1.6rem, 5vw, 2.25rem); line-height: 1.12; font-weight: 750; text-wrap: balance; }
+.rule { color: var(--soft); margin: 0.6rem 0 1.1rem; max-width: 34rem; }
+.entry label { display: block; font-weight: 700; margin-bottom: 0.3rem; }
+.entry-row { display: flex; gap: 0.5rem; }
+.combo { position: relative; flex: 1; min-width: 0; }
+.combo input { width: 100%; font: inherit; font-size: 1.125rem; padding: 0.65rem 0.8rem; color: var(--ink); background: #fff; border: 2px solid #fff; border-radius: 6px; }
+.combo ul { position: absolute; z-index: 5; top: calc(100% + 4px); left: 0; right: 0; background: #fff; color: var(--ink); border-radius: 6px; overflow: hidden; box-shadow: 0 8px 24px #0008; }
+.combo li { padding: 0.6rem 0.8rem; cursor: pointer; }
+.combo li[aria-selected="true"], .combo li:hover { background: #cfe1e5; }
+.combo small { color: #44616a; }
+
+.stake { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; padding: 0.75rem 1rem; background: var(--panel); border-radius: 8px; }
+.stake strong { font-size: 1.75rem; line-height: 1; font-weight: 750; }
+.stake span { display: block; color: var(--soft); font-size: 0.9375rem; }
+.said { margin-top: 0.9rem; min-height: 1.5em; }
+.said.lost { color: var(--miss); font-weight: 700; }
+.said.banked { color: var(--l4); font-weight: 700; }
+.error { color: var(--miss); }
+.next { margin-top: 1rem; }
+
+.named { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.chip { padding: 0.3rem 0.7rem; border-radius: 6px; font-weight: 700; color: var(--ink); background: var(--soft); display: grid; line-height: 1.25; }
+.chip small { font-weight: 400; }
+.chip.level1 { background: var(--l1); } .chip.level2 { background: var(--l2); } .chip.level3 { background: var(--l3); } .chip.level4 { background: var(--l4); }
+.chip.miss { background: transparent; color: var(--miss); outline: 2px solid var(--miss); outline-offset: -2px; }
+.chip.disputed { background: transparent; color: var(--text); outline: 2px dashed var(--soft); outline-offset: -2px; }
+
+.map { position: relative; }
+.map svg { width: 100%; height: auto; display: block; }
+.map-zoom { position: absolute; right: 0; top: 0; background: var(--deep); }
+.map figcaption { color: var(--soft); font-size: 0.9375rem; margin-top: 0.5rem; }
+.land { fill: var(--land); stroke: var(--deep); }
+.land.level1, .level1 .land { fill: var(--l1); } .land.level2, .level2 .land { fill: var(--l2); }
+.land.level3, .level3 .land { fill: var(--l3); } .land.level4, .level4 .land { fill: var(--l4); }
+.land.disputed, .disputed .land { fill: url(#hatch); }
+.land.miss, .miss .land { fill: var(--miss); }
+.hatch-back { fill: var(--land); } .hatch-line { fill: var(--soft); }
+.cross { stroke: var(--miss); fill: none; }
+
+.reveal { display: grid; gap: 1rem; max-width: 46rem; }
+.story { font-size: 1.1875rem; }
+.fact { background: var(--plate); color: var(--ink); padding: 0.9rem 1.1rem; border-radius: 8px; font-size: 1.125rem; }
+.why-not { color: var(--text); }
+.reveal h2 { font-size: 1.375rem; margin-top: 0.5rem; }
+.tier h3 { font-size: 1.0625rem; margin-bottom: 0.25rem; }
+.tier h3 span { font-weight: 500; }
+.tier h3.level1 { color: var(--l1); } .tier h3.level2 { color: var(--l2); } .tier h3.level3 { color: var(--l3); } .tier h3.level4 { color: var(--l4); }
+.tier li { padding: 0.2rem 0; }
+.tier li span, details li span { color: var(--soft); }
+.mine { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 3px; }
+details { border-top: 2px solid var(--line); padding-top: 0.75rem; }
+summary { cursor: pointer; font-weight: 700; }
+details li { padding: 0.3rem 0; }
+
+.summary { display: grid; gap: 1rem; }
+.summary h1 { font-size: clamp(2.25rem, 9vw, 3.5rem); line-height: 1; font-weight: 800; }
+.cabinet { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.75rem; }
+.cabinet button { width: 100%; height: 100%; padding: 0; overflow: hidden; background: var(--plate); color: var(--ink); border-color: var(--plate); display: grid; justify-items: start; padding-bottom: 0.6rem; }
+.cabinet img { width: 100%; height: 8rem; object-fit: contain; padding: 0.5rem; mix-blend-mode: multiply; }
+.cabinet img.sketch { filter: grayscale(1) opacity(0.3); }
+.cabinet b, .cabinet small { padding: 0 0.75rem; text-align: left; }
+.cabinet small { font: 0.9375rem "Atkinson Hyperlegible", sans-serif; }
+.solo { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+footer { margin-top: 2.5rem; color: var(--soft); font-size: 0.9375rem; }
+.wait { padding: 4rem 0; }
+
+@media (max-width: 30rem) {
+  .drawer span { font-size: 0.8125rem; }
+  .drawer small { font-size: 0.75rem; }
+}
+@media (min-width: 52rem) {
+  .round { grid-template-columns: 22rem 1fr; gap: 1.5rem 2.5rem; }
+  .plate { align-self: start; }
+  .plate img { height: 19rem; }
+  .map, .reveal { grid-column: 1 / -1; }
+}

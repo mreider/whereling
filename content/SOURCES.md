@@ -1,0 +1,44 @@
+# Sources
+
+Whereling may earn money one day, so nothing here may forbid commercial use.
+Checked 27 December 2026.
+
+| Source | Used for | License | How it was confirmed |
+|---|---|---|---|
+| [GRIIS Country Compendium 1.0](https://zenodo.org/records/6348164) | Invaders | CC BY 4.0 | License field on the Zenodo record |
+| [Kew World Checklist of Vascular Plants](https://sftp.kew.org/pub/data-repositories/WCVP/) | Plants | CC BY, version unclear | GBIF says 4.0, another listing says 3.0. Read the README in the download before launch |
+| [Paleobiology Database](https://paleobiodb.org) | Fossils, amber | CC BY 4.0 | GBIF's listing of the dataset. Confirm on their own site before launch |
+| [GBIF](https://www.gbif.org) | Record counts | Varies | Queries are limited to CC0 and CC BY 4.0 |
+| Wikipedia | Ranges, facts | CC BY-SA 4.0 | Facts only, rewritten. No text copied |
+| Wikimedia Commons | Pictures | Per file | Public domain, CC0 or CC BY only. Credit is in each record |
+| [Natural Earth](https://www.naturalearthdata.com), through world-atlas | Map | Public domain | |
+
+**Not used:** IUCN Red List and Mindat. Both restrict commercial use. Link to them, but never copy their data.
+
+**Weak spot in the pilot:** many countries rest on one source, often Wikipedia. That is fine for
+testing the game and not for launch. `npm run validate` counts them for each record.
+
+## What the data gets wrong
+Seen while making the first ten records:
+
+- Resin called "amber" from Tanzania, Madagascar, Colombia and others is copal, thousands of years old, not millions.
+- A museum record places a woolly mammoth in Australia.
+- GRIIS lists cane toads in Belgium, Germany and Canada, where we found no sign of a wild population.
+- GBIF has lions in Germany and puffins in Tanzania.
+- Kew combines Sudan with South Sudan, and the Gulf of Guinea islands with each other.
+
+## Record rules
+1. Two independent sources per country where possible.
+2. An observation alone is not proof.
+3. If sources disagree, or we cannot tell, the country is `disputed` and costs the player nothing.
+4. Check the neighbors of the range. That is where players guess.
+5. Every fact comes from a source that was opened and read.
+6. `review` stays `draft` until a person has checked the record.
+
+## Surprise levels
+1 Familiar: the countries most people think of first.
+2 Lesser known: a safe guess for someone who knows the subject.
+3 Surprising: true, but few would say it.
+4 Astonishing: far from the known range, or true only through a detail.
+
+These are first estimates. Real guesses should replace them once there are enough.

@@ -1,0 +1,169 @@
+{
+  "id": "atlantic-puffin",
+  "specimen": "atlantic-puffin",
+  "wing": "animals",
+  "name": "Atlantic puffin",
+  "scientific": "Fratercula arctica",
+  "question": "Where do Atlantic puffins nest?",
+  "rule": "Breeding colonies count. Places where puffins only pass by or winter at sea do not.",
+  "countries": [
+    {
+      "code": "IS",
+      "level": 1,
+      "sources": [
+        "puffin"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "puffin"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "puffin"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "puffin"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "puffin"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "Maine is the southern edge of their nesting range on this side of the Atlantic.",
+      "sources": [
+        "puffin"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "They nest around Murmansk and on Novaya Zemlya.",
+      "sources": [
+        "puffin"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Brittany is as far south as they nest in Europe.",
+      "sources": [
+        "puffin"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "Not mainland Denmark: the great colonies are in the Faroe Islands and Greenland.",
+      "sources": [
+        "puffin"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SE",
+      "why": "Seen now and then. Sweden's own species list calls it irregular.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Seen offshore. We could not confirm any nesting today.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "Seen offshore. We could not confirm any nesting today.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "Seen offshore. We could not confirm any nesting today.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "ES",
+      "why": "Puffins winter at sea this far south but do not nest here.",
+      "sources": [
+        "puffin",
+        "gbif"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "Puffins winter at sea this far south but do not nest here.",
+      "sources": [
+        "puffin",
+        "gbif"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "Puffins winter at sea this far south but do not nest here.",
+      "sources": [
+        "puffin",
+        "gbif"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "Puffins winter at sea this far south but do not nest here.",
+      "sources": [
+        "puffin",
+        "gbif"
+      ]
+    }
+  ],
+  "story": "Puffins spend most of the year alone on the open ocean, then come ashore to nest in burrows. About 60 percent of the world's Atlantic puffins nest in Iceland alone.",
+  "fact": {
+    "text": "A puffin from Maine, tracked with a tiny leg tag, covered 7,700 km of ocean in eight months.",
+    "source": "puffin"
+  },
+  "sources": [
+    {
+      "id": "puffin",
+      "title": "Wikipedia: Atlantic puffin",
+      "url": "https://en.wikipedia.org/wiki/Atlantic_puffin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF: distribution lists and open occurrence records",
+      "url": "https://www.gbif.org/species/2481353",
+      "license": "CC0 and CC BY records only"
+    }
+  ],
+  "image": {
+    "file": "atlantic-puffin.jpg",
+    "alt": "An Atlantic puffin with a bright orange bill",
+    "credit": "Nozeman and Sepp, Nederlandsche vogelen, 1770 to 1829, cropped",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Nederlandsche_vogelen_%28KB%29_-_Fratercula_arctica_%28358b%29.jpg"
+  },
+  "review": "draft"
+}

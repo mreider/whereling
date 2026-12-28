@@ -1,0 +1,40 @@
+{
+  "name": "whereling",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npm run db:local && vite",
+    "build": "vite build",
+    "build:solo": "vite build --config vite.solo.config.ts",
+    "db:local": "wrangler d1 migrations apply whereling --local",
+    "validate": "tsx tools/validate.ts",
+    "simulate": "tsx tools/simulate.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:browser": "node tests/browser/play.mjs",
+    "check": "npm run typecheck && npm run validate && npm test"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.1",
+    "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "d3-geo": "^3.1.2",
+    "preact": "^11.3.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.4",
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/d3-geo": "^3.1.1",
+    "@types/node": "^26.6.12",
+    "@types/topojson-client": "^3.1.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "wrangler": "^4.177.0"
+  }
+}

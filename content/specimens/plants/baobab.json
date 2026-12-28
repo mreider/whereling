@@ -1,0 +1,408 @@
+{
+  "id": "baobab",
+  "specimen": "baobab",
+  "wing": "plants",
+  "name": "Baobab",
+  "scientific": "Adansonia",
+  "question": "Where do baobabs grow natively?",
+  "rule": "Any of the eight baobab species, growing where people did not bring them.",
+  "countries": [
+    {
+      "code": "MG",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "genus"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "The boab of the Kimberley and the Northern Territory is a true baobab, and grows nowhere else.",
+      "sources": [
+        "wcvp",
+        "genus"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "It grows wild in Darfur and Kordofan, where its trunks have been used to store water.",
+      "sources": [
+        "wcvp",
+        "genus"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "Baobabs grow in the south of the Arabian Peninsula.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "The African baobab's native range crosses the Red Sea into Arabia.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 4,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 4,
+      "why": "Native here, according to Kew's world plant list.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SS",
+      "why": "Kew lists Sudan and South Sudan together, so we cannot tell them apart.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ST",
+      "why": "Kew lists the Gulf of Guinea islands as one place, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "Kew lists the Gulf of Guinea islands as one place, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "KM",
+      "why": "People brought baobabs here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "People brought baobabs here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "People brought baobabs here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "People brought baobabs here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "People brought baobabs here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BB",
+      "why": "The famous old baobabs here came from Africa.",
+      "sources": [
+        "genus"
+      ]
+    },
+    {
+      "code": "CV",
+      "why": "Baobabs are established here, but were brought by people.",
+      "sources": [
+        "genus"
+      ]
+    }
+  ],
+  "story": "There are eight species of baobab. Six grow only in Madagascar, one across mainland Africa and into Arabia, and one only in Australia. How the Australian one got there is still argued over.",
+  "fact": {
+    "text": "Baobab flowers open around dusk, fast enough to watch, and last about 15 hours.",
+    "source": "genus"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "genus",
+      "title": "Wikipedia: Adansonia",
+      "url": "https://en.wikipedia.org/wiki/Adansonia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "baobab.jpg",
+    "alt": "An engraving of a baobab with a huge, folded trunk",
+    "credit": "Lithograph after R. McCormick, Wellcome Collection, cropped",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Baobab_tree_%28Adansonia_digitata_L.%29_with_swollen_trunk._Lith_Wellcome_V0043025.jpg"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,213 @@
+{
+  "id": "precious-opal",
+  "specimen": "opal",
+  "wing": "earth",
+  "name": "Precious opal",
+  "question": "Where is precious opal found?",
+  "rule": "Natural deposits of the kind that flashes with color. Plain opal, without the flashes, does not count.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "Spencer, Idaho is known for white opal in thin layers.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "Found at Pedro II, in Piauí.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "Found at Erandique.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "Listed among the world's notable deposits of precious opal.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Listed among the world's notable deposits of precious opal.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Listed among the world's notable deposits of precious opal.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Listed among the world's notable deposits of precious opal.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Listed among the world's notable deposits of precious opal.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 4,
+      "why": "Listed among the world's notable deposits of precious opal.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 4,
+      "why": "Listed among the world's notable deposits of precious opal.",
+      "sources": [
+        "opal"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 4,
+      "why": "Listed among the world's notable deposits of precious opal.",
+      "sources": [
+        "opal"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PE",
+      "why": "Known for blue opal, which usually has no color flashes. Our sources do not settle it.",
+      "sources": []
+    },
+    {
+      "code": "SO",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "ML",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "TZ",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "MG",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "PL",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "AT",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "KZ",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "SV",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "SD",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "ZA",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "NZ",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "IN",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    },
+    {
+      "code": "JP",
+      "why": "Opal may occur here, but we could not confirm the precious kind.",
+      "sources": []
+    }
+  ],
+  "ruledOut": [],
+  "story": "Australia dominates the opal story, but Ethiopia changed it: a new deposit found near Wegeltena in 2008 soon made it a major source for the gem trade.",
+  "fact": {
+    "text": "Opal's flashes come from tiny stacked spheres of silica that split light. There is no pigment involved.",
+    "source": "opal"
+  },
+  "sources": [
+    {
+      "id": "opal",
+      "title": "Wikipedia: Opal",
+      "url": "https://en.wikipedia.org/wiki/Opal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "opal.jpg",
+    "alt": "A rough opal in dark stone, flashing blue, green, orange and pink",
+    "credit": "James St. John",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Precious_opal_%28Australia%29_5_%2829236631103%29.jpg"
+  },
+  "review": "draft"
+}
