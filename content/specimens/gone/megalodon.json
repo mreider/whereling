@@ -5,8 +5,8 @@
   "name": "Megalodon",
   "scientific": "Otodus megalodon",
   "question": "Where have megalodon teeth been found?",
-  "tag": "Giant shark",
-  "rule": "Fossils of megalodon found inside today's borders, islands included.",
+  "tag": "Museum teeth don't count",
+  "rule": "Fossils of megalodon found inside today's borders, islands included. Museum displays do not count.",
   "countries": [
     {
       "code": "US",

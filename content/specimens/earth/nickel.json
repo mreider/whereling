@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Nickel",
   "question": "Which countries mine the most nickel?",
-  "tag": "Coins and batteries",
+  "tag": "Only top miners count",
   "rule": "Named as mining nickel in the 2026 US Geological Survey report.",
   "countries": [
     {

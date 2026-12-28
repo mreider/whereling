@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Amber",
   "question": "Where has natural amber been found?",
-  "tag": "Fossil resin only",
+  "tag": "Young resin doesn't count",
   "rule": "Fossil tree resin in the ground or washed out of it. Young resin, called copal, does not count.",
   "countries": [
     {

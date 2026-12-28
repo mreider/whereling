@@ -5,7 +5,7 @@
   "name": "Penguins",
   "scientific": "Spheniscidae",
   "question": "Where do penguins breed?",
-  "tag": "Colonies only",
+  "tag": "Only breeding places count",
   "rule": "Any kind of penguin. There must be a colony that breeds there. Antarctica is not a country, so it does not count.",
   "countries": [
     {

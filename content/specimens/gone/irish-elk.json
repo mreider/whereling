@@ -5,8 +5,8 @@
   "name": "Irish elk",
   "scientific": "Megaloceros giganteus",
   "question": "Where have Irish elk bones been found?",
-  "tag": "Not only Ireland",
-  "rule": "Bones of Megaloceros giganteus found inside today's borders.",
+  "tag": "Museum bones don't count",
+  "rule": "Bones of Megaloceros giganteus found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "IE",

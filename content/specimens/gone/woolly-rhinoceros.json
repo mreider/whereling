@@ -5,8 +5,8 @@
   "name": "Woolly rhinoceros",
   "scientific": "Coelodonta antiquitatis",
   "question": "Where have woolly rhino remains been found?",
-  "tag": "Horned and hairy",
-  "rule": "Bones or bodies found inside today's borders.",
+  "tag": "Museum bones don't count",
+  "rule": "Bones or bodies found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "RU",

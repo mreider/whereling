@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Geysers",
   "question": "Which countries have natural geysers?",
-  "tag": "Hot ones only",
+  "tag": "Cold geysers don't count",
   "rule": "A natural hot spring that erupts. Cold ones driven by gas do not count.",
   "countries": [
     {

@@ -1,9 +1,9 @@
 # Whereling
 A daily game about where things on Earth are found: animals, plants, minerals and fossils, things that are gone, and invaders.
 
-Each day has five specimens. You get five tries to name countries where each one is found. Surprising answers score more, and a wrong one only uses up a try.
+Each day has five specimens. You name three countries where each one is found, and can change them until you submit. Surprising answers score more.
 
-**Status: pilot.** Ten draft records and one playable round. No collection or boards yet.
+**Status: pilot.** 150 draft records. No collection or boards yet.
 
 Deployed at [wherel.ing](https://wherel.ing), marked so search engines do not list it.
 
@@ -32,6 +32,6 @@ Merge to `main`, then push a tag such as `v0.2.0` or publish a GitHub release wi
 
 - `content/specimens` holds one file per question. See `content/SOURCES.md` for the rules.
 - `shared` holds the game rules, used by both the server and the playtest build.
-- `worker` is a Cloudflare Worker with a D1 database. It scores every guess, and sends answers only after a round ends.
+- `worker` is a Cloudflare Worker with a D1 database. It scores every round, and sends answers only after a round ends.
 - `content/plates` holds the source pictures. `tools/art.py` turns each one into three pixel versions and a sharp one, using `content/art.json`.
 - `web` is the Preact interface. `web/map.json` is made by `tools/build-map.ts`.

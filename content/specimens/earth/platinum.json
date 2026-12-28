@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Platinum",
   "question": "Which countries mine the most platinum?",
-  "tag": "Only five named",
+  "tag": "Only top miners count",
   "rule": "Named as mining platinum in the 2026 US Geological Survey report.",
   "countries": [
     {

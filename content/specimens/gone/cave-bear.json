@@ -5,8 +5,8 @@
   "name": "Cave bear",
   "scientific": "Ursus spelaeus",
   "question": "Where have cave bear bones been found?",
-  "tag": "It ate plants",
-  "rule": "Bones found inside today's borders.",
+  "tag": "Museum bones don't count",
+  "rule": "Bones found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "FR",

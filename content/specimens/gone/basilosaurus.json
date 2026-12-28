@@ -5,8 +5,8 @@
   "name": "Basilosaurus",
   "scientific": "Basilosaurus",
   "question": "Where have Basilosaurus fossils been found?",
-  "tag": "A whale named lizard",
-  "rule": "Fossils of Basilosaurus found inside today's borders.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Basilosaurus found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "EG",

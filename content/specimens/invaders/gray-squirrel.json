@@ -5,7 +5,7 @@
   "name": "Eastern gray squirrel",
   "scientific": "Sciurus carolinensis",
   "question": "Where has the eastern gray squirrel invaded?",
-  "tag": "Brought by people",
+  "tag": "Only introduced ones count",
   "rule": "Anywhere people introduced it and it still lives, even if another part of that country is its natural home.",
   "countries": [
     {

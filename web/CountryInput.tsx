@@ -11,19 +11,18 @@ export function CountryInput({ used, busy, onPick }: { used: string[]; busy: boo
   const input = useRef<HTMLInputElement>(null);
   const list = (t: string) => suggest(t, 3);
   const options = useMemo(() => list(text), [text]);
-  /** A wrong guess costs a try, so a letter or two is not enough to light a country. */
+  /** A pick should be meant, so a letter or two is not enough to light a country. */
   const sure = (t: string, l: Choice[]) => l.length === 1 || t.trim().length >= 3 || !!matchExact(t);
   const lit = chosen ?? (sure(text, options) ? 0 : -1);
 
   useEffect(() => {
     if (!busy && hasMouse()) input.current?.focus();
-  }, [busy]);
+  }, [busy, used.length]);
 
   const pick = (c: Choice | null | undefined) => {
     if (!c || busy) return;
     setText("");
     setChosen(null);
-    if (!hasMouse()) input.current?.blur(); // Put the keyboard away so the map can be seen.
     onPick(c);
   };
   const key = (e: KeyboardEvent) => {
@@ -50,7 +49,7 @@ export function CountryInput({ used, busy, onPick }: { used: string[]; busy: boo
               id={`option${i}`} role="option" aria-selected={i === lit} class={used.includes(o.code) ? "used" : ""}
               onPointerDown={(e) => e.preventDefault()} onClick={() => pick(o)}
             >
-              {o.label}{o.place && <small>{countryName(o.code)}</small>}
+              {o.label}{used.includes(o.code) ? <small>Already picked</small> : o.place && <small>{countryName(o.code)}</small>}
             </li>
           ))}
         </ul>

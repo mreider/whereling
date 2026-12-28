@@ -1,5 +1,5 @@
-@ tyrannosaurus | Tyrannosaurus rex | Tyrannosaurus | Where have T. rex fossils been found? | Gone 66 million yrs
-rule: Fossils of Tyrannosaurus found inside today's borders.
+@ tyrannosaurus | Tyrannosaurus rex | Tyrannosaurus | Where have T. rex fossils been found? | Museum fossils don't count
+rule: Fossils of Tyrannosaurus found inside today's borders. Museum displays do not count.
 data: pbdb Tyrannosaurus
 wiki: Tyrannosaurus
 1: US
@@ -10,8 +10,8 @@ story: T. rex lived only in what is now western North America. Back then, a sea 
 fact: Its bite is thought to be the strongest of any land animal ever. {bite force being the largest among all terrestrial animals}
 alt: A long, thick Tyrannosaurus rex tooth
 
-@ stegosaurus | Stegosaurus | Stegosaurus | Where have Stegosaurus fossils been found? | Plates and spikes
-rule: Fossils of Stegosaurus found inside today's borders.
+@ stegosaurus | Stegosaurus | Stegosaurus | Where have Stegosaurus fossils been found? | Museum fossils don't count
+rule: Fossils of Stegosaurus found inside today's borders. Museum displays do not count.
 data: pbdb Stegosaurus
 wiki: Stegosaurus
 1: US
@@ -21,8 +21,8 @@ story: Its name means "roof lizard". The first scientist to study it thought the
 fact: It had a very small brain for such a big body. {relatively low brain-to-body mass ratio}
 alt: A big, flat back plate of a Stegosaurus
 
-@ allosaurus | Allosaurus | Allosaurus | Where have Allosaurus fossils been found? | Jurassic hunter
-rule: Fossils of Allosaurus found inside today's borders.
+@ allosaurus | Allosaurus | Allosaurus | Where have Allosaurus fossils been found? | Museum fossils don't count
+rule: Fossils of Allosaurus found inside today's borders. Museum displays do not count.
 data: pbdb Allosaurus
 wiki: Allosaurus
 1: US
@@ -32,8 +32,8 @@ story: Nearly all Allosaurus bones come from one huge band of rock in the wester
 fact: Its name means "different lizard". {means .different lizard}
 alt: An Allosaurus skeleton
 
-@ iguanodon | Iguanodon | Iguanodon | Where have Iguanodon fossils been found? | A spike for a thumb
-rule: Fossils of Iguanodon found inside today's borders.
+@ iguanodon | Iguanodon | Iguanodon | Where have Iguanodon fossils been found? | Museum fossils don't count
+rule: Fossils of Iguanodon found inside today's borders. Museum displays do not count.
 data: pbdb Iguanodon
 wiki: Iguanodon
 1: GB
@@ -46,8 +46,8 @@ story: It was named in 1825 from fossils found in England. Far better skeletons 
 fact: It had a big spike on each thumb, perhaps to fight off hunters. {large thumb spikes}
 alt: Two shiny brown fossil teeth in rock
 
-@ spinosaurus | Spinosaurus | Spinosaurus | Where have Spinosaurus fossils been found? | A sail on its back
-rule: Fossils of Spinosaurus found inside today's borders.
+@ spinosaurus | Spinosaurus | Spinosaurus | Where have Spinosaurus fossils been found? | Museum fossils don't count
+rule: Fossils of Spinosaurus found inside today's borders. Museum displays do not count.
 data: pbdb Spinosaurus
 wiki: Spinosaurus
 1: EG
@@ -59,8 +59,8 @@ story: Spinosaurus was longer than T. rex and probably spent part of its time in
 fact: The first bones were lost in 1944, when bombs hit a museum in Munich. {night of April 24/25, 1944}
 alt: A drawing of a long, narrow skull like a crocodile's
 
-@ velociraptor | Velociraptor | Velociraptor | Where have Velociraptor fossils been found? | Small and feathered
-rule: Fossils of Velociraptor found inside today's borders.
+@ velociraptor | Velociraptor | Velociraptor | Where have Velociraptor fossils been found? | Museum fossils don't count
+rule: Fossils of Velociraptor found inside today's borders. Museum displays do not count.
 data: pbdb Velociraptor
 wiki: Velociraptor
 1: MN
@@ -70,8 +70,8 @@ story: The real one was the size of a turkey, and had feathers. The big ones in 
 fact: One fossil shows a Velociraptor locked in a fight with a Protoceratops. {locked in combat with a Protoceratops}
 alt: A drawing of a long, low skull with many small teeth
 
-@ plateosaurus | Plateosaurus | Plateosaurus | Where have Plateosaurus fossils been found? | Early giant
-rule: Fossils of Plateosaurus found inside today's borders.
+@ plateosaurus | Plateosaurus | Plateosaurus | Where have Plateosaurus fossils been found? | Museum fossils don't count
+rule: Fossils of Plateosaurus found inside today's borders. Museum displays do not count.
 data: pbdb Plateosaurus
 wiki: Plateosaurus
 1: DE
@@ -83,8 +83,8 @@ story: Over 100 skeletons have been found, some almost whole. That makes it one 
 fact: Grown animals ranged from about 5 to 10 meters long, which is odd for a dinosaur. {between 4.8.10 m long}
 alt: A Plateosaurus skeleton
 
-@ psittacosaurus | Psittacosaurus | Psittacosaurus | Where have Psittacosaurus fossils been found? | The parrot lizard
-rule: Fossils of Psittacosaurus found inside today's borders.
+@ psittacosaurus | Psittacosaurus | Psittacosaurus | Where have Psittacosaurus fossils been found? | Museum fossils don't count
+rule: Fossils of Psittacosaurus found inside today's borders. Museum displays do not count.
 data: pbdb Psittacosaurus
 wiki: Psittacosaurus
 1: CN MN
@@ -95,8 +95,8 @@ story: Grown ones walked on two legs. Up to 13 kinds are known, more than for an
 fact: Its name means "parrot lizard", after its beak. {.parrot lizard. in Greek}
 alt: The skull of a dinosaur with a beak like a parrot
 
-@ megalodon | Megalodon | Otodus megalodon | Where have megalodon teeth been found? | Giant shark
-rule: Fossils of megalodon found inside today's borders, islands included.
+@ megalodon | Megalodon | Otodus megalodon | Where have megalodon teeth been found? | Museum teeth don't count
+rule: Fossils of megalodon found inside today's borders, islands included. Museum displays do not count.
 data: pbdb Otodus megalodon
 wiki: Megalodon
 1: US
@@ -107,8 +107,8 @@ story: Its teeth turn up on nearly every continent. People long ago used them as
 fact: Its biggest teeth are about 17 cm long. {reported at 16.8 cm}
 alt: A big, wide shark tooth
 
-@ mosasaurus | Mosasaurus | Mosasaurus | Where have Mosasaurus fossils been found? | Sea lizard
-rule: Fossils of Mosasaurus found inside today's borders.
+@ mosasaurus | Mosasaurus | Mosasaurus | Where have Mosasaurus fossils been found? | Museum fossils don't count
+rule: Fossils of Mosasaurus found inside today's borders. Museum displays do not count.
 data: pbdb Mosasaurus
 wiki: Mosasaurus
 1: NL US
@@ -120,7 +120,7 @@ story: The first skull came out of a chalk quarry in Maastricht. People thought 
 fact: It is named after the river Meuse, close to where it was found. {lizard of the Meuse River}
 alt: A curved, pointed fossil tooth
 
-@ ichthyosaurus | Ichthyosaurus | Ichthyosaurus | Where have Ichthyosaurus fossils been found? | Not a dolphin
+@ ichthyosaurus | Ichthyosaurus | Ichthyosaurus | Where have Ichthyosaurus fossils been found? | Its relatives don't count
 rule: Fossils of Ichthyosaurus itself, not of its many relatives.
 data: pbdb Ichthyosaurus
 wiki: Ichthyosaurus
@@ -134,8 +134,8 @@ story: Mary Anning found the first complete ones on the English coast in the ear
 fact: Its name means "fish lizard", but it was a reptile that breathed air. {meaning .fish}
 alt: A fossil sea reptile with a long snout and flippers
 
-@ lystrosaurus | Lystrosaurus | Lystrosaurus | Where have Lystrosaurus fossils been found? | A great survivor
-rule: Fossils of Lystrosaurus found inside today's borders. Antarctica has them too, but is not a country.
+@ lystrosaurus | Lystrosaurus | Lystrosaurus | Where have Lystrosaurus fossils been found? | Museum fossils don't count
+rule: Fossils of Lystrosaurus found inside today's borders. Antarctica has them too, but is not a country. Museum displays do not count.
 data: pbdb Lystrosaurus
 wiki: Lystrosaurus
 1: ZA
@@ -147,8 +147,8 @@ story: This digger lived through the worst extinction ever. Its bones in Africa,
 fact: For a time, it was by far the most common land animal with a backbone. {most common terrestrial vertebrate fossils}
 alt: The skull and front legs of a stout animal, in rock
 
-@ glossopteris | Glossopteris | Glossopteris | Where have Glossopteris fossils been found? | Leaf of a lost world
-rule: Fossils found inside today's borders. Antarctica has them too, but is not a country.
+@ glossopteris | Glossopteris | Glossopteris | Where have Glossopteris fossils been found? | Museum fossils don't count
+rule: Fossils found inside today's borders. Antarctica has them too, but is not a country. Museum displays do not count.
 data: pbdb Glossopteris
 wiki: Glossopteris
 1: AU IN
@@ -162,8 +162,8 @@ story: The same leaf turns up in India, Africa, Australia and South America. It 
 fact: Its name means "tongue fern", after the shape of the leaves. {tongue. \\+|distinctive tongue shape}
 alt: Long fossil leaves in stone
 
-@ dimetrodon | Dimetrodon | Dimetrodon | Where have Dimetrodon fossils been found? | Not a dinosaur
-rule: Fossils of Dimetrodon found inside today's borders.
+@ dimetrodon | Dimetrodon | Dimetrodon | Where have Dimetrodon fossils been found? | Museum fossils don't count
+rule: Fossils of Dimetrodon found inside today's borders. Museum displays do not count.
 data: pbdb Dimetrodon
 wiki: Dimetrodon
 1: US
@@ -173,8 +173,8 @@ story: It looks like a dinosaur, but died out about 40 million years before the 
 fact: It is more closely related to us than to any dinosaur. {much more closely related to mammals}
 alt: A skeleton with big teeth and a tall sail of spines
 
-@ basilosaurus | Basilosaurus | Basilosaurus | Where have Basilosaurus fossils been found? | A whale named lizard
-rule: Fossils of Basilosaurus found inside today's borders.
+@ basilosaurus | Basilosaurus | Basilosaurus | Where have Basilosaurus fossils been found? | Museum fossils don't count
+rule: Fossils of Basilosaurus found inside today's borders. Museum displays do not count.
 data: pbdb Basilosaurus
 wiki: Basilosaurus
 1: EG US
@@ -184,8 +184,8 @@ story: Whole whale skeletons lie in the Egyptian desert, which was once under th
 fact: Its name means "king lizard", because it was first taken for a giant reptile. {king lizard., was given due to the initial misconception}
 alt: The skeleton of an ancient whale with long, toothed jaws
 
-@ smilodon | Saber-toothed cat | Smilodon | Where have Smilodon fossils been found? | Not really a tiger
-rule: Fossils of Smilodon found inside today's borders.
+@ smilodon | Saber-toothed cat | Smilodon | Where have Smilodon fossils been found? | Museum fossils don't count
+rule: Fossils of Smilodon found inside today's borders. Museum displays do not count.
 data: pbdb Smilodon
 wiki: Smilodon
 1: US
@@ -198,7 +198,7 @@ story: Hundreds of them got stuck in natural tar in what is now Los Angeles. {La
 fact: It was not closely related to tigers, or to any cat alive today. {not closely related to the tiger or other modern cats}
 alt: A skull with two very long teeth
 
-@ megatherium | Megatherium | Megatherium | Where have Megatherium fossils been found? | Elephant-sized sloth
+@ megatherium | Megatherium | Megatherium | Where have Megatherium fossils been found? | Other giant sloths don't count
 rule: Fossils of Megatherium itself, not of other giant sloths.
 data: pbdb Megatherium
 wiki: Megatherium
@@ -211,7 +211,7 @@ story: The first skeleton was dug up near a river in Argentina in 1787 and shipp
 fact: This giant sloth could stand on its back legs to reach high leaves. {rear up on its hind legs}
 alt: The skeleton of a giant ground sloth
 
-@ glyptodon | Glyptodon | Glyptodon | Where have Glyptodon fossils been found? | Armored like a tank
+@ glyptodon | Glyptodon | Glyptodon | Where have Glyptodon fossils been found? | Its relatives don't count
 rule: Fossils of Glyptodon itself, not of its relatives.
 data: pbdb Glyptodon
 wiki: Glyptodon
@@ -224,8 +224,8 @@ story: In the 1750s a missionary saw its huge shell by a river in Argentina. Nob
 fact: Its shell was made of hundreds of bony plates that fit together. {hundreds of interconnected osteoderms}
 alt: The skeleton of an animal with a big domed shell
 
-@ deinotherium | Deinotherium | Deinotherium | Where have Deinotherium fossils been found? | Tusks upside down
-rule: Fossils of Deinotherium found inside today's borders.
+@ deinotherium | Deinotherium | Deinotherium | Where have Deinotherium fossils been found? | Museum fossils don't count
+rule: Fossils of Deinotherium found inside today's borders. Museum displays do not count.
 data: pbdb Deinotherium
 wiki: Deinotherium
 1: DE
@@ -240,8 +240,8 @@ story: In 1613, huge bones dug up in France were shown around the country as tho
 fact: Its tusks grew from the lower jaw and curved down and back. {tusks which grew down and curved back from the lower jaw}
 alt: A jaw bone with two tusks that curve sharply
 
-@ woolly-rhinoceros | Woolly rhinoceros | Coelodonta antiquitatis | Where have woolly rhino remains been found? | Horned and hairy
-rule: Bones or bodies found inside today's borders.
+@ woolly-rhinoceros | Woolly rhinoceros | Coelodonta antiquitatis | Where have woolly rhino remains been found? | Museum bones don't count
+rule: Bones or bodies found inside today's borders. Museum displays do not count.
 data: pbdb Coelodonta antiquitatis
 wiki: Woolly rhinoceros
 1: RU
@@ -259,8 +259,8 @@ story: Whole bodies, with skin and hair, have come out of the frozen ground in S
 fact: A dragon statue in Klagenfurt, Austria, has a head based on a woolly rhino skull. {basis for the head on a statue}
 alt: A life-size model of a shaggy rhinoceros with a long horn
 
-@ cave-bear | Cave bear | Ursus spelaeus | Where have cave bear bones been found? | It ate plants
-rule: Bones found inside today's borders.
+@ cave-bear | Cave bear | Ursus spelaeus | Where have cave bear bones been found? | Museum bones don't count
+rule: Bones found inside today's borders. Museum displays do not count.
 data: pbdb Ursus spelaeus
 wiki: Cave bear
 1: FR DE
@@ -277,8 +277,8 @@ story: In one cave in Romania, 140 skeletons were found in 1983. They used caves
 fact: During World War I, earth full of their bones was dug from caves to make use of its phosphate. {World War I, with the scarcity of phosphate}
 alt: A heavy brown jaw bone
 
-@ irish-elk | Irish elk | Megaloceros giganteus | Where have Irish elk bones been found? | Not only Ireland
-rule: Bones of Megaloceros giganteus found inside today's borders.
+@ irish-elk | Irish elk | Megaloceros giganteus | Where have Irish elk bones been found? | Museum bones don't count
+rule: Bones of Megaloceros giganteus found inside today's borders. Museum displays do not count.
 data: pbdb Megaloceros giganteus
 wiki: Irish elk
 1: IE
@@ -291,8 +291,8 @@ story: More than 100 of them were found in one bog near Dublin. They also lived 
 fact: Its antlers could spread more than 4 meters, wider than any other deer's. {antlers could span more than 4.2 m}
 alt: The skeleton of a huge deer with very wide antlers
 
-@ neanderthal | Neanderthals | Homo neanderthalensis | Where have Neanderthal remains been found? | Our lost cousins
-rule: Bones or teeth found inside today's borders.
+@ neanderthal | Neanderthals | Homo neanderthalensis | Where have Neanderthal remains been found? | Museum bones don't count
+rule: Bones or teeth found inside today's borders. Museum displays do not count.
 data: pbdb Homo neanderthalensis
 wiki: Neanderthal, Shanidar Cave, Teshik-Tash 1, Krapina Neanderthal site, Kebara Cave, Dederiyeh Cave
 1: DE
@@ -312,8 +312,8 @@ story: They were named after the Neander Valley in Germany, where bones turned u
 fact: Many people alive today carry a little Neanderthal DNA, because the two groups had children together. {interbred with modern humans}
 alt: A small dark piece of a Neanderthal skull
 
-@ homo-erectus | Homo erectus | Homo erectus | Where have Homo erectus fossils been found? | First out of Africa
-rule: Bones or teeth found inside today's borders. Finds that scientists still argue about are marked as disputed.
+@ homo-erectus | Homo erectus | Homo erectus | Where have Homo erectus fossils been found? | Museum fossils don't count
+rule: Bones or teeth found inside today's borders. Finds that scientists still argue about are marked as disputed. Museum displays do not count.
 data: pbdb Homo erectus
 wiki: Homo erectus, Dmanisi hominins, Turkana Boy, Peking Man
 1: ID
@@ -329,7 +329,7 @@ story: They were the first people to leave Africa. The first bones were found on
 fact: They were the first people we know of to use fire. {wield fire}
 alt: A long brown leg bone
 
-@ great-auk | Great auk | Pinguinus impennis | Where did great auks live or leave bones? | The first "penguin"
+@ great-auk | Great auk | Pinguinus impennis | Where did great auks live or leave bones? | Bones found there count
 rule: Places on its coasts, or where its bones have been found.
 data: pbdb Pinguinus impennis
 wiki: Great auk
@@ -347,7 +347,7 @@ story: It could not fly, so hunters took it easily. The last two known birds wer
 fact: It was called a penguin long before anyone used that name for the birds we know today. {word .penguin. first appears in the 16th century as a synonym}
 alt: A stuffed black and white seabird with a heavy bill
 
-@ thylacine | Thylacine | Thylacinus cynocephalus | Where did thylacines once live? | The Tasmanian tiger
+@ thylacine | Thylacine | Thylacinus cynocephalus | Where did thylacines once live? | Bones found there count
 rule: Places where it lived or left bones, inside today's borders.
 data: pbdb Thylacinus cynocephalus
 wiki: Thylacine
@@ -358,7 +358,7 @@ story: It looked like a striped dog but was a marsupial, closer to a kangaroo th
 fact: Both the males and the females had a pouch. {Both sexes had a pouch}
 alt: A stuffed, dog-like animal with stripes on its back
 
-@ caspian-tiger | Caspian tiger | Panthera tigris | Where did Caspian tigers once live? | Tigers of the reeds
+@ caspian-tiger | Caspian tiger | Panthera tigris | Where did Caspian tigers once live? | Other tigers don't count
 rule: Places in its old range, west and north of the Himalayas. Tigers elsewhere do not count.
 wiki: Caspian tiger
 1: IR
@@ -376,7 +376,7 @@ story: These tigers hunted in reeds and riverside woods from Turkey to China. Th
 fact: Its closest relative is the Siberian tiger. The two were probably one group until about 200 years ago. {shared a common continuous geographic distribution until the early 19th century}
 alt: An old black and white photo of a tiger
 
-@ aurochs | Aurochs | Bos primigenius | Where did the aurochs once live? | The first cattle
+@ aurochs | Aurochs | Bos primigenius | Where did the aurochs once live? | Bones or old records count
 rule: Places with aurochs bones or sure records, inside today's borders.
 data: pbdb Bos primigenius
 wiki: Aurochs

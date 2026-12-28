@@ -1,4 +1,4 @@
-@ giraffe | Giraffe | Giraffa | Where do giraffes live wild? | Not in zoos
+@ giraffe | Giraffe | Giraffa | Where do giraffes live wild? | Zoos don't count
 rule: Any kind of giraffe, living wild today. Places where people brought them back count.
 data: mdd Giraffa
 wiki: Giraffe
@@ -15,7 +15,7 @@ story: Giraffes were long treated as one species. Researchers have since propose
 fact: A giraffe's tongue is about 45 cm long. {tongue.{0,60}45 cm}
 alt: The head and neck of a giraffe
 
-@ polar-bear | Polar bear | Ursus maritimus | Where do polar bears live wild? | Residents only
+@ polar-bear | Polar bear | Ursus maritimus | Where do polar bears live wild? | Stray bears don't count
 rule: Places with a lasting population. A bear that drifts in on the ice does not count.
 data: mdd Ursus_maritimus
 wiki: Polar bear
@@ -27,7 +27,7 @@ story: Only five countries have polar bears, and in 1973 all five signed an agre
 fact: Under its white fur, a polar bear's skin is black. {black skin}
 alt: A polar bear walking on ice
 
-@ red-panda | Red panda | Ailurus | Where do red pandas live wild? | Not in zoos
+@ red-panda | Red panda | Ailurus | Where do red pandas live wild? | Zoos don't count
 rule: Living wild today, in the mountain forests they come from.
 data: mdd Ailurus
 wiki: Red panda
@@ -39,7 +39,7 @@ story: The red panda is not a small giant panda. Genes put it closer to raccoons
 fact: Like the giant panda, it has a false thumb: a wrist bone that helps it grip bamboo. {false thumb}
 alt: A red panda in a tree
 
-@ snow-leopard | Snow leopard | Panthera uncia | Where do snow leopards live wild? | Not in zoos
+@ snow-leopard | Snow leopard | Panthera uncia | Where do snow leopards live wild? | Zoos don't count
 rule: Living wild today, even if only a few remain.
 data: mdd Panthera_uncia
 wiki: Snow leopard
@@ -54,7 +54,7 @@ story: Snow leopards live among high cliffs and ridges, mostly between 3,000 and
 fact: A snow leopard cannot roar. {a snow leopard cannot roar}
 alt: A mounted snow leopard with a long thick tail
 
-@ tiger | Tiger | Panthera tigris | Where do tigers still live wild? | Not in zoos
+@ tiger | Tiger | Panthera tigris | Where do tigers still live wild? | Zoos and farms don't count
 rule: A wild population today. Zoos and tiger farms do not count.
 data: mdd Panthera_tigris
 wiki: Tiger
@@ -69,7 +69,7 @@ story: Tigers once ranged from Turkey to Siberia and Bali. They now hold on in s
 fact: No two tigers have the same pattern of stripes. {uniquely patterned in each individual}
 alt: A striped tiger
 
-@ jaguar | Jaguar | Panthera onca | Where do jaguars live wild? | Not in zoos
+@ jaguar | Jaguar | Panthera onca | Where do jaguars live wild? | Zoos don't count
 rule: Living wild today, even if only a few remain.
 data: mdd Panthera_onca
 wiki: Jaguar
@@ -84,7 +84,7 @@ story: The jaguar is the biggest cat in the Americas, and the third biggest in t
 fact: Jaguars often kill by biting straight through the skull. {biting directly through the skull}
 alt: A jaguar with spots inside its rosettes
 
-@ hippo | Hippopotamus | Hippopotamus amphibius | Where do common hippos live wild? | Not pygmy hippos
+@ hippo | Hippopotamus | Hippopotamus amphibius | Where do common hippos live wild? | Pygmy hippos don't count
 rule: The common hippo, living wild today. Herds that began with escaped animals count.
 data: mdd Hippopotamus_amphibius
 wiki: Hippopotamus, Hippopotamuses in Colombia
@@ -97,7 +97,7 @@ story: Hippos spend the day in water to stay cool and come out at dusk to graze.
 fact: Its closest living relatives are whales and dolphins. {closest living relatives.{0,60}(cetacean|whale)}
 alt: A hippopotamus with its mouth open
 
-@ moose | Moose | Alces alces | Where do moose live wild? | Called elk in Europe
+@ moose | Moose | Alces alces | Where do moose live wild? | Zoos don't count
 rule: Living wild today. This is the animal the British call an elk.
 data: mdd Alces_alces
 wiki: Moose
@@ -114,7 +114,7 @@ story: The moose is the biggest deer alive. Sweden may have as many as 400,000 i
 fact: A moose can dive to feed on plants at the bottom of a lake. {(dive|underwater|submerge)}
 alt: A bull moose with broad antlers, head down
 
-@ walrus | Walrus | Odobenus rosmarus | Where do walruses live? | Regulars only
+@ walrus | Walrus | Odobenus rosmarus | Where do walruses live? | Stray visitors don't count
 rule: Coasts and seas they use every year. Lost animals that turn up elsewhere do not count.
 data: mdd Odobenus_rosmarus
 wiki: Walrus
@@ -127,7 +127,7 @@ story: Iceland once had its own kind of walrus. It was wiped out after the Norse
 fact: Its whiskers can feel shapes just 3 mm thick. {3 mm}
 alt: Walruses with long tusks, resting on a beach
 
-@ gorilla | Gorilla | Gorilla | Where do gorillas live wild? | Any kind
+@ gorilla | Gorilla | Gorilla | Where do gorillas live wild? | Zoos don't count
 rule: Any kind of gorilla, living wild today.
 data: mdd Gorilla
 wiki: Gorilla, Western lowland gorilla
@@ -141,7 +141,7 @@ story: The famous mountain gorillas live high in the cloud forests of the Virung
 fact: Gorillas build a nest to sleep in at night. {build a shelter called a nest}
 alt: A large gorilla
 
-@ chimpanzee | Chimpanzee | Pan troglodytes | Where do chimpanzees live wild? | Not bonobos
+@ chimpanzee | Chimpanzee | Pan troglodytes | Where do chimpanzees live wild? | Bonobos don't count
 rule: Living wild today. Bonobos are a different species and do not count.
 data: mdd Pan_troglodytes
 wiki: Chimpanzee
@@ -157,7 +157,7 @@ story: Chimpanzees live in forest and in savanna. There are at least four kinds,
 fact: Chimpanzees have been seen sharpening sticks with their teeth and using them as spears. {sharpen sticks with their teeth}
 alt: A chimpanzee sitting
 
-@ capybara | Capybara | Hydrochoerus hydrochaeris | Where do greater capybaras live wild? | The big one
+@ capybara | Capybara | Hydrochoerus hydrochaeris | Where do greater capybaras live wild? | Lesser capybaras don't count
 rule: The large species, in its natural range. Its smaller cousin, from Panama and nearby, does not count.
 data: mdd Hydrochoerus_hydrochaeris
 wiki: Capybara
@@ -171,7 +171,7 @@ story: The capybara is the biggest rodent alive. It swims well, and guinea pigs 
 fact: It can stay underwater for up to five minutes. {five minutes}
 alt: A capybara
 
-@ giant-anteater | Giant anteater | Myrmecophaga tridactyla | Where do giant anteaters live wild? | Not in zoos
+@ giant-anteater | Giant anteater | Myrmecophaga tridactyla | Where do giant anteaters live wild? | Zoos don't count
 rule: Living wild today, even if gone from part of the country.
 data: mdd Myrmecophaga_tridactyla
 wiki: Giant anteater
@@ -188,7 +188,7 @@ story: A giant anteater has no teeth. It lives on ants and termites, and its lon
 fact: It can flick its tongue about 160 times a minute. {160 times per minute}
 alt: A giant anteater with a long snout and bushy tail
 
-@ asian-elephant | Asian elephant | Elephas maximus | Where do Asian elephants live wild? | Wild herds only
+@ asian-elephant | Asian elephant | Elephas maximus | Where do Asian elephants live wild? | Captive ones don't count
 rule: Wild herds today. Working and temple elephants do not count.
 data: mdd Elephas_maximus
 wiki: Asian elephant
@@ -202,7 +202,7 @@ story: Asian elephants are smaller than African ones, with smaller ears. They li
 fact: In north-east India, some wild elephants climb above 3,000 meters in summer. {above 3000 m in summer}
 alt: An Asian elephant
 
-@ wolverine | Wolverine | Gulo gulo | Where do wolverines live wild? | Not the superhero
+@ wolverine | Wolverine | Gulo gulo | Where do wolverines live wild? | Zoos don't count
 rule: Living wild today, even if only a few remain.
 data: mdd Gulo_gulo
 wiki: Wolverine
@@ -218,7 +218,7 @@ story: The wolverine is the biggest land animal in the weasel family. It can kil
 fact: Its sharp upper teeth can tear meat that is frozen solid. {frozen solid}
 alt: A wolverine
 
-@ meerkat | Meerkat | Suricata suricatta | Where do meerkats live wild? | Not in zoos
+@ meerkat | Meerkat | Suricata suricatta | Where do meerkats live wild? | Zoos don't count
 rule: Living wild today.
 data: mdd Suricata_suricatta
 wiki: Meerkat
@@ -229,7 +229,7 @@ story: Meerkats are small mongooses. While the group looks for food, some always
 fact: Meerkats eat scorpions, and are immune to their venom. {scorpions, to whose venom they are immune}
 alt: A meerkat standing upright among branches
 
-@ aardvark | Aardvark | Orycteropus afer | Where do aardvarks live wild? | Look for burrows
+@ aardvark | Aardvark | Orycteropus afer | Where do aardvarks live wild? | Zoos don't count
 rule: Living wild today, in its natural range.
 data: mdd Orycteropus_afer
 wiki: Aardvark
@@ -243,7 +243,7 @@ story: The aardvark looks like a pig with rabbit ears, but it is related to neit
 fact: Its sticky tongue can be 30 cm long. {as much as 30 cm long}
 alt: An aardvark with long ears and a long snout
 
-@ spotted-hyena | Spotted hyena | Crocuta crocuta | Where do spotted hyenas live wild? | The laughing one
+@ spotted-hyena | Spotted hyena | Crocuta crocuta | Where do spotted hyenas live wild? | Only the spotted kind counts
 rule: The spotted kind, living wild today. Striped and brown hyenas do not count.
 data: mdd Crocuta_crocuta
 wiki: Spotted hyena
@@ -256,7 +256,7 @@ story: Spotted hyenas are known as scavengers, but they are hunters first. Femal
 fact: A spotted hyena can eat and digest skin and bone. {eat and digest skin, bone}
 alt: A spotted hyena
 
-@ kangaroo | Kangaroos and wallabies | Macropodidae | Where do kangaroos and wallabies come from? | Natural range
+@ kangaroo | Kangaroos and wallabies | Macropodidae | Where do kangaroos and wallabies come from? | Introduced ones don't count
 rule: Any member of the family, wallabies and tree-kangaroos included, where they live naturally.
 data: mdd Macropodidae
 wiki: Macropodidae, Agile wallaby, Tree-kangaroo
@@ -267,7 +267,7 @@ story: Australia is not the only home of kangaroos. New Guinea has them too, and
 fact: A tree-kangaroo can jump to the ground from about 18 meters up without being hurt. {18 m or more without being hurt}
 alt: A kangaroo
 
-@ reindeer | Reindeer | Rangifer tarandus | Where do wild reindeer or caribou live? | Not farmed herds
+@ reindeer | Reindeer | Rangifer tarandus | Where do wild reindeer or caribou live? | Farmed herds don't count
 rule: Wild herds today, called caribou in North America. Herded reindeer do not count.
 data: mdd Rangifer_tarandus
 wiki: Reindeer
@@ -283,7 +283,7 @@ story: Reindeer and caribou are the same species. Some caribou in North America 
 fact: Reindeer are the only deer in which females may grow antlers. {females may have antlers}
 alt: A reindeer with large antlers
 
-@ musk-ox | Muskox | Ovibos moschatus | Where do muskoxen live wild? | Reintroduced counts
+@ musk-ox | Muskox | Ovibos moschatus | Where do muskoxen live wild? | Reintroduced herds count
 rule: Herds living wild today, including those that people brought back.
 data: mdd Ovibos
 wiki: Muskox
@@ -298,7 +298,7 @@ story: Its name comes from the strong smell males give off in the mating season.
 fact: Its Inuktitut name, umingmak, means "the bearded one". {translates to .the bearded one}
 alt: A muskox with a long shaggy coat
 
-@ european-bison | European bison | Bison bonasus | Where do European bison roam free? | Not in pens
+@ european-bison | European bison | Bison bonasus | Where do European bison roam free? | Fenced herds don't count
 rule: Herds that roam free today, all of them started by people. Fenced reserves do not count.
 data: mdd Bos_bonasus
 wiki: European bison
@@ -315,7 +315,7 @@ story: The last wild European bison was killed in 1927. Only 48 were left, all i
 fact: It is the heaviest wild land animal in Europe. {heaviest wild land animal in Europe}
 alt: A European bison
 
-@ cheetah | Cheetah | Acinonyx jubatus | Where do cheetahs still live wild? | Not in zoos
+@ cheetah | Cheetah | Acinonyx jubatus | Where do cheetahs still live wild? | Zoos don't count
 rule: Living wild today, even if only a few remain.
 data: mdd Acinonyx_jubatus
 wiki: Cheetah, Northwest African cheetah
@@ -336,7 +336,7 @@ story: Cheetahs once lived across Asia, from Arabia to India. Nearly all are now
 fact: A cheetah purrs like a house cat, but much louder. {Similar to purring in domestic cats but much louder}
 alt: A cheetah
 
-@ penguins | Penguins | Spheniscidae | Where do penguins breed? | Colonies only
+@ penguins | Penguins | Spheniscidae | Where do penguins breed? | Only breeding places count
 rule: Any kind of penguin. There must be a colony that breeds there. Antarctica is not a country, so it does not count.
 wiki: Penguin, African penguin, Humboldt penguin, Magellanic penguin, King penguin, Southern rockhopper penguin, Galapagos penguin, Bouvet Island
 1: ZA AR CL NZ
@@ -352,7 +352,7 @@ story: Penguins are not only birds of the ice. One kind lives at the equator, an
 fact: A penguin's swimming looks very much like a bird's flight. {swimming looks very similar to birds' flight}
 alt: A group of penguins standing close together
 
-@ quetzal | Resplendent quetzal | Pharomachrus mocinno | Where do resplendent quetzals live? | Cloud forests
+@ quetzal | Resplendent quetzal | Pharomachrus mocinno | Where do resplendent quetzals live? | Zoos don't count
 rule: Living wild today, in its natural range.
 wiki: Resplendent quetzal
 1: GT CR
@@ -363,7 +363,7 @@ story: The Aztecs and the Maya honored its green tail feathers. Killing one was 
 fact: The money of Guatemala is named after this bird. {gives its name to the country.s currency}
 alt: A green and red bird on a branch, with two very long tail feathers
 
-@ andean-condor | Andean condor | Vultur gryphus | Where do Andean condors live wild? | Soaring free
+@ andean-condor | Andean condor | Vultur gryphus | Where do Andean condors live wild? | Zoo birds don't count
 rule: Living wild today, including birds that were bred and set free.
 wiki: Andean condor
 1: PE CL
@@ -375,7 +375,7 @@ story: It is one of the largest birds that can fly, with wings up to 3.3 meters 
 fact: Flight recorders show that a condor flaps its wings for just 1% of its time in the air. {just 1% of the time}
 alt: A black vulture with a white collar
 
-@ king-cobra | King cobra | Ophiophagus | Where do king cobras live wild? | Any king cobra
+@ king-cobra | King cobra | Ophiophagus | Where do king cobras live wild? | All king cobra species count
 rule: Living wild in its natural range. Scientists now split it into several species, and all of them count.
 wiki: King cobra
 1: IN TH
@@ -392,7 +392,7 @@ story: The king cobra is the longest venomous snake in the world. It mostly hunt
 fact: It is the only snake that builds a nest above ground for its eggs. {only ophidian that constructs an above-ground nest}
 alt: A king cobra rearing up, seen from behind
 
-@ shoebill | Shoebill | Balaeniceps rex | Where do shoebills live wild? | Great swamps
+@ shoebill | Shoebill | Balaeniceps rex | Where do shoebills live wild? | Rare visitors don't count
 rule: Living wild today, in swamps it uses regularly.
 wiki: Shoebill
 1: UG SS

@@ -21,7 +21,8 @@ export const Specimen = z
     scientific: z.string().optional(),
     question: text,
     /** The rule in a few words, shown beside the question. */
-    tag: text.max(20),
+    /** Says what counts, so it always ends that way: "Zoos don't count". Never a riddle or a fun fact. */
+    tag: text.max(30).regex(/ counts?$/, "must say what counts"),
     /** What counts, in one or two plain sentences. Shown to the player before guessing. */
     rule: text,
     /** Surprise: 1 Familiar, 2 Lesser known, 3 Surprising, 4 Astonishing. */

@@ -41,71 +41,68 @@ test("the first look shows five questions and no answers", async () => {
   for (const r of data.rounds) assert.deepEqual(Object.keys(r).sort(), ["question", "round"]);
   assert.ok(!/"(countries|disputed|ruledOut|story)"/.test(JSON.stringify(data)));
 });
-/** Uses every try in a round on places that are wrong for it. */
-async function finish(go: ReturnType<typeof client>, day: string, id: string) {
-  const s = answers(id);
-  const wrong = ["KI", "TV", "NR", "PW", "MH", "FM", "WS", "TO"].filter((w) => ![...s.countries, ...s.disputed].some((c) => c.code === w));
-  let last: Awaited<ReturnType<typeof go>>;
-  for (const code of wrong.slice(0, 5)) last = await go("guess", { day, id, code });
-  return last!;
-}
-test("the answers appear only when a round ends, and only for that round", async () => {
+/** Three places that are wrong for a question. */
+const wrong = (id: string) => ["KI", "TV", "NR", "PW", "MH", "FM", "WS", "TO"].filter((w) => ![...answers(id).countries, ...answers(id).disputed].some((c) => c.code === w)).slice(0, 3);
+
+test("the answers appear only when a round is submitted, and only for that round", async () => {
   const go = client();
   const { data: t } = await go("today");
-  const id = t.rounds[0].question.id;
-  const g = await go("guess", { day: t.day, id, code: answers(id).countries[0]!.code });
-  assert.equal(g.data.kind, "found");
-  assert.equal(g.data.rounds[0].reveal, undefined);
-  const b = await finish(go, t.day, id);
+  const id = t.rounds[0].question.id, first = answers(id).countries[0]!;
+  const b = await go("submit", { day: t.day, id, codes: [first.code, ...wrong(id).slice(0, 2)] });
+  assert.deepEqual(b.data.rounds[0].round.guesses.map((g: any) => g.kind), ["found", "miss", "miss"]);
   assert.equal(b.data.rounds[0].round.status, "done");
   assert.ok(b.data.rounds[0].reveal.countries.length);
   assert.equal(b.data.rounds[1].reveal, undefined);
   assert.equal((await go("today")).data.score, b.data.score);
 });
-test("the same guess sent many times at once counts once", async () => {
+test("a round sent many times at once counts once, and cannot be changed after", async () => {
   const go = client();
   const { data: t } = await go("today");
-  await go("guess", { day: t.day, id: t.rounds[0].question.id, code: "KI" }); // now a saved player
-  const id = t.rounds[1].question.id;
-  const c = answers(id).countries[0]!;
-  await Promise.all(Array.from({ length: 6 }, () => go("guess", { day: t.day, id, code: c.code })));
-  const now = (await go("today")).data.rounds[1].round;
-  assert.equal(now.guesses.length, 1);
+  await go("submit", { day: t.day, id: t.rounds[0].question.id, codes: wrong(t.rounds[0].question.id) }); // now a saved player
+  const id = t.rounds[1].question.id, codes = wrong(id);
+  await Promise.all(Array.from({ length: 6 }, () => go("submit", { day: t.day, id, codes })));
+  const again = await go("submit", { day: t.day, id, codes: [answers(id).countries[0]!.code, ...codes.slice(0, 2)] });
+  assert.deepEqual(again.data.rounds[1].round.guesses.map((g: any) => g.code), codes);
+  assert.equal(again.data.rounds[1].round.score, 0);
+  assert.equal((await env.DB.prepare("SELECT MAX(version) AS v FROM runs").first<{ v: number }>())!.v, 1);
 });
-test("a closed round cannot be reopened", async () => {
+test("a day begun under the old rules can still be played", async () => {
   const go = client();
   const { data: t } = await go("today");
-  const id = t.rounds[2].question.id;
-  await finish(go, t.day, id);
-  const again = await go("guess", { day: t.day, id, code: answers(id).countries[0]!.code });
-  assert.equal(again.data.rounds[2].round.guesses.length, 5);
-  assert.equal(again.data.rounds[2].round.score, 0);
+  await go("submit", { day: t.day, id: t.rounds[0].question.id, codes: wrong(t.rounds[0].question.id) });
+  const row = (await env.DB.prepare("SELECT r.player_id, r.rounds FROM runs r JOIN players p ON p.id = r.player_id ORDER BY p.rowid DESC").first<{ player_id: string; rounds: string }>())!;
+  const rounds = JSON.parse(row.rounds);
+  rounds[1] = { guesses: [{ code: "KI", kind: "miss" }], status: "open", score: 0 };
+  await env.DB.prepare("UPDATE runs SET rounds = ? WHERE player_id = ?").bind(JSON.stringify(rounds), row.player_id).run();
+  assert.deepEqual((await go("today")).data.rounds[1].round.guesses, []);
+  const id = t.rounds[1].question.id;
+  assert.equal((await go("submit", { day: t.day, id, codes: wrong(id) })).data.rounds[1].round.status, "done");
 });
 test("players do not share runs", async () => {
   const a = client(), b = client();
   const { data: t } = await a("today");
-  await a("guess", { day: t.day, id: t.rounds[0].question.id, code: "KI" });
+  await a("submit", { day: t.day, id: t.rounds[0].question.id, codes: wrong(t.rounds[0].question.id) });
   assert.equal((await b("today")).data.rounds[0].round.guesses.length, 0);
 });
 test("a started day can be finished after midnight, but not started", async () => {
   const early = client(), late = client();
   const { data: t } = await early("today");
-  const id = t.rounds[0].question.id, code = answers(id).countries[0]!.code;
-  await early("guess", { day: t.day, id, code });
+  const send = (go: ReturnType<typeof client>, n: number, day = t.day) => go("submit", { day, id: t.rounds[n].question.id, codes: wrong(t.rounds[n].question.id) });
+  await send(early, 0);
   clock += 86_400_000 / 2 + 1000;
-  assert.equal((await early("guess", { day: t.day, id, code: "KI" })).status, 200);
-  assert.equal((await late("guess", { day: t.day, id, code })).status, 409);
+  assert.equal((await send(early, 1)).status, 200);
+  assert.equal((await send(late, 0)).status, 409);
   assert.equal((await early("today")).data.day, "2027-01-11");
-  assert.equal((await late("guess", { day: "2027-03-01", id, code })).status, 409);
+  assert.equal((await send(late, 0, "2027-03-01")).status, 409);
 });
-test("looking or sending nonsense saves no player, a first guess saves one", async () => {
+test("looking or sending nonsense saves no player, a first round saves one", async () => {
   const count = async () => (await env.DB.prepare("SELECT COUNT(*) AS n FROM players").first<{ n: number }>())!.n;
   const go = client(), start = await count();
   const { data: t } = await go("today");
   await go("nothing");
-  await go("guess", { day: t.day, id: "nope", code: "KE" });
+  await go("submit", { day: t.day, id: "nope", codes: ["KE", "UG", "TZ"] });
   assert.equal(await count(), start);
-  await go("guess", { day: t.day, id: t.rounds[0].question.id, code: "KI" });
+  await go("submit", { day: t.day, id: t.rounds[0].question.id, codes: wrong(t.rounds[0].question.id) });
   await go("today");
   assert.equal(await count(), start + 1);
 });
@@ -117,8 +114,10 @@ test("bad requests are refused", async () => {
   const go = client();
   const { data: t } = await go("today");
   const id = t.rounds[0].question.id;
-  assert.equal((await go("guess", { day: t.day, id, code: "XX" })).status, 400);
-  assert.equal((await go("guess", { day: t.day, id: "nope", code: "KE" })).status, 404);
-  assert.equal((await go("guess", { day: "x", id, code: "KE" })).status, 400);
+  const codes = ["KE", "UG", "TZ"];
+  for (const bad of [["KE", "UG", "XX"], ["KE", "UG"], ["KE", "KE", "UG"], [...codes, "FR"], "KE", undefined]) assert.equal((await go("submit", { day: t.day, id, codes: bad })).status, 400);
+  assert.equal((await go("submit", { day: t.day, id: "nope", codes })).status, 404);
+  assert.equal((await go("submit", { day: "x", id, codes })).status, 400);
   assert.equal((await go("nothing")).status, 404);
+  assert.equal((await go("guess", { day: t.day, id, code: "KE" })).status, 410);
 });

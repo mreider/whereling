@@ -5,7 +5,7 @@
   "name": "Lost lions",
   "scientific": "Panthera leo",
   "question": "Which countries have lost their wild lions?",
-  "tag": "Last 10,000 years",
+  "tag": "Ice age lions don't count",
   "rule": "Lions lived wild here within the last 10,000 years, and none do now. Ice age cave lions do not count.",
   "countries": [
     {

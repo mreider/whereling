@@ -1,15 +1,14 @@
-import type { GuessKind, RoundView } from "../shared/engine";
+import type { RoundView } from "../shared/engine";
 
 export interface DayView {
   day: string;
   rounds: RoundView[];
   score: number;
   finished: boolean;
-  kind?: GuessKind;
 }
 export interface Api {
   today(): Promise<DayView>;
-  guess(day: string, id: string, code: string): Promise<DayView>;
+  submit(day: string, id: string, codes: string[]): Promise<DayView>;
   /** Only in the solo build, where you can move between the pilot sets. */
   solo?: { label(): string; other(): number; next(): void };
 }
@@ -23,5 +22,5 @@ async function call(path: string, body?: unknown): Promise<DayView> {
 
 export const httpApi: Api = {
   today: () => call("/api/today"),
-  guess: (day, id, code) => call("/api/guess", { day, id, code }),
+  submit: (day, id, codes) => call("/api/submit", { day, id, codes }),
 };

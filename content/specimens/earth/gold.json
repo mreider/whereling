@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Gold",
   "question": "Which countries mine the most gold?",
-  "tag": "The top miners",
+  "tag": "Only top miners count",
   "rule": "Named as mining gold in the 2026 US Geological Survey report. Smaller miners are not named there.",
   "countries": [
     {

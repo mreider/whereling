@@ -1,6 +1,6 @@
 /** Plays each record many times with different habits, to check that points reward knowledge. */
 import { load } from "./content";
-import { guess, newRound } from "../shared/engine";
+import { newRound, RULES, submit } from "../shared/engine";
 import type { Specimen } from "../shared/schema";
 
 // Chance that a guess is right, by how surprising the answer the player is reaching for is.
@@ -11,15 +11,11 @@ const SKILL = {
 };
 const TRIES = 20_000;
 
-/** Reaches for the least or most surprising country the player might know, and misses when they do not. */
+/** Picks the least or most surprising countries the player might know, and misses when they do not. */
 function play(s: Specimen, skill: number[], reach: boolean) {
-  let r = newRound();
-  while (r.status === "open") {
-    const left = s.countries.filter((c) => !r.guesses.some((g) => g.code === c.code)).sort((a, b) => a.level - b.level);
-    const target = reach ? left.at(-1)! : left[0]!;
-    r = guess(s, r, Math.random() < skill[target.level]! ? target.code : `miss${r.guesses.length}`).round;
-  }
-  return r.score;
+  const by = [...s.countries].sort((a, b) => (reach ? b.level - a.level : a.level - b.level));
+  const codes = Array.from({ length: RULES.picks }, (_, i) => (by[i] && Math.random() < skill[by[i].level]! ? by[i].code : `miss${i}`));
+  return submit(s, newRound(), codes).score;
 }
 
 const all = load();

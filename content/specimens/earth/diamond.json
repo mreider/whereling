@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Diamonds",
   "question": "Which countries mine gem diamonds?",
-  "tag": "Not lab-made",
+  "tag": "Lab-made gems don't count",
   "rule": "Named as mining gem-quality diamonds in the 2026 US Geological Survey report.",
   "countries": [
     {

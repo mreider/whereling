@@ -1,5 +1,5 @@
 /** Plays entirely in the browser, for trying out the pilot. Answers are inside this build, so never deploy it as the game. */
-import { guess, newRound, view, type GuessKind, type Round } from "../shared/engine";
+import { resume, submit, view, type Round } from "../shared/engine";
 import { WINGS, type Specimen } from "../shared/schema";
 import type { Api, DayView } from "./api";
 
@@ -34,27 +34,24 @@ const store = {
   },
 };
 
-function show(kind?: GuessKind): DayView {
+function show(): DayView {
   const { set, rounds } = store.read();
-  const list = SETS[set]!.map((id) => view(byId.get(id)!, rounds[id] ?? newRound()));
+  const list = SETS[set]!.map((id) => view(byId.get(id)!, resume(rounds[id])));
   return {
     day: `set-${set + 1}`,
     rounds: list,
     score: list.reduce((t, r) => t + r.round.score, 0),
     finished: list.every((r) => r.round.status !== "open"),
-    kind,
   };
 }
-function move(id: string, act: (s: Specimen, r: Round) => { round: Round; kind?: GuessKind }) {
-  const state = store.read();
-  const { round, kind } = act(byId.get(id)!, state.rounds[id] ?? newRound());
-  store.write({ ...state, rounds: { ...state.rounds, [id]: round } });
-  return show(kind);
-}
-
 export const soloApi: Api = {
   today: async () => show(),
-  guess: async (_day, id, code) => move(id, (s, r) => guess(s, r, code)),
+  submit: async (_day, id, codes) => {
+    const state = store.read();
+    const round = resume(state.rounds[id]);
+    if (round.status === "open") store.write({ ...state, rounds: { ...state.rounds, [id]: submit(byId.get(id)!, round, codes) } });
+    return show();
+  },
   solo: {
     label: () => `Set ${store.read().set + 1}`,
     other: () => ((store.read().set + 1) % SETS.length) + 1,

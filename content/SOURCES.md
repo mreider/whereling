@@ -38,7 +38,7 @@ Seen while making the first ten records:
 ## Record rules
 1. Two independent sources per country where possible.
 2. An observation alone is not proof.
-3. If sources disagree, or we cannot tell, the country is `disputed` and costs the player nothing.
+3. If sources disagree, or we cannot tell, the country is `disputed` and earns the player 5 points.
 4. Check the neighbors of the range. That is where players guess.
 5. Every fact comes from a source that was opened and read.
 6. `review` stays `draft` until a person has checked the record.
