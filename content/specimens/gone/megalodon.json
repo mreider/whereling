@@ -1,0 +1,454 @@
+{
+  "id": "megalodon",
+  "specimen": "megalodon",
+  "wing": "gone",
+  "name": "Megalodon",
+  "scientific": "Otodus megalodon",
+  "question": "Where have megalodon teeth been found?",
+  "tag": "Giant shark",
+  "rule": "Fossils of megalodon found inside today's borders, islands included.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CV",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "Its teeth have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 4,
+      "why": "It has no coast today, yet teeth of this shark have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "It has no coast today, yet teeth of this shark have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 4,
+      "why": "It has no coast today, yet teeth of this shark have been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Its teeth turn up on nearly every continent. People long ago used them as tools and in ceremonies.",
+  "fact": {
+    "text": "Its biggest teeth are about 17 cm long.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Otodus%20megalodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Megalodon",
+      "url": "https://en.wikipedia.org/wiki/Megalodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "megalodon",
+    "alt": "A big, wide shark tooth",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3aa196a73-561e-4f22-810f-86cf9f5d5177"
+  },
+  "review": "draft"
+}

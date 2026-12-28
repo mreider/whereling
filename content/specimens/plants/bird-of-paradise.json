@@ -1,0 +1,85 @@
+{
+  "id": "bird-of-paradise",
+  "specimen": "bird-of-paradise",
+  "wing": "plants",
+  "name": "Bird of paradise flower",
+  "scientific": "Strelitzia",
+  "question": "Where do bird of paradise plants grow wild?",
+  "tag": "The flower",
+  "rule": "Any wild species of Strelitzia.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "The mountain kind grows here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "The mountain kind grows here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "The mountain kind grows here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 4,
+      "why": "The giant kind reaches this far.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Birds land on the stiff, beak-shaped base of the flower to drink. Their weight opens it and dusts their feet with pollen.",
+  "fact": {
+    "text": "It may be the only group of plants pollinated by the feet of birds.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Strelitzia",
+      "url": "https://en.wikipedia.org/wiki/Strelitzia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bird-of-paradise",
+    "alt": "An orange and blue flower shaped like a bird's head",
+    "credit": "Denise Dalbosco Dell'Aglio, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/624305656"
+  },
+  "review": "draft"
+}

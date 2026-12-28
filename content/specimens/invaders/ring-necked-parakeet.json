@@ -1,0 +1,522 @@
+{
+  "id": "ring-necked-parakeet",
+  "specimen": "ring-necked-parakeet",
+  "wing": "invaders",
+  "name": "Ring-necked parakeet",
+  "scientific": "Psittacula krameri",
+  "question": "Where have ring-necked parakeets spread?",
+  "tag": "City parrots",
+  "rule": "Places outside its home in Africa and South Asia where it now lives wild.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Flocks live in Istanbul, Ankara and other cities.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "Escaped birds have settled here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "Escaped birds have settled here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "Escaped birds have settled here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 3,
+      "why": "Escaped birds have settled here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 3,
+      "why": "Escaped birds have settled here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "Escaped birds have done well in the Gulf.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "Escaped birds have done well in the Gulf.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "Escaped birds have done well in the Gulf.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "Escaped birds have done well in the Gulf.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "Escaped birds have settled in some cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "Escaped birds have settled in some cities.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "Escaped birds have settled in some cities.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It has settled here as well.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CV",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "Flocks live in Tunis.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EG",
+      "why": "Our sources disagree on whether it is at home here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "Our sources disagree on whether it is at home here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "Our sources disagree on whether it is at home here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IN",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "This is part of its home range.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Pet birds that got away now fly in big noisy flocks over London and other cities.",
+  "fact": {
+    "text": "It can stand cold European winters because some of its kind come from the foothills of the Himalayas.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rose-ringed parakeet",
+      "url": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ring-necked-parakeet",
+    "alt": "A bright green parrot with a red beak",
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/619380453"
+  },
+  "review": "draft"
+}

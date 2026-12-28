@@ -1,0 +1,205 @@
+{
+  "id": "tungsten",
+  "specimen": "tungsten",
+  "wing": "earth",
+  "name": "Tungsten",
+  "question": "Where is tungsten mined?",
+  "tag": "Hardest to melt",
+  "rule": "Named as mining tungsten in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Its new mine started in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It is one of only three European Union countries on the list.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It is one of only three European Union countries on the list.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 4,
+      "why": "It mines about 840 tons a year in the Alps.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 4,
+      "why": "It mined about 2,000 tons in 2025, says the report.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 4,
+      "why": "It mines about 1,300 tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "It has tungsten, but mined none in 2024 or 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "The report does not name it as a miner. It may be among those it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "China mines about four fifths of the world's tungsten. The symbol W comes from its other name, wolfram.",
+  "fact": {
+    "text": "No other metal is harder to melt. It takes 3,422 °C.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tungsten",
+      "url": "https://en.wikipedia.org/wiki/Tungsten",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tungsten",
+    "alt": "An orange crystal of scheelite, a tungsten ore",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3714c4955-6aaf-43d7-9ca6-83ea9caf6de8"
+  },
+  "review": "draft"
+}

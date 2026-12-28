@@ -1,0 +1,270 @@
+{
+  "id": "nickel",
+  "specimen": "nickel",
+  "wing": "earth",
+  "name": "Nickel",
+  "question": "Which countries mine the most nickel?",
+  "tag": "Coins and batteries",
+  "rule": "Named as mining nickel in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It mined about 270,000 tons in 2025, more than Russia or Canada.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It mined about 2.6 million tons in 2025, far more than anyone else.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It mined about 70,000 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "New Caledonia, a French island in the Pacific, mined about 140,000 tons in 2025.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CU",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "DO",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Indonesia now mines well over half of the world's nickel. It goes into stainless steel, coins and batteries.",
+  "fact": {
+    "text": "People made things from meteorites with nickel in them as early as 3500 BCE.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nickel",
+      "url": "https://en.wikipedia.org/wiki/Nickel",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nickel",
+    "alt": "A bumpy, yellow-green piece of nickel ore",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/35cb91c52-4f31-42c1-8938-ca953b089dc2"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,232 @@
+{
+  "id": "woolly-rhinoceros",
+  "specimen": "woolly-rhinoceros",
+  "wing": "gone",
+  "name": "Woolly rhinoceros",
+  "scientific": "Coelodonta antiquitatis",
+  "question": "Where have woolly rhino remains been found?",
+  "tag": "Horned and hairy",
+  "rule": "Bones or bodies found inside today's borders.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "The oldest ones of all were found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It lived here even in warm times between the ice ages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "One was found deep in a wax mine, next to a mammoth.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "Its bones have been found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Its bones have been found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 4,
+      "why": "A skull found here in 1335 was taken for the head of a dragon.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 4,
+      "why": "This is one of its most southern spots in Europe.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MN",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "It may well have lived here, but our sources do not name a find.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "It never crossed the land bridge to North America.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It never crossed the land bridge to North America.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Whole bodies, with skin and hair, have come out of the frozen ground in Siberia.",
+  "fact": {
+    "text": "A dragon statue in Klagenfurt, Austria, has a head based on a woolly rhino skull.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Coelodonta%20antiquitatis",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Woolly rhinoceros",
+      "url": "https://en.wikipedia.org/wiki/Woolly_rhinoceros",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "woolly-rhinoceros",
+    "alt": "A life-size model of a shaggy rhinoceros with a long horn",
+    "credit": "Natuurmuseum Brabant Tilburg",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/4101747974"
+  },
+  "review": "draft"
+}

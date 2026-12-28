@@ -1,0 +1,216 @@
+{
+  "id": "tin",
+  "specimen": "tin",
+  "wing": "earth",
+  "name": "Tin",
+  "question": "Where is tin mined?",
+  "tag": "More than cans",
+  "rule": "Named as mining tin in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It mined about 12,000 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It mined about 11,000 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It mined about 12,000 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It mined about 4,500 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "It mined about 27,000 tons in 2025, more than Bolivia.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "It mined about 1,800 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "It mined about 3,500 tons in 2025.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 4,
+      "why": "This small country mined about 4,600 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TH",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BI",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Tin goes on the inside of food cans to stop rust. A broad belt of it runs through South-East Asia.",
+  "fact": {
+    "text": "Bend a bar of tin and it crackles. This is called the \"tin cry\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tin",
+      "url": "https://en.wikipedia.org/wiki/Tin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tin",
+    "alt": "Dark shiny crystals of cassiterite, the main tin ore",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/32afb9d44-045e-49f4-a358-c10be5b399e1"
+  },
+  "review": "draft"
+}

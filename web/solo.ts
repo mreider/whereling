@@ -1,13 +1,20 @@
 /** Plays entirely in the browser, for trying out the pilot. Answers are inside this build, so never deploy it as the game. */
 import { guess, newRound, view, type GuessKind, type Round } from "../shared/engine";
-import type { Specimen } from "../shared/schema";
+import { WINGS, type Specimen } from "../shared/schema";
 import type { Api, DayView } from "./api";
 
 const files = import.meta.glob<Specimen>("../content/specimens/*/*.json", { eager: true, import: "default" });
 const byId = new Map(Object.values(files).map((s) => [s.id, s]));
-const SETS = [
+/** The pilot's two sets come first, so saved playtests still match. Then everything else, one per wing. */
+const PILOT = [
   ["atlantic-puffin", "baobab", "precious-opal", "lion-lost", "cane-toad"],
   ["lion-today", "venus-flytrap", "amber", "woolly-mammoth", "gray-squirrel"],
+];
+const rest = WINGS.map((wing) => [...byId.values()].filter((s) => s.wing === wing && !PILOT.flat().includes(s.id)).map((s) => s.id));
+/** Steps through each wing by a different amount, so a set is not five things from the same part of the alphabet. */
+const SETS = [
+  ...PILOT,
+  ...Array.from({ length: Math.min(...rest.map((r) => r.length)) }, (_, n) => rest.map((r, w) => r[(n * [11, 5, 9, 13, 3][w]! + w * 7) % r.length]!)),
 ];
 
 let memory: string | null = null;

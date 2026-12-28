@@ -1,0 +1,215 @@
+{
+  "id": "jaguar",
+  "specimen": "jaguar",
+  "wing": "animals",
+  "name": "Jaguar",
+  "scientific": "Panthera onca",
+  "question": "Where do jaguars live wild?",
+  "tag": "Not in zoos",
+  "rule": "Living wild today, even if only a few remain.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "Only the north. The rest is too far south.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "It lives in the lowlands here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "It lives in the lowlands here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "It lives in the lowlands here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "It lives in the lowlands here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "It lives in the lowlands here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 4,
+      "why": "Lone males are still seen in Arizona. One was recorded in 23 places between 2012 and 2015.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "French Guiana is part of France, and jaguars live in its rainforest.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "SV",
+      "why": "Jaguars are gone from here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "Jaguars are gone from here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The jaguar is the biggest cat in the Americas, and the third biggest in the world after the tiger and the lion.",
+  "fact": {
+    "text": "Jaguars often kill by biting straight through the skull.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Jaguar",
+      "url": "https://en.wikipedia.org/wiki/Jaguar",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "jaguar",
+    "alt": "A jaguar with spots inside its rosettes",
+    "credit": "Dan Vickers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/460595515"
+  },
+  "review": "draft"
+}

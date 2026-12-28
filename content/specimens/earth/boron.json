@@ -1,0 +1,145 @@
+{
+  "id": "boron",
+  "specimen": "boron",
+  "wing": "earth",
+  "name": "Boron",
+  "question": "Where are boron minerals mined?",
+  "tag": "Heatproof glass",
+  "rule": "Named as producing boron in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It comes from high, dry basins in the Andes.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It comes from high, dry basins in the Andes.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It mines a boron mineral called datolite.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "It makes boron compounds, but the report does not say it has a mine.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It has boron in the ground or once mined it, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "It has boron in the ground or once mined it, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It has boron in the ground or once mined it, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It has boron in the ground or once mined it, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It has boron in the ground or once mined it, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Boron minerals form where salty lakes dry out near volcanoes. Turkey has most of the world's supply.",
+  "fact": {
+    "text": "Turkey holds about 72% of all the boron deposits we know of.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Boron",
+      "url": "https://en.wikipedia.org/wiki/Boron",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "boron",
+    "alt": "White and gray crystals of a boron mineral",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/325af0dfb-7593-47d4-8773-6fce5ac56867"
+  },
+  "review": "draft"
+}

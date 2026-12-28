@@ -12,7 +12,7 @@ disputed: BO = It has some of the most lithium on Earth, but hardly mines any of
 disputed: RU DE FR CZ RS NA ES NG GH MX CD PE = It has lithium in the ground, but the report does not list a working mine. {Resources are distributed as follows|resources}
 story: Chile, Bolivia and Argentina share the "Lithium Triangle", where lithium comes from salty water under huge salt flats. {Lithium Triangle}
 fact: Some lithium is as old as the universe. It was made in the Big Bang. {Big Bang nucleosynthesis}
-alt: A pale crystal of spodumene, a lithium mineral
+alt: A tall purple crystal of spodumene, a lithium mineral
 
 @ cobalt | Cobalt |  | Where is cobalt mined? | The blue metal
 rule: Named as mining cobalt in the 2026 US Geological Survey report.
@@ -28,7 +28,7 @@ wiki: Cobalt
 disputed: ZM MA ZA FI ZW FR BR VN = The report does not name it. It may be among the smaller producers it counts together. {Other countries}
 story: About three quarters of the world's cobalt comes from one country. Much of it ends up in batteries. {Congo .Kinshasa. +226,000 +230,000 ++ lithium-ion batteries, the leading global use for cobalt}
 fact: It is named after a goblin that German miners blamed for bad ore. {spirit or goblin}
-alt: Pink and purple crystals of a cobalt mineral
+alt: Thin pink crystals of a cobalt mineral in gray rock
 
 @ copper | Copper |  | Which countries mine the most copper? | The top miners
 rule: Named as a copper miner in the 2026 US Geological Survey report. Smaller miners are not named there.
@@ -45,7 +45,7 @@ out: JP DE KR = It refines copper, but the report shows no mining. {Japan +\u201
 disputed: MN PA IR BR ES BG RS SE FI PT PH PG UZ TR LA MM ZA NA BW AR SA AM GE MA EC AL ZW CY = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
 story: The metal is named after Cyprus, where the Romans got much of theirs. Today Chile mines the most. {metal of Cyprus ++ Chile +5,510 +5,300}
 fact: The green roofs on old buildings are copper that has aged. The Statue of Liberty is copper too. {roofing of many older buildings and the Statue of Liberty}
-alt: A branching piece of natural copper
+alt: A lumpy orange-brown piece of natural copper
 
 @ tin | Tin |  | Where is tin mined? | More than cans
 rule: Named as mining tin in the 2026 US Geological Survey report.
@@ -81,7 +81,7 @@ disputed: US = It has tungsten, but mined none in 2024 or 2025. {United States +
 disputed: MN KR GB BR CD UG MM TH PE CA = The report does not name it as a miner. It may be among those it counts together. {Other countries}
 story: China mines about four fifths of the world's tungsten. The symbol W comes from its other name, wolfram. {China +67,000 +67,000 ++ from Wolfram}
 fact: No other metal is harder to melt. It takes 3,422 °C. {highest melting point .3422 C}
-alt: A dark crystal of wolframite, a tungsten ore
+alt: An orange crystal of scheelite, a tungsten ore
 
 @ platinum | Platinum |  | Which countries mine the most platinum? | Only five named
 rule: Named as mining platinum in the 2026 US Geological Survey report.
@@ -108,7 +108,7 @@ wiki: Nickel
 disputed: CU CO ZA FI ZW BW MG GT DO GR AL TR MM PG KZ XK MK NO ZM CI TZ VN = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
 story: Indonesia now mines well over half of the world's nickel. It goes into stainless steel, coins and batteries. {Indonesia +2,310,000 +2,600,000 ++ widely used in coins ++ electric vehicles}
 fact: People made things from meteorites with nickel in them as early as 3500 BCE. {3500 BCE}
-alt: A green nickel ore
+alt: A bumpy, yellow-green piece of nickel ore
 
 @ silver | Silver |  | Which countries mine the most silver? | The top miners
 rule: Named as mining silver in the 2026 US Geological Survey report.
@@ -124,7 +124,7 @@ wiki: Silver
 disputed: MA TR UZ ID IR GT DO ES PT GR FI MN PG KP HN ZA RO BG JP = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
 story: Silver mines helped make ancient Athens powerful. Most silver now comes up as a side product of lead, zinc and copper mines. {silver mines at Laurium ++ byproduct from lead-zinc, copper, and gold mines}
 fact: Mexico mined about 6,300 tons of silver in 2025, more than any other country. {Mexico +5,780 +6,300}
-alt: Twisted wires of natural silver
+alt: A knobbly gray lump of natural silver
 
 @ graphite | Graphite |  | Where is graphite mined? | It is in pencils
 rule: Named as mining natural graphite in the 2026 US Geological Survey report.
@@ -160,7 +160,7 @@ disputed: DK CA ZA TZ = It has rare earths in the ground, but the report shows n
 disputed: SE = Four of these metals are named after one Swedish village, but the report lists no mine. {village of Ytterby in Sweden}
 story: Rare earths are not that rare. They are just spread so thin that they are hard to collect. {relatively plentiful in the entire Earth.s crust ++ spread thinly}
 fact: Four of them are named after the same small Swedish village, Ytterby. {Four of the rare-earth elements bear names derived from this single location}
-alt: A brown crystal that holds rare earth metals
+alt: A brown rock that holds rare earth metals
 
 @ bauxite | Bauxite |  | Where is bauxite mined? | It makes aluminum
 rule: Named as mining bauxite in the 2026 US Geological Survey report.
@@ -177,7 +177,7 @@ disputed: FR = The rock was named after a French village, but the report lists n
 disputed: GY SR SL GH MY VN GW ME HR HU BA SB DO TZ MZ PK IR = The report does not name it. It may be among the smaller miners it counts together. {Bauxite}
 story: Bauxite is the red rock that aluminum comes from. It is named after Les Baux, a village in the south of France. {village of Les Baux ++ main source of aluminium}
 fact: Guinea, in West Africa, mines more of it than any other country. {Guinea +351 +360 +142,000 +150,000}
-alt: A reddish brown rock with round spots
+alt: A pale brown rock full of round lumps
 
 @ chromium | Chromium |  | Which countries mine the most chromium? | It makes chrome
 rule: Named as mining chromium in the 2026 US Geological Survey report.
@@ -191,7 +191,7 @@ wiki: Chromium
 disputed: AL PK IR MG OM PH RU CN AU GR SD CU XK VN PG AF = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
 story: Chromium keeps stainless steel from rusting. Nearly all the world's supply lies in Kazakhstan and southern Africa. {stainless steel ++ 95%. in Kazakhstan and southern Africa}
 fact: Its name comes from the Greek word for color, because so many of its compounds are bright. {meaning color, because many chromium compounds are intensely colored}
-alt: A dark rock with black grains of chromite
+alt: A shiny black piece of chromite, the main chromium ore
 
 @ manganese | Manganese |  | Which countries mine the most manganese? | Strong steel
 rule: Named as mining manganese in the 2026 US Geological Survey report.
@@ -206,7 +206,7 @@ out: US = It has almost none worth digging, and mines none. {United States +\u20
 disputed: UA KZ MX MY GE MM VN NA ZM MA RU IR TR KE BF CD BG EG PE = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
 story: Cave painters used manganese for dark brown and black 30,000 years ago. Today most of it goes into steel. {30,000 to 24,000 years old ++ stainless steels}
 fact: South Africa holds about 70% of the world's manganese. {estimated 70% of the world.s manganese resources}
-alt: Pink crystals of rhodochrosite, a manganese mineral
+alt: Red, blocky crystals of rhodochrosite, a manganese mineral
 
 @ mercury | Mercury |  | Where is mercury still mined? | The liquid metal
 rule: Listed with an amount of mercury produced in the 2026 US Geological Survey report.
@@ -223,7 +223,7 @@ disputed: ID RU SI UA AR CL = We could not confirm any mining here today. {World
 out: ES = The famous mine at Almaden closed in 2003. {Almaden Mine stopped in 2003}
 story: For centuries Spain was a leading source of mercury. Its famous mine closed in 2003, and now nearly all of it comes from China. {once a leading producer of mercury ++ China +200 +200}
 fact: Mercury is the only metal that is liquid at room temperature. {only metallic element that is known to be liquid}
-alt: Bright red cinnabar, the main mercury ore
+alt: A dark red piece of cinnabar, the main mercury ore
 
 @ antimony | Antimony |  | Where is antimony mined? | Ancient eye makeup
 rule: Named as mining antimony in the 2026 US Geological Survey report.
@@ -240,7 +240,7 @@ disputed: CA = It has antimony, but the report shows no mining. {Canada +\u2014 
 disputed: ZA EC TH HN SK IT FR OM = The report does not name it, so we cannot be sure. {Mine production}
 story: The Egyptians ground up its ore, stibnite, for black eye makeup more than 5,000 years ago. {eye cosmetic .kohl. as early as about 3100 BC}
 fact: China mined about 40,000 tons in 2025, more than any other country. {China}
-alt: Long silver-gray needles of stibnite
+alt: Long shiny needles of stibnite, the main antimony ore
 
 @ diamond | Diamonds |  | Which countries mine gem diamonds? | Not lab-made
 rule: Named as mining gem-quality diamonds in the 2026 US Geological Survey report.
@@ -255,7 +255,7 @@ disputed: AU = It was a big miner once, but the report no longer lists it by nam
 disputed: IN BR GN LR CF CI GY VE CN CG CM TG ID GA = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
 story: India was the first place to mine diamonds, long before Africa. Today Russia, Canada and southern Africa lead. {first recognized and mined in India ++ Russia +20,900}
 fact: Diamonds were carried up from deep in the Earth by volcanoes. {carried to the surface in volcanic eruptions}
-alt: A rough diamond in dark rock
+alt: A pile of small rough diamonds
 
 @ potash | Potash |  | Where is potash mined? | It feeds the world
 rule: Named as mining potash in the 2026 US Geological Survey report.
@@ -270,7 +270,7 @@ wiki: Potash, Dead Sea
 disputed: GB UZ BO TM = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
 story: Potash is salt left by ancient seas. Farmers spread it on fields to help crops grow. {evaporite deposits ++ used as fertilizer}
 fact: The name is just "pot ash". People once made it by soaking wood ash in a pot. {pot ash}
-alt: Orange and pink crystals of potash salt
+alt: An orange-red lump of potash salt
 
 @ boron | Boron |  | Where are boron minerals mined? | Heatproof glass
 rule: Named as producing boron in the 2026 US Geological Survey report.
@@ -284,7 +284,7 @@ disputed: DE = It makes boron compounds, but the report does not say it has a mi
 disputed: RS KZ IR MX IN = It has boron in the ground or once mined it, but the report does not name it. {Production}
 story: Boron minerals form where salty lakes dry out near volcanoes. Turkey has most of the world's supply. {associated with volcanic activity and arid climates ++ 72% of the world.s known deposits}
 fact: Turkey holds about 72% of all the boron deposits we know of. {72% of the world.s known deposits}
-alt: White silky crystals of a boron mineral
+alt: White and gray crystals of a boron mineral
 
 @ iodine | Iodine |  | Where is iodine produced? | Purple gas
 rule: Named as producing iodine in the 2026 US Geological Survey report.
@@ -299,7 +299,7 @@ wiki: Iodine
 disputed: CN FR = The report does not name it, though iodine was first found in seaweed ash from the French coast. {seaweed collected on the coasts of Normandy}
 story: In 1811 a French chemist was working with seaweed ash when a cloud of violet gas rose up. It was a new element. {cloud of violet vapour arose}
 fact: Its name comes from the Greek word for violet. {meaning .violet}
-alt: Dark shiny iodine crystals with purple gas
+alt: A flask of purple gas above dark crystals
 
 @ phosphate | Phosphate rock |  | Where is phosphate rock mined? | It feeds the world
 rule: Named as mining phosphate in the 2026 US Geological Survey report.
@@ -316,7 +316,7 @@ disputed: NR = This tiny island was famous for phosphate, but the report does no
 disputed: IR IQ LK NO VE CO CL ZW BF ML NG GW CD KP PH CU PK MN = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
 story: Phosphate rock often forms on the sea floor. It is dug up to make fertilizer, and Morocco has most of what is left. {seamounts ++ Morocco +35,300 +36,000 +50,000,000}
 fact: Morocco holds about two thirds of the reserves in the report. {Morocco +35,300 +36,000 +50,000,000}
-alt: A pale rock made of small round grains
+alt: A pale, rough piece of phosphate rock
 
 @ tantalum | Tantalum |  | Where is tantalum mined? | Tiny phone parts
 rule: Named as mining tantalum in the 2026 US Geological Survey report.
@@ -349,7 +349,7 @@ wiki: Gold
 disputed: ML BF CI SD TZ GN PG CO AR TR PH ZW BO KG MN SE FI CL VE GY SR EC DO NI CD ET EG SN MR LR NE CM IR IN JP SA NZ FJ BG RS ES LA KH MY TH VN MM KP ZM MZ KE UG RW MG SL TG BJ NG NA ER GT HN CU = It may mine gold, but the report does not name it. {Other countries}
 story: South Africa is famous for gold, but it is no longer near the top. China mined about 380 tons in 2025, and South Africa about 90. {China +377 +380 ++ South Africa +90}
 fact: Some of the gold on Earth was made when neutron stars crashed into each other. {neutron star collisions produce significant quantities of gold}
-alt: Natural gold in white quartz
+alt: A ragged, twisted piece of natural gold
 
 @ emerald | Emerald |  | Where are emeralds found? | Green beryl
 rule: Natural emeralds are known from here, mined or not.
@@ -366,7 +366,7 @@ wiki: Emerald
 4: KZ KH NA SO = Emeralds are known from here. {Kazakhstan, Madagascar ++ Cambodia ++ Namibia ++ Somalia}
 story: Ancient Egypt had its own emerald mines. They closed once better stones were found in Colombia. {mined in Ancient Egypt ++ ceased with the discovery of the Colombian deposits}
 fact: Colombia is the world's most famous source. Zambia is second. {Zambia is the world.s second biggest producer}
-alt: A green emerald crystal in rock
+alt: A tall green emerald crystal
 
 @ ruby | Ruby |  | Where are rubies found? | Red corundum
 rule: Natural rubies have been mined or found here.
@@ -400,7 +400,7 @@ wiki: Lapis lazuli
 disputed: EG IR IQ TR = It was treasured here in ancient times, but came from Afghanistan. {source of lapis for the ancient Persian, Egyptian and Mesopotamian}
 story: Lapis was ground up to make ultramarine, the best blue paint in old Europe. Painters often saved it for the robes of the Virgin Mary. {ultramarine ++ Virgin Mary}
 fact: Afghan mines have been worked for over 6,000 years. Their lapis is in the mask of Tutankhamun. {more than 6,000 years ++ funeral mask of Tutankhamun}
-alt: A deep blue stone with gold flecks
+alt: A deep blue stone with white patches
 
 @ geysers | Geysers |  | Which countries have natural geysers? | Hot ones only
 rule: A natural hot spring that erupts. Cold ones driven by gas do not count.
@@ -438,7 +438,7 @@ disputed: KZ UZ TJ TM KG = Our source lists "Turkestan", an old name for a wide 
 out: TR = The name means "Turkish", but the stone only passed through here on its way from Iran. {is not found in Turkey}
 story: Turquoise is named after a country it does not come from. It reached Europe through Turkey, but was mined in Iran. {brought to Europe through the Ottoman Empire ++ is not found in Turkey}
 fact: Palace domes in Iran were covered in turquoise, because its blue stood for heaven. {cover the domes of palaces}
-alt: A blue-green stone
+alt: A slice of brown rock with a blue-green middle
 
 @ jadeite | Jade (jadeite) |  | Where is jadeite jade found? | The rarer jade
 rule: Natural jadeite. Nephrite, the more common kind of jade, does not count.
@@ -454,4 +454,4 @@ disputed: KZ CU TR GR IR DO MX = Our source does not list it here, but we could 
 out: CN = Jade is loved here, but this kind comes mostly from Myanmar. {prized in China}
 story: Two different stones are called jade. The best jadeite nearly all comes from northern Myanmar, and is prized most in China. {Most gem-quality jadeite jade comes from northern Myanmar ++ different mineral that also shares the common name jade}
 fact: Over 180 jade axe heads found in Britain and Ireland came from the Italian Alps. {Over 180 axe heads made from jadeitite quarried in northern Italy}
-alt: A polished green stone
+alt: A pale green stone with black patches

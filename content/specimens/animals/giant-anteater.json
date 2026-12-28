@@ -1,0 +1,187 @@
+{
+  "id": "giant-anteater",
+  "specimen": "giant-anteater",
+  "wing": "animals",
+  "name": "Giant anteater",
+  "scientific": "Myrmecophaga tridactyla",
+  "question": "Where do giant anteaters live wild?",
+  "tag": "Not in zoos",
+  "rule": "Living wild today, even if gone from part of the country.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "It lives in the lowlands here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "It lives in the lowlands here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "It lives in the lowlands here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "It lives on in Central America, but is gone from much of it.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "It is gone from parts of the country.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 4,
+      "why": "The northern end of its known range today.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 4,
+      "why": "It lies between Honduras, the northern end of the range, and South America.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "French Guiana is part of France, and has giant anteaters.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UY",
+      "why": "It is thought to be gone from here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "why": "It is thought to be gone from here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "why": "It is thought to be gone from here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It is thought to be gone from here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A giant anteater has no teeth. It lives on ants and termites, and its long tongue does the work.",
+  "fact": {
+    "text": "It can flick its tongue about 160 times a minute.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Giant anteater",
+      "url": "https://en.wikipedia.org/wiki/Giant_anteater",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "giant-anteater",
+    "alt": "A giant anteater with a long snout and bushy tail",
+    "credit": "NINA WENÓLI, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/429851861"
+  },
+  "review": "draft"
+}

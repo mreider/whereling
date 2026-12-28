@@ -1,0 +1,66 @@
+{
+  "id": "monkey-puzzle",
+  "specimen": "monkey-puzzle",
+  "wing": "plants",
+  "name": "Monkey puzzle tree",
+  "scientific": "Araucaria araucana",
+  "question": "Where does the monkey puzzle tree grow wild?",
+  "tag": "Spiky all over",
+  "rule": "Its natural forests.",
+  "countries": [
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It crosses the Andes into the west of the country.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BR",
+      "why": "A close relative grows here, not this one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is the national tree of Chile. Its thick bark, up to 15 cm deep, may protect it from fire.",
+  "fact": {
+    "text": "Its leaves can live for 24 years.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Araucaria araucana",
+      "url": "https://en.wikipedia.org/wiki/Araucaria_araucana",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "monkey-puzzle",
+    "alt": "A tall tree with a round, spiky crown",
+    "credit": "Victor Pino Jofré, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/347735802"
+  },
+  "review": "draft"
+}

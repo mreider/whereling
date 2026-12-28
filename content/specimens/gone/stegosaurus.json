@@ -1,0 +1,66 @@
+{
+  "id": "stegosaurus",
+  "specimen": "stegosaurus",
+  "wing": "gone",
+  "name": "Stegosaurus",
+  "scientific": "Stegosaurus",
+  "question": "Where have Stegosaurus fossils been found?",
+  "tag": "Plates and spikes",
+  "rule": "Fossils of Stegosaurus found inside today's borders.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "It has been found here as well as in America, with an ocean now in between.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its name means \"roof lizard\". The first scientist to study it thought the plates lay flat, like tiles on a roof.",
+  "fact": {
+    "text": "It had a very small brain for such a big body.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stegosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Stegosaurus",
+      "url": "https://en.wikipedia.org/wiki/Stegosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "stegosaurus",
+    "alt": "A big, flat back plate of a Stegosaurus",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/38b3b09fb-a0e4-4c17-ac3d-eb8eb20f9d8d"
+  },
+  "review": "draft"
+}

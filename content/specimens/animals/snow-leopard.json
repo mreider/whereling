@@ -1,0 +1,143 @@
+{
+  "id": "snow-leopard",
+  "specimen": "snow-leopard",
+  "wing": "animals",
+  "name": "Snow leopard",
+  "scientific": "Panthera uncia",
+  "question": "Where do snow leopards live wild?",
+  "tag": "Not in zoos",
+  "rule": "Living wild today, even if only a few remain.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "Cameras found them at 16 places in the narrow Wakhan Corridor.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "It lives high in the ranges of Central Asia, such as the Tian Shan.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "It lives high in the ranges of Central Asia, such as the Tian Shan.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Cameras watch for them in the hills outside Almaty, the biggest city.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Southern Siberia is the northern end of its range.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "Its range runs through the mountains here on the way to the Hindu Kush.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Snow leopards live among high cliffs and ridges, mostly between 3,000 and 4,500 meters. Hidden cameras are one of the few ways to see them.",
+  "fact": {
+    "text": "A snow leopard cannot roar.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Snow leopard",
+      "url": "https://en.wikipedia.org/wiki/Snow_leopard",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "snow-leopard",
+    "alt": "A mounted snow leopard with a long thick tail",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/2432548203"
+  },
+  "review": "draft"
+}

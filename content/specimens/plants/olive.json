@@ -1,0 +1,227 @@
+{
+  "id": "olive",
+  "specimen": "olive",
+  "wing": "plants",
+  "name": "Olive",
+  "scientific": "Olea europaea",
+  "question": "Where is the olive tree native?",
+  "tag": "Before farming",
+  "rule": "Its natural home, as listed by Kew. Later plantings do not count.",
+  "countries": [
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It grows wild along the Mediterranean coast here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "It grows wild along the Mediterranean coast here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "It grows on the warm coast by the Adriatic.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "It is native to this island.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IL",
+      "why": "Olives have been farmed here for thousands of years, so what is wild is hard to say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "Olives have been farmed here for thousands of years, so what is wild is hard to say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Olives have been farmed here for thousands of years, so what is wild is hard to say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Olives have been farmed here for thousands of years, so what is wild is hard to say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Olives have been farmed here for thousands of years, so what is wild is hard to say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Olives grow here, but Kew does not list them as native.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "Olives grow here, but Kew does not list them as native.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The olive was one of the first fruit trees people farmed. It has spread so widely that wild and planted trees are hard to tell apart.",
+  "fact": {
+    "text": "Only coconuts and oil palms cover more land than olives among tree crops.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Olive",
+      "url": "https://en.wikipedia.org/wiki/Olive",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "olive",
+    "alt": "An olive branch with one dark fruit and one green",
+    "credit": "Dan Vickers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/578192712"
+  },
+  "review": "draft"
+}

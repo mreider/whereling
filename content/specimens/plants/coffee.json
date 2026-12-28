@@ -1,0 +1,79 @@
+{
+  "id": "coffee",
+  "specimen": "coffee",
+  "wing": "plants",
+  "name": "Arabica coffee",
+  "scientific": "Coffea arabica",
+  "question": "Where does arabica coffee grow wild?",
+  "tag": "Not farms",
+  "rule": "Truly wild plants. Countries that only farm coffee do not count.",
+  "countries": [
+    {
+      "code": "ET",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 4,
+      "why": "Wild plants were found on the Boma Plateau, by the Ethiopian border.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KE",
+      "why": "It grows on Mount Marsabit, but experts now think people brought it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "Coffee has been grown here for so long that sources disagree.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Kew lists it together with South Sudan, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Coffee is farmed in dozens of countries, but all of it goes back to wild plants in one small part of Africa. Roasting the beans to make a drink began in Yemen.",
+  "fact": {
+    "text": "Arabica makes up about 60% of the world's coffee.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Coffea arabica",
+      "url": "https://en.wikipedia.org/wiki/Coffea_arabica",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "coffee",
+    "alt": "Red and yellow coffee berries on a branch",
+    "credit": "Christine Braaten, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/467493958"
+  },
+  "review": "draft"
+}

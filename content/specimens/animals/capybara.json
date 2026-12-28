@@ -1,0 +1,156 @@
+{
+  "id": "capybara",
+  "specimen": "capybara",
+  "wing": "animals",
+  "name": "Capybara",
+  "scientific": "Hydrochoerus hydrochaeris",
+  "question": "Where do greater capybaras live wild?",
+  "tag": "The big one",
+  "rule": "The large species, in its natural range. Its smaller cousin, from Panama and nearby, does not count.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "Every country in South America has them, except Chile.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "Every country in South America has them, except Chile.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Every country in South America has them, except Chile.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "Every country in South America has them, except Chile.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "Every country in South America has them, except Chile.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "Every country in South America has them, except Chile.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "French Guiana is part of France, and has capybaras.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "Escaped animals have been seen, in Florida and California.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CL",
+      "why": "It is the only country in South America without them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The capybara is the biggest rodent alive. It swims well, and guinea pigs are among its close relatives.",
+  "fact": {
+    "text": "It can stay underwater for up to five minutes.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Capybara",
+      "url": "https://en.wikipedia.org/wiki/Capybara",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "capybara",
+    "alt": "A capybara",
+    "credit": "Frank Thomas Sautter, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/655025015"
+  },
+  "review": "draft"
+}

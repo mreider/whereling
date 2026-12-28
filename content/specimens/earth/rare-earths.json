@@ -1,0 +1,176 @@
+{
+  "id": "rare-earths",
+  "specimen": "rare-earths",
+  "wing": "earth",
+  "name": "Rare earths",
+  "question": "Where are rare earths mined?",
+  "tag": "Magnets and screens",
+  "rule": "Named as mining rare earths in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It mined about 22,000 tons in 2025, one of the biggest amounts after China.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It mined about 2,000 tons in 2025, up from 560 the year before.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It is on the list, though it mines far less than China.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It is on the list, though it mines far less than China.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It is on the list, though it mines far less than China.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 4,
+      "why": "It mined about 2,700 tons in 2025.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "It mines about 1,500 tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DK",
+      "why": "It has rare earths in the ground, but the report shows no mining.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It has rare earths in the ground, but the report shows no mining.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "It has rare earths in the ground, but the report shows no mining.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "It has rare earths in the ground, but the report shows no mining.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "Four of these metals are named after one Swedish village, but the report lists no mine.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Rare earths are not that rare. They are just spread so thin that they are hard to collect.",
+  "fact": {
+    "text": "Four of them are named after the same small Swedish village, Ytterby.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rare-earth element",
+      "url": "https://en.wikipedia.org/wiki/Rare-earth_element",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rare-earths",
+    "alt": "A brown rock that holds rare earth metals",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/32102843c-6c5f-4e53-94ce-1735cb0636f9"
+  },
+  "review": "draft"
+}

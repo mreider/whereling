@@ -220,7 +220,7 @@ def mcs_rows(title):
         if code:
             last = code
             out[code] = (m[2] or "").strip()
-        elif last and re.match(r"\s{8,}[\d,—W ]", line):
+        elif last and re.match(r"\s{8,}[\d,\u2014W ]", line):
             out[last] += " | " + line.strip()
     return {c: re.sub(r"\s{2,}", "  ", v) for c, v in out.items() if re.search(r"[1-9W]|NA\s+NA", re.split(r"\s{12,}", v)[0])}
 

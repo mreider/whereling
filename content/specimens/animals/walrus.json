@@ -1,0 +1,153 @@
+{
+  "id": "walrus",
+  "specimen": "walrus",
+  "wing": "animals",
+  "name": "Walrus",
+  "scientific": "Odobenus rosmarus",
+  "question": "Where do walruses live?",
+  "tag": "Regulars only",
+  "rule": "Coasts and seas they use every year. Lost animals that turn up elsewhere do not count.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Greenland is part of the Kingdom of Denmark, and has walruses.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "They live around Svalbard, far north of the mainland.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BE",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "Only strays turn up here.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Iceland once had its own kind of walrus. It was wiped out after the Norse settled there.",
+  "fact": {
+    "text": "Its whiskers can feel shapes just 3 mm thick.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Walrus",
+      "url": "https://en.wikipedia.org/wiki/Walrus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "walrus",
+    "alt": "Walruses with long tusks, resting on a beach",
+    "credit": "Vsevolod Rudyi, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/400575452"
+  },
+  "review": "draft"
+}

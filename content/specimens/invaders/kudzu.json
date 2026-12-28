@@ -1,0 +1,311 @@
+{
+  "id": "kudzu",
+  "specimen": "kudzu",
+  "wing": "invaders",
+  "name": "Kudzu",
+  "scientific": "Pueraria montana",
+  "question": "Where has kudzu spread?",
+  "tag": "It buries houses",
+  "rule": "Places outside its home in Asia where it now grows wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "A patch was found in Ontario in 2009, in one of the warmest parts of the country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It grows wild near the lakes in the north.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 3,
+      "why": "American soldiers planted it in World War II to hide equipment.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 3,
+      "why": "American soldiers planted it in World War II to hide equipment.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It is listed as growing wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It is listed as growing wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "It is listed as growing wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It is listed as growing wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It is listed as growing wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 3,
+      "why": "It is listed as growing wild on these islands.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "It is listed as growing wild on these islands.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 3,
+      "why": "It is listed as growing wild on these islands.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 4,
+      "why": "It grows wild around Lake Lugano, in the warm south.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BA",
+      "why": "A register lists it, but it may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "A register lists it, but it may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "A register lists it, but it may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "why": "A register lists it, but it may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "why": "A register lists it, but it may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "A register lists it, but it may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "A register lists it, but it may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "A register lists it, but it may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "A register lists it, but it may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DO",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JM",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PW",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SL",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SB",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "JP",
+      "why": "East Asia is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "East Asia is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Japan showed it at a fair in Philadelphia in 1876. Americans planted it in their gardens and fields, and it got away.",
+  "fact": {
+    "text": "People call it \"mile-a-minute\", but it is less of a threat than some other invaders.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kudzu",
+      "url": "https://en.wikipedia.org/wiki/Kudzu",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kudzu",
+    "alt": "A climbing vine with big leaves and purple flowers",
+    "credit": "naturedom12, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/672630151"
+  },
+  "review": "draft"
+}

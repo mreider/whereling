@@ -1,0 +1,102 @@
+{
+  "id": "plateosaurus",
+  "specimen": "plateosaurus",
+  "wing": "gone",
+  "name": "Plateosaurus",
+  "scientific": "Plateosaurus",
+  "question": "Where have Plateosaurus fossils been found?",
+  "tag": "Early giant",
+  "rule": "Fossils of Plateosaurus found inside today's borders.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 4,
+      "why": "A piece of bone brought up from deep under the North Sea was the first dinosaur found in Norway.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DK",
+      "why": "Bones from Greenland were once put here, but now have their own name, Issi.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Over 100 skeletons have been found, some almost whole. That makes it one of the best known dinosaurs.",
+  "fact": {
+    "text": "Grown animals ranged from about 5 to 10 meters long, which is odd for a dinosaur.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plateosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Plateosaurus",
+      "url": "https://en.wikipedia.org/wiki/Plateosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "plateosaurus",
+    "alt": "A Plateosaurus skeleton",
+    "credit": "Fernández and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/10405815"
+  },
+  "review": "draft"
+}

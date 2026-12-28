@@ -1,0 +1,120 @@
+{
+  "id": "iguanodon",
+  "specimen": "iguanodon",
+  "wing": "gone",
+  "name": "Iguanodon",
+  "scientific": "Iguanodon",
+  "question": "Where have Iguanodon fossils been found?",
+  "tag": "A spike for a thumb",
+  "rule": "Fossils of Iguanodon found inside today's borders.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Its bones have been found at several places here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "Its bones have been found at several places here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Its fossils are on record from several places here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "Its fossils are on record from several places here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was named in 1825 from fossils found in England. Far better skeletons turned up in Belgium in 1878.",
+  "fact": {
+    "text": "It had a big spike on each thumb, perhaps to fight off hunters.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Iguanodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Iguanodon",
+      "url": "https://en.wikipedia.org/wiki/Iguanodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "iguanodon",
+    "alt": "Two shiny brown fossil teeth in rock",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3f636ce30-b3f0-4500-8622-debf0412e87b"
+  },
+  "review": "draft"
+}

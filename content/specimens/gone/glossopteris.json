@@ -1,0 +1,218 @@
+{
+  "id": "glossopteris",
+  "specimen": "glossopteris",
+  "wing": "gone",
+  "name": "Glossopteris",
+  "scientific": "Glossopteris",
+  "question": "Where have Glossopteris fossils been found?",
+  "tag": "Leaf of a lost world",
+  "rule": "Fossils found inside today's borders. Antarctica has them too, but is not a country.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "It was part of the old southern land called Gondwana, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "It was part of the old southern land called Gondwana, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "It was part of the old southern land called Gondwana, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "It was part of the old southern land called Gondwana, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "It was part of the old southern land called Gondwana, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It was part of the old southern land called Gondwana, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "It was part of the old southern land called Gondwana, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "It was part of the old southern land called Gondwana, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It was joined to the old southern land, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It was joined to the old southern land, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "It was joined to the old southern land, where this tree grew.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "Arabia was once joined to Africa, and this tree grew here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MX",
+      "why": "A few finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "A few finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "A few finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "A few finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "A few finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "It was part of the same lost land. Our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The same leaf turns up in India, Africa, Australia and South America. It helped prove that they were once joined.",
+  "fact": {
+    "text": "Its name means \"tongue fern\", after the shape of the leaves.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Glossopteris",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Glossopteris",
+      "url": "https://en.wikipedia.org/wiki/Glossopteris",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "glossopteris",
+    "alt": "Long fossil leaves in stone",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/342bdab4a-6c6b-4cc6-a52c-3481c95620db"
+  },
+  "review": "draft"
+}

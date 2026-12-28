@@ -1,0 +1,248 @@
+{
+  "id": "manganese",
+  "specimen": "manganese",
+  "wing": "earth",
+  "name": "Manganese",
+  "question": "Which countries mine the most manganese?",
+  "tag": "Strong steel",
+  "rule": "Named as mining manganese in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "It mined about 2 million tons in 2025, more than Australia or China.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 4,
+      "why": "It is the second biggest miner in the world.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 4,
+      "why": "It mined about 350,000 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "It has almost none worth digging, and mines none.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "story": "Cave painters used manganese for dark brown and black 30,000 years ago. Today most of it goes into steel.",
+  "fact": {
+    "text": "South Africa holds about 70% of the world's manganese.",
+    "source": "mcs"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Manganese",
+      "url": "https://en.wikipedia.org/wiki/Manganese",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "manganese",
+    "alt": "Red, blocky crystals of rhodochrosite, a manganese mineral",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/342e9c3b9-a554-4b22-90a9-8732ccee3d3d"
+  },
+  "review": "draft"
+}

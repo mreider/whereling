@@ -1,0 +1,421 @@
+{
+  "id": "red-mangrove",
+  "specimen": "red-mangrove",
+  "wing": "plants",
+  "name": "Red mangrove",
+  "scientific": "Rhizophora mangle",
+  "question": "Where does the red mangrove grow wild?",
+  "tag": "Two sides of a sea",
+  "rule": "Coasts in its natural range, as listed by Kew.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "It crossed the Atlantic, and grows on the coast of West Africa too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "Kew lists it as native to the Cayman Islands and the Turks and Caicos, which are British territories.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "It grows in French territories such as French Guiana.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "It grows on Dutch islands in the Caribbean.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AG",
+      "why": "Kew lists these islands in groups, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KN",
+      "why": "Kew lists these islands in groups, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DM",
+      "why": "Kew lists these islands in groups, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LC",
+      "why": "Kew lists these islands in groups, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VC",
+      "why": "Kew lists these islands in groups, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GD",
+      "why": "Kew lists these islands in groups, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "Kew lists the islands here as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ST",
+      "why": "Kew lists the islands here as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "It lies between places Kew lists, but is not on the list itself.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "It lies between places Kew lists, but is not on the list itself.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "It lies between places Kew lists, but is not on the list itself.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "why": "It lies between places Kew lists, but is not on the list itself.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "It lies between places Kew lists, but is not on the list itself.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its seeds sprout while still on the tree, then drop and float away. That is how one tree came to live on both sides of an ocean.",
+  "fact": {
+    "text": "A young plant can float for over a year before it takes root.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rhizophora mangle",
+      "url": "https://en.wikipedia.org/wiki/Rhizophora_mangle",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "red-mangrove",
+    "alt": "A mangrove tree standing on arched roots",
+    "credit": "Dan Vickers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/607341515"
+  },
+  "review": "draft"
+}

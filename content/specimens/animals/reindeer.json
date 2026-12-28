@@ -1,0 +1,129 @@
+{
+  "id": "reindeer",
+  "specimen": "reindeer",
+  "wing": "animals",
+  "name": "Reindeer",
+  "scientific": "Rangifer tarandus",
+  "question": "Where do wild reindeer or caribou live?",
+  "tag": "Not farmed herds",
+  "rule": "Wild herds today, called caribou in North America. Herded reindeer do not count.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Greenland is part of the Kingdom of Denmark, and has wild caribou.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "People brought them here, and their descendants run wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "The southern edge of their range.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SE",
+      "why": "About 250,000 live here, but in herds managed by Sami villages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Our sources say they once lived in the far north, but not whether any still do.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "A free-ranging herd in Scotland is only half wild.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Reindeer and caribou are the same species. Some caribou in North America travel up to 5,000 km a year, the longest walk of any land animal.",
+  "fact": {
+    "text": "Reindeer are the only deer in which females may grow antlers.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Reindeer",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "reindeer",
+    "alt": "A reindeer with large antlers",
+    "credit": "Steph Brulot-Sawchyn, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/755218966"
+  },
+  "review": "draft"
+}

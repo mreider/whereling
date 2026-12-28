@@ -1,0 +1,116 @@
+{
+  "id": "basilosaurus",
+  "specimen": "basilosaurus",
+  "wing": "gone",
+  "name": "Basilosaurus",
+  "scientific": "Basilosaurus",
+  "question": "Where have Basilosaurus fossils been found?",
+  "tag": "A whale named lizard",
+  "rule": "Fossils of Basilosaurus found inside today's borders.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "Its bones are in the desert here, which was once sea floor.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PL",
+      "why": "Finds from here have been put in this group, but we could not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "Finds from here have been put in this group, but we could not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "Finds from here have been put in this group, but we could not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "Finds from here have been put in this group, but we could not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "Finds from here have been put in this group, but we could not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "Finds from here have been put in this group, but we could not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "Finds from here have been put in this group, but we could not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Whole whale skeletons lie in the Egyptian desert, which was once under the sea.",
+  "fact": {
+    "text": "Its name means \"king lizard\", because it was first taken for a giant reptile.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Basilosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Basilosaurus",
+      "url": "https://en.wikipedia.org/wiki/Basilosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "basilosaurus",
+    "alt": "The skeleton of an ancient whale with long, toothed jaws",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/35eeea283-7168-4793-bf73-c3d82b725288"
+  },
+  "review": "draft"
+}

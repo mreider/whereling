@@ -20,15 +20,15 @@ A bright pixel world at night. Each wing has its own colors, in flat bands of sk
 | Round over | The picture is sharp, the character tells a fact, and the other countries light up from west to east |
 
 ## Now: pilot
-Ten draft records, two per wing, so questions repeat every other day. Many countries rest on one source.
+150 draft records, 30 per wing. A question returns about once a month, in a different set each time. Many countries rest on one source.
 
 **Designed but not built:** sounds (a rising chime for Astonishing, a soft thud for wrong, off by default until tapped), a slide between rounds.
 
 ## Next
 1. **Feedback on the pilot.** The owner plays it before more is built.
 2. **Full game.** A collection of everything found, with ranges that fill in over time. Themed sets. Past days, playable but unscored. A short review question on something already collected. "Better than X% today". Private boards joined by code. A recovery code to move devices. Delete my data. A credits page. A "this looks wrong" form with fixed choices.
-3. **A year of days.** The owner wants a new game every day for a year. Five new questions a day would take 1,825 records. If a question may return after about four months, 600 are enough. `pickDay` steps through every wing together, so wings of the same size repeat the same sets: mix them before the pool grows.
-4. **First, content to 150 records, about 30 days.** Batches of ten, each checked a second time against sources before `review` becomes `checked`. A specimen can return with a different question.
+3. **A year of days.** The owner wants a new game every day for a year. Five new questions a day would take 1,825 records. If a question may return after about four months, 600 are enough. We have 150. `pickDay` reshuffles each wing on its own, so the sets keep changing and a question never comes back too soon.
+4. **The next 450 questions.** 90 more per wing, made the same way as the last 140. The 150 we have still need a person to read them before `review` becomes `checked`. A thing can return with a different question.
 5. **Launch.** The list below.
 
 ## Before a real launch

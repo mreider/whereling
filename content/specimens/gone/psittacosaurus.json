@@ -1,0 +1,111 @@
+{
+  "id": "psittacosaurus",
+  "specimen": "psittacosaurus",
+  "wing": "gone",
+  "name": "Psittacosaurus",
+  "scientific": "Psittacosaurus",
+  "question": "Where have Psittacosaurus fossils been found?",
+  "tag": "The parrot lizard",
+  "rule": "Fossils of Psittacosaurus found inside today's borders.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "One species is named after Siberia.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 4,
+      "why": "A jaw was found here in 1992, though some scientists doubt it.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LA",
+      "why": "It may have lived nearby, but our sources do not confirm any fossils here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "It may have lived nearby, but our sources do not confirm any fossils here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "It may have lived nearby, but our sources do not confirm any fossils here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It may have lived nearby, but our sources do not confirm any fossils here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It may have lived nearby, but our sources do not confirm any fossils here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Grown ones walked on two legs. Up to 13 kinds are known, more than for any other dinosaur.",
+  "fact": {
+    "text": "Its name means \"parrot lizard\", after its beak.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Psittacosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Psittacosaurus",
+      "url": "https://en.wikipedia.org/wiki/Psittacosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "psittacosaurus",
+    "alt": "The skull of a dinosaur with a beak like a parrot",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/2529193956"
+  },
+  "review": "draft"
+}

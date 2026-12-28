@@ -1,0 +1,294 @@
+{
+  "id": "protea",
+  "specimen": "protea",
+  "wing": "plants",
+  "name": "Protea",
+  "scientific": "Protea",
+  "question": "Where do proteas grow wild?",
+  "tag": "The big flower",
+  "rule": "Any wild species of Protea.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "Proteas grow far beyond South Africa, on grasslands and hills across the continent.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SD",
+      "why": "Kew lists the two countries as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists the two countries as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The protea stands for South Africa, but wild kinds grow across much of the continent.",
+  "fact": {
+    "text": "Linnaeus named it after Proteus, a Greek god who could change his shape.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Protea",
+      "url": "https://en.wikipedia.org/wiki/Protea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "protea",
+    "alt": "A large pink protea flower",
+    "credit": "frogglet, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/520905059"
+  },
+  "review": "draft"
+}

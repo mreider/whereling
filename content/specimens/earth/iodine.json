@@ -1,0 +1,116 @@
+{
+  "id": "iodine",
+  "specimen": "iodine",
+  "wing": "earth",
+  "name": "Iodine",
+  "question": "Where is iodine produced?",
+  "tag": "Purple gas",
+  "rule": "Named as producing iodine in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It produces about 700 tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It produced about 50 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "It is the fourth biggest producer on the list with an amount given.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "It produces about 210 tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "The report does not name it, though iodine was first found in seaweed ash from the French coast.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "The report does not name it, though iodine was first found in seaweed ash from the French coast.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In 1811 a French chemist was working with seaweed ash when a cloud of violet gas rose up. It was a new element.",
+  "fact": {
+    "text": "Its name comes from the Greek word for violet.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Iodine",
+      "url": "https://en.wikipedia.org/wiki/Iodine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "iodine",
+    "alt": "A flask of purple gas above dark crystals",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

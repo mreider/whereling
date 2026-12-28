@@ -1,0 +1,212 @@
+{
+  "id": "ruby",
+  "specimen": "ruby",
+  "wing": "earth",
+  "name": "Ruby",
+  "question": "Where are rubies found?",
+  "tag": "Red corundum",
+  "rule": "Natural rubies have been mined or found here.",
+  "countries": [
+    {
+      "code": "MM",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "They are mined around Ratnapura, along with sapphires.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "They were mined in the west, around Pailin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "Rubies are mined in the mountains here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Rubies are mined in the mountains here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "Rubies are mined in the mountains here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "Rubies are mined in the mountains here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "Rubies were found here after the Second World War.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Rubies were found here after the Second World War.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "Rubies were only found here in 2009, and it quickly became a top source.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "Rubies have been mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "Rubies have been mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Rubies have been mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 4,
+      "why": "A few turn up in Montana, Wyoming and the Carolinas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "A ruby mine ran in Greenland, which is part of the Kingdom of Denmark.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 4,
+      "why": "Its rubies have an unusual raspberry color.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "Our source lists it among places where rubies were once mined.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 4,
+      "why": "Our source lists it among places where rubies were once mined.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "Our source lists it among places where rubies were once mined.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "For centuries most rubies came from one valley in Myanmar. Now Mozambique has some of the richest ruby ground in the world.",
+  "fact": {
+    "text": "The famous \"Black Prince's Ruby\" in the British crown is not a ruby. It is a spinel.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ruby",
+      "url": "https://en.wikipedia.org/wiki/Ruby",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Ratnapura",
+      "url": "https://en.wikipedia.org/wiki/Ratnapura",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ruby",
+    "alt": "A red ruby crystal in rock",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3892a869a-b2e8-47b5-872a-07aa8b494d7d"
+  },
+  "review": "draft"
+}

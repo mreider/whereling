@@ -48,7 +48,7 @@ wiki: Common starling
 out: GB DE FR = Europe is its home. {native range in temperate Europe}
 story: Farmers in Australia and New Zealand wanted starlings to eat insects. They put up nest boxes for them. Now the birds are pests there. {consume insect pests of farm crops ++ Nest-boxes for the newly released birds}
 fact: It copies other birds. Some wild starlings have copied a sound after hearing it once. {mimic a sound it has heard only once}
-alt: A shiny black bird with pale spots
+alt: A dark bird with pale spots
 
 @ house-sparrow | House sparrow | Passer domesticus | Where have people brought house sparrows? | It follows people
 rule: Places outside its home in Europe, Asia and North Africa where it now lives wild.
@@ -96,7 +96,7 @@ wiki: Common raccoon dog
 out: JP CN KR KP VN = East Asia is its home. {native to East Asia}
 story: The Soviet Union let 10,000 of them go for their fur. They have since spread across much of Europe. {10,000 raccoon dogs}
 fact: It is the only member of the dog family that sleeps through the winter. {only canids known to hibernate}
-alt: A furry animal with a dark mask and short legs
+alt: A furry animal with a dark mask, in tall grass
 
 @ nutria | Nutria (coypu) | Myocastor coypus | Where has the nutria spread? | A big river rat
 rule: Places outside its South American home where it now lives wild.
@@ -112,7 +112,7 @@ disputed: CO EC = It may have been brought here, but we could not confirm it. {d
 out: AR UY PY CL BR BO = This is its home. {Argentina, Bolivia, Paraguay, Uruguay, southern Brazil}
 story: People farmed them for fur. When the farms failed, many were let go or got away, and now they dig up river banks. {released or escape as operations become unprofitable ++ burrowing}
 fact: Its big front teeth are bright orange. {bright orange-yellow incisors}
-alt: A large brown rodent with orange teeth
+alt: A large brown rodent at the edge of the water
 
 @ american-mink | American mink | Neogale vison | Where has the American mink spread? | Fur farm escapee
 rule: Places outside its home in North America where it now lives wild.
@@ -128,7 +128,7 @@ wiki: American mink
 out: US CA = This is its home. {native to North America}
 story: They were brought to Europe in the 1920s for fur farms. Many escaped, and they now hunt water voles and birds. {imported to Europe in 1920 for fur-farming ++ water vole populations}
 fact: In Argentina, it is one of the main threats to a rare water bird, the hooded grebe. {Hooded grebe, which risks becoming extinct}
-alt: A slim, dark brown animal by the water
+alt: A slim, dark brown animal behind a rock by the water
 
 @ muskrat | Muskrat | Ondatra zibethicus | Where has the muskrat spread? | It digs up dikes
 rule: Places outside its home in North America where it now lives wild.
@@ -144,7 +144,7 @@ wiki: Muskrat
 out: US CA MX = North America is its home. {native to North America}
 story: In 1905, five of them were let go in a park near Prague. Muskrats now live across Europe. {In 1905 five muskrats}
 fact: In low countries like the Netherlands, its tunnels can damage the banks that hold back floods. {damages the dikes and levees}
-alt: A round brown rodent in the water
+alt: A round brown rodent at the water's edge
 
 @ lionfish | Red lionfish | Pterois volitans | Where have lionfish invaded? | Spines and stripes
 rule: Places outside its home in the Indian and Pacific Oceans, along the Atlantic and the Caribbean.
@@ -176,7 +176,7 @@ disputed: RU UA BG RO TR = It is at home in parts of this region, and has spread
 disputed: ID IQ JM MX = A register lists it, but we could not confirm it. {data}
 story: It arrived in the Great Lakes in the 1980s. It eats so much floating food that the water in Lake Erie turned clearer. {Since the 1980s, the species has invaded the Great Lakes ++ water clarity has increased}
 fact: It clogs water pipes. One British water company spends about 500,000 pounds a year to clear them. {costs £500,000 per year}
-alt: Small striped shells in a cluster
+alt: Two small striped shells on a stick
 
 @ giant-african-snail | Giant African snail | Lissachatina fulica | Where has the giant African snail spread? | As big as a hand
 rule: Places outside its home in East Africa where it now lives wild.
@@ -209,7 +209,7 @@ wiki: Red-eared slider
 out: US MX = This is its home, though it has also spread within it. {native to the central and southern United States and northern Mexico}
 story: They are sold as pets all over the world. Many got away or were let go. {released or escaped into the wild in many parts of the world}
 fact: It is the most traded turtle in the world. {most commonly traded chelonian}
-alt: A green turtle with a red stripe behind the eye
+alt: A turtle on a log, with yellow and red marks on its head
 
 @ bullfrog | American bullfrog | Lithobates catesbeianus | Where has the American bullfrog spread? | Eats all that fits
 rule: Places outside its home in eastern North America where it now lives wild.
@@ -224,7 +224,7 @@ out: CA US = The east is its home. It is an invader in the west. {native to east
 disputed: NL = It was brought here, but may be gone again. {the Netherlands}
 story: People took it to more than 40 countries for food. It has a huge appetite, and lays a huge number of eggs. {more than 40 countries ++ voracious appetite and the large number of eggs}
 fact: In Utah, officials gave out tips on how to catch and cook them. {how to catch and cook bullfrogs}
-alt: A big green frog
+alt: A big yellow-green frog
 
 @ ring-necked-parakeet | Ring-necked parakeet | Psittacula krameri | Where have ring-necked parakeets spread? | City parrots
 rule: Places outside its home in Africa and South Asia where it now lives wild.
@@ -297,7 +297,7 @@ disputed: PH MY SG IN NL = It has been reported here, but we could not confirm t
 out: BR AR PY BO UY PE = This is its home. {native to South America}
 story: It came to Mobile, Alabama, on a cargo ship between 1933 and 1945, and spread across the South. {Mobile, Alabama, by cargo ship}
 fact: In a flood, the ants hold on to each other and make a living raft. {link together and form a ball or raft that floats}
-alt: A small red ant
+alt: Two small red ants
 
 @ harlequin-ladybird | Harlequin ladybird | Harmonia axyridis | Where has the harlequin ladybird spread? | Helper turned pest
 rule: Places outside its home in East Asia where it now lives wild.
@@ -347,7 +347,7 @@ wiki: Reynoutria japonica
 out: JP CN KR = East Asia is its home. {native to East Asia}
 story: A plant hunter took it from a Japanese volcano to the Netherlands. Every garden wanted one, until it would not go away. {from a Japanese volcano to Leiden}
 fact: Clearing it from part of the London 2012 Olympic site cost 70 million pounds. {£70 million}
-alt: A tall plant with heart-shaped leaves and white flowers
+alt: A plant with broad leaves and strings of small white flowers
 
 @ giant-hogweed | Giant hogweed | Heracleum mantegazzianum | Where has giant hogweed spread? | Do not touch
 rule: Places outside its home in the Caucasus where it now grows wild.
@@ -363,7 +363,7 @@ disputed: IR AU HR ES IT UA = A register lists it, but we could not confirm it. 
 out: GE RU = The western Caucasus is its home. {native to the western Caucasus}
 story: Gardeners in the 1800s loved its size, and planted it. It got out, and now crowds out other plants. {ornamental plant in the 19th century ++ overtakes the local native species}
 fact: Its sap makes skin burn in sunlight and leaves blisters. {phototoxic and causes phytophotodermatitis}
-alt: A giant plant with a wide white flower head
+alt: A tall plant with a wide white flower head
 
 @ lantana | Lantana | Lantana camara | Where has lantana spread? | From garden to weed
 rule: Places outside its home in the tropical Americas where it grows wild and does harm.
@@ -398,7 +398,7 @@ disputed: IE DK NZ DZ SE MD CZ HU AT SK LU GE = It has been seen here, but may n
 out: CN IN VN TH = This is part of its home range. {China, Taiwan, Burma, Thailand}
 story: It probably came to France in 2004, in boxes of pots from China. By 2015 it was in most of the country. {boxes of pottery from China in 2004}
 fact: Asian honeybees know how to dodge it. European honeybees do not. {evolved a strategy of avoiding hovering hornets}
-alt: A dark hornet with yellow legs
+alt: A dark hornet with an orange band
 
 @ small-indian-mongoose | Small Indian mongoose | Urva auropunctata | Where has the small Indian mongoose been brought? | A bad idea
 rule: Places outside its home in southern Asia where it now lives wild.
@@ -415,7 +415,7 @@ disputed: TT = It was tried here in 1870 and failed, but may have come back. {Tr
 out: IN PK BD NP IQ = This is part of its home range. {Iraq through southeastern Iran, Afghanistan, Pakistan, India}
 story: In 1872 nine of them were sent to Jamaica to kill rats in the sugar fields. They ate the lizards and snakes as well. {nine small Indian mongooses were introduced to Jamaica ++ negative impact on the native fauna}
 fact: In 2024 Japan said that every one of them was gone from the island of Amami Oshima. {eradicated from Amami}
-alt: A small, slim brown mongoose
+alt: A golden brown mongoose
 
 @ tiger-mosquito | Tiger mosquito | Aedes albopictus | Where has the tiger mosquito spread? | It rides in tires
 rule: Places outside its home in South and East Asia where it now lives wild.

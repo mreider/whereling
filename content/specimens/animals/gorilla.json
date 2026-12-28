@@ -1,0 +1,132 @@
+{
+  "id": "gorilla",
+  "specimen": "gorilla",
+  "wing": "animals",
+  "name": "Gorilla",
+  "scientific": "Gorilla",
+  "question": "Where do gorillas live wild?",
+  "tag": "Any kind",
+  "rule": "Any kind of gorilla, living wild today.",
+  "countries": [
+    {
+      "code": "RW",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "Western lowland gorillas live here.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "Western lowland gorillas live here.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "A few Cross River gorillas live on the border with Cameroon.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "Only in Cabinda, a piece of Angola cut off from the rest.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The famous mountain gorillas live high in the cloud forests of the Virunga Volcanoes. Lowland gorillas live as low as sea level.",
+  "fact": {
+    "text": "Gorillas build a nest to sleep in at night.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gorilla",
+      "url": "https://en.wikipedia.org/wiki/Gorilla",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Western lowland gorilla",
+      "url": "https://en.wikipedia.org/wiki/Western_lowland_gorilla",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gorilla",
+    "alt": "A large gorilla",
+    "credit": "Robert Hoehndorf, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/676508725"
+  },
+  "review": "draft"
+}

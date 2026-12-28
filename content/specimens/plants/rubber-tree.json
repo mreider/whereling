@@ -1,0 +1,132 @@
+{
+  "id": "rubber-tree",
+  "specimen": "rubber-tree",
+  "wing": "plants",
+  "name": "Rubber tree",
+  "scientific": "Hevea brasiliensis",
+  "question": "Where does the rubber tree grow wild?",
+  "tag": "Not plantations",
+  "rule": "Its natural home. Plantations do not count.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "Its natural home, the Amazon basin, reaches into the south.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "French Guiana is part of France, and Kew counts it as native there.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EC",
+      "why": "It lies near the natural range, but Kew does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "why": "It lies near the natural range, but Kew does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "why": "It lies near the natural range, but Kew does not list it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "MY",
+      "why": "Most rubber now comes from Asia, but the tree was brought there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "Most rubber now comes from Asia, but the tree was brought there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "Most rubber now comes from Asia, but the tree was brought there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "In 1875 Henry Wickham smuggled 70,000 seeds out of South America to London. From the few that grew came the plantations of Asia.",
+  "fact": {
+    "text": "Its seed pods burst open with a bang when ripe.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hevea brasiliensis",
+      "url": "https://en.wikipedia.org/wiki/Hevea_brasiliensis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rubber-tree",
+    "alt": "White sap dripping from a tree into a cup",
+    "credit": "Ashwin A, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/624109921"
+  },
+  "review": "draft"
+}

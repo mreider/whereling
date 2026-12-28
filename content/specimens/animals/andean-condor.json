@@ -1,0 +1,94 @@
+{
+  "id": "andean-condor",
+  "specimen": "andean-condor",
+  "wing": "animals",
+  "name": "Andean condor",
+  "scientific": "Vultur gryphus",
+  "question": "Where do Andean condors live wild?",
+  "tag": "Soaring free",
+  "rule": "Living wild today, including birds that were bred and set free.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It is very rare here. Birds bred in captivity have been released to help.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "It is extremely rare here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BR",
+      "why": "Some drift down to the south-west, but we could not confirm that any live here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is one of the largest birds that can fly, with wings up to 3.3 meters across. It rides rising warm air and hardly flaps.",
+  "fact": {
+    "text": "Flight recorders show that a condor flaps its wings for just 1% of its time in the air.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Andean condor",
+      "url": "https://en.wikipedia.org/wiki/Andean_condor",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "andean-condor",
+    "alt": "A black vulture with a white collar",
+    "credit": "ferferrari, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/739629120"
+  },
+  "review": "draft"
+}

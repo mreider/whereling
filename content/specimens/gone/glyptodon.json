@@ -1,0 +1,138 @@
+{
+  "id": "glyptodon",
+  "specimen": "glyptodon",
+  "wing": "gone",
+  "name": "Glyptodon",
+  "scientific": "Glyptodon",
+  "question": "Where have Glyptodon fossils been found?",
+  "tag": "Armored like a tank",
+  "rule": "Fossils of Glyptodon itself, not of its relatives.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "It is on record here, though most finds are farther south.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "It is on record here, though most finds are farther south.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 4,
+      "why": "It is on record here, though most finds are farther south.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "Its relatives lived in this part of the world, and old finds may be mixed up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "Its relatives lived in this part of the world, and old finds may be mixed up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "Its relatives lived in this part of the world, and old finds may be mixed up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "Its relatives lived in this part of the world, and old finds may be mixed up.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In the 1750s a missionary saw its huge shell by a river in Argentina. Nobody had described one before.",
+  "fact": {
+    "text": "Its shell was made of hundreds of bony plates that fit together.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Glyptodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Glyptodon",
+      "url": "https://en.wikipedia.org/wiki/Glyptodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "glyptodon",
+    "alt": "The skeleton of an animal with a big domed shell",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1056100906"
+  },
+  "review": "draft"
+}

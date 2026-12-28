@@ -1,0 +1,72 @@
+{
+  "id": "tyrannosaurus",
+  "specimen": "tyrannosaurus",
+  "wing": "gone",
+  "name": "Tyrannosaurus rex",
+  "scientific": "Tyrannosaurus",
+  "question": "Where have T. rex fossils been found?",
+  "tag": "Gone 66 million yrs",
+  "rule": "Fossils of Tyrannosaurus found inside today's borders.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MX",
+      "why": "One find here may belong to it, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Its close relative Tarbosaurus lived here. Most scientists keep the two apart.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "T. rex lived only in what is now western North America. Back then, a sea cut it off as an island continent.",
+  "fact": {
+    "text": "Its bite is thought to be the strongest of any land animal ever.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tyrannosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tyrannosaurus",
+      "url": "https://en.wikipedia.org/wiki/Tyrannosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tyrannosaurus",
+    "alt": "A long, thick Tyrannosaurus rex tooth",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3e09b29ad-36bd-4e85-88e8-f6ac46ffefc4"
+  },
+  "review": "draft"
+}

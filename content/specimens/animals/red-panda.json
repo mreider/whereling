@@ -1,0 +1,82 @@
+{
+  "id": "red-panda",
+  "specimen": "red-panda",
+  "wing": "animals",
+  "name": "Red panda",
+  "scientific": "Ailurus",
+  "question": "Where do red pandas live wild?",
+  "tag": "Not in zoos",
+  "rule": "Living wild today, in the mountain forests they come from.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "Bhutan has conservation work to protect them.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Only in the far north.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The red panda is not a small giant panda. Genes put it closer to raccoons, weasels and skunks.",
+  "fact": {
+    "text": "Like the giant panda, it has a false thumb: a wrist bone that helps it grip bamboo.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Red panda",
+      "url": "https://en.wikipedia.org/wiki/Red_panda",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "red-panda",
+    "alt": "A red panda in a tree",
+    "credit": "steve b, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/523439045"
+  },
+  "review": "draft"
+}

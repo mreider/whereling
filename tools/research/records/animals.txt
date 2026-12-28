@@ -13,7 +13,7 @@ disputed: AO ML NG = They may have disappeared from here. {disappeared from Ango
 out: ER GN MR SN = Giraffes once lived here, but are gone. {including Eritrea, Guinea, Mauritania and Senegal}
 story: Giraffes were long treated as one species. Researchers have since proposed splitting them into several, which look alike but rarely mix. {thought of as one species}
 fact: A giraffe's tongue is about 45 cm long. {tongue.{0,60}45 cm}
-alt: A giraffe with its long neck raised
+alt: The head and neck of a giraffe
 
 @ polar-bear | Polar bear | Ursus maritimus | Where do polar bears live wild? | Residents only
 rule: Places with a lasting population. A bear that drifts in on the ice does not count.
@@ -25,7 +25,7 @@ wiki: Polar bear
 disputed: IS = They visit when sea ice reaches the coast, but do not stay. {not permanent residents of Iceland}
 story: Only five countries have polar bears, and in 1973 all five signed an agreement to protect them. {all five nations with polar bear populations}
 fact: Under its white fur, a polar bear's skin is black. {black skin}
-alt: A polar bear on the ice
+alt: A polar bear walking on ice
 
 @ red-panda | Red panda | Ailurus | Where do red pandas live wild? | Not in zoos
 rule: Living wild today, in the mountain forests they come from.
@@ -37,7 +37,7 @@ wiki: Red panda
 3: MM = Only in the far north. {northern Myanmar}
 story: The red panda is not a small giant panda. Genes put it closer to raccoons, weasels and skunks. {close affinity with raccoons, weasels, and skunks ++ not closely related to the giant panda}
 fact: Like the giant panda, it has a false thumb: a wrist bone that helps it grip bamboo. {false thumb}
-alt: A red panda with a ringed tail
+alt: A red panda in a tree
 
 @ snow-leopard | Snow leopard | Panthera uncia | Where do snow leopards live wild? | Not in zoos
 rule: Living wild today, even if only a few remain.
@@ -52,7 +52,7 @@ wiki: Snow leopard
 4: UZ = Its range runs through the mountains here on the way to the Hindu Kush. {Tajikistan, Kyrgyzstan, Uzbekistan and Kazakhstan to the Hindu Kush}
 story: Snow leopards live among high cliffs and ridges, mostly between 3,000 and 4,500 meters. Hidden cameras are one of the few ways to see them. {elevations of 3000–4500 m featuring cliffs ++ recorded by camera traps}
 fact: A snow leopard cannot roar. {a snow leopard cannot roar}
-alt: A snow leopard with thick spotted fur
+alt: A mounted snow leopard with a long thick tail
 
 @ tiger | Tiger | Panthera tigris | Where do tigers still live wild? | Not in zoos
 rule: A wild population today. Zoos and tiger farms do not count.
@@ -112,7 +112,7 @@ wiki: Moose
 disputed: HR DE HU MD RO SK = Moose wander in, but we could not confirm a lasting herd. {data}
 story: The moose is the biggest deer alive. Sweden may have as many as 400,000 in summer. {300,000–400,000}
 fact: A moose can dive to feed on plants at the bottom of a lake. {(dive|underwater|submerge)}
-alt: A bull moose with broad antlers
+alt: A bull moose with broad antlers, head down
 
 @ walrus | Walrus | Odobenus rosmarus | Where do walruses live? | Regulars only
 rule: Coasts and seas they use every year. Lost animals that turn up elsewhere do not count.
@@ -125,7 +125,7 @@ wiki: Walrus
 disputed: BE FI FR DE IS JP NL ES SE GB = Only strays turn up here. {data}
 story: Iceland once had its own kind of walrus. It was wiped out after the Norse settled there. {wiped out after Norse settlement}
 fact: Its whiskers can feel shapes just 3 mm thick. {3 mm}
-alt: A walrus with long tusks
+alt: Walruses with long tusks, resting on a beach
 
 @ gorilla | Gorilla | Gorilla | Where do gorillas live wild? | Any kind
 rule: Any kind of gorilla, living wild today.
@@ -227,7 +227,7 @@ wiki: Meerkat
 4: AO = Its range only just reaches the south-west corner. {barely extends into southwestern Angola}
 story: Meerkats are small mongooses. While the group looks for food, some always stand guard. {small mongoose ++ some individuals always stand sentry}
 fact: Meerkats eat scorpions, and are immune to their venom. {scorpions, to whose venom they are immune}
-alt: A meerkat standing upright
+alt: A meerkat standing upright among branches
 
 @ aardvark | Aardvark | Orycteropus afer | Where do aardvarks live wild? | Look for burrows
 rule: Living wild today, in its natural range.
@@ -350,7 +350,7 @@ wiki: Penguin, African penguin, Humboldt penguin, Magellanic penguin, King pengu
 out: BR UY = Magellanic penguins visit in winter, but breed farther south. {migrating to Brazil and Uruguay}
 story: Penguins are not only birds of the ice. One kind lives at the equator, and another nests along the edge of the Atacama Desert. {lives at, and slightly north of, the equator ++ dry and arid coastal regions of the Atacama}
 fact: A penguin's swimming looks very much like a bird's flight. {swimming looks very similar to birds' flight}
-alt: Penguins standing on a shore
+alt: A group of penguins standing close together
 
 @ quetzal | Resplendent quetzal | Pharomachrus mocinno | Where do resplendent quetzals live? | Cloud forests
 rule: Living wild today, in its natural range.
@@ -361,7 +361,7 @@ wiki: Resplendent quetzal
 4: SV = Only in the far north. {northern El Salvador}
 story: The Aztecs and the Maya honored its green tail feathers. Killing one was forbidden, so people caught it, took the feathers and let it go. {venerated by the Aztec and Maya ++ merely seized, its prolonged tail feathers deplumed, and set loose}
 fact: The money of Guatemala is named after this bird. {gives its name to the country.s currency}
-alt: A green and red bird with very long tail feathers
+alt: A green and red bird on a branch, with two very long tail feathers
 
 @ andean-condor | Andean condor | Vultur gryphus | Where do Andean condors live wild? | Soaring free
 rule: Living wild today, including birds that were bred and set free.
@@ -390,7 +390,7 @@ disputed: PK = It may reach the far east of the country. {eastern Pakistan}
 disputed: LK = Our source mentions it in local stories, not as living wild here. {folk traditions of India, Bangladesh, Sri Lanka}
 story: The king cobra is the longest venomous snake in the world. It mostly hunts other snakes. {longest venomous snake ++ chiefly hunts other snakes}
 fact: It is the only snake that builds a nest above ground for its eggs. {only ophidian that constructs an above-ground nest}
-alt: A king cobra with its hood spread
+alt: A king cobra rearing up, seen from behind
 
 @ shoebill | Shoebill | Balaeniceps rex | Where do shoebills live wild? | Great swamps
 rule: Living wild today, in swamps it uses regularly.
@@ -403,4 +403,4 @@ disputed: BW CG = Only strays have been seen here. {Vagrant strays to the Okavan
 disputed: SD = It lives near the southern border, but we could not confirm that it stays. {southern Sudan and South Sudan}
 story: The shoebill can stay so still that people call it statue-like. It lives in swamps full of papyrus. {statue-like ++ papyrus}
 fact: It hunts big fish, such as lungfish, 60 to 80 cm long. {fish around 60–80 cm}
-alt: A tall gray bird with a huge bill
+alt: A gray bird with a huge bill

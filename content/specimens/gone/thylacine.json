@@ -1,0 +1,66 @@
+{
+  "id": "thylacine",
+  "specimen": "thylacine",
+  "wing": "gone",
+  "name": "Thylacine",
+  "scientific": "Thylacinus cynocephalus",
+  "question": "Where did thylacines once live?",
+  "tag": "The Tasmanian tiger",
+  "rule": "Places where it lived or left bones, inside today's borders.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It lived on New Guinea, but was gone before Europeans arrived.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "It lived on New Guinea, which is partly in Indonesia. Our sources do not say if any were on that side.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It looked like a striped dog but was a marsupial, closer to a kangaroo than to a wolf. The last one died in a zoo in 1936.",
+  "fact": {
+    "text": "Both the males and the females had a pouch.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thylacinus%20cynocephalus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Thylacine",
+      "url": "https://en.wikipedia.org/wiki/Thylacine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "thylacine",
+    "alt": "A stuffed, dog-like animal with stripes on its back",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3ca8558c7-ab21-4aeb-a65f-7f7a44537190"
+  },
+  "review": "draft"
+}

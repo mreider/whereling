@@ -1,0 +1,74 @@
+{
+  "id": "meerkat",
+  "specimen": "meerkat",
+  "wing": "animals",
+  "name": "Meerkat",
+  "scientific": "Suricata suricatta",
+  "question": "Where do meerkats live wild?",
+  "tag": "Not in zoos",
+  "rule": "Living wild today.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "Its range only just reaches the south-west corner.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Meerkats are small mongooses. While the group looks for food, some always stand guard.",
+  "fact": {
+    "text": "Meerkats eat scorpions, and are immune to their venom.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Meerkat",
+      "url": "https://en.wikipedia.org/wiki/Meerkat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "meerkat",
+    "alt": "A meerkat standing upright among branches",
+    "credit": "Ben Keen, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/333606282"
+  },
+  "review": "draft"
+}

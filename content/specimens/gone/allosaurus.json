@@ -1,0 +1,73 @@
+{
+  "id": "allosaurus",
+  "specimen": "allosaurus",
+  "wing": "gone",
+  "name": "Allosaurus",
+  "scientific": "Allosaurus",
+  "question": "Where have Allosaurus fossils been found?",
+  "tag": "Jurassic hunter",
+  "rule": "Fossils of Allosaurus found inside today's borders.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "Its bones have been found here too, in several layers of rock.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Nearly all Allosaurus bones come from one huge band of rock in the western United States. It lived about 150 million years ago.",
+  "fact": {
+    "text": "Its name means \"different lizard\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Allosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Allosaurus",
+      "url": "https://en.wikipedia.org/wiki/Allosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "allosaurus",
+    "alt": "An Allosaurus skeleton",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3e998006b-f819-4156-8c9e-ff4a8b47e374"
+  },
+  "review": "draft"
+}

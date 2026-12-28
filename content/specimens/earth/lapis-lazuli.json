@@ -1,0 +1,166 @@
+{
+  "id": "lapis-lazuli",
+  "specimen": "lapis-lazuli",
+  "wing": "earth",
+  "name": "Lapis lazuli",
+  "question": "Where is lapis lazuli found?",
+  "tag": "The deepest blue",
+  "rule": "Natural lapis has been mined or found here.",
+  "countries": [
+    {
+      "code": "AF",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It comes from the Andes here. The Inca carved it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It is mined west of Lake Baikal.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Smaller amounts are mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 4,
+      "why": "Small amounts come from California and Colorado.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "Small amounts are mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 4,
+      "why": "Small amounts are mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "Small amounts are mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "Small amounts are mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "Small amounts are mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "Small amounts are mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "Small amounts are mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "Small amounts are mined here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EG",
+      "why": "It was treasured here in ancient times, but came from Afghanistan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It was treasured here in ancient times, but came from Afghanistan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "It was treasured here in ancient times, but came from Afghanistan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It was treasured here in ancient times, but came from Afghanistan.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Lapis was ground up to make ultramarine, the best blue paint in old Europe. Painters often saved it for the robes of the Virgin Mary.",
+  "fact": {
+    "text": "Afghan mines have been worked for over 6,000 years. Their lapis is in the mask of Tutankhamun.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lapis lazuli",
+      "url": "https://en.wikipedia.org/wiki/Lapis_lazuli",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lapis-lazuli",
+    "alt": "A deep blue stone with white patches",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3a51a42b0-744f-4ab4-a2c1-416199fd0650"
+  },
+  "review": "draft"
+}

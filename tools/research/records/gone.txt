@@ -8,7 +8,7 @@ disputed: MX = One find here may belong to it, but we could not confirm it. {dat
 disputed: MN = Its close relative Tarbosaurus lived here. Most scientists keep the two apart. {maintain the two as distinct genera}
 story: T. rex lived only in what is now western North America. Back then, a sea cut it off as an island continent. {island continent known as Laramidia}
 fact: Its bite is thought to be the strongest of any land animal ever. {bite force being the largest among all terrestrial animals}
-alt: A Tyrannosaurus rex skeleton
+alt: A long, thick Tyrannosaurus rex tooth
 
 @ stegosaurus | Stegosaurus | Stegosaurus | Where have Stegosaurus fossils been found? | Plates and spikes
 rule: Fossils of Stegosaurus found inside today's borders.
@@ -19,7 +19,7 @@ wiki: Stegosaurus
 disputed: CN = One find is on record, but we could not confirm it. {data}
 story: Its name means "roof lizard". The first scientist to study it thought the plates lay flat, like tiles on a roof. {plates lay flat over the animal.s back}
 fact: It had a very small brain for such a big body. {relatively low brain-to-body mass ratio}
-alt: A Stegosaurus skeleton with plates along its back
+alt: A big, flat back plate of a Stegosaurus
 
 @ allosaurus | Allosaurus | Allosaurus | Where have Allosaurus fossils been found? | Jurassic hunter
 rule: Fossils of Allosaurus found inside today's borders.
@@ -44,7 +44,7 @@ wiki: Iguanodon
 disputed: CN = One find is on record, but we could not confirm it. {data}
 story: It was named in 1825 from fossils found in England. Far better skeletons turned up in Belgium in 1878. {named in 1825 by English geologist ++ In 1878, new, far more complete remains}
 fact: It had a big spike on each thumb, perhaps to fight off hunters. {large thumb spikes}
-alt: An Iguanodon skeleton
+alt: Two shiny brown fossil teeth in rock
 
 @ spinosaurus | Spinosaurus | Spinosaurus | Where have Spinosaurus fossils been found? | A sail on its back
 rule: Fossils of Spinosaurus found inside today's borders.
@@ -57,7 +57,7 @@ wiki: Spinosaurus
 disputed: TD LY = Its fossils come from the lands around it, but our sources do not confirm any here. {North Africa}
 story: Spinosaurus was longer than T. rex and probably spent part of its time in the water. {semiaquatic ++ up to 14 m|14 m in length}
 fact: The first bones were lost in 1944, when bombs hit a museum in Munich. {night of April 24/25, 1944}
-alt: A Spinosaurus with a tall sail on its back
+alt: A drawing of a long, narrow skull like a crocodile's
 
 @ velociraptor | Velociraptor | Velociraptor | Where have Velociraptor fossils been found? | Small and feathered
 rule: Fossils of Velociraptor found inside today's borders.
@@ -68,7 +68,7 @@ wiki: Velociraptor
 disputed: CA = One old find is on record, but the animal is known only from Asia. {lived in Asia}
 story: The real one was the size of a turkey, and had feathers. The big ones in the films are not to scale. {roughly the size of a turkey ++ feathered carnivore}
 fact: One fossil shows a Velociraptor locked in a fight with a Protoceratops. {locked in combat with a Protoceratops}
-alt: A small feathered dinosaur
+alt: A drawing of a long, low skull with many small teeth
 
 @ plateosaurus | Plateosaurus | Plateosaurus | Where have Plateosaurus fossils been found? | Early giant
 rule: Fossils of Plateosaurus found inside today's borders.
@@ -93,7 +93,7 @@ wiki: Psittacosaurus
 disputed: LA KZ KP KR JP = It may have lived nearby, but our sources do not confirm any fossils here. {China, Mongolia, Russia, and Thailand}
 story: Grown ones walked on two legs. Up to 13 kinds are known, more than for any other dinosaur. {obligate bipeds ++ most species-rich non-avian dinosaur genus}
 fact: Its name means "parrot lizard", after its beak. {.parrot lizard. in Greek}
-alt: A small dinosaur with a beak like a parrot
+alt: The skull of a dinosaur with a beak like a parrot
 
 @ megalodon | Megalodon | Otodus megalodon | Where have megalodon teeth been found? | Giant shark
 rule: Fossils of megalodon found inside today's borders, islands included.
@@ -105,7 +105,7 @@ wiki: Megalodon
 3: * = Its teeth have been found here. {data}
 story: Its teeth turn up on nearly every continent. People long ago used them as tools and in ceremonies. {used them primarily for ceremonial purposes}
 fact: Its biggest teeth are about 17 cm long. {reported at 16.8 cm}
-alt: A big gray shark tooth
+alt: A big, wide shark tooth
 
 @ mosasaurus | Mosasaurus | Mosasaurus | Where have Mosasaurus fossils been found? | Sea lizard
 rule: Fossils of Mosasaurus found inside today's borders.
@@ -118,7 +118,7 @@ wiki: Mosasaurus
 3: * = Its fossils are on record here.
 story: The first skull came out of a chalk quarry in Maastricht. People thought it was a whale or a crocodile. {thought to be crocodiles or whales}
 fact: It is named after the river Meuse, close to where it was found. {lizard of the Meuse River}
-alt: The long jaws of a Mosasaurus
+alt: A curved, pointed fossil tooth
 
 @ ichthyosaurus | Ichthyosaurus | Ichthyosaurus | Where have Ichthyosaurus fossils been found? | Not a dolphin
 rule: Fossils of Ichthyosaurus itself, not of its many relatives.
@@ -145,7 +145,7 @@ wiki: Lystrosaurus
 disputed: AU MZ = It is possible, but not certain. {possibly Australia and Mozambique}
 story: This digger lived through the worst extinction ever. Its bones in Africa, India and Antarctica helped show that they were once one land. {survive the Permian-Triassic extinction event ++ hypothesis of plate tectonics}
 fact: For a time, it was by far the most common land animal with a backbone. {most common terrestrial vertebrate fossils}
-alt: A stout animal with a beak and two tusks
+alt: The skull and front legs of a stout animal, in rock
 
 @ glossopteris | Glossopteris | Glossopteris | Where have Glossopteris fossils been found? | Leaf of a lost world
 rule: Fossils found inside today's borders. Antarctica has them too, but is not a country.
@@ -171,7 +171,7 @@ wiki: Dimetrodon
 4: CA = A jaw found here long ago was only later seen to be a Dimetrodon. {Prince Edward Island}
 story: It looks like a dinosaur, but died out about 40 million years before the first one lived. {some 40 million years}
 fact: It is more closely related to us than to any dinosaur. {much more closely related to mammals}
-alt: A low, sprawling animal with a tall sail
+alt: A skeleton with big teeth and a tall sail of spines
 
 @ basilosaurus | Basilosaurus | Basilosaurus | Where have Basilosaurus fossils been found? | A whale named lizard
 rule: Fossils of Basilosaurus found inside today's borders.
@@ -182,7 +182,7 @@ wiki: Basilosaurus
 disputed: PL UA TN MA PK PE LY = Finds from here have been put in this group, but we could not confirm them. {invalid or have been reclassified}
 story: Whole whale skeletons lie in the Egyptian desert, which was once under the sea. {complete skeleton, the first-ever such find for Basilosaurus}
 fact: Its name means "king lizard", because it was first taken for a giant reptile. {king lizard., was given due to the initial misconception}
-alt: A long, thin ancient whale
+alt: The skeleton of an ancient whale with long, toothed jaws
 
 @ smilodon | Saber-toothed cat | Smilodon | Where have Smilodon fossils been found? | Not really a tiger
 rule: Fossils of Smilodon found inside today's borders.
@@ -222,7 +222,7 @@ wiki: Glyptodon
 disputed: US EC MX CL = Its relatives lived in this part of the world, and old finds may be mixed up. {glyptodont}
 story: In the 1750s a missionary saw its huge shell by a river in Argentina. Nobody had described one before. {first to record the discovery of glyptodonts, a carapace}
 fact: Its shell was made of hundreds of bony plates that fit together. {hundreds of interconnected osteoderms}
-alt: A big domed shell with a small head and tail
+alt: The skeleton of an animal with a big domed shell
 
 @ deinotherium | Deinotherium | Deinotherium | Where have Deinotherium fossils been found? | Tusks upside down
 rule: Fossils of Deinotherium found inside today's borders.
@@ -238,7 +238,7 @@ wiki: Deinotherium
 disputed: NA LB KZ AF = A few finds are on record, but we could not confirm them. {data}
 story: In 1613, huge bones dug up in France were shown around the country as those of a giant king. {gravestone engraved with the name}
 fact: Its tusks grew from the lower jaw and curved down and back. {tusks which grew down and curved back from the lower jaw}
-alt: A skull with tusks curving down from the lower jaw
+alt: A jaw bone with two tusks that curve sharply
 
 @ woolly-rhinoceros | Woolly rhinoceros | Coelodonta antiquitatis | Where have woolly rhino remains been found? | Horned and hairy
 rule: Bones or bodies found inside today's borders.
@@ -257,7 +257,7 @@ disputed: MN ES IT CZ KR JP RO SK CH LT = It may well have lived here, but our s
 out: US CA = It never crossed the land bridge to North America. {did not cross the Bering land bridge}
 story: Whole bodies, with skin and hair, have come out of the frozen ground in Siberia. {Mummified carcasses preserved in permafrost}
 fact: A dragon statue in Klagenfurt, Austria, has a head based on a woolly rhino skull. {basis for the head on a statue}
-alt: A shaggy rhinoceros with two horns
+alt: A life-size model of a shaggy rhinoceros with a long horn
 
 @ cave-bear | Cave bear | Ursus spelaeus | Where have cave bear bones been found? | It ate plants
 rule: Bones found inside today's borders.
@@ -275,7 +275,7 @@ disputed: HR SI RS BA BG SK UA AZ AM TR AL MK ME = It lived in the Balkans and t
 out: SE NO FI DK EE LV LT = No trace of it has been found this far north. {Scandinavia or the Baltic countries}
 story: In one cave in Romania, 140 skeletons were found in 1983. They used caves for their winter sleep. {140 cave bear skeletons were discovered in 1983 ++ hibernate}
 fact: During World War I, earth full of their bones was dug from caves to make use of its phosphate. {World War I, with the scarcity of phosphate}
-alt: A heavy bear skull with a steep forehead
+alt: A heavy brown jaw bone
 
 @ irish-elk | Irish elk | Megaloceros giganteus | Where have Irish elk bones been found? | Not only Ireland
 rule: Bones of Megaloceros giganteus found inside today's borders.
@@ -289,7 +289,7 @@ wiki: Irish elk
 disputed: FR DE DK SE PL UA KZ BE CZ AT RO BG LT LV MN CN = It ranged from Ireland to Siberia, but our sources do not name a find here. {ranged across northern Eurasia}
 story: More than 100 of them were found in one bog near Dublin. They also lived all the way to Siberia. {Over 100 individuals have been found in Ballybetagh Bog ++ Lake Baikal in Siberia}
 fact: Its antlers could spread more than 4 meters, wider than any other deer's. {antlers could span more than 4.2 m}
-alt: A huge deer with very wide antlers
+alt: The skeleton of a huge deer with very wide antlers
 
 @ neanderthal | Neanderthals | Homo neanderthalensis | Where have Neanderthal remains been found? | Our lost cousins
 rule: Bones or teeth found inside today's borders.
@@ -310,7 +310,7 @@ disputed: PL CZ SK HU RO SI CH UA GE AM AZ IR TR JO PS NL RS BG AT KZ LB = There
 disputed: CN = One skull here looks a little like theirs, but may be a different people. {Chinese Maba Man}
 story: They were named after the Neander Valley in Germany, where bones turned up in 1856. {discovered in 1856 in the Neander Valley}
 fact: Many people alive today carry a little Neanderthal DNA, because the two groups had children together. {interbred with modern humans}
-alt: A Neanderthal skull with a heavy brow
+alt: A small dark piece of a Neanderthal skull
 
 @ homo-erectus | Homo erectus | Homo erectus | Where have Homo erectus fossils been found? | First out of Africa
 rule: Bones or teeth found inside today's borders. Finds that scientists still argue about are marked as disputed.
@@ -327,7 +327,7 @@ disputed: IT SY VN = One find is on record, but we could not confirm it. {data}
 disputed: TR ER IN ES JO TD UG = There may be finds here, but our sources do not confirm them. {Africa}
 story: They were the first people to leave Africa. The first bones were found on the island of Java in the 1890s. {to leave Africa and colonize Asia ++ from Java, Indonesia}
 fact: They were the first people we know of to use fire. {wield fire}
-alt: A skull with a low, long top
+alt: A long brown leg bone
 
 @ great-auk | Great auk | Pinguinus impennis | Where did great auks live or leave bones? | The first "penguin"
 rule: Places on its coasts, or where its bones have been found.
@@ -345,7 +345,7 @@ wiki: Great auk
 disputed: DE BE EE FI = It may have reached these coasts, but our sources do not name a find. {North Atlantic}
 story: It could not fly, so hunters took it easily. The last two known birds were killed on an island off Iceland in 1844. {last two confirmed specimens were killed on Eldey}
 fact: It was called a penguin long before anyone used that name for the birds we know today. {word .penguin. first appears in the 16th century as a synonym}
-alt: A big black and white seabird with tiny wings
+alt: A stuffed black and white seabird with a heavy bill
 
 @ thylacine | Thylacine | Thylacinus cynocephalus | Where did thylacines once live? | The Tasmanian tiger
 rule: Places where it lived or left bones, inside today's borders.
@@ -356,7 +356,7 @@ wiki: Thylacine
 disputed: ID = It lived on New Guinea, which is partly in Indonesia. Our sources do not say if any were on that side. {New Guinea}
 story: It looked like a striped dog but was a marsupial, closer to a kangaroo than to a wolf. The last one died in a zoo in 1936. {carnivorous marsupial ++ last known thylacine died in 1936}
 fact: Both the males and the females had a pouch. {Both sexes had a pouch}
-alt: A dog-like animal with stripes on its back
+alt: A stuffed, dog-like animal with stripes on its back
 
 @ caspian-tiger | Caspian tiger | Panthera tigris | Where did Caspian tigers once live? | Tigers of the reeds
 rule: Places in its old range, west and north of the Himalayas. Tigers elsewhere do not count.
@@ -374,7 +374,7 @@ disputed: SY RU AM KG PK UA MN = It may have lived here, but the records are unc
 out: IN = Tigers live here, but they are Bengal tigers. {Bengal tigers}
 story: These tigers hunted in reeds and riverside woods from Turkey to China. They were gone by the 1970s. {riverine corridors in this region until the 1970s}
 fact: Its closest relative is the Siberian tiger. The two were probably one group until about 200 years ago. {shared a common continuous geographic distribution until the early 19th century}
-alt: A tiger among tall reeds
+alt: An old black and white photo of a tiger
 
 @ aurochs | Aurochs | Bos primigenius | Where did the aurochs once live? | The first cattle
 rule: Places with aurochs bones or sure records, inside today's borders.
@@ -393,4 +393,4 @@ wiki: Aurochs
 disputed: TR IQ IR PK RU UA BY LT CZ SK AT RO CH BE JO LB LY KP KR MN FI IE LV EE = It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country. {expansive range spanning from western Europe}
 story: All our cattle come from this wild ox. The last known one died in a forest in Poland in 1627. {wild ancestor of modern domestic cattle ++ Jaktor.w forest in Poland in 1627}
 fact: Bulls stood up to 1.8 meters tall at the shoulder. {shoulder height of up to 1.8 m}
-alt: A dark wild ox with long curved horns
+alt: A bull skull with two huge curved horns

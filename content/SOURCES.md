@@ -1,7 +1,7 @@
 # Sources
 
 Whereling may earn money one day, so nothing here may forbid commercial use.
-Checked 27 December 2026.
+Checked 28 December 2026.
 
 | Source | Used for | License | How it was confirmed |
 |---|---|---|---|
@@ -9,14 +9,22 @@ Checked 27 December 2026.
 | [Kew World Checklist of Vascular Plants](https://sftp.kew.org/pub/data-repositories/WCVP/) | Plants | CC BY, version unclear | GBIF says 4.0, another listing says 3.0. Read the README in the download before launch |
 | [Paleobiology Database](https://paleobiodb.org) | Fossils, amber | CC BY 4.0 | GBIF's listing of the dataset. Confirm on their own site before launch |
 | [GBIF](https://www.gbif.org) | Record counts | Varies | Queries are limited to CC0 and CC BY 4.0 |
+| [Mammal Diversity Database](https://zenodo.org/records/21654811) | Mammals, by country | CC BY 4.0 | License field on the Zenodo record |
+| [USGS Mineral Commodity Summaries](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf) | Mined minerals | Public domain | Work of the US government |
+| [iNaturalist](https://www.inaturalist.org) photos, through GBIF | Pictures | Per file | CC0 or CC BY only. The photographer is credited in each record |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | Pictures | CC0 | Only items marked CC0 |
+| Museum photos through GBIF, and figures on [Zenodo](https://zenodo.org) | Pictures | Per file | CC0 or CC BY only, from the license on the file itself |
 | Wikipedia | Ranges, facts | CC BY-SA 4.0 | Facts only, rewritten. No text copied |
 | Wikimedia Commons | Pictures | Per file | Public domain, CC0 or CC BY only. Credit is in each record |
 | [Natural Earth](https://www.naturalearthdata.com), through world-atlas | Map | Public domain | |
 
 **Not used:** IUCN Red List and Mindat. Both restrict commercial use. Link to them, but never copy their data.
 
-**Weak spot in the pilot:** many countries rest on one source, often Wikipedia. That is fine for
-testing the game and not for launch. `npm run validate` counts them for each record.
+**Weak spot:** many countries rest on one source. `npm run validate` counts them for each record.
+
+**How the 140 newer records were made:** `tools/research/records` holds one short text per question. Every claim
+carries the words that prove it, and `tools/research/build.py` refuses to build a record if those words are not in
+the downloaded source. `content/pictures.json` holds the picture credits. Change those files, not the built JSON.
 
 ## What the data gets wrong
 Seen while making the first ten records:

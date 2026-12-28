@@ -9,7 +9,7 @@ disputed: YE = Coffee has been grown here for so long that sources disagree. {So
 disputed: SD = Kew lists it together with South Sudan, so we cannot tell. {data}
 story: Coffee is farmed in dozens of countries, but all of it goes back to wild plants in one small part of Africa. Roasting the beans to make a drink began in Yemen. {grown in dozens of countries ++ innovation in Yemen of making a brew from roasted beans}
 fact: Arabica makes up about 60% of the world's coffee. {about 60% of global production}
-alt: A coffee branch with white flowers and red berries
+alt: Red and yellow coffee berries on a branch
 
 @ cacao | Cacao | Theobroma cacao | Where does the chocolate tree grow wild? | Not farms
 rule: Its natural home. Countries that only farm it do not count.
@@ -24,7 +24,7 @@ disputed: MX BO GT BZ HN NI PA = Cacao has been grown here since ancient times, 
 out: CI GH = It grows huge amounts of cacao today, but the tree was brought here. {largest producer of cocoa beans in 2022 was ++ Other major producers were Ghana}
 story: The tree comes from the Americas, but most cocoa is now farmed far away. Ivory Coast grew the most in 2022. {largest producer of cocoa beans in 2022}
 fact: The Maya believed the gods found cacao inside a mountain. {discovered by the gods in a mountain}
-alt: A cacao branch with large pods
+alt: A big yellow cacao pod on a tree
 
 @ vanilla | Vanilla | Vanilla planifolia | Where does the vanilla orchid grow wild? | Not farms
 rule: Its natural home. Countries that only farm it do not count.
@@ -37,7 +37,7 @@ wiki: Vanilla planifolia
 4: BR = It grows wild in the north. {data}
 story: Vanilla is the pod of an orchid. Each flower opens in the morning and usually fades that same afternoon. {open in the morning and usually fade}
 fact: Left to nature, only about 1 in 100 vanilla flowers gets pollinated. {only around a 1% chance}
-alt: A vanilla orchid with pale flowers and long pods
+alt: A pale green vanilla flower
 
 @ tea | Tea | Camellia sinensis | Where does the tea plant come from? | Natural home
 rule: Its natural home, as listed by Kew. Countries that only farm it do not count.
@@ -48,7 +48,7 @@ wiki: Camellia sinensis
 3: VN LA TH = Kew counts the hills here as part of its natural home. {data}
 story: Tea has been grown for so long that nobody is sure exactly where it began. Most experts look to the hills where China, India and Myanmar meet. {borderlands of far eastern India, north Myanmar, and southwestern China}
 fact: Tea bushes are kept about 1 meter high. Left alone, one can grow to 20 meters. {can be as tall as 20 m ++ trimmed to a height of about 1 m}
-alt: A tea branch with white flowers
+alt: A white tea flower with a yellow center
 
 @ olive | Olive | Olea europaea | Where is the olive tree native? | Before farming
 rule: Its natural home, as listed by Kew. Later plantings do not count.
@@ -64,7 +64,7 @@ disputed: HR ME SI BA RS XK MK = Kew lists the western Balkans as one area, so w
 disputed: FR EG = Olives grow here, but Kew does not list them as native. {data}
 story: The olive was one of the first fruit trees people farmed. It has spread so widely that wild and planted trees are hard to tell apart. {one of the first fruit trees to be domesticated ++ swamping the original wild populations}
 fact: Only coconuts and oil palms cover more land than olives among tree crops. {only coconut trees and oil palms commanded more space}
-alt: An olive branch with fruit
+alt: An olive branch with one dark fruit and one green
 
 @ sunflower | Sunflower | Helianthus annuus | Where do sunflowers come from? | Natural home
 rule: Where the common sunflower grew wild, as listed by Kew.
@@ -91,7 +91,7 @@ disputed: EG = Some think it began between here and Mesopotamia, but Kew does no
 out: MA DZ TN LY = Dates have been farmed here since ancient times, but the palm was brought here. {widely cultivated across northern Africa}
 story: Date palms have fed desert people for thousands of years, so they now grow far beyond their first home. {emblematic of oasis agriculture}
 fact: Seven seeds about 2,000 years old have been made to grow. {seven seeds about 2000 years old have sprouted}
-alt: A tall date palm
+alt: A date palm with a wide crown of leaves
 
 @ pitcher-plant | Tropical pitcher plants | Nepenthes | Where do tropical pitcher plants grow wild? | The Asian kind
 rule: Any wild Nepenthes. American pitcher plants are a different family.
@@ -111,7 +111,7 @@ wiki: Nepenthes
 disputed: BN = Kew lists all of Borneo as one area, so we cannot tell from it. {data}
 story: Insects slip into the pitcher and are digested. The biggest kinds sometimes catch frogs, birds and small mammals. {frogs, birds, and small mammals}
 fact: Three kinds feed treeshrews with nectar, and use their droppings as food. {symbiotic relationships with treeshrews}
-alt: A climbing plant with hanging pitchers
+alt: A plant with a tall orange-red pitcher and a lid
 
 @ lebanon-cedar | Cedar of Lebanon | Cedrus libani | Where does the cedar of Lebanon grow wild? | More than one
 rule: Natural forests, including the Cyprus cedar.
@@ -134,7 +134,7 @@ wiki: Araucaria araucana
 disputed: BR = A close relative grows here, not this one. {Araucaria angustifolia}
 story: It is the national tree of Chile. Its thick bark, up to 15 cm deep, may protect it from fire. {national tree of Chile ++ 15 cm thick, may be an adaptation to wildfire}
 fact: Its leaves can live for 24 years. {live for up to 24 years}
-alt: A tall tree with spiky branches
+alt: A tall tree with a round, spiky crown
 
 @ rafflesia | Rafflesia | Rafflesia | Where does the giant corpse flower grow? | Rafflesia
 rule: Any wild species of Rafflesia.
@@ -181,7 +181,7 @@ wiki: Rhipsalis baccifera
 3: * = It is the only cactus that grows naturally outside the Americas. {only cactus species naturally occurring outside the Americas}
 story: Every other wild cactus on Earth comes from the Americas. This one also grows in Africa and Sri Lanka, and nobody is sure how. {only cactus species naturally occurring outside the Americas}
 fact: One idea is that birds carried its seeds across the ocean long ago. {introduced to the Old World by migratory birds}
-alt: A hanging cactus with thin stems and white berries
+alt: Thin green stems with round white berries
 
 @ sacred-lotus | Sacred lotus | Nelumbo nucifera | Where does the sacred lotus grow wild? | Pink water flower
 rule: Its natural range, as listed by Kew.
@@ -217,7 +217,7 @@ disputed: IL PS JO LB SY = Our sources say yes, but Kew lists the area as one. {
 out: NL = The famous fields are full of garden tulips, first brought from the east. {associated with the Netherlands}
 story: Tulips are the pride of the Netherlands, but none grew there at first. The Persians and Turks were the first to grow them. {Persian and Turkish people were the first to cultivate}
 fact: The name may come from a Turkish word for turban. {Turkish word for turban}
-alt: Tulips in red and yellow
+alt: A red wild tulip with pointed petals
 
 @ snowdrop | Snowdrop | Galanthus nivalis | Where is the common snowdrop native? | Not gardens
 rule: Its natural range. Places where garden plants have spread do not count.
@@ -267,7 +267,7 @@ disputed: TL = Kew lists it together with nearby Indonesian islands. {data}
 out: PT = It is home to the tallest measured tree in Europe, a planted eucalyptus. {tallest reliably measured tree in Europe}
 story: There are more than 700 kinds, and nearly all are Australian. They grow fast, so people have planted them all over the world. {more than 700 species ++ because they are fast-growing}
 fact: The tallest flowering plant on Earth is a eucalyptus, just over 100 meters high. {named Centurion is 100.5 m}
-alt: A eucalyptus branch with flowers
+alt: A eucalyptus branch with cream flowers and blue-gray buds
 
 @ cork-oak | Cork oak | Quercus suber | Where does the cork oak grow wild? | Wine stoppers
 rule: Its natural range.
@@ -279,7 +279,7 @@ wiki: Quercus suber
 3: DZ TN = It grows near the Mediterranean coast. {data}
 story: Cork is the bark of this tree. It is cut off and grows back, so the tree is not harmed. {without causing harm to the tree}
 fact: A tree must be about 25 years old before its first harvest, then waits 9 to 12 years for the next. {25 years old, its thick bark can be harvested}
-alt: A cork oak with thick bark
+alt: A tree trunk with thick, rough bark
 
 @ avocado | Avocado | Persea americana | Where is the avocado native? | Before farming
 rule: Its natural home, as listed by Kew.
@@ -305,7 +305,7 @@ wiki: Pineapple
 4: FR = French Guiana is part of France, and has wild pineapples. {French Guiana}
 story: Pineapples make people think of Hawaii, but they come from South America. In old Europe they were a symbol of luxury. {native to South America ++ cultural icon of luxury}
 fact: Some wild pineapples are pollinated at night by bats. {pollinated at night by bats}
-alt: A pineapple plant with its fruit
+alt: A small pineapple with a leafy top
 
 @ rubber-tree | Rubber tree | Hevea brasiliensis | Where does the rubber tree grow wild? | Not plantations
 rule: Its natural home. Plantations do not count.
@@ -319,7 +319,7 @@ disputed: EC GY SR = It lies near the natural range, but Kew does not list it. {
 out: MY TH ID = Most rubber now comes from Asia, but the tree was brought there. {parts of the world where it is not indigenous}
 story: In 1875 Henry Wickham smuggled 70,000 seeds out of South America to London. From the few that grew came the plantations of Asia. {70,000 seeds being smuggled to Kew in 1875}
 fact: Its seed pods burst open with a bang when ripe. {opens explosively when ripe}
-alt: A rubber tree branch
+alt: White sap dripping from a tree into a cup
 
 @ teak | Teak | Tectona grandis | Where does teak grow wild? | Not plantations
 rule: Natural forests, as listed by Kew. Plantations do not count.
@@ -331,7 +331,7 @@ wiki: Teak
 disputed: ID LK MY = Some sources say yes, but others think people brought it long ago. {Bangladesh, Sri Lanka, Indonesia}
 story: Teak lasts for years in sun and rain, so people use it for boats and garden furniture. It is now planted across the tropics. {durability and water resistance}
 fact: Nearly half of the world's natural teak is in Myanmar. {nearly half of the world.s naturally occurring teak}
-alt: A teak branch with large leaves
+alt: A young teak tree with large leaves
 
 @ frankincense | Frankincense tree | Boswellia sacra | Where does the frankincense tree grow wild? | A famous gift
 rule: The main species, Boswellia sacra, growing wild.
@@ -344,7 +344,7 @@ disputed: ET = One source lists it here, but Kew does not. {Somalia and Ethiopia
 out: IL = It died out here, and was planted again in 2012, some 1,500 years later. {replanted in Israel}
 story: Frankincense is the dried sap of this tree. It was traded in ancient times from cities on the coast of Oman. {resinous dried sap ++ traded in the ancient coastal city of Sumhuram}
 fact: It can grow on bare rock, gripping it with a cushion at the foot of its trunk. {forms a cushion that adheres to the rock}
-alt: A small tree with papery bark
+alt: A small, wide tree in dry ground
 
 @ red-mangrove | Red mangrove | Rhizophora mangle | Where does the red mangrove grow wild? | Two sides of a sea
 rule: Coasts in its natural range, as listed by Kew.

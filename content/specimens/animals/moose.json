@@ -1,0 +1,220 @@
+{
+  "id": "moose",
+  "specimen": "moose",
+  "wing": "animals",
+  "name": "Moose",
+  "scientific": "Alces alces",
+  "question": "Where do moose live wild?",
+  "tag": "Called elk in Europe",
+  "rule": "Living wild today. This is the animal the British call an elk.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "Thousands live in this small, forested country.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "Thousands live in this small, forested country.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "Thousands live in this small, forested country.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "There are about 28,000.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "They live in its northern forests.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "They live in its northern forests.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "They live in its northern forests.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "A small population lives in the north.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "A small population lives in the north-east.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "There are no more than about 50.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "HR",
+      "why": "Moose wander in, but we could not confirm a lasting herd.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Moose wander in, but we could not confirm a lasting herd.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "Moose wander in, but we could not confirm a lasting herd.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "Moose wander in, but we could not confirm a lasting herd.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "Moose wander in, but we could not confirm a lasting herd.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "Moose wander in, but we could not confirm a lasting herd.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The moose is the biggest deer alive. Sweden may have as many as 400,000 in summer.",
+  "fact": {
+    "text": "A moose can dive to feed on plants at the bottom of a lake.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Moose",
+      "url": "https://en.wikipedia.org/wiki/Moose",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "moose",
+    "alt": "A bull moose with broad antlers, head down",
+    "credit": "steve b, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/425003116"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "pineapple",
+  "specimen": "pineapple",
+  "wing": "plants",
+  "name": "Pineapple",
+  "scientific": "Ananas comosus",
+  "question": "Where is the pineapple native?",
+  "tag": "Not Hawaii",
+  "rule": "Its natural home, wild kinds included, as listed by Kew.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "Wild kinds grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Wild kinds grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "Wild kinds grow on this coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "Wild kinds grow on this coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Kew counts it as native this far north.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "Kew counts it as native this far north.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "French Guiana is part of France, and has wild pineapples.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Pineapples make people think of Hawaii, but they come from South America. In old Europe they were a symbol of luxury.",
+  "fact": {
+    "text": "Some wild pineapples are pollinated at night by bats.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pineapple",
+      "url": "https://en.wikipedia.org/wiki/Pineapple",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pineapple",
+    "alt": "A small pineapple with a leafy top",
+    "credit": "Haneesh K M, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/264575031"
+  },
+  "review": "draft"
+}

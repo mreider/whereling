@@ -1,0 +1,82 @@
+{
+  "id": "frankincense",
+  "specimen": "frankincense",
+  "wing": "plants",
+  "name": "Frankincense tree",
+  "scientific": "Boswellia sacra",
+  "question": "Where does the frankincense tree grow wild?",
+  "tag": "A famous gift",
+  "rule": "The main species, Boswellia sacra, growing wild.",
+  "countries": [
+    {
+      "code": "OM",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "It is most common of all in the north and east here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ET",
+      "why": "One source lists it here, but Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IL",
+      "why": "It died out here, and was planted again in 2012, some 1,500 years later.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Frankincense is the dried sap of this tree. It was traded in ancient times from cities on the coast of Oman.",
+  "fact": {
+    "text": "It can grow on bare rock, gripping it with a cushion at the foot of its trunk.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Boswellia sacra",
+      "url": "https://en.wikipedia.org/wiki/Boswellia_sacra",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "frankincense",
+    "alt": "A small, wide tree in dry ground",
+    "credit": "Christoph Moning, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/59976470"
+  },
+  "review": "draft"
+}

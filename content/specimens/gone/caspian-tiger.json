@@ -1,0 +1,177 @@
+{
+  "id": "caspian-tiger",
+  "specimen": "caspian-tiger",
+  "wing": "gone",
+  "name": "Caspian tiger",
+  "scientific": "Panthera tigris",
+  "question": "Where did Caspian tigers once live?",
+  "tag": "Tigers of the reeds",
+  "rule": "Places in its old range, west and north of the Himalayas. Tigers elsewhere do not count.",
+  "countries": [
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "The river between Afghanistan and Tajikistan was one of its last strongholds.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "The river between Afghanistan and Tajikistan was one of its last strongholds.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "The last one here was killed in 1954.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "The last one here was killed in 1932.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It lived in the reeds along the big rivers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "The last one was killed near Tbilisi in 1922.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It lived in the far west, in Xinjiang, until the 1920s.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IQ",
+      "why": "One was shot near Mosul in 1887, but may only have been passing through.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It may have lived here, but the records are unclear.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It may have lived here, but the records are unclear.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "It may have lived here, but the records are unclear.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "It may have lived here, but the records are unclear.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It may have lived here, but the records are unclear.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It may have lived here, but the records are unclear.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "It may have lived here, but the records are unclear.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IN",
+      "why": "Tigers live here, but they are Bengal tigers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "These tigers hunted in reeds and riverside woods from Turkey to China. They were gone by the 1970s.",
+  "fact": {
+    "text": "Its closest relative is the Siberian tiger. The two were probably one group until about 200 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Caspian tiger",
+      "url": "https://en.wikipedia.org/wiki/Caspian_tiger",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "caspian-tiger",
+    "alt": "An old black and white photo of a tiger",
+    "credit": "Colburn",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/17185854"
+  },
+  "review": "draft"
+}
