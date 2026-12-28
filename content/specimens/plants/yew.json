@@ -1,0 +1,368 @@
+{
+  "id": "yew",
+  "specimen": "yew",
+  "wing": "plants",
+  "name": "Common yew",
+  "scientific": "Taxus baccata",
+  "question": "Where does the common yew grow wild?",
+  "tag": "Planted ones don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It grows in the cool mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It grows in the cool mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It grows in the cool mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It grows in the cool mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "It grows in the cool mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "It grows in the cool mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It grows in the cool mountains here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It grows in a few places here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "It grows in a few places here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It grows in a few places here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "It grows in the mountains of North Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "It grows in the mountains of North Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It grows in the damp forests by the Caspian Sea.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CZ",
+      "why": "Kew lists Czechia and Slovakia as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "Kew lists Czechia and Slovakia as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "Kew lists the Baltic states as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "Kew lists the Baltic states as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "Kew lists the Baltic states as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IS",
+      "why": "It is native all over Europe, but not here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Its hard, springy wood was prized for making longbows.",
+  "fact": {
+    "text": "Almost every part is poisonous. Only the soft red part around the seed is not.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Taxus baccata",
+      "url": "https://en.wikipedia.org/wiki/Taxus_baccata",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "yew",
+    "alt": "A small pink-red berry among flat, dark green needles",
+    "credit": "Patrick Le Mao",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/741770083"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,394 @@
+{
+  "id": "spotted-wing-fly",
+  "specimen": "spotted-wing-fly",
+  "wing": "invaders",
+  "name": "Spotted wing drosophila",
+  "scientific": "Drosophila suzukii",
+  "question": "Where has the spotted wing drosophila spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside East Asia where it now lives wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It harms cherries and berries here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It harms cherries and berries here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "It harms cherries and berries here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "It has spread this far.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "It has spread this far.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "It has spread this far.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "It has spread this far.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has spread this far.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "It has spread this far.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "It has spread this far.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 3,
+      "why": "It has spread this far.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BR",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It has been found here or nearby, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Most of its relatives want rotting fruit. This one attacks fruit while it is still ripening.",
+  "fact": {
+    "text": "It has red eyes. Only the males have a dark spot on each wing.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Drosophila%20suzukii",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Drosophila suzukii",
+      "url": "https://en.wikipedia.org/wiki/Drosophila_suzukii",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "spotted-wing-fly",
+    "alt": "A tiny brown fly with red eyes",
+    "credit": "Darren Obbard",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/736588190"
+  },
+  "review": "draft"
+}

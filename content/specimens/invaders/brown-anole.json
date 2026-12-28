@@ -1,0 +1,184 @@
+{
+  "id": "brown-anole",
+  "specimen": "brown-anole",
+  "wing": "invaders",
+  "name": "Brown anole",
+  "scientific": "Anolis sagrei",
+  "question": "Where has the brown anole spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside its home in Cuba, the Bahamas and nearby coasts where it now lives wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "why": "It was brought here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It came with garden plants.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It was brought here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "It was brought to this island.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 3,
+      "why": "It was brought to this island.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 3,
+      "why": "It was brought to this island.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 4,
+      "why": "It has reached this country in South America.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BZ",
+      "why": "It lives on the coast here, and is probably at home there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It lives on the coast here, and is probably at home there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "It lives on the coast here, and is probably at home there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "DO",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CU",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It travels as eggs, hidden in the soil of potted plants.",
+  "fact": {
+    "text": "It can drop its tail. The tail keeps on twitching, while the lizard runs away.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Anolis%20sagrei",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Brown anole",
+      "url": "https://en.wikipedia.org/wiki/Brown_anole",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "brown-anole",
+    "alt": "A brown lizard showing an orange flap of skin under its chin",
+    "credit": "Damien Wallace",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/605282224"
+  },
+  "review": "draft"
+}

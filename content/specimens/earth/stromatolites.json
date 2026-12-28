@@ -1,0 +1,224 @@
+{
+  "id": "stromatolites",
+  "specimen": "stromatolites",
+  "wing": "earth",
+  "name": "Stromatolites",
+  "question": "Where do living stromatolites grow?",
+  "tag": "Fossils don't count",
+  "rule": "Countries with living stromatolites, or close relatives of them, named by our source.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "They grow in salty water here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "They grow in salty water here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "They grow in two cold lakes in the west.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Some in Lake Van are 40 meters tall.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "They form a small reef here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "They were found by an island in the Red Sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "They grow at the Giant's Causeway in Northern Ireland.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AR",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "Some may live here, but our source does not name a place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "Our source names only fossil ones here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They look like rocks, but tiny living things build them, one thin layer at a time.",
+  "fact": {
+    "text": "Long ago, they were everywhere, and gave the air much of its oxygen.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Stromatolite",
+      "url": "https://en.wikipedia.org/wiki/Stromatolite",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "stromatolites",
+    "alt": "A gray stone full of thin, curved layers",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3f5a4989b-264c-4665-b22c-a39ac0175a18"
+  },
+  "review": "draft"
+}

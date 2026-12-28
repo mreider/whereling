@@ -1,0 +1,221 @@
+{
+  "id": "phytosaurs",
+  "specimen": "phytosaurs",
+  "wing": "gone",
+  "name": "Phytosaurs",
+  "scientific": "Phytosauria",
+  "question": "Where have phytosaurs been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any phytosaur found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "They swam in rivers here, when Europe was warm and dry.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "They swam in rivers here, when Europe was warm and dry.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "They swam in rivers here, when Europe was warm and dry.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "They swam in rivers here, when Europe was warm and dry.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "They swam in rivers here, when Europe was warm and dry.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "They swam in rivers here, when Europe was warm and dry.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "They were found here, in the south of Africa.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "They were found here, in the south of Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "Only a little has been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Only a little has been found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Only a little has been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "Bones were found in Greenland.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 4,
+      "why": "Few would guess that they were found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "Few would guess that they were found here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "They look just like crocodiles, but they are not. The two only came to look alike by living in the same way.",
+  "fact": {
+    "text": "The name means \"plant lizard\". That was a mistake: people first took them for plant eaters.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phytosauria",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Phytosauria",
+      "url": "https://en.wikipedia.org/wiki/Phytosauria",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "phytosaurs",
+    "alt": "A long, narrow skull with many teeth, like that of a crocodile",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/311b8d776-cd33-41ad-bab4-f1d09a564e6b"
+  },
+  "review": "draft"
+}

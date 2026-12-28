@@ -1,0 +1,362 @@
+{
+  "id": "scotch-broom",
+  "specimen": "scotch-broom",
+  "wing": "invaders",
+  "name": "Scotch broom",
+  "scientific": "Cytisus scoparius",
+  "question": "Where has Scotch broom spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside Europe where it now grows wild because people brought it.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It has spread in the south.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It has spread in the south.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It has spread here too.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It has spread in the cool hills.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It was brought here for gardens.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 4,
+      "why": "It grows in the cool mountains of this warm island.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CZ",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It may be at home here, or have come with people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Americans planted it in their gardens. Later they also planted it along highways to hold the soil.",
+  "fact": {
+    "text": "Its seeds can still grow after ten years.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Cytisus%20scoparius",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cytisus scoparius",
+      "url": "https://en.wikipedia.org/wiki/Cytisus_scoparius",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "scotch-broom",
+    "alt": "A bush full of bright yellow flowers",
+    "credit": "Cyril Poissonnet",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/646218284"
+  },
+  "review": "draft"
+}

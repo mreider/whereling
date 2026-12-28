@@ -1,0 +1,113 @@
+{
+  "id": "persian-gulf",
+  "specimen": "persian-gulf",
+  "wing": "earth",
+  "name": "The Persian Gulf",
+  "question": "Which countries are on the Persian Gulf?",
+  "tag": "The Gulf of Oman doesn't count",
+  "rule": "Countries with a shore on the Persian Gulf, also called the Arabian Gulf.",
+  "countries": [
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "Only a small, rocky piece of it touches this sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "YE",
+      "why": "Its coast is on another sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "Its coast is on another sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Its coast is on another sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Before oil, people here got rich from pearls.",
+  "fact": {
+    "text": "It is very shallow. On average, it is only 50 meters deep.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Persian Gulf",
+      "url": "https://en.wikipedia.org/wiki/Persian_Gulf",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "persian-gulf",
+    "alt": "A map drawing of a shallow, bent sea",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

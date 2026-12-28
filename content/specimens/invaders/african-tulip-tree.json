@@ -1,0 +1,654 @@
+{
+  "id": "african-tulip-tree",
+  "specimen": "african-tulip-tree",
+  "wing": "invaders",
+  "name": "African tulip tree",
+  "scientific": "Spathodea campanulata",
+  "question": "Where has the African tulip tree spread?",
+  "tag": "Africa doesn't count",
+  "rule": "Places outside Africa where it now grows wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "why": "It has spread in Hawaii and Puerto Rico.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It pops up all over this city state.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has spread on Tahiti and other French islands.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 4,
+      "why": "It has reached this small island country.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 4,
+      "why": "It has reached this small island country.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 4,
+      "why": "It has reached this small island country.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 4,
+      "why": "It has reached this small island country.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 4,
+      "why": "It has reached this small island country.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ZA",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KM",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SC",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MU",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CV",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MV",
+      "why": "This is Africa or near it, or we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BB",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "It is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BJ",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GN",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "SV",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "RW",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GH",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "Africa is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It has become an invader in many hot places, such as Hawaii, Fiji and Queensland in Australia.",
+  "fact": {
+    "text": "The flower buds hold water. People play with them, because they can squirt it.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Spathodea%20campanulata",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Spathodea",
+      "url": "https://en.wikipedia.org/wiki/Spathodea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "african-tulip-tree",
+    "alt": "Large orange red flowers in a tree",
+    "credit": "Irene",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/698609418"
+  },
+  "review": "draft"
+}

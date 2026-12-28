@@ -1,0 +1,177 @@
+{
+  "id": "kinkajou",
+  "specimen": "kinkajou",
+  "wing": "animals",
+  "name": "Kinkajou",
+  "scientific": "Potos flavus",
+  "question": "Where do kinkajous live wild?",
+  "tag": "Pets don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It lives as far south as this.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "It lives in the forests here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "It lives in the forests here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "It lives in the forests here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "JM",
+      "why": "An old book placed it here by mistake.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It looks a bit like a monkey, but it is a relative of the raccoon. It comes out only at night.",
+  "fact": {
+    "text": "It hangs on with its tail while it eats fruit, and licks up nectar with a long tongue.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kinkajou",
+      "url": "https://en.wikipedia.org/wiki/Kinkajou",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kinkajou",
+    "alt": "A golden brown animal with round ears and big eyes",
+    "credit": "Kathy Daniel",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/468360594"
+  },
+  "review": "draft"
+}

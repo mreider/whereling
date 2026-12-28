@@ -1,0 +1,66 @@
+{
+  "id": "tree-kangaroos",
+  "specimen": "tree-kangaroos",
+  "wing": "animals",
+  "name": "Tree-kangaroos",
+  "scientific": "Dendrolagus",
+  "question": "Where do tree-kangaroos live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Any kind of tree-kangaroo, living wild today.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "why": "They live only in the rainforest of the far northeast.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "They live in the forests of western New Guinea.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "They climb and jump between trees. On the ground they are slow.",
+  "fact": {
+    "text": "They do not sweat. To cool down, they lick their arms.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tree-kangaroo",
+      "url": "https://en.wikipedia.org/wiki/Tree-kangaroo",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tree-kangaroos",
+    "alt": "A dark brown animal with a long tail, curled up on a branch",
+    "credit": "Russ Namitz",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/338157646"
+  },
+  "review": "draft"
+}

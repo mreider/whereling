@@ -1,0 +1,168 @@
+{
+  "id": "bongo",
+  "specimen": "bongo",
+  "wing": "animals",
+  "name": "Bongo",
+  "scientific": "Tragelaphus eurycerus",
+  "question": "Where do bongos live wild?",
+  "tag": "Zoos don't count",
+  "rule": "The striped forest antelope, living wild today in its natural range.",
+  "countries": [
+    {
+      "code": "CD",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "why": "Only a few are left, in the mountain forests.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "It lives in the forests of West Africa too.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "It lives in the forests of West Africa too.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "It lives in the forests of West Africa too.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "It lives in the forests of West Africa too.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "It lives in the forests of West Africa too.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "This is the edge of its forest home.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 4,
+      "why": "Few people link this small country with it.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 4,
+      "why": "Few people link this small country with it.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GQ",
+      "why": "Our two sources do not agree about this country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "People once left it alone, because they believed that touching or eating it would give them fits.",
+  "fact": {
+    "text": "It is the third-largest antelope in the world.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Bongo (antelope)",
+      "url": "https://en.wikipedia.org/wiki/Bongo_%28antelope%29",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bongo",
+    "alt": "A red-brown antelope with thin white stripes, in a museum",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1321283251"
+  },
+  "review": "draft"
+}

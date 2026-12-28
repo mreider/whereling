@@ -1,0 +1,212 @@
+{
+  "id": "wakame",
+  "specimen": "wakame",
+  "wing": "invaders",
+  "name": "Wakame",
+  "scientific": "Undaria pinnatifida",
+  "question": "Where has the seaweed wakame spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside northeastern Asia where it now grows wild along the coast. Farms do not count.",
+  "countries": [
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It has settled on the coast here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It has settled on the coast here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It has settled on the coast here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It has settled on the coast here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It has settled on the coast here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It has settled on the coast here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It has settled on the Pacific coast.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 4,
+      "why": "It has reached harbors here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RU",
+      "why": "It is at home in the far east of the country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "A register lists it, but we could not confirm that it grows wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "A register lists it, but we could not confirm that it grows wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "A register lists it, but we could not confirm that it grows wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "A register lists it, but we could not confirm that it grows wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "JP",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It probably came to New Zealand on the hulls of ships. Divers have to pull it out by hand.",
+  "fact": {
+    "text": "People eat it. It is often in Japanese miso soup.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Wakame",
+      "url": "https://en.wikipedia.org/wiki/Wakame",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wakame",
+    "alt": "A wavy, yellow-brown seaweed in green water",
+    "credit": "Lou Wagstaffe",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/611706024"
+  },
+  "review": "draft"
+}

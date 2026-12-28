@@ -1,0 +1,265 @@
+{
+  "id": "amphicyon",
+  "specimen": "amphicyon",
+  "wing": "gone",
+  "name": "Bear-dog",
+  "scientific": "Amphicyon",
+  "question": "Where has the bear-dog Amphicyon been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Amphicyon found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It hunted all over western and central Europe.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "It hunted all over western and central Europe.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "It hunted all over western and central Europe.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "It hunted all over western and central Europe.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It hunted all over western and central Europe.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 3,
+      "why": "It hunted all over western and central Europe.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It lived this far east too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It lived this far east too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "It lived this far east too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It lived this far east too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 4,
+      "why": "These are the only sure finds in Africa.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "Few would guess that it was found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "Few would guess that it was found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "Few would guess that it was found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 4,
+      "why": "Few would guess that it was found here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EG",
+      "why": "Finds from here may be from another animal.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "Finds from here may be from another animal.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It lived in this region, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It lived in this region, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "It lived in this region, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was not a bear and not a dog. It came from a family of its own, now gone.",
+  "fact": {
+    "text": "The Frenchman who named it guessed that it had a long, strong tail.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amphicyon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Amphicyon",
+      "url": "https://en.wikipedia.org/wiki/Amphicyon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "amphicyon",
+    "alt": "A long skull with strong teeth, a bit like a bear and a bit like a wolf",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/332ba032e-e886-45d7-b622-6cebc7fbf22c"
+  },
+  "review": "draft"
+}

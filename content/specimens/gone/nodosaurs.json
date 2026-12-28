@@ -1,0 +1,189 @@
+{
+  "id": "nodosaurs",
+  "specimen": "nodosaurs",
+  "wing": "gone",
+  "name": "Nodosaurs",
+  "scientific": "Nodosauridae",
+  "question": "Where have nodosaurs been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any nodosaurid found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "Smaller kinds lived on the islands that are now Europe.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Smaller kinds lived on the islands that are now Europe.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Smaller kinds lived on the islands that are now Europe.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Smaller kinds lived on the islands that are now Europe.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "Smaller kinds lived on the islands that are now Europe.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Only a little has been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "Only a little has been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Only a little has been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Only a little has been found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "It is one of only a few armored dinosaurs from this far south.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NZ",
+      "why": "One small find is on record, but it may be from another group.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "One small find is on record, but it may be from another group.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "One small find is on record, but it may be from another group.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "Armored dinosaurs were found here, but most scientists put them in another group.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They had bony plates and spikes, but no club on the tail like their cousins had.",
+  "fact": {
+    "text": "One was found with its skin and all its armor still in place.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nodosauridae",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nodosauridae",
+      "url": "https://en.wikipedia.org/wiki/Nodosauridae",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nodosaurs",
+    "alt": "A drawing of a wide, low dinosaur with bony plates and side spikes",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,210 @@
+{
+  "id": "fjords",
+  "specimen": "fjords",
+  "wing": "earth",
+  "name": "Fjords",
+  "question": "Which countries have fjords carved by ice?",
+  "tag": "Sunken valleys don't count",
+  "rule": "Countries with sea inlets that glaciers carved, named by our source. Territories count.",
+  "countries": [
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "Many sea lochs of Scotland are fjords.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "It has a real one on its west coast.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "It has a few, such as Killary Harbour.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "They are found along its Arctic coast.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "They are found on an island off its southern tip.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 4,
+      "why": "Our source counts only one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "They are found on the Kerguelen Islands, far to the south.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "The ice made its inlets in another way.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "People call an inlet here a fjord, but no ice made it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "People call an inlet here a fjord, but no ice made it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "People call an inlet here a fjord, but no ice made it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "People call an inlet here a fjord, but no ice made it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "People call an inlet here a fjord, but no ice made it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "People call an inlet here a fjord, but no ice made it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It looks like one, but it is a sunken river valley.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It looks like one, but it is a sunken river valley.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It looks like one, but it is a sunken river valley.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Glaciers cut deep valleys down to the coast. When the ice melted, the sea came in.",
+  "fact": {
+    "text": "Norway's Sognefjord is 1,300 meters deep. That is deeper than the sea outside.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fjord",
+      "url": "https://en.wikipedia.org/wiki/Fjord",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fjords",
+    "alt": "A drawing of a long arm of the sea between steep, snowy cliffs",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

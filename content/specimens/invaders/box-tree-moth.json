@@ -1,0 +1,375 @@
+{
+  "id": "box-tree-moth",
+  "specimen": "box-tree-moth",
+  "wing": "invaders",
+  "name": "Box tree moth",
+  "scientific": "Cydalima perspectalis",
+  "question": "Where has the box tree moth spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside East Asia where it now lives wild.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "It has harmed the old, wild box forests here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has harmed the old, wild box forests here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It has spread this far east.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "It has spread this far east.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "It has spread this far east.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It came by accident with bushes for the 2014 Winter Olympics.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "It crossed the Atlantic, and was first found in Canada in 2018.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It crossed the Atlantic, and was first found in Canada in 2018.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "Some say it is at home here, and some say it is not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It is probably here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The young caterpillars eat only the top of a leaf, so it looks as if it had been peeled.",
+  "fact": {
+    "text": "It was first seen in Europe in 2006, and crossed the continent in a few years.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Cydalima%20perspectalis",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cydalima perspectalis",
+      "url": "https://en.wikipedia.org/wiki/Cydalima_perspectalis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "box-tree-moth",
+    "alt": "A pale moth with wide brown edges on its wings",
+    "credit": "empressmoth",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/670076077"
+  },
+  "review": "draft"
+}

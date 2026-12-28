@@ -1,0 +1,209 @@
+{
+  "id": "henna",
+  "specimen": "henna",
+  "wing": "plants",
+  "name": "Henna",
+  "scientific": "Lawsonia inermis",
+  "question": "Where does the henna plant grow wild?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It grows wild in the dry parts of East Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "It grows wild in the dry parts of East Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "It grows wild in the dry parts of East Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It grows wild in the dry parts of East Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "It grows by the Red Sea here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 3,
+      "why": "It grows by the Red Sea here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 4,
+      "why": "Kew lists it here, though it is far from the rest.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EG",
+      "why": "It has been used here since ancient times, but Kew does not list it as native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "It has been used here since ancient times, but Kew does not list it as native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "It has been used here since ancient times, but Kew does not list it as native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "It has been used here since ancient times, but Kew does not list it as native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It has been used here since ancient times, but Kew does not list it as native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "It has been used here since ancient times, but Kew does not list it as native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "It has been used here since ancient times, but Kew does not list it as native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "Some count it as native in the north, but Kew does not.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "It grows here, but our sources do not settle whether it is native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "It grows here, but our sources do not settle whether it is native.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "People dry and grind the leaves to make a dye for skin and hair. Egyptians already used it in ancient times.",
+  "fact": {
+    "text": "Its leaves are green, but the dye is reddish.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Henna",
+      "url": "https://en.wikipedia.org/wiki/Henna",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Lawsonia inermis",
+      "url": "https://en.wikipedia.org/wiki/Lawsonia_inermis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "henna",
+    "alt": "Small, pale flowers on a henna bush",
+    "credit": "Subhadra Devi",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/77821137"
+  },
+  "review": "draft"
+}

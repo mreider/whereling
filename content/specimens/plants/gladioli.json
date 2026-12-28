@@ -1,0 +1,775 @@
+{
+  "id": "gladioli",
+  "specimen": "gladioli",
+  "wing": "plants",
+  "name": "Gladioli",
+  "scientific": "Gladiolus",
+  "question": "Where do gladioli grow wild?",
+  "tag": "Garden ones don't count",
+  "rule": "Any wild kind of gladiolus, as listed by Kew.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Smaller kinds with pink flowers grow in fields here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "Smaller kinds with pink flowers grow in fields here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Smaller kinds with pink flowers grow in fields here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "Smaller kinds with pink flowers grow in fields here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "Smaller kinds with pink flowers grow in fields here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "Smaller kinds with pink flowers grow in fields here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "Smaller kinds with pink flowers grow in fields here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Smaller kinds with pink flowers grow in fields here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Smaller kinds with pink flowers grow in fields here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "A rare kind grows in wet meadows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "A rare kind grows in wet meadows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "A rare kind grows in wet meadows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "A rare kind grows in wet meadows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "A rare kind grows in wet meadows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "A rare kind grows in wet meadows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "They live here too.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "They live here too.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 3,
+      "why": "Some kinds grow in the grasslands of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 3,
+      "why": "Some kinds grow in the Horn of Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "Some kinds grow in the Horn of Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "A few kinds grow in the dry lands here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "A few kinds grow in the dry lands here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "A few kinds grow in the dry lands here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It grows wild here too.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "It grows wild here too.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "Few would guess that they grow wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "Few would guess that they grow wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "Few would guess that they grow wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "Few would guess that they grow wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "Few would guess that they grow wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "Few would guess that they grow wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "Few would guess that they grow wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "Few would guess that they grow wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "HR",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "Kew lists Czechia and Slovakia as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "Kew lists Czechia and Slovakia as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "Kew lists the Baltic states as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "Kew lists the Baltic states as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "Kew lists the Baltic states as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "QA",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BH",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ST",
+      "why": "Kew lists this island together with others.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Most kinds grow near the southern tip of Africa. But some also grow wild in the fields of Europe.",
+  "fact": {
+    "text": "The name means \"little sword\", because of the shape of its leaves.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gladiolus",
+      "url": "https://en.wikipedia.org/wiki/Gladiolus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gladioli",
+    "alt": "A bright pink gladiolus flower",
+    "credit": "Lukas Schärer",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/510359598"
+  },
+  "review": "draft"
+}

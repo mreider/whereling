@@ -1,0 +1,407 @@
+{
+  "id": "hops",
+  "specimen": "hops",
+  "wing": "plants",
+  "name": "Hops",
+  "scientific": "Humulus lupulus",
+  "question": "Where do hops grow wild?",
+  "tag": "Farms don't count",
+  "rule": "The common hop in its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It grows in damp woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It grows in damp woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It grows in damp woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It grows in damp woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "It grows in damp woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "It grows in damp woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It grows in damp woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It climbs along rivers this far east.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It climbs along rivers this far east.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "It climbs along rivers this far east.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It climbs along rivers this far east.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "This is the southern edge of its home.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "This is the southern edge of its home.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CZ",
+      "why": "Kew lists Czechia and Slovakia as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "Kew lists Czechia and Slovakia as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "Kew lists the Baltic states as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "Kew lists the Baltic states as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "Kew lists the Baltic states as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Hops grow wild here too. Some count them as the same kind, and Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "Hops grow wild here too. Some count them as the same kind, and Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "Hops grow wild here too. Some count them as the same kind, and Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Hops grow here too, but some count them as another kind.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "Hops grow here too, but some count them as another kind.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "It grows here, but people probably brought it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The green cones of the female plants give beer its bitter taste.",
+  "fact": {
+    "text": "It climbs with small, stiff hairs, and can grow 10 meters tall.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Humulus lupulus",
+      "url": "https://en.wikipedia.org/wiki/Humulus_lupulus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hops",
+    "alt": "Green, papery hop cones",
+    "credit": "elijah",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/721158477"
+  },
+  "review": "draft"
+}

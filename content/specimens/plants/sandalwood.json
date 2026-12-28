@@ -1,0 +1,168 @@
+{
+  "id": "sandalwood",
+  "specimen": "sandalwood",
+  "wing": "plants",
+  "name": "Sandalwood trees",
+  "scientific": "Santalum",
+  "question": "Where do sandalwood trees grow wild?",
+  "tag": "Farms don't count",
+  "rule": "Any wild kind of sandalwood, as listed by Kew.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "Four kinds grow only in Hawaii.",
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 3,
+      "why": "They grow on these Pacific islands.",
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "They grow on these Pacific islands.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "They grow in New Caledonia and on Tahiti, in the Pacific.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "One kind grows on small islands far south of Tokyo.",
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PH",
+      "why": "Kew lists one kind here. Others are not sure that it is native.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It is famous for sandalwood, but people brought the tree here in ancient times.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "It is famous for sandalwood, but people brought the tree here in ancient times.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "why": "It is probably at home here, but Kew lists it with its neighbors.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "People brought it here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "People brought it here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Hawaii sold so much of its sandalwood that by 1825 the trees had run out.",
+  "fact": {
+    "text": "It steals. Its roots tap into other plants, and take their water.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sandalwood",
+      "url": "https://en.wikipedia.org/wiki/Sandalwood",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Santalum",
+      "url": "https://en.wikipedia.org/wiki/Santalum",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sandalwood",
+    "alt": "Small dark red flowers on a green branch",
+    "credit": "R K",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/507798915"
+  },
+  "review": "draft"
+}

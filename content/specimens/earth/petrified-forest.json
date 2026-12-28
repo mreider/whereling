@@ -1,0 +1,443 @@
+{
+  "id": "petrified-forest",
+  "specimen": "petrified-forest",
+  "wing": "earth",
+  "name": "Petrified forests",
+  "question": "Which countries have petrified forests?",
+  "tag": "Museum pieces don't count",
+  "rule": "Countries where trees that turned to stone stand or lie in the ground, named by our source.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "why": "One on Lesbos may be the largest of all.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "Whole trunks can still be seen here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "Whole trunks can still be seen here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "Whole trunks can still be seen here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It has them too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It has them too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It has them too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "They lie in dry land here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "They lie in dry land here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "They lie in dry land here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "They lie in dry land here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has them too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It has them too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "It has them too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It has them too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "One trunk here is almost 70 meters long.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 4,
+      "why": "Trees from a hot forest were found in icy Svalbard.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "They lie in the desert here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "They lie in the desert here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "They lie in the desert here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 4,
+      "why": "Few would guess that it has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "Few would guess that it has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "Few would guess that it has one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MM",
+      "why": "Our source names a museum here, but no forest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "Our source does not name one here, but its list may not be whole.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Water full of minerals soaked into dead wood. Bit by bit, the wood turned to stone.",
+  "fact": {
+    "text": "Air could not reach the wood, so it did not rot. That gave the stone time to form.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Petrified wood",
+      "url": "https://en.wikipedia.org/wiki/Petrified_wood",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "petrified-forest",
+    "alt": "A slice of a stone log, blue-gray inside and red at the edge",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1316960710"
+  },
+  "review": "draft"
+}

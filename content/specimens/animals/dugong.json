@@ -1,0 +1,370 @@
+{
+  "id": "dugong",
+  "specimen": "dugong",
+  "wing": "animals",
+  "name": "Dugong",
+  "scientific": "Dugong dugon",
+  "question": "Where do dugongs live wild?",
+  "tag": "Manatees don't count",
+  "rule": "Living wild today along the country's coast. The manatee is another animal.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "It lives around these Pacific islands.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 3,
+      "why": "It lives around these Pacific islands.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 3,
+      "why": "It lives around these Pacific islands.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It lives around New Caledonia, a French territory.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "A very few may be left by the southern islands.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Only a few are left along this coast.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Only a few are left along this coast.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "Only a few are left along this coast.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 3,
+      "why": "Only a few are left along this coast.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "It has been found in the narrow Gulf of Aqaba.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 4,
+      "why": "It has been found in the narrow Gulf of Aqaba.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MU",
+      "why": "It has died out here, or almost.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "It has died out here, or almost.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It has died out here, or almost.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "The mammal database is not certain that it lives here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "The mammal database is not certain that it lives here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "The mammal database is not certain that it lives here.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Dugongs are called sea cows, because they graze on seagrass. They follow the tide to reach it.",
+  "fact": {
+    "text": "It can live more than 50 years.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dugong",
+      "url": "https://en.wikipedia.org/wiki/Dugong",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dugong",
+    "alt": "A gray sea animal with a wide nose that points down",
+    "credit": "Jean-Paul Boerekamps",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/168378319"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,166 @@
+{
+  "id": "brontotheres",
+  "specimen": "brontotheres",
+  "wing": "gone",
+  "name": "Brontotheres",
+  "scientific": "Brontotheriidae",
+  "question": "Where have brontotheres been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any brontothere found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Several finds were made here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Several finds were made here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "They lived in this part of Asia too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "They lived in this part of Asia too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "They lived in this part of Asia too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "They lived in this part of Asia too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "The first sure ones from Europe were found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 4,
+      "why": "Few would guess that they were found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "Few would guess that they were found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MX",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They looked like rhinos, but were closer to horses. Later kinds were among the largest land animals of their time.",
+  "fact": {
+    "text": "The name means \"thunder beast\", after a legend of the Lakota people.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brontotheriidae",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Brontotheriidae",
+      "url": "https://en.wikipedia.org/wiki/Brontotheriidae",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "brontotheres",
+    "alt": "A huge skeleton with two blunt horns on the nose",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/36b89f711-be97-444f-b37d-7a24400c7b0b"
+  },
+  "review": "draft"
+}

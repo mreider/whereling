@@ -1,0 +1,405 @@
+{
+  "id": "sydney-acacia",
+  "specimen": "sydney-acacia",
+  "wing": "invaders",
+  "name": "Golden wreath wattle",
+  "scientific": "Acacia saligna",
+  "question": "Where has the golden wreath wattle spread?",
+  "tag": "Australia doesn't count",
+  "rule": "Places outside Australia where it now grows wild.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "It was planted to hold back the sand, and spread.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "It was planted to hold back the sand, and spread.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It was planted to hold back the sand, and spread.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "It was planted to hold back the sand, and spread.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "It has spread in the dry lands by the sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "It has spread in the dry lands by the sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has spread in the dry lands by the sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has spread here too.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It has spread here too.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It has spread here too.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "It crossed the sea from Australia.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "It has spread far from its home.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 4,
+      "why": "It has spread far from its home.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AO",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BI",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GM",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MU",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NE",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "It is planted here, or a register lists it, but we could not confirm that it has gone wild.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "AU",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It was brought to South Africa in the 1800s to hold the sand and to tan leather. Now it pushes out the native plants.",
+  "fact": {
+    "text": "Its seeds can survive a fire.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Acacia%20saligna",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Acacia saligna",
+      "url": "https://en.wikipedia.org/wiki/Acacia_saligna",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sydney-acacia",
+    "alt": "Round, fluffy yellow flowers",
+    "credit": "Billie",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/725033780"
+  },
+  "review": "draft"
+}

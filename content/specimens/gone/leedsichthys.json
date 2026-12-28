@@ -1,0 +1,88 @@
+{
+  "id": "leedsichthys",
+  "specimen": "leedsichthys",
+  "wing": "gone",
+  "name": "Leedsichthys",
+  "scientific": "Leedsichthys",
+  "question": "Where has the giant fish Leedsichthys been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Leedsichthys found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It was found in the dry north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "It was found here too, in rock from an old sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CH",
+      "why": "Only marks in the old sea floor were found, and nobody is sure who made them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was one of the largest fish ever. But it ate only plankton, the tiny life that drifts in the sea.",
+  "fact": {
+    "text": "Some of its bones were first taken for those of a Stegosaurus kind of dinosaur.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leedsichthys",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Leedsichthys",
+      "url": "https://en.wikipedia.org/wiki/Leedsichthys",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "leedsichthys",
+    "alt": "A drawing of a giant fish with a wide open mouth, next to small fish",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

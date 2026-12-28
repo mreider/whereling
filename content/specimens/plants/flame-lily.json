@@ -1,0 +1,468 @@
+{
+  "id": "flame-lily",
+  "specimen": "flame-lily",
+  "wing": "plants",
+  "name": "Flame lily",
+  "scientific": "Gloriosa superba",
+  "question": "Where does the flame lily grow wild?",
+  "tag": "Garden ones don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "ZW",
+      "level": 1,
+      "why": "It is the national flower.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "It grows wild in west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "It grows wild in central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "It grows wild in central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "It grows wild in central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "It grows wild in central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 3,
+      "why": "It grows wild in central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "It grows wild in central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It grows wild here, next to Kenya.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "It grows wild in Asia too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It grows wild in Asia too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It grows wild in Asia too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It grows wild in Asia too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It grows wild in Asia too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "It grows wild in Asia too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "It grows wild in Asia too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It grows wild in Asia too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "It grows even on these tiny islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It grows in the warm south.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "It has reached this island country.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 4,
+      "why": "It has reached this island country.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "Few would guess that it grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "Few would guess that it grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SD",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "Kew lists this country together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "Kew lists this country together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ST",
+      "why": "Kew lists this island together with others.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "AU",
+      "why": "It grows wild here, but people brought it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is the flower of Zimbabwe, and also of Tamil Nadu, a state in India.",
+  "fact": {
+    "text": "It climbs by the tips of its leaves. They curl around other plants.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gloriosa superba",
+      "url": "https://en.wikipedia.org/wiki/Gloriosa_superba",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "flame-lily",
+    "alt": "A red and yellow flower with wavy petals that bend back",
+    "credit": "Nickson De lira",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/727791204"
+  },
+  "review": "draft"
+}

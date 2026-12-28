@@ -7,7 +7,7 @@
 A record looks like this:
   @ id | Name | Scientific name | Question | Tag
   rule: what counts
-  data: mdd Panthera_onca          (or gbif, wcvp, griis, pbdb, mcs; several names split by commas)
+  data: mdd Panthera_onca          (or gbif, wcvp, griis, pbdb, mcs, or line lat 23.436; several names split by commas)
   wiki: Jaguar, Another page
   1: BR MX                         level, then countries, and a {proof} if the text is not plain
   3: AR = why {proof}
@@ -35,6 +35,7 @@ DATASETS = {
     "griis": ("GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)", "https://zenodo.org/records/6348164", "CC BY 4.0", "A register lists it, but we could not confirm it living wild here."),
     "pbdb": ("Paleobiology Database", "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=", "CC BY 4.0", "Only doubtful fossils are on record."),
     "mcs": ("USGS Mineral Commodity Summaries 2026", "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf", "Public domain", ""),
+    "line": ("Natural Earth country shapes", "https://www.naturalearthdata.com/", "Public domain", "The line only touches this country, or misses it by very little."),
 }
 PLACE = re.compile(r"native|found|occur|inhabit|range|live|distribut|population|present|extend|introduc|establish|coloni|breed|nest|feral|wild|widespread|spread|invasive|mine|deposit|produc|fossil|specimen|remain|record|discover|species|\*", re.I)
 wrong = []

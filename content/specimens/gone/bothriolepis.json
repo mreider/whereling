@@ -1,0 +1,213 @@
+{
+  "id": "bothriolepis",
+  "specimen": "bothriolepis",
+  "wing": "gone",
+  "name": "Bothriolepis",
+  "scientific": "Bothriolepis",
+  "question": "Where has the armored fish Bothriolepis been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Bothriolepis found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "It lived in the rivers and bays of this region.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "It lived in the rivers and bays of this region.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It lived in the rivers and bays of this region.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "It lived in the rivers and bays of this region.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It was found in several places here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "It was found in Greenland.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "It was found in a road cut near the south coast.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 4,
+      "why": "It was found here too, in rock from an old coast.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "It was found here too, in rock from an old coast.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EE",
+      "why": "It probably lived here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It probably lived here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It probably lived here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It probably lived here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It probably lived here too, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Bony armor covered its head and chest. It fed on the bottom, on bits of dead plants and animals.",
+  "fact": {
+    "text": "There were over 60 kinds, and most were about 30 centimeters long.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bothriolepis",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Bothriolepis",
+      "url": "https://en.wikipedia.org/wiki/Bothriolepis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bothriolepis",
+    "alt": "The armor of a small fish, seen from above",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3fdec8657-3608-4512-9c74-207adcdd768c"
+  },
+  "review": "draft"
+}

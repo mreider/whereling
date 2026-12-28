@@ -1,0 +1,657 @@
+{
+  "id": "goldfish",
+  "specimen": "goldfish",
+  "wing": "invaders",
+  "name": "Goldfish",
+  "scientific": "Carassius auratus",
+  "question": "Where have goldfish gone wild?",
+  "tag": "Fish tanks don't count",
+  "rule": "Places outside East Asia where they now live in ponds, rivers and lakes.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "They live in lakes and rivers here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "They live in lakes and rivers here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "They live in lakes and rivers here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "They live in lakes and rivers here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "Escaped pets have made themselves at home here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Escaped pets have made themselves at home here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Escaped pets have made themselves at home here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Escaped pets have made themselves at home here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Escaped pets have made themselves at home here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "Escaped pets have made themselves at home here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 4,
+      "why": "Few would guess that they live wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "Few would guess that they live wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 4,
+      "why": "Few would guess that they live wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "Few would guess that they live wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "Few would guess that they live wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 4,
+      "why": "Few would guess that they live wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 4,
+      "why": "Few would guess that they live wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "They came here long ago, or are close to home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "They came here long ago, or are close to home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "They came here long ago, or are close to home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "They came here long ago, or are close to home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "They came here long ago, or are close to home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "They came here long ago, or are close to home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "Wild relatives live here, and are easy to mix up with them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Wild relatives live here, and are easy to mix up with them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Wild relatives live here, and are easy to mix up with them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "Wild relatives live here, and are easy to mix up with them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "Wild relatives live here, and are easy to mix up with them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "Wild relatives live here, and are easy to mix up with them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "This is their home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "They come from a dull, gray fish. People in China chose the red and gold ones over 1,000 years ago.",
+  "fact": {
+    "text": "The biggest was thought to be almost half a meter long.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Carassius%20auratus",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Goldfish",
+      "url": "https://en.wikipedia.org/wiki/Goldfish",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "goldfish",
+    "alt": "An orange goldfish",
+    "credit": "Carrie Seltzer",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/699474192"
+  },
+  "review": "draft"
+}

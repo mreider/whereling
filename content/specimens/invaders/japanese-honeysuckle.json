@@ -1,0 +1,521 @@
+{
+  "id": "japanese-honeysuckle",
+  "specimen": "japanese-honeysuckle",
+  "wing": "invaders",
+  "name": "Japanese honeysuckle",
+  "scientific": "Lonicera japonica",
+  "question": "Where has Japanese honeysuckle spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside East Asia where it now grows wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It has spread here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "It grows wild in Latin America now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "It grows wild in Latin America now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It grows wild in Latin America now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It grows wild in Latin America now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "It grows wild in Latin America now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It grows wild in Latin America now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "It grows wild in Latin America now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "It has spread on this island.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "It has spread on this island.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 3,
+      "why": "It has spread on this island.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 4,
+      "why": "It has reached Africa.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "It has reached Africa.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 4,
+      "why": "It has reached Africa.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 4,
+      "why": "It has reached this small island country.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "It has reached this small island country.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 4,
+      "why": "It has reached this small island country.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 4,
+      "why": "It has reached this small island country.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AM",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MT",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MH",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MU",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NI",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RW",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FM",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It likes places that have been disturbed, such as roadsides. In 46 US states it counts as a weed.",
+  "fact": {
+    "text": "The flowers smell of vanilla. They open white and fade to yellow.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Lonicera%20japonica",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lonicera japonica",
+      "url": "https://en.wikipedia.org/wiki/Lonicera_japonica",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "japanese-honeysuckle",
+    "alt": "White and yellow flowers with long, thin threads",
+    "credit": "Tommy Forrest",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/611741936"
+  },
+  "review": "draft"
+}

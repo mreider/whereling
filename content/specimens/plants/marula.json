@@ -1,0 +1,334 @@
+{
+  "id": "marula",
+  "specimen": "marula",
+  "wing": "plants",
+  "name": "Marula tree",
+  "scientific": "Sclerocarya birrea",
+  "question": "Where does the marula tree grow wild?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "It grows in the dry parts of west Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "It grows in the dry parts of central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "It grows in the dry parts of central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "It grows in the dry parts of central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "It grows in the dry parts of central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "It grows in the dry parts of east Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It grows in the dry parts of east Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "It grows in the dry parts of east Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "People here call it birr.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 3,
+      "why": "People here call it birr.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 4,
+      "why": "It crossed the sea to this island.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 4,
+      "why": "It grows on these small islands.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SD",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LS",
+      "why": "Our sources do not list it here, but it grows nearby.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "Our sources do not list it here, but it grows nearby.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "Our sources do not list it here, but it grows nearby.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Many people know it from South Africa. But it grows across the dry parts of Africa, as far west as Senegal.",
+  "fact": {
+    "text": "The fruit is made into beer and a creamy drink.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sclerocarya birrea",
+      "url": "https://en.wikipedia.org/wiki/Sclerocarya_birrea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "marula",
+    "alt": "A wide tree on dry grassland",
+    "credit": "Andrew Deacon",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/700642384"
+  },
+  "review": "draft"
+}

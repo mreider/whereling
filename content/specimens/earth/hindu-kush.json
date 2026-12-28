@@ -1,0 +1,100 @@
+{
+  "id": "hindu-kush",
+  "specimen": "hindu-kush",
+  "wing": "earth",
+  "name": "The Hindu Kush",
+  "question": "Which countries share the Hindu Kush?",
+  "tag": "Other mountains don't count",
+  "rule": "Countries with part of the Hindu Kush mountains.",
+  "countries": [
+    {
+      "code": "AF",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "The range reaches its far southeast.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "The range starts close to the point where the borders meet.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IN",
+      "why": "In spite of the name, the range is not here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "It is close, but the range does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It is close, but the range does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "It is close, but the range does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "It is close, but the range does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is the western end of the great mountains of Asia. Its highest peak is over 7,700 meters.",
+  "fact": {
+    "text": "Nobody is sure where the name comes from. One idea is \"sparkling snows of India\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hindu Kush",
+      "url": "https://en.wikipedia.org/wiki/Hindu_Kush",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hindu-kush",
+    "alt": "A drawing of high, bare, brown mountains and a small river",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

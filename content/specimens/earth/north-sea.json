@@ -1,0 +1,114 @@
+{
+  "id": "north-sea",
+  "specimen": "north-sea",
+  "wing": "earth",
+  "name": "The North Sea",
+  "question": "Which countries are on the North Sea?",
+  "tag": "Rivers don't count",
+  "rule": "Countries with a shore on the North Sea.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has only a short coast here, around Dunkirk.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SE",
+      "why": "Some count the waters off its west coast as part of this sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IE",
+      "why": "It has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "It has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "It has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "In the Ice Age, most of it was dry land. We call that lost land Doggerland.",
+  "fact": {
+    "text": "A dinosaur bone was once found deep below its floor. It was the deepest ever found.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: North Sea",
+      "url": "https://en.wikipedia.org/wiki/North_Sea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "north-sea",
+    "alt": "A map drawing of an open sea between islands and flat coasts",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

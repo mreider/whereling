@@ -1,0 +1,369 @@
+{
+  "id": "fountain-grass",
+  "specimen": "fountain-grass",
+  "wing": "invaders",
+  "name": "Crimson fountain grass",
+  "scientific": "Cenchrus setaceus",
+  "question": "Where has crimson fountain grass spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside Africa and southwestern Asia where it now grows wild.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "why": "It has spread on the Canary Islands and in the south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It is an invader here, though it comes from farther north in Africa.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "It has escaped from gardens here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has spread on New Caledonia, in the Pacific.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "It has reached this Pacific country.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 3,
+      "why": "It has reached this Pacific country.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 4,
+      "why": "It has spread south from its home.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 4,
+      "why": "It has spread south from its home.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AE",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It may be at home here, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "KE",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "This is its home, or near it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "People plant it for its looks. It grows fast and needs little water, so it soon escapes.",
+  "fact": {
+    "text": "It makes wildfires worse, and it copes with fire well itself.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Cenchrus%20setaceus",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cenchrus setaceus",
+      "url": "https://en.wikipedia.org/wiki/Cenchrus_setaceus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fountain-grass",
+    "alt": "A clump of grass with long, fluffy, pale spikes",
+    "credit": "AllyP",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/615751519"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "brachiosaurs",
+  "specimen": "brachiosaurs",
+  "wing": "gone",
+  "name": "Brachiosaurs",
+  "scientific": "Brachiosauridae",
+  "question": "Where have brachiosaurs been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any brachiosaurid found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "Bones were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Bones were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "Bones were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 4,
+      "why": "Two of their teeth were found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CO",
+      "why": "One was named from here, but some put it in another group.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "A find is on record, but others say that none lived in East Asia.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "A find is on record, but others say that none lived in East Asia.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "A find is on record, but others say that none lived in East Asia.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Their long necks let them reach the tops of trees. They could eat leaves 14 meters above the ground.",
+  "fact": {
+    "text": "Brachiosaurus was once thought to be the largest land animal ever.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brachiosauridae",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Brachiosauridae",
+      "url": "https://en.wikipedia.org/wiki/Brachiosauridae",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "brachiosaurs",
+    "alt": "A drawing of a huge dinosaur with a very long neck, beside tall trees",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

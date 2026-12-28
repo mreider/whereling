@@ -1223,3 +1223,460 @@ disputed: JO SY IL PS LB GE AZ TJ AE QA BH KG = It lived in this part of the wor
 story: Princes in India once kept cheetahs to hunt with. Now the last wild ones in Asia live in Iran. {only known surviving population being Iran}
 fact: Asian and African cheetahs split more than 30,000 years ago. {32,000 and 67,000 years ago}
 alt: A cheetah
+
+@ pachycephalosaurs | Dome-headed dinosaurs | Pachycephalosauridae | Where have dome-headed dinosaurs been found? | Museum fossils don't count
+rule: Fossils of any pachycephalosaurid found inside today's borders. Museum displays do not count.
+data: pbdb Pachycephalosauridae
+wiki: Pachycephalosauria
+1: US
+2: CA MN
+3: CN = Bones were found in Inner Mongolia. {data}
+4: MX = A piece turned up in the north. {data}
+disputed: JP DE KG = An odd find here may be an early relative. {Japan might also represent a basal pachycephalosaur ++ Germany}
+out: GB MG = Bones from here were put in this group, but turned out to be from other dinosaurs. {recently been shown to actually be theropods}
+story: Most finds are just the thick top of the skull. People long thought they fought by butting heads. {isolated skull fragments are the only bones ++ used in head-butting}
+fact: Their group name comes from the Greek for "thick headed lizards". {'thick headed lizards'}
+alt: A gray skull with a high, round dome and small bumps, from above
+
+@ therizinosaurs | Therizinosaurs | Therizinosauridae | Where have therizinosaurs been found? | Museum fossils don't count
+rule: Fossils of any therizinosaurid found inside today's borders. Museum displays do not count.
+data: pbdb Therizinosauridae
+wiki: Therizinosauridae
+1: MN
+2: CN US
+3: JP = Several finds were made here, from Kyushu to Hokkaido. {data}
+3: KZ = A find was made by the old Aral Sea. {data}
+4: RU TJ = One find is on record here. {data}
+disputed: PL MA = Only footprints were found here, and nobody can be sure who made them. {four-toed tracks were found in Poland ++ Morocco}
+story: They stood on two thick legs, and had long arms with huge claws and a round belly. {broad and rounded belly ++ elongated hand claws}
+fact: The biggest, Therizinosaurus, was about 10 meters long. {about 10 m}
+alt: A drawing of the bones of a hand with three very long claws
+
+@ hadrosaurs | Duck-billed dinosaurs | Hadrosauridae | Where have duck-billed dinosaurs been found? | Museum fossils don't count
+rule: Fossils of any hadrosaurid found inside today's borders. Museum displays do not count.
+data: pbdb Hadrosauridae
+wiki: Hadrosauridae
+1: US CA
+2: CN MN MX
+3: ES FR = Some came from Asia, when Europe was a group of islands. {migrated into the European Ibero-Armorican Island}
+3: AR RU JP = They were found here too. {data}
+3: KZ UZ TJ KG = They lived in this part of Asia too. {data}
+4: BE NL = They were found in the chalk around Maastricht. {data}
+4: MA = They must have crossed the sea to get to Africa. {data}
+4: BO BR LA = Few would guess that they were found here. {data}
+disputed: RO IT DE SI KR UA = Close relatives were found here, but our sources list no true ones. {data|Europe}
+story: Their flat snout looks like the beak of a duck. They were the main plant eaters of their time in North America and Asia. {flat duck-bill appearance ++ most dominant herbivores}
+fact: Their teeth stood packed in blocks, and worked like a grinding stone. {effective grinding surfaces}
+alt: The long, flat skull of a duck-billed dinosaur
+
+@ brachiosaurs | Brachiosaurs | Brachiosauridae | Where have brachiosaurs been found? | Museum fossils don't count
+rule: Fossils of any brachiosaurid found inside today's borders. Museum displays do not count.
+data: pbdb Brachiosauridae
+wiki: Brachiosauridae
+1: US
+2: TZ PT
+3: GB FR ES = Bones were found here too. {data}
+4: ZA ZW NE ET = One find is on record here. {data}
+4: LB = Two of their teeth were found here. {two isolated teeth found in lower Cretaceous sediments of Lebanon}
+disputed: CO = One was named from here, but some put it in another group. {Padillasaurus leivaensis was discovered in Colombia}
+disputed: CN JP KR = A find is on record, but others say that none lived in East Asia. {no brachiosaurid remains have been uncovered in East Asia}
+story: Their long necks let them reach the tops of trees. They could eat leaves 14 meters above the ground. {graze from treetops up to a height of about 14 m}
+fact: Brachiosaurus was once thought to be the largest land animal ever. {once thought to be the largest land animal}
+alt: A drawing of a huge dinosaur with a very long neck, beside tall trees
+
+@ nodosaurs | Nodosaurs | Nodosauridae | Where have nodosaurs been found? | Museum fossils don't count
+rule: Fossils of any nodosaurid found inside today's borders. Museum displays do not count.
+data: pbdb Nodosauridae
+wiki: Nodosauridae
+1: US CA
+2: GB
+3: ES FR RO HU AT = Smaller kinds lived on the islands that are now Europe. {data}
+3: CN MX = They were found here too. {data}
+3: DE JP KZ RU = Only a little has been found here. {data}
+4: AR = It is one of only a few armored dinosaurs from this far south. {Argentina}
+disputed: NZ MG BR = One small find is on record, but it may be from another group. {data}
+disputed: AU = Armored dinosaurs were found here, but most scientists put them in another group. {ankylosaur}
+story: They had bony plates and spikes, but no club on the tail like their cousins had. {lacked mace-like tail clubs}
+fact: One was found with its skin and all its armor still in place. {nearly complete set of armor in life position}
+alt: A drawing of a wide, low dinosaur with bony plates and side spikes
+
+@ azhdarchids | Azhdarchid pterosaurs | Azhdarchidae | Where have the giant azhdarchid pterosaurs been found? | Museum fossils don't count
+rule: Fossils of any azhdarchid, the family of the largest flying animals, found inside today's borders.
+data: pbdb Azhdarchidae
+wiki: Azhdarchidae
+1: US
+2: MA RO CN
+3: CA MN = They were found with the last great dinosaurs. {data}
+3: FR ES HU AT GB = They were found here too. {data}
+3: UZ KZ TJ = The first kind to give the family its name comes from this region. {data|Azhdarcho}
+3: RU JP AR = They flew here too. {data}
+4: JO IL AM = A find was made here, in rock from an old sea. {data}
+story: These were the largest animals that ever flew. Some had wings 10 to 12 meters across. {largest flying animals discovered ++ 10–12 m}
+fact: The family is named after a dragon from Persian myths. {dragon-like creature in Persian mythology}
+alt: A drawing of a giant pterosaur, taller than the big dinosaur and the person beside it
+
+@ rhamphorhynchus | Rhamphorhynchus | Rhamphorhynchus | Where has Rhamphorhynchus been found? | Museum fossils don't count
+rule: Fossils of Rhamphorhynchus found inside today's borders. Museum displays do not count.
+data: pbdb Rhamphorhynchus
+wiki: Rhamphorhynchus
+1: DE
+2: GB
+3: PT = Loose teeth were found here. {Scattered teeth}
+4: TZ = Pieces were found in the south, near giant dinosaurs. {England, Tanzania, and Spain}
+disputed: ES = Pieces that may belong to it were found here. {possibly belonging to Rhamphorhynchus have been found in England, Tanzania, and Spain}
+disputed: FR CH = It lived close by, but our sources list no finds. {data|Germany}
+story: This flying reptile caught fish. Some fossils still have the last meal in the stomach. {fish and cephalopod remains are frequently found}
+fact: Its long tail ended in a small, flat paddle. The shape changed as it grew up. {tail vane became diamond-shaped}
+alt: A fossil of a small pterosaur with a long tail
+
+@ rhynchosaurs | Rhynchosaurs | Rhynchosauria | Where have rhynchosaurs been found? | Museum fossils don't count
+rule: Fossils of any rhynchosaur found inside today's borders. Museum displays do not count.
+data: pbdb Rhynchosauria
+wiki: Rhynchosaur
+1: BR AR
+2: GB IN
+3: US CA = They were found here, but are rare. {data}
+3: ZA TZ ZW MG = They were common in the south of the old supercontinent. {southern Gondwanan part of Pangaea}
+4: PL = One find is on record here. {data}
+story: At some places, half of all the fossils are rhynchosaurs. {accounting for 40 to 60% of specimens}
+fact: They had a beak in front and rows of grinding teeth behind it. {broad tooth plates, with multiple rows of grinding teeth}
+alt: A drawing of a skull with a beak that curves down and rows of small teeth
+
+@ phytosaurs | Phytosaurs | Phytosauria | Where have phytosaurs been found? | Museum fossils don't count
+rule: Fossils of any phytosaur found inside today's borders. Museum displays do not count.
+data: pbdb Phytosauria, Parasuchidae
+wiki: Phytosaur
+1: US DE
+2: IN
+2: PL GB MA {data}
+3: CH FR IT AT LU LT = They swam in rivers here, when Europe was warm and dry. {data}
+3: BR TH = They were found here too. {Thailand, Brazil}
+3: MG ZW = They were found here, in the south of Africa. {data}
+3: CA CN PT = Only a little has been found here. {data}
+4: DK = Bones were found in Greenland. {Greenland and Madagascar}
+4: TR DZ = Few would guess that they were found here. {data}
+story: They look just like crocodiles, but they are not. The two only came to look alike by living in the same way. {remarkable resemblance to modern crocodilians}
+fact: The name means "plant lizard". That was a mistake: people first took them for plant eaters. {plant lizard ++ mistakenly thought to belong to plant-eaters}
+alt: A long, narrow skull with many teeth, like that of a crocodile
+
+@ aetosaurs | Aetosaurs | Aetosauria | Where have aetosaurs been found? | Museum fossils don't count
+rule: Fossils of any aetosaur found inside today's borders. Museum displays do not count.
+data: pbdb Stagonolepididae
+wiki: Aetosaur
+1: US
+2: DE AR
+3: GB PL IT = They were found here too. {Scotland, Poland, and Italy}
+3: BR CL = They lived in this part of South America too. {Argentina, Brazil, and Chile}
+3: IN = They were found here too. {Africa, and India}
+4: MA DZ = Pieces of their armor were found here. {Timesgadiouine Formation in Morocco ++ Algeria}
+4: DK = They were found in Greenland, on the cold east coast. {east coast of Greenland}
+disputed: MG ZA = Reports from here are probably mistakes. {Madagascar are based on probable crocodylomorph scutes ++ South Africa are also unsubstantiated}
+story: They were covered in bony armor, and mostly ate plants. Crocodiles are among their closest living relatives. {heavily armored reptiles ++ more closely related to crocodilians}
+fact: The name means "eagle lizard". {"eagle"}
+alt: A drawing of a long, low, green reptile with rows of bony plates
+
+@ pareiasaurs | Pareiasaurs | Pareiasauria | Where have pareiasaurs been found? | Museum fossils don't count
+rule: Fossils of any pareiasaur found inside today's borders. Museum displays do not count.
+data: pbdb Pareiasauria
+wiki: Pareiasaur
+1: ZA RU
+2: CN
+2: GB = The spiny Elginia was found in Scotland. {data}
+3: DE NE = They were found here too. {data}
+3: TZ ZM MA = They were found here, when the continents were still joined. {data}
+4: IT BR = One or a few finds were made here. {data}
+story: They were the largest reptiles of their time. Some weighed over a tonne. {largest reptiles of the Permian, some reaching sizes over 1 tonne}
+fact: The name means "cheek lizards". {"cheek lizards"}
+alt: A wide skull covered in deep grooves, with bumps around the edge
+
+@ xiphactinus | Xiphactinus | Xiphactinus | Where has the giant fish Xiphactinus been found? | Museum fossils don't count
+rule: Fossils of Xiphactinus found inside today's borders. Museum displays do not count.
+data: pbdb Xiphactinus
+wiki: Xiphactinus
+1: US
+2: CA
+3: AU = It was found here too. {Europe, Australia}
+4: VE AR = It was found here too, far to the south. {Venezuela and the Salamanca Formation in Argentina}
+4: DE = One find is on record here. {data}
+disputed: GB FR CZ BE NL SE = It lived in the sea over Europe, but our sources do not name this country. {as well as Europe}
+story: One swallowed a fish almost 2 meters long, and died. Both turned to stone, one inside the other. {Fish-Within-A-Fish ++ 1.9 m long}
+fact: That fossil is on show in Kansas. {Hays, Kansas}
+alt: The skeleton of a very big fish
+
+@ bothriolepis | Bothriolepis | Bothriolepis | Where has the armored fish Bothriolepis been found? | Museum fossils don't count
+rule: Fossils of Bothriolepis found inside today's borders. Museum displays do not count.
+data: pbdb Bothriolepis
+wiki: Bothriolepis
+1: CA
+2: US GB AU
+3: LV LT RU BY = It lived in the rivers and bays of this region. {data}
+3: CN = It was found in several places here. {data}
+3: IE BE PL KZ = It was found here too. {data}
+4: DK = It was found in Greenland. {data}
+4: ZA = It was found in a road cut near the south coast. {Waterloo Farm}
+4: CO VE = It was found here too, in rock from an old coast. {Boyacá, Colombia|data}
+disputed: EE NO TR IR VN = It probably lived here too, but our sources do not settle it. {all around the world}
+story: Bony armor covered its head and chest. It fed on the bottom, on bits of dead plants and animals. {detritivores}
+fact: There were over 60 kinds, and most were about 30 centimeters long. {over 60 species ++ around 30 cm}
+alt: The armor of a small fish, seen from above
+
+@ sigillaria | Sigillaria | Sigillaria | Where has the coal forest tree Sigillaria been found? | Museum fossils don't count
+rule: Fossils of Sigillaria found inside today's borders. Museum displays do not count.
+data: pbdb Sigillaria
+wiki: Sigillaria
+1: GB US
+2: DE CA
+3: ES UA CN = It was found in or near the coal fields here. {data}
+4: KR KP = It was found here too. {China, Korea}
+4: TZ ZW = It was found here, far from the big coal forests. {Tanzania and Zimbabwe}
+4: IQ OM = Few would guess that this swamp tree was found here. {data}
+disputed: FR BE NL PL CZ AT CH IT PT TR RU BG RO = The great coal forests grew here too, but our sources do not list a find. {data|Carboniferous}
+story: Its trunk was probably green. Its leaves looked like grass. {probably green ++ grasslike leaves}
+fact: It was no kin to today's trees. Its nearest living relatives are small water plants called quillworts. {modern quillworts}
+alt: A stone with rows of small, neat leaf marks
+
+@ archaeopteris | Archaeopteris | Archaeopteris | Where has the early tree Archaeopteris been found? | Museum fossils don't count
+rule: Fossils of Archaeopteris found inside today's borders. Museum displays do not count.
+data: pbdb Archaeopteris
+wiki: Archaeopteris
+1: US
+2: CA
+3: IE BE DE = It was found here too. {data}
+4: MA = One find is on record here. {data}
+4: ZA = It was found near the south coast. {South Africa}
+4: UA = Wood that turned to stone was found in the east. {Donets Basin}
+disputed: GB CN AU NO LV VE FR PL AR DK = It grew almost everywhere, but our sources do not settle this country. {global distribution}
+story: It was one of the first trees, 385 million years ago. For over 100 years, people took it for a fern. {385 million years old ++ classified so for over 100 years}
+fact: It was the first plant with deep, wide roots, and they changed the soil. {first plant to produce an extensive root system}
+alt: A stone with the print of leaves like a fern
+
+@ hesperornis | Hesperornis | Hesperornis | Where has the toothed bird Hesperornis been found? | Museum fossils don't count
+rule: Fossils of Hesperornis found inside today's borders. Museum displays do not count.
+data: pbdb Hesperornis
+wiki: Hesperornis
+1: US
+2: CA
+3: RU = One kind was found by the Volga. {one from Russia}
+4: SE = It was found in the far south. {data}
+disputed: KZ GB = Its close relatives were found here. {data|Russia}
+story: This bird had teeth. It lived when the dinosaurs did, and swam with its strong legs. {Hesperornis had teeth as well as a beak ++ powerful hind legs}
+fact: It had almost no wings, and could not fly. {virtually no wings}
+alt: The skeleton of a large bird with a long beak and big feet
+
+@ desmostylus | Desmostylus | Desmostylus | Where has the sea mammal Desmostylus been found? | Museum fossils don't count
+rule: Fossils of Desmostylus found inside today's borders. Museum displays do not count.
+data: pbdb Desmostylus
+wiki: Desmostylus
+1: JP
+1: US
+3: MX = It was found in Baja California. {Baja California Peninsula}
+3: RU = It was found on the island of Sakhalin. {data}
+disputed: CA KR = It lived along the North Pacific, but our sources list no find here. {northern Pacific Rim}
+story: It was a bit like a hippo, but it lived in the shallow sea along the coast. {hippopotamus-like creature ++ shallow water in coastal regions}
+fact: It has no living relatives. Scientists once took it for a sea cow. {described his specimen as a sirenian}
+alt: A tooth made of many round, stacked tubes, seen from above
+
+@ brontotheres | Brontotheres | Brontotheriidae | Where have brontotheres been found? | Museum fossils don't count
+rule: Fossils of any brontothere found inside today's borders. Museum displays do not count.
+data: pbdb Brontotheriidae
+wiki: Brontotheriidae
+1: US
+2: CA MN CN
+3: MM PK = Several finds were made here. {data}
+3: KZ KG JP IN = They lived in this part of Asia too. {data}
+3: RO = The first sure ones from Europe were found here. {first undisputed European brontothere fossils, found in Romania}
+4: KP GE = Few would guess that they were found here. {data}
+4: RU = One find is on record here. {data}
+story: They looked like rhinos, but were closer to horses. Later kinds were among the largest land animals of their time. {superficially rhinoceros-like ++ largest land mammals of the Eocene}
+fact: The name means "thunder beast", after a legend of the Lakota people. {Lakota legends ++ "thunder beasts"}
+alt: A huge skeleton with two blunt horns on the nose
+
+@ coryphodon | Coryphodon | Coryphodon | Where has the early mammal Coryphodon been found? | Museum fossils don't count
+rule: Fossils of Coryphodon found inside today's borders. Museum displays do not count.
+data: pbdb Coryphodon
+wiki: Coryphodon
+1: US
+2: FR GB
+3: CN = A few finds were made here. {Europe, Mongolia, and China}
+3: CA = It lived on Ellesmere Island, when the Arctic was a warm swamp. {Ellesmere Island}
+3: BE = It was found here too. {data}
+4: MN = Only a few finds were made here. {Europe, Mongolia, and China}
+disputed: DE = It lived close by, but our sources list no find. {data|Europe}
+story: It lived in swamps like a hippo, and pulled up plants with its short tusks. {swamps and marshes like a hippopotamus ++ uproot swamp plants}
+fact: It weighed about 500 kilograms, but its brain weighed only 90 grams. {weighing just 90 g}
+alt: A heavy skull seen from below, with wide cheek bones
+
+@ moeritherium | Moeritherium | Moeritherium | Where has the early elephant Moeritherium been found? | Museum fossils don't count
+rule: Fossils of Moeritherium found inside today's borders. Museum displays do not count.
+data: pbdb Moeritherium
+wiki: Moeritherium
+1: EG
+2: LY
+3: DZ = It was found in the desert, which was once wet and green. {data}
+4: ML = One find is on record here. {data}
+disputed: TN MA SD ET = It lived in this region, but our sources list no find. {data|Egypt}
+story: It is an early cousin of elephants, but had no trunk. It lived in and near water. {Moeritherium lacked a trunk ++ feeding on water plants}
+fact: It stood only about 75 centimeters tall. {about 75 cm at the shoulder}
+alt: A long skull seen from below, with rows of teeth
+
+@ amphicyon | Bear-dog | Amphicyon | Where has the bear-dog Amphicyon been found? | Museum fossils don't count
+rule: Fossils of Amphicyon found inside today's borders. Museum displays do not count.
+data: pbdb Amphicyon
+wiki: Amphicyon
+1: US FR
+2: DE ES
+3: PT CH AT SK HU BA = It hunted all over western and central Europe. {Western and Central Europe|data}
+3: PK CN IN = It was found here too. {data}
+3: TR RU GE KZ = It lived this far east too. {data|Kazakhstan}
+4: NA = These are the only sure finds in Africa. {only definitive African remains of Amphicyon}
+4: NP SA MM VN = Few would guess that it was found here. {data|Vietnam ++ Myanmar}
+disputed: EG LY = Finds from here may be from another animal. {remains controversial}
+disputed: CZ RS HR = It lived in this region, but our sources list no find. {Central Europe}
+story: It was not a bear and not a dog. It came from a family of its own, now gone. {bear-like and dog-like features}
+fact: The Frenchman who named it guessed that it had a long, strong tail. {long and very strong tail}
+alt: A long skull with strong teeth, a bit like a bear and a bit like a wolf
+
+@ megantereon | Megantereon | Megantereon | Where has the saber-toothed cat Megantereon been found? | Museum fossils don't count
+rule: Fossils of Megantereon found inside today's borders. Museum displays do not count.
+data: pbdb Megantereon
+wiki: Megantereon
+1: ZA FR
+2: ES IT CN KE
+3: ET TZ GR = It was found here too. {data}
+3: GE = It lived here next to early humans. {Dmanisi in Georgia}
+3: UA RO PK = Only a few finds were made here. {data}
+4: TD = One tooth or bone here could be 7 million years old. {Toros Menalla site of Chad}
+4: TJ = It was found in the mountains of Central Asia. {Tajikistan in Central Asia}
+4: ID = It was found on the island of Java. {Java in Indonesia}
+disputed: US = Finds from Florida may be another cat. {possibly North America}
+disputed: DE = A tooth from here turned out to be from another cat. {now known to belong to the unrelated sabertooth}
+story: It hid, jumped, and drove its long teeth into the neck of its prey. {forcing its saber teeth into the victim's neck}
+fact: It was about as big as a jaguar. The famous Smilodon may have come from it. {around the size of a jaguar ++ possibly the ancestor}
+alt: A cat skull with two very long teeth
+
+@ dinofelis | Dinofelis | Dinofelis | Where has the big cat Dinofelis been found? | Museum fossils don't count
+rule: Fossils of Dinofelis found inside today's borders. Museum displays do not count.
+data: pbdb Dinofelis
+wiki: Dinofelis
+1: ZA KE
+2: ET TZ
+3: CN IN = It was found here too. {both India and China}
+3: ES = One find is on record here. {data}
+3: US = It was found in Texas. {data}
+4: GE AF TD = Few would guess that it was found here. {data}
+disputed: FR UG = It lived in this part of the world, but our sources do not settle it. {widespread in Europe}
+story: It lived in Africa at the same time as our early ancestors. But it seems to have hunted mostly grazing animals. {preferentially hunted grazing animals}
+fact: Its long teeth were flatter than those of lions, but shorter than those of other saber-toothed cats. {longer and more flattened than those of modern cats}
+alt: A drawing of a cat skull with long, flat teeth
+
+@ cave-lion | Cave lion | Panthera spelaea | Where did the cave lion live? | Zoo lions don't count
+rule: Countries where bones of the cave lion have been found, or where our sources say it lived.
+data: pbdb Panthera_spelaea
+wiki: Panthera spelaea
+1: FR DE
+1: RU
+2: GB ES IT {Iberian Peninsula, Italian Peninsula ++ Great Britain}
+2: US = It lived in Alaska. {Alaska}
+3: NL BE = It lived here, when much of the North Sea was dry land. {Scladina Cave in Belgium|data}
+3: KZ GR = It was found here too. {data}
+3: CN = It lived in the northeast. {Northeast China}
+4: JP = It came as far as this. {Northeast China, Japan}
+4: CA = It lived in the north, next to Alaska. {eastern Beringia|Yukon|Bering}
+disputed: KR KP = It may have come this far. {possibly the Korean Peninsula}
+disputed: PL CZ AT CH HU RO BG UA RS HR SI SK LU MD BY PT DK SE MN = It lived in this part of the world, but our sources name no find here. {Central Europe, the East European Plain}
+story: Ice Age people painted it on cave walls in France. The males had little or no mane. {Lascaux and Chauvet Caves ++ males lacked substantial manes}
+fact: It was not quite a lion. The two split at least 500,000 years ago. {approximately 500,000}
+alt: The skull of a very large lion with its jaws open
+
+@ hippidion | Hippidion | Hippidion | Where has the wild horse Hippidion been found? | Museum fossils don't count
+rule: Fossils of Hippidion found inside today's borders. Museum displays do not count.
+data: pbdb Hippidion
+wiki: Hippidion
+1: AR
+2: CL BR
+3: BO PE UY = It was found here too. {data}
+4: VE = A few finds were made here. {remains possibly found in Venezuela}
+disputed: EC = It may have come this far. {Peru and Ecuador}
+disputed: US = Older finds here are probably from its ancestors. {Late Miocene of North America}
+disputed: PY CO PA = It lived in this region, but our sources list no find. {South America}
+story: South America had its own wild horses. They died out about 11,000 years ago, long before Spain brought new ones. {11,000 years ago}
+fact: The name means "little horse". {"little horse"}
+alt: A drawing of a small, brown wild horse with a short mane
+
+@ eremotherium | Eremotherium | Eremotherium | Where has the giant sloth Eremotherium been found? | Museum fossils don't count
+rule: Fossils of Eremotherium found inside today's borders. Museum displays do not count.
+data: pbdb Eremotherium
+wiki: Eremotherium
+1: BR
+2: US MX
+3: EC PE VE = It lived in the warm lowlands here. {data}
+3: PA CR NI HN SV GT = It lived here too, on the bridge between the two Americas. {Central America}
+4: BO = A thigh bone was found high up in the mountains. {Ulloma, Bolivia}
+disputed: CO BZ = It must have lived here, but our sources list no find. {northern South America}
+disputed: AR UY PY = Its close cousin Megatherium lived here instead. {more temperate climes of South America}
+story: This ground sloth was as heavy as an elephant. It could stand on its back legs to reach leaves high up. {comparable to elephants ++ adopting a bipedal posture}
+fact: It was about 6 meters long. {about 6 m}
+alt: A huge, heavy skeleton with long claws
+
+@ megalonyx | Jefferson's ground sloth | Megalonyx | Where has the ground sloth Megalonyx been found? | Museum fossils don't count
+rule: Fossils of Megalonyx found inside today's borders. Museum displays do not count.
+data: pbdb Megalonyx
+wiki: Megalonyx
+1: US
+2: CA
+2: MX
+3: GT HN SV = It came this far south. {data}
+disputed: NI CR = It lived in this region, but our sources list no find. {data|Mexico}
+out: BR AR = Other giant sloths lived here, but not this one. {native to North America}
+story: Thomas Jefferson studied its bones, and thought they came from a giant lion. {more than three times as large as the lion}
+fact: The name means "great claw". {"great-claw"}
+alt: A large claw bone
+
+@ steppe-bison | Steppe bison | Bison priscus | Where did the steppe bison live? | Living bison don't count
+rule: Countries where bones of the steppe bison have been found, or where our sources say it lived.
+data: pbdb Bison_priscus
+wiki: Steppe bison
+1: RU
+2: US = It lived in Alaska, and moved south from there. {Beringia in North America}
+2: DE FR {Lascaux}
+2: CA = Bones were found near Whitehorse, in the Yukon. {Whitehorse, Yukon}
+3: IT = A nearly whole skull was found in the north. {Lombardy, northern Italy}
+3: BE NL HU KZ = It was found here too. {data}
+3: UA = It ate the grass of the wide plains here. {Ukrainian steppe bison}
+4: GR SY = One find is on record here. {data}
+disputed: ES CN GB PL CZ AT CH RO RS SK MN DK SE HR BG MD BY LT LV EE = The cold grassland it lived on reached here, but our sources name no sure find. {stretching from Spain to Canada}
+story: Ice Age people painted it in the caves of France. In 2016, a frozen tail was found in Siberia. {Lascaux ++ frozen bison tail}
+fact: The horns of the early ones could be 2 meters from tip to tip. {1.4-2.1 m tip to tip}
+alt: A bison skull with long, curved horns
+
+@ leedsichthys | Leedsichthys | Leedsichthys | Where has the giant fish Leedsichthys been found? | Museum fossils don't count
+rule: Fossils of Leedsichthys found inside today's borders. Museum displays do not count.
+data: pbdb Leedsichthys
+wiki: Leedsichthys
+1: GB
+2: FR DE {England, France, Germany}
+3: CL = It was found in the dry north. {Oxfordian of Chile}
+4: AR = It was found here too, in rock from an old sea. {Germany, Argentina and Chile}
+disputed: CH = Only marks in the old sea floor were found, and nobody is sure who made them. {ancient sea floors in Switzerland}
+story: It was one of the largest fish ever. But it ate only plankton, the tiny life that drifts in the sea. {amongst the largest fish to have ever lived ++ filtered plankton from water}
+fact: Some of its bones were first taken for those of a Stegosaurus kind of dinosaur. {mistaken for bones belonging to stegosaurian dinosaurs}
+alt: A drawing of a giant fish with a wide open mouth, next to small fish
+
+@ cave-hyena | Cave hyena | Crocuta spelaea | Where did the cave hyena live? | Living hyenas don't count
+rule: Countries where bones of the cave hyenas of Europe and Asia have been found, or where our sources say they lived.
+data: pbdb Crocuta_crocuta_spelaea, Crocuta_spelaea
+wiki: Cave hyena
+1: GB FR DE
+2: RU ES CN {Iberian Peninsula, Britain and Ireland ++ northern China}
+3: IE NL GR = It was found here too. {Britain and Ireland|data}
+3: KZ MN UZ = It lived on the plains of Central Asia. {Mongolia ++ Uzbekistan}
+3: AZ = It lived in the Caucasus. {Azerbaijan in the Caucasus}
+3: KP = It lived this far east. {North Korea}
+4: TH KH LA = It lived even here, in the warm south. {Cambodia and Laos}
+4: TW = It lived here when the island was joined to China. {Taiwan in southern China}
+disputed: IL SA IR = Hyenas lived here in the Ice Age, but not everyone counts them as cave hyenas. {Nefud Desert}
+disputed: ZA = One find is on record, but those in Africa were spotted hyenas. {African spotted hyena}
+disputed: PT IT BE CH AT CZ SK PL HU RO BG UA RS HR SI KR JP GE AM TR = It lived in this part of the world, but our sources name no find here. {Iberian Peninsula|Europe}
+story: It hunted wild horses and bison, and shared Europe with Neanderthals and people like us. {wild horse, steppe bison ++ alongside both Neanderthals and modern humans}
+fact: It did not always live in caves. Some of its dens were out in the open. {open-air dens}
+alt: An old drawing of a large hyena skull with strong teeth

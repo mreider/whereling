@@ -298,9 +298,16 @@ def plain(t):
     return html.unescape(re.sub(r"^\s*[|!][-}]?.{0,3}$|^[|!]", "", t, flags=re.M)).replace("\xa0", " ").strip()
 
 
+@functools.cache
+def _pages(changed):
+    return json.loads((CACHE / "pages.json").read_text())
+
+
 def wiki(title):
-    prefetch([title])
-    name, text = json.loads((CACHE / "pages.json").read_text())[title]
+    store = CACHE / "pages.json"
+    if not store.exists() or title not in _pages(store.stat().st_mtime_ns):
+        prefetch([title])
+    name, text = _pages(store.stat().st_mtime_ns)[title]
     assert text, title
     return name, text
 
@@ -342,4 +349,49 @@ def find_mentions(text):
                 if code == "MX" and "New Mexico" in s and not re.search(r"(?<!New )Mexico", s) or code == "CD" and "Republic of the Congo" in s and "Democratic" not in s and "DRC" not in s:
                     continue
                 out.setdefault(code, []).append(s.strip())
+    return out
+
+
+@functools.cache
+def _shapes():
+    """{country name: rings} from the Natural Earth shapes that the game map uses too."""
+    topo = json.loads((ROOT / "node_modules/world-atlas/countries-10m.json").read_text())
+    (sx, sy), (tx, ty) = topo["transform"]["scale"], topo["transform"]["translate"]
+    arcs = []
+    for arc in topo["arcs"]:
+        x = y = 0
+        pts = []
+        for dx, dy in arc:
+            x, y = x + dx, y + dy
+            pts.append((x * sx + tx, y * sy + ty))
+        arcs.append(pts)
+    out = {}
+    for g in topo["objects"]["countries"]["geometries"]:
+        polys = g["arcs"] if g["type"] == "MultiPolygon" else [g["arcs"]]
+        rings = [[p for i in ring for p in (arcs[i] if i >= 0 else arcs[~i][::-1])] for poly in polys for ring in poly]
+        out[g["properties"]["name"]] = rings
+    return out
+
+
+
+MAP_NAMES = {"Dem. Rep. Congo": "CD", "United States of America": "US", "W. Sahara": "MA", "Bosnia and Herz.": "BA", "Central African Rep.": "CF", "S. Sudan": "SS", "eSwatini": "SZ"}
+
+
+def line(spec):
+    """Countries whose land a straight line on the map crosses. spec is "lat 23.436" or "lon 0". Small gaps under 2 km are marked unsure."""
+    axis, at = spec.split()
+    k, at, out = (1 if axis == "lat" else 0), float(at), {}
+    for country, rings in _shapes().items():
+        cuts = []
+        for ring in rings:
+            for a, b in zip(ring, ring[1:]):
+                if (a[k] < at) != (b[k] < at) and abs(a[0] - b[0]) < 180:
+                    cuts.append(a[1 - k] + (at - a[k]) / (b[k] - a[k]) * (b[1 - k] - a[1 - k]))
+        cuts.sort()
+        long = sum(b - a for a, b in zip(cuts[::2], cuts[1::2]))
+        code = MAP_NAMES.get(country) or CODE.get(flat(country))
+        if long and not code:
+            print("   ?", country, long)
+        if long and (country != "W. Sahara" or "MA" not in out):
+            out[code] = ("? " if long < 0.1 else "") + f"The line crosses {long:.2f} degrees of land in {country}"
     return out

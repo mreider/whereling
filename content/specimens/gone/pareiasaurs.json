@@ -1,0 +1,126 @@
+{
+  "id": "pareiasaurs",
+  "specimen": "pareiasaurs",
+  "wing": "gone",
+  "name": "Pareiasaurs",
+  "scientific": "Pareiasauria",
+  "question": "Where have pareiasaurs been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any pareiasaur found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "why": "The spiny Elginia was found in Scotland.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "They were found here, when the continents were still joined.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "They were found here, when the continents were still joined.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "They were found here, when the continents were still joined.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "One or a few finds were made here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "One or a few finds were made here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "They were the largest reptiles of their time. Some weighed over a tonne.",
+  "fact": {
+    "text": "The name means \"cheek lizards\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pareiasauria",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pareiasauria",
+      "url": "https://en.wikipedia.org/wiki/Pareiasauria",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pareiasaurs",
+    "alt": "A wide skull covered in deep grooves, with bumps around the edge",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1316915082"
+  },
+  "review": "draft"
+}

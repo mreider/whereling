@@ -1,0 +1,164 @@
+{
+  "id": "capuchins",
+  "specimen": "capuchins",
+  "wing": "animals",
+  "name": "Capuchin monkeys",
+  "scientific": "Cebinae",
+  "question": "Where do capuchin monkeys live wild?",
+  "tag": "Pets don't count",
+  "rule": "Any kind of capuchin monkey, living wild today.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "They live as far south as this.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "They live as far south as this.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "They live in the forests here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "They live in the forests here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "They live in the great rainforest here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "They live in the great rainforest here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "They live on the island of Trinidad.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Some use tools to crack open nuts. The young can need years to learn how.",
+  "fact": {
+    "text": "They are named after monks who wore brown robes with large hoods.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Capuchin monkey",
+      "url": "https://en.wikipedia.org/wiki/Capuchin_monkey",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "capuchins",
+    "alt": "A small monkey with a pale face and a dark cap, on a branch",
+    "credit": "Dan Fitzgerald (Fitz)",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/632326226"
+  },
+  "review": "draft"
+}

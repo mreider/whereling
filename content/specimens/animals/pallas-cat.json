@@ -1,0 +1,175 @@
+{
+  "id": "pallas-cat",
+  "specimen": "pallas-cat",
+  "wing": "animals",
+  "name": "Pallas's cat",
+  "scientific": "Otocolobus manul",
+  "question": "Where do Pallas's cats live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "MN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "It lives in the dry hills and mountains here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It lives in the dry hills and mountains here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "It lives in the high, dry country here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It lives in the high, dry country here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It lives in cold, high Ladakh.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "Cameras found it in the Himalayas only a few years ago.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "Cameras found it in the Himalayas only a few years ago.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "Very few have ever been recorded here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "Very few have ever been recorded here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AZ",
+      "why": "There are old or unsure records, but no proof that it lives here now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "There are old or unsure records, but no proof that it lives here now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "There are old or unsure records, but no proof that it lives here now.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its thick coat keeps it warm in the cold hills. It has up to 9,000 hairs on each square centimeter.",
+  "fact": {
+    "text": "Its ears sit low on its head, so it can peek over a rock and hardly be seen.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pallas's cat",
+      "url": "https://en.wikipedia.org/wiki/Pallas%27s_cat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pallas-cat",
+    "alt": "A fluffy gray cat with a flat face, lying on sand",
+    "credit": "Sara Navarro",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/593190035"
+  },
+  "review": "draft"
+}

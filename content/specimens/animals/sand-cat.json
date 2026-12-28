@@ -1,0 +1,240 @@
+{
+  "id": "sand-cat",
+  "specimen": "sand-cat",
+  "wing": "animals",
+  "name": "Sand cat",
+  "scientific": "Felis margarita",
+  "question": "Where do sand cats live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It lives in the deserts of Central Asia too.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "It lives in the deserts of Central Asia too.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It lives in the deserts of Central Asia too.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It has been seen in the desert here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "It has been seen in the desert here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "It has been seen in the desert here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 4,
+      "why": "Very few have been recorded here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "Very few have been recorded here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 4,
+      "why": "Very few have been recorded here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 4,
+      "why": "Very few have been recorded here.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IL",
+      "why": "It lived here or was seen here, but we could not confirm that it still lives here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It lived here or was seen here, but we could not confirm that it still lives here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "why": "It lived here or was seen here, but we could not confirm that it still lives here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "It lived here or was seen here, but we could not confirm that it still lives here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "It lived here or was seen here, but we could not confirm that it still lives here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "It lived here or was seen here, but we could not confirm that it still lives here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Long hair covers the soles of its paws, and protects them from the hot sand. It spends the day in a burrow.",
+  "fact": {
+    "text": "It lives in deserts, far from any water.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sand cat",
+      "url": "https://en.wikipedia.org/wiki/Sand_cat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sand-cat",
+    "alt": "A small, pale cat with wide ears",
+    "credit": "Sheelagh Halsey",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/51437842"
+  },
+  "review": "draft"
+}

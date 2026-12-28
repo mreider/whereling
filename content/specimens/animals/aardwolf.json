@@ -1,0 +1,183 @@
+{
+  "id": "aardwolf",
+  "specimen": "aardwolf",
+  "wing": "animals",
+  "name": "Aardwolf",
+  "scientific": "Proteles cristatus",
+  "question": "Where do aardwolves live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "It lives here too.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "It lives here too.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "It lives here too.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "It lives here too.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "It lives here too.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "It lives here too.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It lives only in the far southeast.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LS",
+      "why": "The mammal database is not certain that it lives here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "DJ",
+      "why": "The mammal database is not certain that it lives here.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is a kind of hyena, but it does not hunt large animals. It licks up termites.",
+  "fact": {
+    "text": "One aardwolf can eat 300,000 termites in a night.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Aardwolf",
+      "url": "https://en.wikipedia.org/wiki/Aardwolf",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "aardwolf",
+    "alt": "A pale animal with big, pointed ears in dry grass",
+    "credit": "desertnaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/203062578"
+  },
+  "review": "draft"
+}

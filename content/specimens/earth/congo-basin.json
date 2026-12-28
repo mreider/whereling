@@ -1,0 +1,145 @@
+{
+  "id": "congo-basin",
+  "specimen": "congo-basin",
+  "wing": "earth",
+  "name": "The Congo Basin",
+  "question": "Which countries share the Congo Basin?",
+  "tag": "Any part of it counts",
+  "rule": "Countries with land where the rain drains to the Congo River.",
+  "countries": [
+    {
+      "code": "CD",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 3,
+      "why": "The river system reaches the east of this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "The river's farthest source is here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Its rain runs into Lake Tanganyika, and on to the Congo.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "Its rain runs into Lake Tanganyika, and on to the Congo.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "Its rain runs into Lake Tanganyika, and on to the Congo.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MW",
+      "why": "It lies close to the edge, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "It lies close to the edge, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "It lies close to the edge, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "It lies close to the edge, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The forest here is the largest in Africa. In the world, only the Amazon forest is larger.",
+  "fact": {
+    "text": "The Congo is the deepest river known, over 200 meters deep in places. It crosses the equator twice.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Congo Basin",
+      "url": "https://en.wikipedia.org/wiki/Congo_Basin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Congo River",
+      "url": "https://en.wikipedia.org/wiki/Congo_River",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "congo-basin",
+    "alt": "A map drawing of a wide river in a green forest",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

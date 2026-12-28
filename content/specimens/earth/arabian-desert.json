@@ -1,0 +1,127 @@
+{
+  "id": "arabian-desert",
+  "specimen": "arabian-desert",
+  "wing": "earth",
+  "name": "The Arabian Desert",
+  "question": "Which countries share the Arabian Desert?",
+  "tag": "Other deserts don't count",
+  "rule": "Countries with part of the Arabian Desert.",
+  "countries": [
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KW",
+      "why": "It is desert too, but our source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "why": "It is desert too, but our source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "Some maps count the dry land of Sinai and the Negev too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Some maps count the dry land of Sinai and the Negev too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Its dry land joins this desert, but has its own name.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IR",
+      "why": "Its deserts are on the other side of the sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "In the south lies the Empty Quarter, the largest sea of sand in the world.",
+  "fact": {
+    "text": "It is the largest desert in Asia.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Arabian Desert",
+      "url": "https://en.wikipedia.org/wiki/Arabian_Desert",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "arabian-desert",
+    "alt": "A drawing of high dunes of orange sand",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

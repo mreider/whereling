@@ -1,0 +1,74 @@
+{
+  "id": "american-bison",
+  "specimen": "american-bison",
+  "wing": "animals",
+  "name": "American bison",
+  "scientific": "Bison bison",
+  "question": "Where do American bison live wild?",
+  "tag": "Farm herds don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "A wild herd lives in the dry north.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "RU",
+      "why": "Some live here, but people brought them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "About 60 million once lived on the plains. By 1889, hunters had left only 541.",
+  "fact": {
+    "text": "The northern kind, the wood bison, is one of the largest wild cattle in the world. Only the gaur is bigger.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: American bison",
+      "url": "https://en.wikipedia.org/wiki/American_bison",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "american-bison",
+    "alt": "A big, brown bison with a shaggy head",
+    "credit": "Dan Vickers",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/698154620"
+  },
+  "review": "draft"
+}

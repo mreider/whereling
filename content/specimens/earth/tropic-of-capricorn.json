@@ -1,0 +1,163 @@
+{
+  "id": "tropic-of-capricorn",
+  "specimen": "tropic-of-capricorn",
+  "wing": "earth",
+  "name": "The Tropic of Capricorn",
+  "question": "Which countries does the Tropic of Capricorn cross?",
+  "tag": "Only land counts",
+  "rule": "Countries where the Tropic of Capricorn, at about 23.4 degrees south, crosses land.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "It crosses this country from side to side.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "It crosses this country from side to side.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "It crosses the middle of this country.",
+      "sources": [
+        "line"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "BO",
+      "why": "It passes just south of this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "why": "The whole country lies south of the line.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "why": "The whole country lies south of the line.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "The whole country lies south of the line.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "The whole country lies south of the line.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "The whole country lies north of the line.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "why": "The whole country lies north of the line.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It marks how far south the sun can stand right overhead.",
+  "fact": {
+    "text": "The line wobbles, and moves a little each year.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "line",
+      "title": "Natural Earth country shapes",
+      "url": "https://www.naturalearthdata.com/",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tropic of Capricorn",
+      "url": "https://en.wikipedia.org/wiki/Tropic_of_Capricorn",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tropic-of-capricorn",
+    "alt": "A globe with a red line across southern Africa and Australia",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

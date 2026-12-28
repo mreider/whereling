@@ -1,0 +1,331 @@
+{
+  "id": "strawberry-guava",
+  "specimen": "strawberry-guava",
+  "wing": "invaders",
+  "name": "Strawberry guava",
+  "scientific": "Psidium cattleyanum",
+  "question": "Where has the strawberry guava spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside Brazil and its neighbors where it now grows wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "why": "Hawaii calls it the worst plant invader it has.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 2,
+      "why": "It threatens the forests here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has taken over forests on Réunion, a French island.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 3,
+      "why": "It has escaped and spread here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "It has escaped and spread here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "It has escaped and spread here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It has escaped and spread here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It has escaped and spread here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "It has spread on these small islands.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 4,
+      "why": "It has spread on these small islands.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "It has spread on these small islands.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "It has spread on these small islands.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 4,
+      "why": "It has spread on these small islands.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UY",
+      "why": "It may be at home here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It may be at home here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "It may be at home here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ST",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "A register lists it, or it is planted here, but we could not confirm that it has gone wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "BR",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It was planted in Hawaii as early as 1825, for its fruit. Wild pigs eat it and help it to spread.",
+  "fact": {
+    "text": "You can eat the fruit, but shops do not sell it. Fruit flies get to it first.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Psidium%20cattleyanum",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Psidium cattleyanum",
+      "url": "https://en.wikipedia.org/wiki/Psidium_cattleyanum",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "strawberry-guava",
+    "alt": "Small, round, dark red fruits among green leaves",
+    "credit": "Julien Renoult",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/438898175"
+  },
+  "review": "draft"
+}

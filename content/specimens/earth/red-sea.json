@@ -1,0 +1,115 @@
+{
+  "id": "red-sea",
+  "specimen": "red-sea",
+  "wing": "earth",
+  "name": "The Red Sea",
+  "question": "Which countries are on the Red Sea?",
+  "tag": "Its northern gulfs count",
+  "rule": "Countries with a shore on the Red Sea, or on the Gulf of Suez or the Gulf of Aqaba.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 3,
+      "why": "It lies at the narrow way out to the ocean.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "It has one short coast, at Aqaba.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "It has one short coast, at Eilat.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "ET",
+      "why": "It lost its coast when Eritrea became its own country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "Its coast is outside this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "Its coast is outside this sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Africa and Arabia are slowly pulling apart here. The sea fills the gap.",
+  "fact": {
+    "text": "The name may come from tiny algae that turn the water red.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Red Sea",
+      "url": "https://en.wikipedia.org/wiki/Red_Sea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "red-sea",
+    "alt": "A map drawing of a long, thin sea with two horns",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

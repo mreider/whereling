@@ -1,0 +1,138 @@
+{
+  "id": "two-toed-sloths",
+  "specimen": "two-toed-sloths",
+  "wing": "animals",
+  "name": "Two-toed sloths",
+  "scientific": "Choloepus",
+  "question": "Where do two-toed sloths live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Either kind of two-toed sloth, living wild today.",
+  "countries": [
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "They live in the rainforest here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "This is the northern end of their range.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "This is the southern end of their range.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "They live in the great rainforest here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "They live in the great rainforest here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "They spend most of their lives hanging upside down from trees, even more than three-toed sloths do.",
+  "fact": {
+    "text": "A mother gives birth while hanging upside down.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Two-toed sloth",
+      "url": "https://en.wikipedia.org/wiki/Two-toed_sloth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "two-toed-sloths",
+    "alt": "The face of a pale, shaggy animal with a wide nose",
+    "credit": "Irene",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/720228327"
+  },
+  "review": "draft"
+}

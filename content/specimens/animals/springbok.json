@@ -1,0 +1,82 @@
+{
+  "id": "springbok",
+  "specimen": "springbok",
+  "wing": "animals",
+  "name": "Springbok",
+  "scientific": "Antidorcas marsupialis",
+  "question": "Where do springboks live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "This is the northern edge of its range.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LS",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "When excited, it leaps up to 2 meters into the air again and again, with stiff legs.",
+  "fact": {
+    "text": "It can live for years without drinking. It gets its water from plants.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Springbok",
+      "url": "https://en.wikipedia.org/wiki/Springbok",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "springbok",
+    "alt": "A brown and white antelope with a dark stripe on its side",
+    "credit": "Darren Obbard",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/727055924"
+  },
+  "review": "draft"
+}

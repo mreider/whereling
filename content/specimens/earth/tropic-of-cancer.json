@@ -1,0 +1,203 @@
+{
+  "id": "tropic-of-cancer",
+  "specimen": "tropic-of-cancer",
+  "wing": "earth",
+  "name": "The Tropic of Cancer",
+  "question": "Which countries does the Tropic of Cancer cross?",
+  "tag": "Only land counts",
+  "rule": "Countries where the Tropic of Cancer, at about 23.4 degrees north, crosses land.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It crosses the middle of this country.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It crosses the middle of this country.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "It crosses the empty desert in the north.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "It crosses the empty desert in the north.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "It crosses only the far north, in the desert.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 3,
+      "why": "It crosses only a few small islands.",
+      "sources": [
+        "line",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TD",
+      "why": "It only touches the northern tip.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "It crosses Western Sahara, and not all agree whose land that is.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It passes just south of the last islands of Hawaii.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CU",
+      "why": "It passes just north of the island.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It passes just north of this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "It passes just north of this country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It marks how far north the sun can stand right overhead. That happens once a year, in June.",
+  "fact": {
+    "text": "The line does not stay in place. It moves a little each year.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "line",
+      "title": "Natural Earth country shapes",
+      "url": "https://www.naturalearthdata.com/",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tropic of Cancer",
+      "url": "https://en.wikipedia.org/wiki/Tropic_of_Cancer",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tropic-of-cancer",
+    "alt": "A globe with a red line across North Africa and India",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

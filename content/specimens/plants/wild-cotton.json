@@ -1,0 +1,493 @@
+{
+  "id": "wild-cotton",
+  "specimen": "wild-cotton",
+  "wing": "plants",
+  "name": "Wild cotton",
+  "scientific": "Gossypium",
+  "question": "Where does wild cotton grow?",
+  "tag": "Farms don't count",
+  "rule": "Any wild kind of cotton, as listed by Kew.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "why": "It grows in Arizona, Hawaii and other warm places.",
+      "sources": [
+        "wcvp",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "Wild kinds grow in the dry parts of southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "Wild kinds grow in the dry parts of southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "Wild kinds grow in the dry parts of southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "Wild kinds grow in the dry parts of southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "Wild kinds grow in the dry parts of southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "Wild kinds grow in the dry parts of southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "Wild kinds grow in the dry parts of southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "Wild kinds grow in the dry lands here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Wild kinds grow in the dry lands here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Wild kinds grow in the dry lands here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "Wild kinds grow in the dry lands here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "Wild kinds grow in the dry lands here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "Wild kinds grow in the dry lands here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "A wild kind grows here.",
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "A wild kind grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "A wild kind grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Wild kinds grow near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "Wild kinds grow near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "Wild kinds grow near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "Wild kinds grow near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "Wild kinds grow near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "Wild kinds grow near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Wild kinds grow near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "Wild kinds grow near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "Wild kinds grow near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "Wild kinds grow at the dry edge of the Sahara.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "Wild kinds grow at the dry edge of the Sahara.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "Wild kinds grow at the dry edge of the Sahara.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "Wild kinds grow at the dry edge of the Sahara.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 4,
+      "why": "A wild kind grows on islands in the Pacific.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 4,
+      "why": "A wild kind grows on islands in the Pacific.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "A wild kind grows on islands in the Pacific.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CV",
+      "level": 4,
+      "why": "A wild kind grows on these dry islands.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SD",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GY",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SR",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "Kew lists one here, but it may be an old crop that went wild.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "EG",
+      "why": "It is a huge crop here, but it does not come from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It is a huge crop here, but it does not come from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "It is a huge crop here, but it does not come from here.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "story": "People on different continents turned wild cotton into a crop, each on their own.",
+  "fact": {
+    "text": "Some wild cottons in Mexico grow into trees.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gossypium",
+      "url": "https://en.wikipedia.org/wiki/Gossypium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Cotton",
+      "url": "https://en.wikipedia.org/wiki/Cotton",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wild-cotton",
+    "alt": "A pale yellow flower under green leaves",
+    "credit": "Alan Prather",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/346348111"
+  },
+  "review": "draft"
+}

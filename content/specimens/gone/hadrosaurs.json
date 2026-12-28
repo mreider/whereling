@@ -1,0 +1,242 @@
+{
+  "id": "hadrosaurs",
+  "specimen": "hadrosaurs",
+  "wing": "gone",
+  "name": "Duck-billed dinosaurs",
+  "scientific": "Hadrosauridae",
+  "question": "Where have duck-billed dinosaurs been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any hadrosaurid found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "Some came from Asia, when Europe was a group of islands.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Some came from Asia, when Europe was a group of islands.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "They lived in this part of Asia too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "They lived in this part of Asia too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "They lived in this part of Asia too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "They lived in this part of Asia too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 4,
+      "why": "They were found in the chalk around Maastricht.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "They were found in the chalk around Maastricht.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "They must have crossed the sea to get to Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 4,
+      "why": "Few would guess that they were found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "Few would guess that they were found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "Few would guess that they were found here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RO",
+      "why": "Close relatives were found here, but our sources list no true ones.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "Close relatives were found here, but our sources list no true ones.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Close relatives were found here, but our sources list no true ones.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Close relatives were found here, but our sources list no true ones.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "Close relatives were found here, but our sources list no true ones.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "Close relatives were found here, but our sources list no true ones.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Their flat snout looks like the beak of a duck. They were the main plant eaters of their time in North America and Asia.",
+  "fact": {
+    "text": "Their teeth stood packed in blocks, and worked like a grinding stone.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hadrosauridae",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hadrosauridae",
+      "url": "https://en.wikipedia.org/wiki/Hadrosauridae",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hadrosaurs",
+    "alt": "The long, flat skull of a duck-billed dinosaur",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3760f2efd-1beb-43ae-8496-1cfef5fc48e3"
+  },
+  "review": "draft"
+}

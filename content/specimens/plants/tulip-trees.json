@@ -1,0 +1,110 @@
+{
+  "id": "tulip-trees",
+  "specimen": "tulip-trees",
+  "wing": "plants",
+  "name": "Tulip trees",
+  "scientific": "Liriodendron",
+  "question": "Where do tulip trees grow wild?",
+  "tag": "Planted ones don't count",
+  "rule": "Either of the two wild kinds, as listed by Kew.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "The American kind just crosses the border, into Ontario.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 4,
+      "why": "The Chinese kind reaches the mountains in the north.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "It is planted in parks here, but it is not native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is planted in parks here, but it is not native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It is planted in parks here, but it is not native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It is planted in parks here, but it is not native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It is planted in parks here, but it is not native.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "There are only two kinds. One lives in eastern North America, and the other on the far side of the world, in China and Vietnam.",
+  "fact": {
+    "text": "A tree has to be around 15 years old before it can flower.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Liriodendron",
+      "url": "https://en.wikipedia.org/wiki/Liriodendron",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tulip-trees",
+    "alt": "A pale yellow and orange flower shaped like a tulip",
+    "credit": "Jonathan Sowers",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/664675847"
+  },
+  "review": "draft"
+}

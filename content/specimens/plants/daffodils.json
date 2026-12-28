@@ -1,0 +1,369 @@
+{
+  "id": "daffodils",
+  "specimen": "daffodils",
+  "wing": "plants",
+  "name": "Daffodils",
+  "scientific": "Narcissus",
+  "question": "Where do daffodils grow wild?",
+  "tag": "Garden ones don't count",
+  "rule": "Any wild kind of daffodil, as listed by Kew.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Wild ones grow in the woods and meadows here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Wild ones grow in the woods and meadows here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "Wild ones grow in the woods and meadows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "Wild ones grow in the woods and meadows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "Wild ones grow in the woods and meadows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Kinds with small flowers grow here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "Kinds with small flowers grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Kinds with small flowers grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Kinds with small flowers grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Kinds with small flowers grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "Kinds with small flowers grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Kinds with small flowers grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "They grow near the coast of North Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "They grow near the coast of North Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "They grow near the coast of North Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "They grow near the coast of North Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "One kind grows as far east as this, or people took it here long ago.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 4,
+      "why": "One kind grows as far east as this, or people took it here long ago.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 4,
+      "why": "One kind grows as far east as this, or people took it here long ago.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "One kind grows as far east as this, or people took it here long ago.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "One kind grows as far east as this, or people took it here long ago.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "One kind grows as far east as this, or people took it here long ago.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "Kew lists one kind here, but others say that people brought it.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "Kew lists one kind here, but others say that people brought it.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Spain and Portugal have more kinds than anywhere else.",
+  "fact": {
+    "text": "The daffodil is the national flower of Wales.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Narcissus (plant)",
+      "url": "https://en.wikipedia.org/wiki/Narcissus_%28plant%29",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "daffodils",
+    "alt": "Two yellow daffodils",
+    "credit": "Piermario Maculan",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/624271022"
+  },
+  "review": "draft"
+}

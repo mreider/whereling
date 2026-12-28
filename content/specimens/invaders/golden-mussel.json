@@ -1,0 +1,158 @@
+{
+  "id": "golden-mussel",
+  "specimen": "golden-mussel",
+  "wing": "invaders",
+  "name": "Golden mussel",
+  "scientific": "Limnoperna fortunei",
+  "question": "Where has the golden mussel spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside southern China and its neighbors where it now lives.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It had spread here from Argentina by 2006.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It spread here between 1965 and 1990.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It spread here between 1965 and 1990.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 4,
+      "why": "It has turned up in California.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KR",
+      "why": "It has lived here for a long time, so it may be at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "It has lived here for a long time, so it may be at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "It has lived here for a long time, so it may be at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "It has lived here for a long time, so it may be at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It has lived here for a long time, so it may be at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "It has lived here for a long time, so it may be at home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It turned up in Argentina around 1990. It grows inside pipes, filters and pumps, and blocks them.",
+  "fact": {
+    "text": "It lives for only about two years.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Limnoperna fortunei",
+      "url": "https://en.wikipedia.org/wiki/Limnoperna_fortunei",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "golden-mussel",
+    "alt": "A cluster of small, golden brown mussels",
+    "credit": "Pablo Cauã da Silva Toledo",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/418495582"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "rhamphorhynchus",
+  "specimen": "rhamphorhynchus",
+  "wing": "gone",
+  "name": "Rhamphorhynchus",
+  "scientific": "Rhamphorhynchus",
+  "question": "Where has Rhamphorhynchus been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Rhamphorhynchus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Loose teeth were found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 4,
+      "why": "Pieces were found in the south, near giant dinosaurs.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ES",
+      "why": "Pieces that may belong to it were found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It lived close by, but our sources list no finds.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It lived close by, but our sources list no finds.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This flying reptile caught fish. Some fossils still have the last meal in the stomach.",
+  "fact": {
+    "text": "Its long tail ended in a small, flat paddle. The shape changed as it grew up.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhamphorhynchus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rhamphorhynchus",
+      "url": "https://en.wikipedia.org/wiki/Rhamphorhynchus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rhamphorhynchus",
+    "alt": "A fossil of a small pterosaur with a long tail",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/354c51ff8-6c7f-4f3a-87e1-8f22f2c1b7e1"
+  },
+  "review": "draft"
+}

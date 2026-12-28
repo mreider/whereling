@@ -23,7 +23,7 @@ Checked 28 December 2026.
 
 **Weak spot:** many countries rest on one source. `npm run validate` counts them for each record.
 
-**How the 440 newer records were made:** `tools/research/records` holds one short text per question. Every claim
+**How the 590 newer records were made:** `tools/research/records` holds one short text per question. Every claim
 carries the words that prove it, and `tools/research/build.py` refuses to build a record if those words are not in
 the downloaded source. `content/pictures.json` holds the picture credits. Change those files, not the built JSON.
 

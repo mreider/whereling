@@ -1268,3 +1268,465 @@ out: NO BY = It is close, but has no shore on this sea. {enclosed by the countri
 story: Its water is only a little salty, a mix of river and sea. It is the biggest sea of this kind. {largest brackish water basin}
 fact: Storms wash amber onto its southern beaches. {sea also provides amber}
 alt: A map drawing of a sea with many arms
+
+@ congo-basin | The Congo Basin |  | Which countries share the Congo Basin? | Any part of it counts
+rule: Countries with land where the rain drains to the Congo River.
+wiki: Congo Basin, Congo River
+1: CD {Countries wholly or partially in the Congo region}
+1: CG {Countries wholly or partially in the Congo region}
+2: CM CF AO {Countries wholly or partially in the Congo region}
+3: GA = The river system reaches the east of this country. {Countries wholly or partially in the Congo region}
+3: ZM = The river's farthest source is here. {Chambeshi River in Zambia}
+3: TZ BI RW = Its rain runs into Lake Tanganyika, and on to the Congo. {Countries wholly or partially in the Congo region}
+disputed: MW UG SS GQ = It lies close to the edge, but our source does not count it. {Countries wholly or partially in the Congo region}
+story: The forest here is the largest in Africa. In the world, only the Amazon forest is larger. {second only to the Amazon rainforest}
+fact: The Congo is the deepest river known, over 200 meters deep in places. It crosses the equator twice. {deepest recorded river ++ only major river to cross the equator twice}
+alt: A map drawing of a wide river in a green forest
+
+@ tigris-euphrates | The Tigris and Euphrates |  | Which countries share the rivers Tigris and Euphrates? | Side rivers count
+rule: Countries with land that drains to the Tigris or the Euphrates.
+wiki: Tigris–Euphrates river system, Euphrates
+1: IQ
+1: TR SY {shared between Turkey, Syria, Iraq, Iran, and Kuwait}
+2: IR = Many side rivers of the Tigris start here. {tributaries of the Tigris river originate in Iran}
+3: KW = One of its islands is part of the river mouth. {Bubiyan Island being part of its delta}
+4: SA = A dry part of the river basin lies here. {located within Saudi Arabia}
+disputed: JO = Only a tiny part of the desert here drains to the rivers. Not everyone counts it. {some sources also include Jordan}
+out: LB AM = It is close, but the rivers do not reach it. {shared between Turkey, Syria, Iraq, Iran, and Kuwait}
+story: One of the first civilizations grew up between these two rivers. {Mesopotamian civilization first emerged}
+fact: The Euphrates is the longest river in West Asia. It joins the Tigris just before the sea. {longest river of West Asia}
+alt: A map drawing of two long rivers that join near the sea
+
+@ jordan-river | The Jordan River |  | Which countries share the Jordan River? | Its source streams count
+rule: Countries that the Jordan River or its source streams touch.
+wiki: Jordan River
+1: JO IL {Jordan, Syria, Israel, and Palestine}
+2: PS {Jordan, Syria, Israel, and Palestine}
+3: SY = It comes close to the river near its start. {Jordan, Syria, Israel, and Palestine}
+3: LB = One of the streams that feed it starts here. {Mount Hermon in Lebanon}
+out: EG SA IQ = It is close, but the river does not reach it. {Jordan, Syria, Israel, and Palestine}
+story: It is a small river with a big name. The Bible says that Jesus was baptized in it. {Jesus of Nazareth was baptized}
+fact: It ends in the Dead Sea, and has no way out from there. {Dead Sea}
+alt: A map drawing of a river between two small lakes
+
+@ caucasus | The Caucasus |  | Which countries share the Caucasus Mountains? | Greater and Lesser count
+rule: Countries with part of the Greater or the Lesser Caucasus.
+wiki: Caucasus Mountains, Lesser Caucasus
+1: GE
+1: RU {home to Mount Elbrus}
+2: AZ AM {Turkey, Georgia, Armenia, Iran and Azerbaijan}
+3: TR = The Lesser Caucasus starts in its northeast. {Turkey, Georgia, Armenia, Iran and Azerbaijan}
+4: IR = The Lesser Caucasus just reaches its north. {Turkey, Georgia, Armenia, Iran and Azerbaijan}
+out: UA KZ TM = It is close, but the mountains do not reach it. {Stretching between the Black Sea and the Caspian Sea}
+story: These mountains run from the Black Sea to the Caspian Sea, where Europe and Asia meet. {intersection of Asia and Europe ++ Stretching between the Black Sea and the Caspian Sea}
+fact: Mount Elbrus, the highest peak in Europe, is a sleeping volcano here. {highest peak in Europe}
+alt: A drawing of sharp, snowy peaks over green hills with old stone towers
+
+@ hindu-kush | The Hindu Kush |  | Which countries share the Hindu Kush? | Other mountains don't count
+rule: Countries with part of the Hindu Kush mountains.
+wiki: Hindu Kush
+1: AF
+1: PK
+3: TJ = The range reaches its far southeast. {far southeastern Tajikistan}
+disputed: CN = The range starts close to the point where the borders meet. {borders of China, Pakistan and Afghanistan meet}
+out: IN = In spite of the name, the range is not here. {stretches from central and eastern Afghanistan}
+out: NP IR KG UZ = It is close, but the range does not reach it. {stretches from central and eastern Afghanistan}
+story: It is the western end of the great mountains of Asia. Its highest peak is over 7,700 meters. {7708 m}
+fact: Nobody is sure where the name comes from. One idea is "sparkling snows of India". {sparkling snows of India}
+alt: A drawing of high, bare, brown mountains and a small river
+
+@ tian-shan | The Tian Shan |  | Which countries share the Tian Shan? | Other mountains don't count
+rule: Countries with part of the Tian Shan mountains.
+wiki: Tian Shan
+1: KG
+1: CN
+2: KZ {Kyrgyzstan, Kazakhstan, and Uzbekistan}
+3: UZ = The western end of the range is here, near Tashkent. {Kyrgyzstan, Kazakhstan, and Uzbekistan}
+disputed: TJ = The range runs into the Pamirs here, and maps draw the line in different places. {merge into the Pamirs in Tajikistan}
+out: MN AF RU PK = It is close, but the range does not reach it. {Altai Mountains of Mongolia}
+story: The highest peak is over 7,400 meters. The second highest is called "Lord of the Spirits". {7439 m ++ Lord of the Spirits}
+fact: Its glaciers have lost more than a quarter of their ice since 1961. {losing 27%}
+alt: A drawing of snowy mountains with tall, dark spruce trees below
+
+@ black-sea | The Black Sea |  | Which countries are on the Black Sea? | Rivers don't count
+rule: Countries with a shore on the Black Sea.
+wiki: Black Sea
+1: TR UA {bordered by Bulgaria, Georgia, Romania, Russia, Turkey, and Ukraine}
+1: RU {bordered by Bulgaria, Georgia, Romania, Russia, Turkey, and Ukraine}
+2: RO BG {bordered by Bulgaria, Georgia, Romania, Russia, Turkey, and Ukraine}
+2: GE {bordered by Bulgaria, Georgia, Romania, Russia, Turkey, and Ukraine}
+out: MD = It is only a few kilometers from the sea, but has no shore. {bordered by Bulgaria, Georgia, Romania, Russia, Turkey, and Ukraine}
+out: GR AM AZ = It has no shore on this sea. {bordered by Bulgaria, Georgia, Romania, Russia, Turkey, and Ukraine}
+story: Deep down, its water has no oxygen, so almost nothing lives there. {over 90% of the deeper Black Sea volume is anoxic}
+fact: Old wooden ships hardly rot down there. One is over a thousand years old, and in great shape. {excellent states of preservation ++ Byzantine wreck Sinop D}
+alt: A map drawing of a wide, almost closed sea
+
+@ mediterranean | The Mediterranean |  | Which countries are on the Mediterranean? | Its side seas count
+rule: Countries with a shore on the Mediterranean or its side seas, like the Adriatic. The Black Sea does not count.
+wiki: Mediterranean Sea
+1: IT GR ES FR TR EG {clockwise order are Spain, France, Monaco, Italy ++ Albania, Greece, Turkey, Syria}
+2: MA DZ TN LY HR {Egypt, Libya, Tunisia, Algeria, and Morocco ++ Slovenia, Croatia}
+2: CY MT IL LB {Cyprus and Malta are island countries ++ Syria, Lebanon, Israel}
+2: AL {Montenegro, Albania, Greece}
+3: MC SY PS = It has a short coast on this sea. {France, Monaco, Italy ++ Syria, Lebanon, Israel, Palestine}
+3: ME SI = It has a coast on the Adriatic. {Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro}
+4: BA = Its coast is only about 20 kilometers long. {Croatia, Bosnia and Herzegovina, Montenegro}
+4: GB = Gibraltar is here, and so are two bases on Cyprus. {Akrotiri and Dhekelia, and Gibraltar}
+out: PT JO RS = It has no shore on this sea. {clockwise order are Spain, France, Monaco}
+story: The Roman Empire was the only state that ever held all of its coasts. {only state to have ever controlled all of its coasts}
+fact: About six million years ago, it was cut off from the ocean, and almost dried up. {became landlocked, and then essentially dried up}
+alt: A map drawing of a long sea with many islands
+
+@ red-sea | The Red Sea |  | Which countries are on the Red Sea? | Its northern gulfs count
+rule: Countries with a shore on the Red Sea, or on the Gulf of Suez or the Gulf of Aqaba.
+wiki: Red Sea
+1: EG SA {Eastern shore: .. Saudi Arabia}
+2: SD YE {Western shore: .. Egypt .. Sudan .. Eritrea .. Djibouti}
+2: ER {Western shore: .. Egypt .. Sudan .. Eritrea .. Djibouti}
+3: DJ = It lies at the narrow way out to the ocean. {Western shore: .. Egypt .. Sudan .. Eritrea .. Djibouti}
+3: JO = It has one short coast, at Aqaba. {Gulf of Aqaba borders Egypt, Israel, Jordan and Saudi Arabia}
+3: IL = It has one short coast, at Eilat. {Gulf of Aqaba borders Egypt, Israel, Jordan and Saudi Arabia}
+out: ET = It lost its coast when Eritrea became its own country. {Western shore: .. Egypt .. Sudan .. Eritrea .. Djibouti}
+out: SO OM = Its coast is outside this sea. {six countries bordering the Red Sea proper}
+story: Africa and Arabia are slowly pulling apart here. The sea fills the gap. {Red Sea Rift}
+fact: The name may come from tiny algae that turn the water red. {seasonal blooms of the red-coloured}
+alt: A map drawing of a long, thin sea with two horns
+
+@ persian-gulf | The Persian Gulf |  | Which countries are on the Persian Gulf? | The Gulf of Oman doesn't count
+rule: Countries with a shore on the Persian Gulf, also called the Arabian Gulf.
+wiki: Persian Gulf
+1: IR {clockwise, from north\): Iran}
+1: SA AE {United Arab Emirates; Saudi Arabia; Qatar}
+2: QA BH KW {Bahrain, an island nation; Kuwait; and Iraq}
+2: IQ {Bahrain, an island nation; Kuwait; and Iraq}
+4: OM = Only a small, rocky piece of it touches this sea. {Oman's Musandam exclave}
+out: YE PK JO = Its coast is on another sea. {clockwise, from north}
+story: Before oil, people here got rich from pearls. {wealth created by its pearl industry}
+fact: It is very shallow. On average, it is only 50 meters deep. {average depth of 50 m}
+alt: A map drawing of a shallow, bent sea
+
+@ north-sea | The North Sea |  | Which countries are on the North Sea? | Rivers don't count
+rule: Countries with a shore on the North Sea.
+wiki: North Sea
+1: GB NO {including Norway, Denmark, Germany, the Netherlands, Belgium, and France}
+1: NL DK {including Norway, Denmark, Germany, the Netherlands, Belgium, and France}
+2: DE BE {including Norway, Denmark, Germany, the Netherlands, Belgium, and France}
+3: FR = It has only a short coast here, around Dunkirk. {including Norway, Denmark, Germany, the Netherlands, Belgium, and France}
+disputed: SE = Some count the waters off its west coast as part of this sea. {between Great Britain, Denmark, Norway, Germany}
+out: IE IS LU = It has no shore on this sea. {between Great Britain, Denmark, Norway, Germany}
+story: In the Ice Age, most of it was dry land. We call that lost land Doggerland. {the dry landmass being known as Doggerland}
+fact: A dinosaur bone was once found deep below its floor. It was the deepest ever found. {deepest dinosaur fossil ever found}
+alt: A map drawing of an open sea between islands and flat coasts
+
+@ arctic-circle | The Arctic Circle |  | Which countries have land in the Arctic Circle? | Any land inside it counts
+rule: Countries with land north of the Arctic Circle.
+data: line lat 66.563
+wiki: Arctic Circle
+1: NO RU CA
+1: FI SE
+2: US DK {Alaska ++ Greenland}
+4: IS = The line crosses only one small island in the north. {small offshore island}
+out: GB EE = It is too far south. {jurisdiction of eight states}
+story: North of this line, there is at least one day a year when the sun never sets, and one when it never rises. {polar night and midnight sun}
+fact: Salekhard in Russia is the only city that sits right on the line. {only city in the world located directly on the Arctic Circle}
+alt: A globe seen from the top, with a red line around the north
+
+@ tropic-of-cancer | The Tropic of Cancer |  | Which countries does the Tropic of Cancer cross? | Only land counts
+rule: Countries where the Tropic of Cancer, at about 23.4 degrees north, crosses land.
+data: line lat 23.436
+wiki: Tropic of Cancer
+1: MX EG IN
+2: SA DZ LY CN
+2: BD AE OM {data}
+3: TW MM = It crosses the middle of this country. {data}
+3: ML MR = It crosses the empty desert in the north. {data}
+3: NE = It crosses only the far north, in the desert. {data}
+3: BS = It crosses only a few small islands. {Exuma Islands and Long Island}
+disputed: TD = It only touches the northern tip. {touches on the northernmost point}
+disputed: MA = It crosses Western Sahara, and not all agree whose land that is. {Western Sahara}
+disputed: US = It passes just south of the last islands of Hawaii. {Passing just south of Necker Island}
+out: CU = It passes just north of the island. {Passing just north of Cuba}
+out: VN LA = It passes just north of this country. {passing about 7 km north of the border}
+story: It marks how far north the sun can stand right overhead. That happens once a year, in June. {northernmost circle of latitude where the Sun can be seen directly overhead ++ June solstice}
+fact: The line does not stay in place. It moves a little each year. {not fixed, but constantly changes}
+alt: A globe with a red line across North Africa and India
+
+@ tropic-of-capricorn | The Tropic of Capricorn |  | Which countries does the Tropic of Capricorn cross? | Only land counts
+rule: Countries where the Tropic of Capricorn, at about 23.4 degrees south, crosses land.
+data: line lat -23.436
+wiki: Tropic of Capricorn
+1: AU BR
+2: AR CL ZA
+2: MG NA
+3: BW MZ = It crosses this country from side to side. {data}
+3: PY = It crosses the middle of this country. {data}
+out: BO = It passes just south of this country. {data|Paraguay}
+out: SZ LS UY NZ = The whole country lies south of the line. {Eswatini}
+out: ZW FJ = The whole country lies north of the line. {data|Botswana}
+story: It marks how far south the sun can stand right overhead. {southernmost latitude where the Sun can be seen directly overhead}
+fact: The line wobbles, and moves a little each year. {slight wobble}
+alt: A globe with a red line across southern Africa and Australia
+
+@ prime-meridian | The Greenwich line |  | Which countries does the zero line of Greenwich cross? | Only land counts
+rule: Countries where the prime meridian, at zero degrees east and west, crosses land.
+data: line lon 0
+wiki: Prime meridian (Greenwich), Prime meridian
+1: GB
+2: FR ES
+2: GH
+3: DZ ML = It crosses hundreds of kilometers of desert here. {data}
+3: BF = It crosses the east of this country. {data}
+4: TG = It crosses only a small piece in the north. {data}
+out: PT IE = The whole country lies west of the line. {data|Greenwich}
+out: BE NL BJ = The whole country lies east of the line. {data|Greenwich}
+story: Maps count east and west from this line. It runs through an old observatory in London. {passes through the Royal Observatory, Greenwich}
+fact: Countries chose it in a vote in 1884. France did not vote for it, and kept using its own line for years. {France abstained from the vote}
+alt: A globe with a red line from top to bottom, across Europe and Africa
+
+@ east-african-rift | The East African Rift |  | Which countries does the East African Rift cross? | Its lakes count
+rule: Countries with part of the East African Rift, where Africa is slowly breaking in two.
+wiki: East African Rift, Great Rift Valley
+1: KE TZ {Eastern Rift Valley|Kenyan Rift ++ Tanzania}
+1: ET
+2: UG RW MW {transects Democratic Republic of the Congo, Uganda, Rwanda, and Burundi ++ Lake Malawi}
+3: BI CD = The western arm of the rift runs along its border. {transects Democratic Republic of the Congo, Uganda, Rwanda, and Burundi}
+3: ZM MZ = The rift reaches this far south. {Tanzania, Zambia, the valley of Lake Malawi and Mozambique}
+3: DJ ER = The land is tearing open here too, by the Red Sea. {Afar}
+disputed: SO SS BW = Some maps draw an arm of the rift here. {Afar}
+disputed: IL JO SY LB = The old name "Great Rift Valley" took in this land too, but it is another crack. {northern Syria}
+story: Africa is splitting into two parts here, by less than a centimeter a year. {splitting into two tectonic plates ++ 8–9 mm per year}
+fact: Many bones of early humans come from this valley, such as the famous Lucy. {"Lucy"}
+alt: A drawing of a deep valley with steep sides, a lake and a volcano
+
+@ arabian-desert | The Arabian Desert |  | Which countries share the Arabian Desert? | Other deserts don't count
+rule: Countries with part of the Arabian Desert.
+wiki: Arabian Desert
+1: SA {mostly in Saudi Arabia}
+1: AE OM YE {most of the Abu Dhabi emirate in the United Arab Emirates, western Oman, and northeastern Yemen}
+2: QA {central Qatar}
+2: IQ JO {southern Iraq, southern Jordan}
+disputed: KW BH = It is desert too, but our source does not name it. {occupies almost the entire Arabian Peninsula}
+disputed: EG IL = Some maps count the dry land of Sinai and the Negev too. {Sinai Peninsula in Egypt and the adjacent Negev}
+disputed: SY = Its dry land joins this desert, but has its own name. {southern Iraq, southern Jordan}
+out: IR = Its deserts are on the other side of the sea. {West Asia}
+story: In the south lies the Empty Quarter, the largest sea of sand in the world. {largest continuous body of sand in the world}
+fact: It is the largest desert in Asia. {largest in Asia}
+alt: A drawing of high dunes of orange sand
+
+@ uranium | Uranium |  | Which countries mine uranium? | Closed mines don't count
+rule: Named as a uranium producer in recent lists.
+wiki: List of countries by uranium production, Uranium, Uranium mining by country
+1: KZ
+1: CA AU
+2: US RU CN {Russia 2,508 ++ China 1,700}
+2: NA NE {Namibia ++ Niger}
+3: UZ = It is one of the biggest miners in the world. {Uzbekistan 3,300}
+3: UA IN ZA = It mines a smaller share. {Ukraine ++ South Africa ++ India}
+4: BR IR PK = It mines a very small share. {Brazil ++ Iran ++ Pakistan}
+disputed: CZ DE FR RO BG HU ES PT GA CD AR = It mined uranium in the past, but we found no working mine today. {Czech Republic is the birthplace of industrial-scale uranium mining}
+disputed: MW TZ MN JO KP TR SE MR ZM = Uranium is in the ground here. We are not sure that a mine works today. {uranium}
+story: One country digs up about 40 percent of the world's uranium: Kazakhstan. {43% of the world's mining output}
+fact: It was named after the planet Uranus, found just before it. {recently discovered planet Uranus}
+alt: A rock covered in dark green, shiny crystals
+
+@ garnet | Garnet |  | Which countries mine the most industrial garnet? | Only top miners count
+rule: Named as an industrial garnet miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs GARNET (INDUSTRIAL)
+wiki: Garnet
+1: IN AU
+2: US CN ZA
+3: CZ = Its dark red garnets are also an old favorite for jewelry. {data}
+3: PK = The US report names it among the top miners. {data}
+disputed: LK MG TZ MZ KE RU BR CA NO UA TR = Garnets are found here too, but the report does not name it. {Garnet}
+story: It is used in jewelry, and also to grind and polish. People have used it since the Bronze Age. {used since the Bronze Age as gemstones and abrasives}
+fact: The name may come from the pomegranate, because the small red stones look like its seeds. {pomegranate}
+alt: A round, dark red cut stone
+
+@ kaolin | China clay |  | Which countries mine china clay, used for porcelain? | Other clays don't count
+rule: Named as a miner of china clay, also called kaolin, by our sources.
+data: mcs CLAYS
+wiki: Kaolinite
+1: CN
+1: US GB {Tanzania, Thailand, United Kingdom, United States and Vietnam}
+2: DE FR BR IN {China, Czech Republic, France, Germany, India}
+2: CZ {China, Czech Republic, France}
+3: AU MY TH VN KR = It is mined here too. {Malaysia, South Africa, South Korea, Spain, Tanzania, Thailand}
+3: ES BG IR RU = It is mined here too. {Australia, Brazil, Bulgaria|data}
+3: ZA TZ MX = It is mined here too. {Malaysia, South Africa, South Korea, Spain, Tanzania|data}
+disputed: TR GR SN UA PL PT IT JP ID EG NG UZ AT RS AR NZ LK PK = It mines clay, but our sources do not settle if it is this kind. {World}
+story: This soft, white clay is what makes porcelain white. {porcelain}
+fact: The other name, kaolin, comes from a village in China. The name means "high ridge". {"High Ridge"}
+alt: A drawing of a white clay pit with steps and a blue-green pool
+
+@ indium | Indium |  | Which countries make indium, the metal in flat screens? | Only main producers count
+rule: Named as an indium producer in the 2026 US Geological Survey report.
+data: mcs INDIUM
+wiki: Indium
+1: CN KR
+2: JP CA
+2: FR BE
+3: RU = The US report names it as a small producer. {data}
+4: UZ = The US report names it as a tiny producer. {data}
+disputed: DE US PE BO AU BR IN KZ NL IT GB = The report does not name it. It may have some in its zinc ore. {zinc}
+story: Flat screens have a thin, clear layer made with it. The metal comes from zinc ore. {transparent and conductive coating applied to glass ++ zinc sulfide ores}
+fact: It is so soft that you could bite into it. When bent, it makes a crying sound. {bitten into by human teeth ++ high-pitched cry}
+alt: A drawing of a shiny, silver bar of soft metal
+
+@ magnesite | Magnesite |  | Which countries mine the most magnesite? | Only top miners count
+rule: Named as a magnesite miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs MAGNESIUM COMPOUNDS
+wiki: Magnesite
+1: CN
+2: TR RU BR
+2: AU AT GR
+3: SK = It is one of the largest miners in Europe. {data}
+3: ES IN US = The US report names it among the top miners. {data}
+3: CA IR = The US report names it among the top miners. {data}
+disputed: KP PL CZ RS BA IT PK SA ZA ZW TZ KE PH GT CO MX NO XK = It may have some, but the report does not name it. {World|Other}
+story: It can take great heat, so it lines the inside of ovens that melt steel. {lining of kilns and furnaces}
+fact: The stone is white. With blue dye, it can look just like turquoise. {mimics the appearance of turquoise}
+alt: A drawing of a white rock that looks like chalk
+
+@ selenium | Selenium |  | Which countries make selenium? | Selenium in food doesn't count
+rule: Named as a selenium producer in the 2026 US Geological Survey report.
+data: mcs SELENIUM
+wiki: Selenium
+1: CN JP
+2: RU DE BE
+2: CA IN MX PL
+3: PE TR KZ = It comes out of copper made here. {data}
+3: FI RS ZA = The US report names it as a small producer. {data}
+4: UZ = The US report names it as a tiny producer. {data}
+disputed: US = It makes some too, but the amount is kept secret. {exclude two major producers: the United States}
+disputed: SE CL AU PH KR BR ZM ID = It has copper too, but the report does not name it. {copper}
+story: Nobody digs for it. It is left over when copper is made pure. {byproduct in the refining of these ores ++ copper refineries}
+fact: It is named after the moon, and a little of it in food keeps us healthy. {named the new element after the Moon ++ recommended daily allowance}
+alt: A drawing of a dark gray, shiny lump
+
+@ tellurium | Tellurium |  | Which countries make tellurium, used in solar panels? | Only named producers count
+rule: Named as a tellurium producer in the 2026 US Geological Survey report.
+data: mcs TELLURIUM
+wiki: Tellurium
+1: CN
+2: JP RU CA
+2: US {United States}
+3: SE = The US report names it, and it makes more than Canada. {data}
+3: UZ = It comes out of copper made here. {data}
+3: ZA BG = The US report names it as a small producer. {data}
+disputed: RO = It was first found in a gold mine here, but the report does not name it. {gold mine in Kleinschlatten}
+disputed: DE BE PL PH ID KZ IN MX PE CL AU KR = The report does not name it. It may make a little. {copper}
+story: It is very rare. Most of it is left over when copper is made. {copper ++ rare}
+fact: If you touch too much of it, your breath smells of garlic. {garlic-like odor}
+alt: A dark rock with small, shiny gold flakes
+
+@ dinosaur-eggs | Dinosaur eggs |  | Where have dinosaur eggs been found? | Museum eggs don't count
+rule: Countries where fossil eggs or eggshells of dinosaurs were found.
+data: pbdb Elongatoolithidae, Megaloolithidae, Spheroolithidae, Prismatoolithidae, Ovaloolithidae, Faveoloolithidae, Dictyoolithidae, Fusioolithidae, Dendroolithidae, Cairanoolithidae
+wiki: Dinosaur egg
+1: MN CN
+2: US AR FR
+2: ES IN CA
+3: KR JP KZ = They were found here too. {data}
+3: RO GB RU = A few were found here. {data}
+3: MX PE BR UY = They were found here too. {data}
+4: MA TZ = Few would guess that they were found here. {data}
+disputed: PT ZA LS ZW = Eggs with small dinosaurs inside were found here, but our sources do not list them. {egg}
+disputed: DE IL UZ KG TH PL AU TN DZ HU NE = We found no sure record in our sources. {egg}
+story: The first eggs that scientists knew were for dinosaurs came from Mongolia, in 1923. {in 1923 by an American Museum of Natural History crew in Mongolia}
+fact: One old beach in Spain holds about 300,000 of them. {about 300,000 fossil dinosaur eggs}
+alt: A nest of long, round stone eggs
+
+@ petrified-forest | Petrified forests |  | Which countries have petrified forests? | Museum pieces don't count
+rule: Countries where trees that turned to stone stand or lie in the ground, named by our source.
+wiki: Petrified wood
+1: US {Petrified Forest National Park in Arizona}
+2: AR {Sarmiento Petrified Forest}
+2: AU DE {opalized wood ++ Chemnitz petrified forest}
+2: CA IN {provincial stone of Alberta ++ National Fossil Wood Park}
+2: GR = One on Lesbos may be the largest of all. {Petrified forest of Lesvos}
+3: BR NZ GB = Whole trunks can still be seen here. {vast area with petrified trees ++ Curio Bay ++ Fossil Grove, Glasgow}
+3: CN ID JP = It has them too. {Junggar Basin ++ covers several areas in Banten ++ fossilized forest preserved at Sendai}
+3: EG NA MG SD = They lie in dry land here. {Cairo-Suez road ++ Damaraland ++ Madagascar – Northwest ++ north of El-Kurru}
+3: FR IT CZ BE = It has them too. {Champclauson ++ Dunarobba ++ Nov. Paka ++ Geosite Goudberg}
+3: TH = One trunk here is almost 70 meters long. {69.7 metres}
+4: NO = Trees from a hot forest were found in icy Svalbard. {Fossilized tropical forest in Svalbard}
+4: SA IL PK = They lie in the desert here. {petrified forest north of Riyadh ++ Negev desert ++ Khirthar National Park}
+4: EC GE UA = Few would guess that it has one. {Puyango ++ Goderdzi ++ Druzhkivka}
+disputed: MM = Our source names a museum here, but no forest. {museum of petrified wood logs}
+disputed: ES PT HU CY MN PE CL MA LY DZ TN ZW ZA ML NE SO OM MX TR RU PH VN IE PL AT = Our source does not name one here, but its list may not be whole. {Areas with a large number of petrified trees include}
+story: Water full of minerals soaked into dead wood. Bit by bit, the wood turned to stone. {wet sediments saturated with dissolved minerals}
+fact: Air could not reach the wood, so it did not rot. That gave the stone time to form. {lack of oxygen slows decay}
+alt: A slice of a stone log, blue-gray inside and red at the edge
+
+@ stromatolites | Stromatolites |  | Where do living stromatolites grow? | Fossils don't count
+rule: Countries with living stromatolites, or close relatives of them, named by our source.
+wiki: Stromatolite
+1: AU {Shark Bay in Western Australia}
+2: BS MX {Exuma Cays in the Bahamas ++ Laguna de Bacalar}
+3: BR CL = They grow in salty water here. {Lagoa Salgada, Rio Grande do Norte, Brazil ++ Pampa del Tamarugal}
+3: CA = They grow in two cold lakes in the west. {Pavilion Lake and Kelly Lake}
+3: TR = Some in Lake Van are 40 meters tall. {up to 40 m high}
+3: BZ = They form a small reef here. {Chetumal Bay in Belize}
+4: SA = They were found by an island in the Red Sea. {Sheybarah Island}
+4: GB = They grow at the Giant's Causeway in Northern Ireland. {Giant.s Causeway in Northern Ireland}
+disputed: AR BO PE ZA US NZ CN IE CU KI AE QA OM ID CR = Some may live here, but our source does not name a place. {living forms are rare|Andes}
+disputed: NA = Our source names only fossil ones here. {southwestern Namibia}
+story: They look like rocks, but tiny living things build them, one thin layer at a time. {layered sedimentary formations|Stromatolites are layered}
+fact: Long ago, they were everywhere, and gave the air much of its oxygen. {increasing the amount of oxygen}
+alt: A gray stone full of thin, curved layers
+
+@ fjords | Fjords |  | Which countries have fjords carved by ice? | Sunken valleys don't count
+rule: Countries with sea inlets that glaciers carved, named by our source. Territories count.
+wiki: Fjord
+1: NO {Norway, the whole coast}
+2: NZ CL IS {Fiordland ++ Fjords and channels of Chile ++ Westfjords of Iceland}
+2: CA US DK {British Columbia Coast, Canada ++ Coast of Alaska ++ Scoresby Sund}
+3: GB = Many sea lochs of Scotland are fjords. {Loch Fyne, Scotland.s longest fjord}
+3: SE = It has a real one on its west coast. {Gullmarsfjorden}
+3: IE = It has a few, such as Killary Harbour. {Killary Harbour}
+3: RU = They are found along its Arctic coast. {Kola Peninsula in Russia}
+4: AR = They are found on an island off its southern tip. {Isla de los Estados, Argentina}
+4: FI = Our source counts only one. {only one fjord in Finland}
+4: FR = They are found on the Kerguelen Islands, far to the south. {Kerguelen Islands \(France\)}
+disputed: DE = The ice made its inlets in another way. {Denmark and Germany they were tongues}
+disputed: ME HR IT OM MX CR = People call an inlet here a fjord, but no ice made it. {Bay of Kotor in Montenegro}
+disputed: AU BR ES = It looks like one, but it is a sunken river valley. {Port Davey in Tasmania}
+story: Glaciers cut deep valleys down to the coast. When the ice melted, the sea came in. {glacier}
+fact: Norway's Sognefjord is 1,300 meters deep. That is deeper than the sea outside. {deeper than the adjacent sea; Sognefjord}
+alt: A drawing of a long arm of the sea between steep, snowy cliffs
+
+@ meteor-craters | Meteorite craters |  | Which countries have a crater made by a rock from space? | Only proven ones count
+rule: Countries with a proven crater, named in our source. Old, worn, and buried ones count too.
+wiki: List of impact structures on Earth, Impact crater
+1: US CA {Virginia United States ++ Quebec Canada}
+1: AU {Western Australia Australia|Queensland Australia}
+2: MX ZA RU DE {Chicxulub ++ Vredefort|South Africa ++ Ries}
+2: FI SE BR IN {Finland ++ Sweden ++ Brazil ++ Lonar}
+3: UA KZ DZ NA = It has more than one, or a famous one. {Boltysh ++ Kazakhstan ++ Algeria ++ Namibia}
+3: EE LT LV BY NO = It has one or more, but most are hard to see. {Estonia ++ Lithuania ++ Latvia ++ Belarus ++ Norway}
+3: CN MN = It has one or more. {Xiuyan ++ Mongolia}
+3: FR ES = It has one. {Rochechouart ++ Almer.a}
+3: AR CL = It has one or more. {Argentina ++ Monturaqui}
+3: GH = One here holds a round lake. {Bosumtwi}
+3: LY TD MR MA = It has one or more in the desert. {Libya ++ Aorounga ++ Tenoumer ++ Agoudal}
+4: DK = One lies under the ice of Greenland. {Hiawatha Greenland}
+4: BW CD JO SA = It has one. {Kgagodi ++ Luizi ++ Jabel Waqf ++ Saqqar}
+4: KR NI TJ = Few would guess that it has one. {Jeokjung ++ Nicaragua ++ Tajikistan}
+disputed: BE = Our source names only small glass beads, and no crater. {microtektite bed found in Belgium}
+disputed: EG PL IQ IR SK AT CH IT RO CZ GB ML NE ZM TZ MZ ZW MG GA GN SN CI LA KH TH VN ID PE BO UY PY CO OM TM AF PK TR MW = Our source does not name a proven one here, but its list is not whole. {contains the majority}
+story: The one in Mexico is linked to the end of the dinosaurs. {Chicxulub}
+fact: Craters are rare on Earth. Wind, water and moving land wipe them away. {Unlike|become eroded, buried, or transformed}
+alt: A drawing of a huge, round hole in dry land
+
+@ labradorite | Labradorite |  | Where is labradorite found, the stone that flashes blue? | Shops don't count
+rule: Countries where labradorite is found, according to our sources.
+wiki: Labradorite
+1: CA
+2: MG FI {Madagascar ++ Finland}
+3: US AU CN = It is found here too. {Madagascar, China, Australia, Slovakia and the United States}
+3: NO PL = It is found here too. {Poland, Norway, Finland}
+4: SK = Few would guess that it is found here. {Madagascar, China, Australia, Slovakia}
+disputed: UA RU MX IN BR IT DE GB SE AR CR = It may be found here too. Our source says that there are more places. {various other locations worldwide}
+story: It looks like a plain gray stone. Turn it in the light, and it flashes blue and gold. {iridescent}
+fact: It is named after Labrador in Canada. {Labrador, Canada}
+alt: A drawing of a dark gray stone with a bright blue and gold flash

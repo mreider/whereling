@@ -1,0 +1,232 @@
+{
+  "id": "walnut",
+  "specimen": "walnut",
+  "wing": "plants",
+  "name": "Walnut tree",
+  "scientific": "Juglans regia",
+  "question": "Where does the walnut tree come from?",
+  "tag": "Farms don't count",
+  "rule": "The natural home of the common walnut, as listed by Kew. Later plantings do not count.",
+  "countries": [
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "It grows wild in the mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It grows wild in the mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It grows in the Himalayas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "It grows in the hills in the north.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It grows in the Caucasus, in the south.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GE",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "Large walnut woods grow here, but people may have planted them long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "Large walnut woods grow here, but people may have planted them long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "Large walnut woods grow here, but people may have planted them long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "Large walnut woods grow here, but people may have planted them long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Large walnut woods grow here, but people may have planted them long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Large walnut woods grow here, but people may have planted them long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It has been here so long that nobody is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "It has been here so long that nobody is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "It has been here so long that nobody is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It has been here so long that nobody is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It has been here so long that nobody is sure.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "It is grown here, but it came from the east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is grown here, but it came from the east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is grown here, but it came from the east.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is often called the English walnut. But it comes from Asia. The Romans probably took it to western Europe.",
+  "fact": {
+    "text": "Its Latin name means \"nut of Jupiter\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Juglans regia",
+      "url": "https://en.wikipedia.org/wiki/Juglans_regia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "walnut",
+    "alt": "Green walnuts on a tree",
+    "credit": "Jennifer Woollin",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/720364009"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "hesperornis",
+  "specimen": "hesperornis",
+  "wing": "gone",
+  "name": "Hesperornis",
+  "scientific": "Hesperornis",
+  "question": "Where has the toothed bird Hesperornis been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Hesperornis found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "One kind was found by the Volga.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 4,
+      "why": "It was found in the far south.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KZ",
+      "why": "Its close relatives were found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "Its close relatives were found here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This bird had teeth. It lived when the dinosaurs did, and swam with its strong legs.",
+  "fact": {
+    "text": "It had almost no wings, and could not fly.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hesperornis",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hesperornis",
+      "url": "https://en.wikipedia.org/wiki/Hesperornis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hesperornis",
+    "alt": "The skeleton of a large bird with a long beak and big feet",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/35754873c-50d4-4e23-b5f0-e9edc3cb266b"
+  },
+  "review": "draft"
+}

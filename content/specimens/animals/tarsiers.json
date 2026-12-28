@@ -1,0 +1,93 @@
+{
+  "id": "tarsiers",
+  "specimen": "tarsiers",
+  "wing": "animals",
+  "name": "Tarsiers",
+  "scientific": "Tarsiidae",
+  "question": "Where do tarsiers live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Any kind of tarsier, living wild today.",
+  "countries": [
+    {
+      "code": "PH",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "They live in the rainforest here, on the island of Borneo.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "Only fossils have been found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "Only fossils have been found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "Only fossils have been found here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "They sit still at night, then leap onto insects. They eat only animals.",
+  "fact": {
+    "text": "Each eye of a tarsier is as big as its whole brain.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tarsier",
+      "url": "https://en.wikipedia.org/wiki/Tarsier",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tarsiers",
+    "alt": "A tiny animal with enormous eyes, holding a branch",
+    "credit": "Ioannis Magouras",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/476690732"
+  },
+  "review": "draft"
+}
