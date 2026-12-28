@@ -5,6 +5,7 @@
   "name": "Woolly mammoth",
   "scientific": "Mammuthus primigenius",
   "question": "Where have woolly mammoth remains been found?",
+  "tag": "Not in museums",
   "rule": "Natural finds inside the country. Bones bought or displayed by a museum do not count, and neither do other mammoth species.",
   "countries": [
     {
@@ -377,9 +378,9 @@
     }
   ],
   "image": {
-    "file": "woolly-mammoth.jpg",
+    "file": "woolly-mammoth",
     "alt": "Four woolly mammoths with long curved tusks walking through patchy snow",
-    "credit": "Mauricio Antón, cropped",
+    "credit": "Mauricio Antón",
     "license": "CC BY 2.5",
     "url": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_%28Mammuthus_primigenius%29_-_Mauricio_Ant%C3%B3n.jpg"
   },

@@ -1,4 +1,5 @@
-import "@fontsource-variable/bricolage-grotesque";
+import "@fontsource/silkscreen/400.css";
+import "@fontsource/press-start-2p/400.css";
 import "@fontsource/atkinson-hyperlegible/400.css";
 import "@fontsource/atkinson-hyperlegible/700.css";
 import "./style.css";

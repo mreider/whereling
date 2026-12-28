@@ -50,11 +50,13 @@ export const soloApi: Api = {
   guess: async (_day, id, code) => move(id, (s, r) => guess(s, r, code)),
   bank: async (_day, id) => move(id, (s, r) => ({ round: bank(s, r) })),
   solo: {
-    label: () => `Pilot set ${store.read().set + 1} of ${SETS.length}`,
+    label: () => `Set ${store.read().set + 1}`,
+    other: () => ((store.read().set + 1) % SETS.length) + 1,
+    /** Moves to the other set and clears it, so each one can be played again. */
     next: () => {
-      const s = store.read();
-      store.write({ ...s, set: (s.set + 1) % SETS.length });
+      const { set, rounds } = store.read();
+      const to = (set + 1) % SETS.length;
+      store.write({ set: to, rounds: Object.fromEntries(Object.entries(rounds).filter(([id]) => !SETS[to]!.includes(id))) });
     },
-    restart: () => store.write({ set: 0, rounds: {} }),
   },
 };

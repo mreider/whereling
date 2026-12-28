@@ -1,0 +1,12 @@
+{
+  "atlantic-puffin": { "crop": [0.0, 0.0, 0.9, 0.78], "sky": "sea", "bleed": "left" },
+  "lion": { "crop": [0.0, 0.0, 0.58, 1.0], "sky": "dusk", "bleed": "right" },
+  "lion-lost": { "crop": [0.0, 0.0, 0.52, 1.0], "sky": "night", "bleed": "right", "tint": ["#1b1440", "#8f7be8", "#f1ecff"] },
+  "baobab": { "crop": [0.0, 0.0, 1.0, 1.0], "sky": "dusk", "cut": "ink", "paper": 205, "bleed": "center", "tint": ["#12081f", "#5b2140", "#ffb469"] },
+  "venus-flytrap": { "crop": [0.2, 0.6, 0.86, 1.0], "sky": "sea", "cut": "all", "bleed": "right" },
+  "opal": { "crop": [0.04, 0.02, 0.96, 0.98], "sky": "cave", "cut": "none", "vivid": 2.6 },
+  "amber": { "crop": [0.0, 0.0, 1.0, 1.0], "sky": "cave", "cut": "color" },
+  "woolly-mammoth": { "crop": [0.0, 0.0, 0.56, 1.0], "sky": "ice", "cut": "none" },
+  "cane-toad": { "crop": [0.0, 0.0, 0.74, 1.0], "sky": "moss", "bleed": "right" },
+  "gray-squirrel": { "crop": [0.1, 0.2, 0.9, 0.76], "sky": "dusk", "cut": "none", "tint": ["#2a1448", "#c2587a", "#ffe9b8"] }
+}

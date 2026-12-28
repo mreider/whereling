@@ -5,6 +5,7 @@
   "name": "Baobab",
   "scientific": "Adansonia",
   "question": "Where do baobabs grow natively?",
+  "tag": "Not planted",
   "rule": "Any of the eight baobab species, growing where people did not bring them.",
   "countries": [
     {
@@ -398,9 +399,9 @@
     }
   ],
   "image": {
-    "file": "baobab.jpg",
+    "file": "baobab",
     "alt": "An engraving of a baobab with a huge, folded trunk",
-    "credit": "Lithograph after R. McCormick, Wellcome Collection, cropped",
+    "credit": "Lithograph after R. McCormick, Wellcome Collection",
     "license": "CC BY 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Baobab_tree_%28Adansonia_digitata_L.%29_with_swollen_trunk._Lith_Wellcome_V0043025.jpg"
   },

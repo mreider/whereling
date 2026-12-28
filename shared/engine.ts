@@ -56,6 +56,7 @@ export const question = (s: Specimen) => ({
   name: s.name,
   scientific: s.scientific,
   question: s.question,
+  tag: s.tag,
   rule: s.rule,
   // The credit and link wait for the reveal: file names often say where a picture is from.
   image: { file: s.image.file, alt: s.image.alt },

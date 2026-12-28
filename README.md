@@ -19,10 +19,12 @@ npm run dev
 | `npm run check` | Types, content rules and tests |
 | `npm run test:browser` | Plays a full set in a real browser (needs Playwright) |
 | `npm run build:solo` | Playtest build with no server. It contains the answers, so never deploy it as the game |
+| `python3 tools/art.py` | Remakes the game's pictures from the plates (needs Pillow and numpy) |
 | `npm run simulate` | Tests the points against players of different skill |
 
 ## How it fits together
 - `content/specimens` holds one file per question. See `content/SOURCES.md` for the rules.
 - `shared` holds the game rules, used by both the server and the playtest build.
 - `worker` is a Cloudflare Worker with a D1 database. It scores every guess, and sends answers only after a round ends.
+- `content/plates` holds the source pictures. `tools/art.py` turns each one into three pixel versions and a sharp one, using `content/art.json`.
 - `web` is the Preact interface. `web/map.json` is made by `tools/build-map.ts`.

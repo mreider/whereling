@@ -5,6 +5,7 @@
   "name": "Cane toad",
   "scientific": "Rhinella marina",
   "question": "Where has the cane toad invaded?",
+  "tag": "Brought by people",
   "rule": "Anywhere people introduced it and it stayed, even if another part of that country is its natural home.",
   "countries": [
     {
@@ -445,9 +446,9 @@
     }
   ],
   "image": {
-    "file": "cane-toad.jpg",
+    "file": "cane-toad",
     "alt": "A large warty cane toad",
-    "credit": "Vesque, in M. Phisalix, Animaux venimeux et venins, 1922, cropped",
+    "credit": "Vesque, in M. Phisalix, Animaux venimeux et venins, 1922",
     "license": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:Animaux_venimeux_et_venins-_la_fonction_venimeuse_chez_tous_les_animaux_%28Pl._III%29_%287461649844%29.jpg"
   },

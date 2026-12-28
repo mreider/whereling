@@ -1,76 +1,76 @@
-import { useMemo, useState } from "preact/hooks";
+import { useMemo } from "preact/hooks";
 import map from "./map.json";
 import { countryName } from "../shared/countries";
-import { LEVELS, type Reveal, type Round } from "../shared/engine";
+import { LEVELS } from "../shared/engine";
 
-interface Mark {
-  cls: string;
-  note: string;
+export interface Mark {
+  code: string;
+  look: "level1" | "level2" | "level3" | "level4" | "disputed" | "miss";
+  /** Named by the player, so it shines. */
+  mine?: boolean;
+}
+export interface Box {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
 }
 const spots = map.spots as Record<string, { x: number; y: number; small?: boolean }>;
+const shapes = new Map<string, string[]>();
+for (const s of map.shapes) if (s.code) shapes.set(s.code, [...(shapes.get(s.code) ?? []), s.d]);
+const land = <g class="land">{map.shapes.map((s) => <path d={s.d} />)}</g>;
 
-/** Smallest frame that holds every marked country, in the map's own proportions. */
-function frame(codes: string[]) {
+/** Frames the marked countries inside `view`, the part of the screen nothing else covers. */
+function camera(codes: string[], stage: { w: number; h: number }, view: Box, wide: boolean) {
+  const world = stage.w / map.width;
   const pts = codes.map((c) => spots[c]!).filter(Boolean);
-  if (!pts.length) return null;
-  const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
-  const ratio = map.width / map.height;
-  const w = Math.min(map.width, Math.max(320, Math.max(...xs) - Math.min(...xs) + 130, (Math.max(...ys) - Math.min(...ys) + 110) * ratio));
-  const h = w / ratio;
-  const clamp = (v: number, max: number) => Math.max(0, Math.min(v, max));
-  const x = clamp((Math.max(...xs) + Math.min(...xs)) / 2 - w / 2, map.width - w);
-  const y = clamp((Math.max(...ys) + Math.min(...ys)) / 2 - h / 2, map.height - h);
-  return w > map.width * 0.8 ? null : { x, y, w, h };
+  let x = map.width * 0.5, y = map.height * 0.5, zoom = world * (stage.w < 760 ? 1.5 : 1.02);
+  if (pts.length) {
+    const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
+    const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+    const pad = wide ? 40 : 28;
+    const near = world * (wide ? 2 : stage.w < 760 ? 3.8 : 1.9);
+    zoom = Math.max(world * 0.9, Math.min(near, view.w / (x1 - x0 + pad * 2), Math.max(view.h, 90) / (y1 - y0 + pad * 1.4)));
+    x = (x0 + x1) / 2;
+    y = (y0 + y1) / 2;
+  }
+  return { zoom, left: view.x + view.w / 2 - x * zoom, top: view.y + view.h / 2 - y * zoom };
 }
 
-export function WorldMap({ round, reveal }: { round: Round; reveal?: Reveal }) {
-  const marks = useMemo(() => {
-    const m = new Map<string, Mark>();
-    for (const c of reveal?.disputed ?? []) m.set(c.code, { cls: "disputed", note: "disputed" });
-    for (const c of reveal?.countries ?? []) m.set(c.code, { cls: `level${c.level}`, note: LEVELS[c.level]! });
-    for (const g of round.guesses) {
-      if (g.kind === "found") m.set(g.code, { cls: `level${g.level} mine`, note: `${LEVELS[g.level!]}, named by you` });
-      if (g.kind === "disputed") m.set(g.code, { cls: "disputed mine", note: "disputed" });
-      if (g.kind === "miss") m.set(g.code, { cls: "miss", note: "not found here" });
-    }
-    return m;
-  }, [round, reveal]);
-  const near = useMemo(() => (reveal ? frame([...marks].filter(([, m]) => m.cls !== "disputed").map(([c]) => c)) : null), [marks, reveal]);
-  const [whole, setWhole] = useState(false);
-  const f = !whole && near ? near : { x: 0, y: 0, w: map.width, h: map.height };
-  const zoom = map.width / f.w;
+const LOOKS = {
+  level1: <rect width="8" height="8" class="ink" />,
+  level2: <path d="M-2,2l4,-4M0,8l8,-8M6,10l4,-4" class="line" stroke-width="3" />,
+  level3: <circle cx="4" cy="4" r="2.6" class="ink" />,
+  level4: <path d="M0,0h4v4h-4zM4,4h4v4h-4z" class="ink" />,
+  disputed: <path d="M-2,2l4,-4M0,8l8,-8M6,10l4,-4" class="line" stroke-width="2" />,
+  miss: <path d="M-2,6l4,4M0,0l8,8M6,-2l4,4" class="line" stroke-width="3" />,
+};
+const say = (m: Mark) => `${countryName(m.code)}: ${m.look === "miss" ? "wrong" : m.look === "disputed" ? "disputed" : LEVELS[Number(m.look.at(-1))]}`;
 
+export function WorldMap({ marks, focus, stage, view, wide }: { marks: Mark[]; focus: string[]; stage: { w: number; h: number }; view: Box; wide: boolean }) {
+  const cam = useMemo(() => camera(focus, stage, view, wide), [focus.join(), stage.w, stage.h, view.x, view.y, view.w, view.h, wide]);
   return (
-    <figure class="map">
-      <svg viewBox={`${f.x} ${f.y} ${f.w} ${f.h}`} role="img" aria-label={reveal ? "Map of every country that counts. The same list is below." : "World map of the countries you have named."}>
-        <defs>
-          <pattern id="hatch" width={5 / zoom} height={5 / zoom} patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
-            <rect width={5 / zoom} height={5 / zoom} class="hatch-back" />
-            <rect width={1.8 / zoom} height={5 / zoom} class="hatch-line" />
+    <svg class="world" width={stage.w} height={stage.h} role="img" aria-label={marks.length ? `World map. ${marks.map(say).join(". ")}` : "World map"}>
+      <defs>
+        {Object.entries(LOOKS).map(([look, art]) => (
+          <pattern id={`p-${look}`} class={look} width="8" height="8" patternUnits="userSpaceOnUse" patternTransform={`scale(${1 / cam.zoom})`}>
+            <rect width="8" height="8" class="under" />
+            {art}
           </pattern>
-        </defs>
-        {map.shapes.map((s) => (
-          <path d={s.d} class={`land ${(s.code && marks.get(s.code)?.cls) || ""}`} stroke-width={0.5 / zoom} />
         ))}
-        {[...marks].map(([code, m]) => {
-          const p = spots[code]!;
+      </defs>
+      <g class="camera" style={{ transform: `translate(${cam.left}px, ${cam.top}px) scale(${cam.zoom})` }}>
+        {land}
+        {marks.map((m) => {
+          const p = spots[m.code]!;
           return (
-            <g class={m.cls}>
-              <title>{`${countryName(code)}: ${m.note}`}</title>
-              {p.small && <circle class="land dot" cx={p.x} cy={p.y} r={5 / zoom} stroke-width={1 / zoom} />}
-              {m.cls === "miss" && (
-                <path class="cross" d={`M${p.x - 6 / zoom},${p.y - 6 / zoom}l${12 / zoom},${12 / zoom}m0,${-12 / zoom}l${-12 / zoom},${12 / zoom}`} stroke-width={3 / zoom} />
-              )}
+            <g key={m.code} class={`mark ${m.look} ${m.mine ? "mine" : ""}`} fill={`url(#p-${m.look})`}>
+              {shapes.get(m.code)?.map((d) => <path d={d} />)}
+              {p.small && <circle cx={p.x} cy={p.y} r={(m.mine ? 9 : 5) / cam.zoom} />}
             </g>
           );
         })}
-      </svg>
-      {near && (
-        <button class="quiet map-zoom" onClick={() => setWhole(!whole)}>
-          {whole ? "Zoom to range" : "Whole world"}
-        </button>
-      )}
-      {reveal && <figcaption>Each country is colored whole, territories included, even where only one part counts.</figcaption>}
-    </figure>
+      </g>
+    </svg>
   );
 }

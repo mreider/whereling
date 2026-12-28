@@ -1,252 +1,311 @@
-import { useEffect, useRef, useState } from "preact/hooks";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import { countryName, type Choice } from "../shared/countries";
 import { found, LEVELS, pot, RULES, type Reveal, type Round, type RoundView } from "../shared/engine";
 import type { Wing } from "../shared/schema";
 import type { Api, DayView } from "./api";
 import { CountryInput } from "./CountryInput";
-import { WorldMap } from "./WorldMap";
+import { Picture } from "./Picture";
+import { WorldMap, type Box, type Mark } from "./WorldMap";
 
-const WING_NAMES: Record<Wing, string> = { animals: "Animals", plants: "Plants", earth: "Earth", gone: "Gone", invaders: "Invaders" };
-const asset = (file: string) => `${import.meta.env.BASE_URL}img/${file}`;
-const points = (n: number) => `${n} ${n === 1 ? "point" : "points"}`;
+const WING: Record<Wing, { name: string; emoji: string }> = {
+  animals: { name: "Animal", emoji: "🦊" },
+  plants: { name: "Plant", emoji: "🌱" },
+  earth: { name: "Earth", emoji: "💎" },
+  gone: { name: "Gone", emoji: "🐚" },
+  invaders: { name: "Invader", emoji: "🦠" },
+};
+/** One shape and color for each kind of answer, on chips, the map and the score card. */
+const SHAPE: Record<string, string> = {
+  level1: "M3 3h10v10H3z",
+  level2: "M8 0l8 8-8 8-8-8z",
+  level3: "M6 0h4v6h6v4h-6v6H6v-6H0V6h6z",
+  level4: "M8 0l2 5 5-3-3 5 4 1-4 1 3 5-5-3-2 5-2-5-5 3 3-5-4-1 4-1-3-5 5 3z",
+  disputed: "M2 4h12v3H2zM2 9h12v3H2z",
+  miss: "M3 0l5 5 5-5 3 3-5 5 5 5-3 3-5-5-5 5-3-3 5-5-5-5z",
+};
+const Shape = ({ look }: { look: string }) => <svg class={`shape ${look}`} width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d={SHAPE[look]} /></svg>;
+const lookOf = (g: Round["guesses"][number]): Mark["look"] => (g.kind === "found" ? (`level${g.level}` as Mark["look"]) : g.kind);
 
-function outcome(r: Round) {
-  if (r.status === "lost") return "Lost";
-  if (r.status === "banked") return points(r.score);
-  return "";
+/** The visible part of the window. On phones this shrinks when the keyboard opens. */
+function useStage() {
+  const read = () => {
+    const v = window.visualViewport;
+    return { w: Math.round(v?.width ?? innerWidth), h: Math.round(v?.height ?? innerHeight), top: Math.round(v?.offsetTop ?? 0) };
+  };
+  const [s, set] = useState(read);
+  useEffect(() => {
+    const go = () => set(read());
+    const v = window.visualViewport;
+    for (const t of [v, window]) t?.addEventListener("resize", go);
+    v?.addEventListener("scroll", go);
+    return () => {
+      for (const t of [v, window]) t?.removeEventListener("resize", go);
+      v?.removeEventListener("scroll", go);
+    };
+  }, []);
+  return s;
 }
 
+function Whereling({ wing, state, score = 0 }: { wing: Wing; state: "waiting" | "playing" | "banked" | "lost"; score?: number }) {
+  const file = state === "waiting" ? `${wing}-waiting` : state === "lost" ? `${wing}-lost` : wing;
+  const shine = state === "banked" ? (score >= 100 ? "gold" : score >= 40 ? "bright" : "") : "";
+  return <img class={`whereling ${state} ${shine}`} src={`${import.meta.env.BASE_URL}pets/${file}.png`} alt="" width="18" height="18" />;
+}
+const stateOf = (r: Round, current: boolean) => (r.status === "banked" ? "banked" : r.status === "lost" ? "lost" : current ? "playing" : "waiting");
+
 export function App({ api }: { api: Api }) {
+  const stage = useStage();
   const [day, setDay] = useState<DayView>();
   const [at, setAt] = useState(0);
   const [error, setError] = useState("");
-  const [busy, setBusy] = useState(false);
-  const [said, setSaid] = useState("");
-  const top = useRef<HTMLHeadingElement>(null);
 
   const open = (d: DayView) => {
     setDay(d);
     const next = d.rounds.findIndex((r) => r.round.status === "open");
     setAt(next < 0 ? d.rounds.length : next);
-    setSaid("");
   };
-  const start = () => api.today().then(open, (e: Error) => setError(e.message));
+  const start = () => { setError(""); return api.today().then(open, (e: Error) => setError(e.message)); };
   useEffect(() => void start(), []);
 
-  const go = (i: number) => {
-    setAt(i);
-    setSaid("");
-    setError("");
-    scrollTo({ top: 0 });
-    // With a keyboard, an open round puts focus in the text box, which reads out the question.
-    const boxTakesFocus = day?.rounds[i]?.round.status === "open" && matchMedia("(pointer: fine)").matches;
-    if (!boxTakesFocus) setTimeout(() => top.current?.focus());
+  const size = stage.w >= 760 ? "desk" : stage.h < 600 ? "phone compact" : "phone";
+  const style = { top: `${stage.top}px`, height: `${stage.h}px` };
+  if (!day)
+    return <main class={`stage ${size}`} style={style}>{error && <p class="wait" role="alert">{error}<button class="go" onClick={start}>Try again</button></p>}</main>;
+
+  const view = day.rounds[at];
+  const next = () => {
+    const i = day.rounds.findIndex((r) => r.round.status === "open");
+    setAt(i < 0 ? day.rounds.length : i);
   };
-  const run = async (move: () => Promise<DayView>, message: (d: DayView) => string) => {
+  return (
+    <main class={`stage ${size} ${stage.h < 430 ? "tight" : ""}`} style={style}>
+      <nav class="hud" aria-label="Today's five">
+        {day.rounds.map((r, i) => {
+          const state = stateOf(r.round, i === at);
+          return (
+            <button
+              disabled={state === "waiting"} aria-current={i === at ? "step" : undefined} onClick={() => setAt(i)}
+              aria-label={`${WING[r.question.wing].name}: ${state === "banked" ? `banked ${r.round.score}` : state}`}
+            >
+              <Whereling wing={r.question.wing} state={state} score={r.round.score} />
+            </button>
+          );
+        })}
+      </nav>
+      {view ? (
+        <Play key={view.question.id} view={view} day={day} api={api} stage={stage} size={size} onDay={setDay} onNext={next} upNext={day.rounds.find((r) => r.round.status === "open")?.question.wing} />
+      ) : (
+        <End day={day} api={api} stage={stage} onReload={start} />
+      )}
+    </main>
+  );
+}
+
+interface PlayProps {
+  view: RoundView;
+  day: DayView;
+  api: Api;
+  stage: { w: number; h: number };
+  size: string;
+  upNext?: Wing;
+  onDay: (d: DayView) => void;
+  onNext: () => void;
+}
+function Play({ view, day, api, stage, size, upNext, onDay, onNext }: PlayProps) {
+  const { question: q, round, reveal } = view;
+  const isOpen = round.status === "open";
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [said, setSaid] = useState("");
+  const [gain, setGain] = useState<{ points: number; n: number }>();
+  const [shrug, setShrug] = useState(false);
+  const [rule, setRule] = useState(false);
+  const [more, setMore] = useState(false);
+  /** The moment of banking or losing plays out before the answers light up. */
+  const [settled, setSettled] = useState(!isOpen);
+  useEffect(() => {
+    if (isOpen || settled) return;
+    const t = setTimeout(() => setSettled(true), round.status === "lost" ? 1500 : 900);
+    return () => clearTimeout(t);
+  }, [isOpen, settled]);
+  const showing = !isOpen && settled;
+
+  const nextButton = useRef<HTMLButtonElement>(null);
+  useEffect(() => { if (showing) nextButton.current?.focus({ preventScroll: true }); }, [showing]);
+
+  const run = async (move: () => Promise<DayView>, then: (d: DayView, r: Round) => void) => {
     setBusy(true);
     setError("");
     try {
       const d = await move();
-      setDay(d);
-      setSaid(message(d));
+      then(d, d.rounds.find((x) => x.question.id === q.id)!.round);
+      onDay(d);
     } catch (e) {
       setError((e as Error).message);
     } finally {
       setBusy(false);
     }
   };
-
-  if (!day) return <main class="wait">{error ? <p role="alert">{error} <button onClick={() => { setError(""); start(); }}>Try again</button></p> : <p>Opening the drawers…</p>}</main>;
-  const view = day.rounds[at];
-
   const pick = (c: Choice) =>
-    run(() => api.guess(day.day, view!.question.id, c.code), (d) => {
-      const r = d.rounds[at]!.round;
+    run(() => api.guess(day.day, q.id, c.code), (d, r) => {
       const name = countryName(c.code);
       const via = c.place ? `${c.place} counts for ${name}. ` : "";
-      const g = r.guesses.find((x) => x.code === c.code);
-      if (d.kind === "repeat") return `${via}You already named ${name}.`;
-      if (d.kind === "disputed") return `${via}${name} is disputed, so it costs nothing. Go again.`;
-      if (d.kind === "miss") return `${via}Not ${name}. ${pot({ ...r, status: "open" }) ? "You lost the pot." : "No points this time."}`;
-      if (d.kind === "found") return `${via}Yes, ${name}. ${LEVELS[g!.level!]}, +${g!.points}.${r.status === "banked" ? " That is five, so your pot is banked." : ""}`;
-      return "";
+      const g = r.guesses.find((x) => x.code === c.code)!;
+      setShrug(d.kind === "disputed" || d.kind === "repeat");
+      if (d.kind === "found") setGain({ points: g.points!, n: r.guesses.length });
+      setSaid(
+        via +
+          (d.kind === "repeat" ? `You already named ${name}.`
+          : d.kind === "disputed" ? `${name} is disputed, so nothing changes. Go again.`
+          : d.kind === "miss" ? `${name} is wrong. The pot is gone.`
+          : `Yes, ${name}. ${LEVELS[g.level!]}, plus ${g.points}. ${r.status === "banked" ? `Banked ${r.score}.` : `${pot(r)} in the pot.`}`),
+      );
     });
-  const bankIt = () =>
-    run(() => api.bank(day.day, view!.question.id), (d) => {
-      const r = d.rounds[at]!.round;
-      const bonus = r.score - pot(r);
-      return `Banked ${points(r.score)}.${bonus ? ` That includes ${bonus} for naming every country.` : ""}`;
-    });
+  const bankIt = () => run(() => api.bank(day.day, q.id), (_, r) => { setShrug(false); setSaid(`Banked ${r.score}.`); });
+
+  const stake = round.status === "banked" ? round.score : pot(round);
+  const marks = useMemo<Mark[]>(() => {
+    const mine: Mark[] = round.guesses.map((g) => ({ code: g.code, look: lookOf(g), mine: true }));
+    const named = new Set(mine.map((m) => m.code));
+    const rest: Mark[] = showing ? reveal!.countries.filter((c) => !named.has(c.code)).map((c) => ({ code: c.code, look: `level${c.level}` as Mark["look"] })) : [];
+    return [...rest, ...mine];
+  }, [round, showing]);
+
+  // The gap the layout leaves free is where the camera points.
+  const gap = useRef<HTMLDivElement>(null);
+  const [box, setBox] = useState<Box>({ x: 0, y: stage.h * 0.3, w: stage.w, h: stage.h * 0.4 });
+  useLayoutEffect(() => {
+    const el = gap.current!;
+    const measure = () => {
+      const r = el.getBoundingClientRect(), o = el.closest(".stage")!.getBoundingClientRect();
+      setBox({ x: r.x - o.x, y: r.y - o.y, w: r.width, h: r.height });
+    };
+    measure();
+    const seen = new ResizeObserver(measure);
+    seen.observe(el);
+    return () => seen.disconnect();
+  }, [showing, size, stage.w, stage.h]);
 
   return (
     <>
-      <header class="top">
-        <p class="brand">Whereling</p>
-        <p class="total">{day.score}<span> today</span></p>
-      </header>
-      <nav class="drawers" aria-label="Today's specimens">
-        {day.rounds.map((r, i) => (
-          <button class={`drawer ${r.round.status}`} aria-current={i === at ? "step" : undefined} onClick={() => go(i)}>
-            <span>{WING_NAMES[r.question.wing]}</span>
-            <small>{outcome(r.round) || (found(r.round).length ? "Started" : "To do")}</small>
-          </button>
-        ))}
-      </nav>
-      <main>
-        {view ? (
-          <RoundScreen
-            key={view.question.id} view={view} busy={busy} said={said} error={error} heading={top} onPick={pick} onBank={bankIt}
-            onNext={() => {
-              const later = day.rounds.findIndex((r, i) => i > at && r.round.status === "open");
-              const any = later >= 0 ? later : day.rounds.findIndex((r) => r.round.status === "open");
-              go(any < 0 ? day.rounds.length : any);
-            }}
-            last={day.finished}
-          />
-        ) : (
-          <Summary day={day} api={api} heading={top} onOpen={go} onReload={() => { start(); scrollTo({ top: 0 }); }} />
+      <WorldMap marks={marks} focus={marks.map((m) => m.code)} stage={stage} view={box} wide={showing} />
+      <article class={`play ${showing ? "showing" : round.status}`}>
+        <header class="ask">
+          <h1 id="question">{q.question}</h1>
+          <button class="tag" aria-expanded={rule} onClick={() => setRule(!rule)}>{q.tag}</button>
+          <p id="rule" class={rule ? "rule" : "unseen"}>{q.rule}</p>
+        </header>
+        <Picture file={q.image.file} alt={q.image.alt} stake={stake} status={round.status} gain={gain} shrug={shrug} />
+        <div class="gap" ref={gap} />
+        <ul class="chips" aria-label="Named so far">
+          {round.guesses.map((g) => <li key={g.code} class={lookOf(g)}><Shape look={lookOf(g)} />{countryName(g.code)}<span class="unseen">{g.kind === "found" ? LEVELS[g.level!] : g.kind === "miss" ? "wrong" : "disputed"}</span></li>)}
+        </ul>
+        {isOpen && <CountryInput used={round.guesses.map((g) => g.code)} busy={busy} onPick={pick} />}
+        {isOpen && <button class="bank" disabled={!found(round).length || busy} onClick={bankIt}>Bank</button>}
+        {showing && <p class="fact">{reveal!.fact.text}</p>}
+        {showing && (
+          <div class="onward">
+            <button class="info" aria-label="Every country, sources and picture credit" onClick={() => setMore(true)}>i</button>
+            <button class="go next" ref={nextButton} aria-label={upNext ? `Next: ${WING[upNext].name}` : "See your score"} onClick={onNext}>
+              <svg width="28" height="28" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1h2v1h2v1h2v1h1v2H8v1H6v1H4v1H2z" /></svg>
+              {upNext && <Whereling wing={upNext} state="banked" />}
+            </button>
+          </div>
         )}
-      </main>
-      <footer>
-        {api.solo ? <p>{api.solo.label()}. Records are drafts and still need checking.</p> : <p>A new set opens every day at midnight UTC.</p>}
-      </footer>
+      </article>
+      <p class="unseen" role="status">{said}</p>
+      {error && <p class="error" role="alert">{error}</p>}
+      {more && <More view={view} reveal={reveal!} onClose={() => setMore(false)} />}
     </>
   );
 }
 
-interface RoundProps {
-  view: RoundView;
-  busy: boolean;
-  said: string;
-  error: string;
-  last: boolean;
-  heading: { current: HTMLHeadingElement | null };
-  onPick: (c: Choice) => void;
-  onBank: () => void;
-  onNext: () => void;
-}
-function RoundScreen({ view, busy, said, error, last, heading, onPick, onBank, onNext }: RoundProps) {
-  const { question: q, round, reveal } = view;
-  const mine = found(round);
-  const stake = pot(round);
-  const isOpen = round.status === "open";
-  return (
-    <article class={`round ${round.status}`}>
-      <figure class="plate">
-        <img src={asset(q.image.file)} alt={q.image.alt} />
-        <figcaption>
-          <b>{q.name}</b>
-          {q.scientific && <i>{q.scientific}</i>}
-        </figcaption>
-      </figure>
-
-      <section class="ask">
-        <h1 id="question" ref={heading} tabIndex={-1}>{q.question}</h1>
-        <p id="rule" class="rule">{q.rule}</p>
-
-        {isOpen && (
-          <>
-            <CountryInput used={round.guesses.map((g) => g.code)} busy={busy} onPick={onPick} />
-            <div class="stake">
-              <p><strong>{stake}</strong> at risk <span>{mine.length} of up to {RULES.maxCountries} named</span></p>
-              <button class="bank" disabled={!mine.length || busy} onClick={onBank}>{mine.length ? `Bank ${stake}` : "Bank"}</button>
-            </div>
-          </>
-        )}
-        <p class={`said ${round.status}`} role="status">{said || (!isOpen ? (round.status === "banked" ? `You banked ${points(round.score)}.` : "You lost this one.") : !round.guesses.length ? "One wrong country loses the pot. Bank whenever you like." : "")}</p>
-        {error && <p class="error" role="alert">{error}</p>}
-        {round.guesses.length > 0 && (
-          <ul class="named">
-            {round.guesses.map((g) => (
-              <li class={g.kind === "found" ? `chip level${g.level}` : `chip ${g.kind}`}>
-                {countryName(g.code)}
-                <small>{g.kind === "found" ? `${LEVELS[g.level!]} ${g.points}` : g.kind === "miss" ? "Not here" : "Disputed"}</small>
-              </li>
-            ))}
-          </ul>
-        )}
-        {!isOpen && <button class="primary next" onClick={onNext}>{last ? "See today's results" : "Next specimen"}</button>}
-      </section>
-
-      <WorldMap round={round} reveal={reveal} />
-      {reveal && <RevealPanel reveal={reveal} round={round} />}
-    </article>
-  );
-}
-
-function RevealPanel({ reveal, round }: { reveal: Reveal; round: Round }) {
-  const credit = reveal.image;
+/** Everything else there is to know, one tap away. */
+function More({ view, reveal, onClose }: { view: RoundView; reveal: Reveal; onClose: () => void }) {
+  const { question: q, round } = view;
+  const box = useRef<HTMLDialogElement>(null);
+  useEffect(() => box.current!.showModal(), []);
   const mine = new Set(found(round).map((g) => g.code));
   const missed = round.guesses.find((g) => g.kind === "miss");
   const why = missed && reveal.ruledOut.find((c) => c.code === missed.code);
+  const pic = reveal.image;
   return (
-    <section class="reveal">
-      {missed && <p class="why-not"><b>Why not {countryName(missed.code)}?</b> {why ? why.why : "We found no record of it there. If you think that is wrong, it is worth checking."}</p>}
-      <p class="story">{reveal.story}</p>
-      <p class="fact">{reveal.fact.text}</p>
-      <h2>Every country that counts</h2>
-      {[4, 3, 2, 1].map((level) => {
-        const list = reveal.countries.filter((c) => c.level === level);
-        if (!list.length) return null;
-        // Countries sharing one explanation are listed together.
-        const groups = new Map<string, string[]>();
-        for (const c of list) groups.set(c.why ?? "", [...(groups.get(c.why ?? "") ?? []), c.code]);
-        return (
-          <div class="tier">
-            <h3 class={`level${level}`}>{LEVELS[level]} <span>{RULES.points[level]}</span></h3>
-            <ul>
-              {[...groups].map(([text, codes]) => (
-                <li>
-                  {codes.map((c, i) => <>{i > 0 && ", "}<b class={mine.has(c) ? "mine" : ""}>{countryName(c)}</b></>)}
-                  {text && <span> {text}</span>}
-                </li>
-              ))}
-            </ul>
-          </div>
-        );
-      })}
-      {reveal.disputed.length > 0 && (
-        <details>
-          <summary>{reveal.disputed.length} disputed</summary>
+    <dialog ref={box} class="more" aria-labelledby="more-title" onClose={onClose} onClick={(e) => e.target === box.current && box.current!.close()}>
+      <div>
+        <button class="info close" aria-label="Close" onClick={() => box.current!.close()}>×</button>
+        <h2 id="more-title">{q.name}{q.scientific && <i>{q.scientific}</i>}</h2>
+        {missed && <p><b>Why not {countryName(missed.code)}?</b> {why ? why.why : "We found no record of it there."}</p>}
+        <p>{reveal.story}</p>
+        {[4, 3, 2, 1].map((level) => {
+          const list = reveal.countries.filter((c) => c.level === level);
+          if (!list.length) return null;
+          return (
+            <section>
+              <h3 class={`level${level}`}><Shape look={`level${level}`} />{LEVELS[level]} {RULES.points[level]}</h3>
+              <ul>
+                {[...Map.groupBy(list, (c) => c.why ?? "")].map(([text, group]) => (
+                  <li>{group.map((c, i) => <>{i > 0 && ", "}<b class={mine.has(c.code) ? "mine" : ""}>{countryName(c.code)}</b></>)}{text && <> <span>{text}</span></>}</li>
+                ))}
+              </ul>
+            </section>
+          );
+        })}
+        {reveal.disputed.length > 0 && (
+          <section>
+            <h3 class="disputed"><Shape look="disputed" />Disputed</h3>
+            <ul>{[...Map.groupBy(reveal.disputed, (d) => d.why)].map(([text, group]) => <li><b>{group.map((d) => countryName(d.code)).join(", ")}</b> <span>{text}</span></li>)}</ul>
+          </section>
+        )}
+        <section>
+          <h3>Sources</h3>
           <ul>
-            {[...Map.groupBy(reveal.disputed, (d) => d.why)].map(([text, list]) => <li><b>{list.map((d) => countryName(d.code)).join(", ")}</b> {text}</li>)}
+            {reveal.sources.map((s) => <li><a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> <span>{s.license}</span></li>)}
+            <li>Picture: {pic.url ? <a href={pic.url} target="_blank" rel="noreferrer">{pic.credit}</a> : pic.credit}. <span>{pic.license}. Cropped, recolored and pixelated by us.</span></li>
+            <li>Map: Natural Earth. <span>Public domain. Countries are lit whole, territories included.</span></li>
           </ul>
-        </details>
-      )}
-      <details>
-        <summary>Sources and picture credit</summary>
-        <ul>
-          {reveal.sources.map((s) => <li><a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> <span>{s.license}</span></li>)}
-          <li>Picture: {credit.url ? <a href={credit.url} target="_blank" rel="noreferrer">{credit.credit}</a> : credit.credit}. <span>{credit.license}</span></li>
-        </ul>
-      </details>
-    </section>
+        </section>
+      </div>
+    </dialog>
   );
 }
 
-function Summary({ day, api, heading, onOpen, onReload }: { day: DayView; api: Api; heading: { current: HTMLHeadingElement | null }; onOpen: (i: number) => void; onReload: () => void }) {
-  const names = day.rounds.reduce((t, r) => t + found(r.round).length, 0);
+const SQUARE = ["", "🟦", "🟩", "🟪", "🟨"];
+function End({ day, api, stage, onReload }: { day: DayView; api: Api; stage: { w: number; h: number }; onReload: () => void }) {
+  const [copied, setCopied] = useState("");
+  const date = api.solo ? api.solo.label() : new Date(`${day.day}T00:00Z`).toLocaleDateString("en", { day: "numeric", month: "short", timeZone: "UTC" });
+  const share = async () => {
+    const rows = day.rounds.map((r) => WING[r.question.wing].emoji + (r.round.status === "lost" ? "💥" : found(r.round).map((g) => SQUARE[g.level!]).join("")));
+    const text = [`Whereling, ${date}: ${day.score}`, ...rows, ...(api.solo ? [] : [location.origin])].join("\n");
+    try {
+      if (navigator.share && matchMedia("(pointer: coarse)").matches && !api.solo) await navigator.share({ text });
+      else {
+        await navigator.clipboard.writeText(text);
+        setCopied("Copied");
+      }
+    } catch (e) {
+      if ((e as Error).name !== "AbortError") setCopied("Could not copy");
+    }
+  };
   return (
-    <section class="summary">
-      <h1 ref={heading} tabIndex={-1}>{day.finished ? points(day.score) : "Not finished yet"}</h1>
-      <p>You named {names} {names === 1 ? "country" : "countries"} that count.</p>
-      <ul class="cabinet">
-        {day.rounds.map((r, i) => (
-          <li>
-            <button onClick={() => onOpen(i)} class={r.round.status}>
-              <img src={asset(r.question.image.file)} alt="" class={found(r.round).length ? "" : "sketch"} />
-              <b>{r.question.name}</b>
-              <small>{outcome(r.round) || "Still open"}</small>
-            </button>
-          </li>
-        ))}
-      </ul>
-      {api.solo && (
-        <p class="solo">
-          <button class="primary" onClick={() => { api.solo!.next(); onReload(); }}>Play the other set</button>
-          <button class="quiet" onClick={() => { api.solo!.restart(); onReload(); }}>Start over</button>
-        </p>
-      )}
-    </section>
+    <>
+      <WorldMap marks={[]} focus={[]} stage={stage} view={{ x: 0, y: 0, w: stage.w, h: stage.h }} wide={false} />
+      <section class="end">
+        <div class="troupe">{day.rounds.map((r, i) => <span style={{ animationDelay: `${i * 0.16}s` }} class={r.round.status}><Whereling wing={r.question.wing} state={stateOf(r.round, false)} score={r.round.score} /></span>)}</div>
+        <h1 aria-label={`${day.score} points`}>{day.score}</h1>
+        <div class="card">
+          <p>Whereling · {date}</p>
+          <ul>
+            {day.rounds.map((r) => (
+              <li aria-label={`${WING[r.question.wing].name}: ${r.round.score}`}>
+                <Whereling wing={r.question.wing} state={stateOf(r.round, false)} />
+                {r.round.status === "lost" ? <Shape look="miss" /> : found(r.round).map((g) => <Shape look={`level${g.level}`} />)}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <button class="bank" onClick={share}>{copied || "Share"}</button>
+        {api.solo && <button class="go" onClick={() => { api.solo!.next(); onReload(); }}>Play set {api.solo.other()}</button>}
+      </section>
+    </>
   );
 }

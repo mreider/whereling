@@ -1,87 +1,68 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { countryName, matchExact, suggest, type Choice } from "../shared/countries";
 
-/** Text box with suggestions. A guess can cost points, so it only submits a name that is fully chosen. */
+const hasMouse = () => matchMedia("(pointer: fine)").matches;
+
+/** Text box with suggestions above it. Enter names the lit one, once the text is clear. */
 export function CountryInput({ used, busy, onPick }: { used: string[]; busy: boolean; onPick: (c: Choice) => void }) {
   const [text, setText] = useState("");
-  const [open, setOpen] = useState(false);
-  const [active, setActive] = useState(-1);
+  /** Which suggestion the arrow keys chose, or null to let the text decide. */
+  const [chosen, setChosen] = useState<number | null>(null);
   const input = useRef<HTMLInputElement>(null);
-  const options = useMemo(() => (open ? suggest(text) : []), [text, open]);
-  const chosen = matchExact(text);
+  const list = (t: string) => suggest(t, 3);
+  const options = useMemo(() => list(text), [text]);
+  /** A guess can cost the pot, so a letter or two is not enough to light a country. */
+  const sure = (t: string, l: Choice[]) => l.length === 1 || t.trim().length >= 3 || !!matchExact(t);
+  const lit = chosen ?? (sure(text, options) ? 0 : -1);
 
   useEffect(() => {
-    if (!busy && matchMedia("(pointer: fine)").matches) input.current?.focus();
+    if (!busy && hasMouse()) input.current?.focus();
   }, [busy]);
 
-  const fill = (c: Choice) => {
-    setText(c.label);
-    setOpen(false);
-    setActive(-1);
-    input.current?.focus();
-  };
-  const submit = () => {
-    if (busy) return;
-    // Read the box itself: a fast typist can press Enter before the last letter is drawn.
-    const now = input.current?.value ?? text;
-    const chosen = matchExact(now);
-    if (!chosen) {
-      const options = suggest(now);
-      if (options.length === 1) fill(options[0]!);
-      else setOpen(true);
-      return;
-    }
-    onPick(chosen);
+  const pick = (c: Choice | null | undefined) => {
+    if (!c || busy) return;
     setText("");
-    setOpen(false);
+    setChosen(null);
+    if (!hasMouse()) input.current?.blur(); // Put the keyboard away so the map can be seen.
+    onPick(c);
   };
   const key = (e: KeyboardEvent) => {
-    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+    if (step && options.length) {
       e.preventDefault();
-      setOpen(true);
-      if (options.length) setActive((active + (e.key === "ArrowDown" ? 1 : active < 0 ? 0 : -1) + options.length) % options.length);
+      setChosen(lit < 0 ? (step > 0 ? 0 : options.length - 1) : (lit + step + options.length) % options.length);
     } else if (e.key === "Enter") {
       e.preventDefault();
-      if (options[active]) fill(options[active]!);
-      else submit();
-    } else if (e.key === "Escape") {
-      setOpen(false);
-      setActive(-1);
-    }
+      // Read the box itself: a fast typist can press Enter before the last letter is drawn.
+      const now = input.current?.value ?? text;
+      if (now === text) return pick(options[lit]);
+      const fresh = list(now);
+      if (sure(now, fresh)) pick(matchExact(now) ?? fresh[0]);
+    } else if (e.key === "Escape") setText("");
   };
 
   return (
     <div class="entry">
-      <label for="country">Name a country</label>
-      <div class="entry-row">
-        <div class="combo">
-          <input
-            id="country" ref={input} type="text" autocomplete="off" autocapitalize="words" spellcheck={false} enterkeyhint="go"
-            role="combobox" aria-expanded={options.length > 0} aria-controls="country-list" aria-autocomplete="list" aria-describedby="question rule"
-            aria-activedescendant={active >= 0 ? `opt${active}` : undefined}
-            placeholder="Start typing" value={text}
-            onInput={(e) => {
-              setText(e.currentTarget.value);
-              setOpen(true);
-              setActive(-1);
-            }}
-            onKeyDown={key}
-            onBlur={() => setTimeout(() => setOpen(false), 120)}
-          />
-          {options.length > 0 && !(chosen && options.length === 1) && (
-            <ul id="country-list" role="listbox" aria-label="Countries and places">
-              {options.map((o, i) => (
-                <li id={`opt${i}`} role="option" aria-selected={i === active} onPointerDown={(e) => { e.preventDefault(); fill(o); }}>
-                  {o.label}
-                  {o.place && <small> counts for {countryName(o.code)}</small>}
-                  {used.includes(o.code) && <small> already named</small>}
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
-        <button class="primary" disabled={!chosen || busy} onClick={submit}>Name it</button>
-      </div>
+      {options.length > 0 && (
+        <ul id="options" role="listbox" aria-label="Countries">
+          {options.map((o, i) => (
+            <li
+              id={`option${i}`} role="option" aria-selected={i === lit} class={used.includes(o.code) ? "used" : ""}
+              onPointerDown={(e) => e.preventDefault()} onClick={() => pick(o)}
+            >
+              {o.label}{o.place && <small>{countryName(o.code)}</small>}
+            </li>
+          ))}
+        </ul>
+      )}
+      <input
+        id="country" ref={input} type="text" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck={false} enterkeyhint="go"
+        role="combobox" aria-label="Type a country" aria-describedby="question rule" aria-autocomplete="list"
+        aria-expanded={options.length > 0} aria-controls="options" aria-activedescendant={lit >= 0 ? `option${lit}` : undefined}
+        placeholder="Type a country" value={text}
+        onInput={(e) => { setText(e.currentTarget.value); setChosen(null); }}
+        onKeyDown={key}
+      />
     </div>
   );
 }
