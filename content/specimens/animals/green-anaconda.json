@@ -120,9 +120,10 @@
   ],
   "image": {
     "file": "green-anaconda",
-    "alt": "A thick green snake with dark spots",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A thick, shiny snake coiled up under a tree",
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/418455999"
   },
   "review": "draft"
 }

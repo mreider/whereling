@@ -132,9 +132,10 @@
   ],
   "image": {
     "file": "poison-frogs",
-    "alt": "A brightly colored poison dart frog",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A yellow and black poison dart frog",
+    "credit": "Yves Bas, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/109403891"
   },
   "review": "draft"
 }

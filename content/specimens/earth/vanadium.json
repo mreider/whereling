@@ -93,9 +93,10 @@
   ],
   "image": {
     "file": "vanadium",
-    "alt": "Bright red crystals on rock",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Dark red crystals on rock",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/306f904d2-2645-4c7c-89cd-647711023e83"
   },
   "review": "draft"
 }

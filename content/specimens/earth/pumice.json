@@ -226,9 +226,10 @@
   ],
   "image": {
     "file": "pumice",
-    "alt": "A light gray rock full of tiny holes",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Light, pale rocks full of tiny holes",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3447e7009-930b-4b13-bafe-11e841c29427"
   },
   "review": "draft"
 }

@@ -77,9 +77,10 @@
   ],
   "image": {
     "file": "stupendemys",
-    "alt": "A giant turtle shell",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A drawing of a giant turtle seen from above",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

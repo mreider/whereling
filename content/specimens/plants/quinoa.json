@@ -72,9 +72,10 @@
   ],
   "image": {
     "file": "quinoa",
-    "alt": "A quinoa plant with colored seeds",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A quinoa plant with a red seed head",
+    "credit": "Philipp, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/143908949"
   },
   "review": "draft"
 }

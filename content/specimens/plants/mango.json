@@ -78,9 +78,10 @@
   ],
   "image": {
     "file": "mango",
-    "alt": "Mangoes on a tree",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A pink mango hanging from a tree",
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/290252596"
   },
   "review": "draft"
 }

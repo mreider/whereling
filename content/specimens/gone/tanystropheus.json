@@ -158,9 +158,10 @@
   ],
   "image": {
     "file": "tanystropheus",
-    "alt": "The skeleton of a reptile with an extremely long neck",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A model of a reptile with a very long neck",
+    "credit": "Klug and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/14664023"
   },
   "review": "draft"
 }

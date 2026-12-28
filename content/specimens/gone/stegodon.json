@@ -241,9 +241,10 @@
   ],
   "image": {
     "file": "stegodon",
-    "alt": "A skull like an elephant's with very long tusks",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A skull with very long tusks",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322236505"
   },
   "review": "draft"
 }

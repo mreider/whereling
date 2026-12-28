@@ -93,9 +93,10 @@
   ],
   "image": {
     "file": "mesosaurus",
-    "alt": "The skeleton of a small, long-tailed reptile in stone",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A small, thin reptile skeleton in pale stone",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322090729"
   },
   "review": "draft"
 }

@@ -152,8 +152,9 @@
   "image": {
     "file": "clouded-leopard",
     "alt": "A clouded leopard with cloud-shaped spots",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Ian Dugdale, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/544317503"
   },
   "review": "draft"
 }

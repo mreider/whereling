@@ -88,9 +88,10 @@
   ],
   "image": {
     "file": "spectacled-bear",
-    "alt": "A spectacled bear with pale rings around its eyes",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A black bear with pale marks on its face, standing up",
+    "credit": "Dean Hester, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/714756563"
   },
   "review": "draft"
 }

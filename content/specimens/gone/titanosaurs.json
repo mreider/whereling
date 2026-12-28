@@ -384,9 +384,10 @@
   ],
   "image": {
     "file": "titanosaurs",
-    "alt": "The skeleton of a giant dinosaur with a long neck",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A huge leg bone resting in white plaster",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/31b0c1e81-115b-4807-af2d-843d02003209"
   },
   "review": "draft"
 }

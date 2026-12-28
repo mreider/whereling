@@ -378,8 +378,9 @@
   "image": {
     "file": "canada-goose",
     "alt": "A goose with a black neck and a white chin",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Anne Parsons, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/605048107"
   },
   "review": "draft"
 }

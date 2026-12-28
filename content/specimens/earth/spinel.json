@@ -163,9 +163,10 @@
   ],
   "image": {
     "file": "spinel",
-    "alt": "A small red crystal",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A pinkish red, oval gem",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/371f9d7de-cc3e-478e-96db-5ddb07c985cd"
   },
   "review": "draft"
 }

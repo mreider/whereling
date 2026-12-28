@@ -181,9 +181,10 @@
   ],
   "image": {
     "file": "nothosaurus",
-    "alt": "A long, flat skull with thin teeth",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A small, gray, flat skull",
+    "credit": "Klein and Albers",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/13275988"
   },
   "review": "draft"
 }

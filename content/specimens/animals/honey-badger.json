@@ -490,8 +490,9 @@
   "image": {
     "file": "honey-badger",
     "alt": "A honey badger with a pale back",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Darren Obbard, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/565739631"
   },
   "review": "draft"
 }

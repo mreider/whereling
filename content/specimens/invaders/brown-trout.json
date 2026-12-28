@@ -623,9 +623,10 @@
   ],
   "image": {
     "file": "brown-trout",
-    "alt": "A golden brown fish with dark spots",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A golden brown fish with dark spots, held in two hands",
+    "credit": "Brian Dickerson, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/625824742"
   },
   "review": "draft"
 }

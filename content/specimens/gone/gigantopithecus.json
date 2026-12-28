@@ -99,9 +99,10 @@
   ],
   "image": {
     "file": "gigantopithecus",
-    "alt": "A huge ape jaw with big teeth",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A drawing of a huge ape jaw with big teeth",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

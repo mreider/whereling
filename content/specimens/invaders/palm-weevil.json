@@ -414,8 +414,9 @@
   "image": {
     "file": "palm-weevil",
     "alt": "A rust-red beetle with a long snout",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Paulo Caseirito, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/461644426"
   },
   "review": "draft"
 }

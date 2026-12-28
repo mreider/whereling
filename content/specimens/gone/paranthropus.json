@@ -97,9 +97,10 @@
   ],
   "image": {
     "file": "paranthropus",
-    "alt": "A skull with wide cheeks and a crest on top",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark, heavy skull with a ridge on top",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322462811"
   },
   "review": "draft"
 }

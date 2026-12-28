@@ -112,8 +112,9 @@
   "image": {
     "file": "fennec-fox",
     "alt": "A small fennec fox with huge ears",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Horatiu Stefanie, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/615513692"
   },
   "review": "draft"
 }

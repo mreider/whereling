@@ -270,9 +270,10 @@
   ],
   "image": {
     "file": "sika-deer",
-    "alt": "A brown deer with white spots",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark brown deer with antlers",
+    "credit": "Simon Tonge, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/631907452"
   },
   "review": "draft"
 }

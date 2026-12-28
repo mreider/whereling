@@ -231,8 +231,9 @@
   "image": {
     "file": "balsa",
     "alt": "A balsa tree flower",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Ben Keen, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/450056019"
   },
   "review": "draft"
 }

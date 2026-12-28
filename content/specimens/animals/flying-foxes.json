@@ -303,9 +303,10 @@
   ],
   "image": {
     "file": "flying-foxes",
-    "alt": "A flying fox, a large fruit bat",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A flying fox hanging upside down in a tree",
+    "credit": "themaskedlapwing, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/611148775"
   },
   "review": "draft"
 }

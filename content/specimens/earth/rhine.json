@@ -93,8 +93,9 @@
   "image": {
     "file": "rhine",
     "alt": "A map drawing of a river that runs from the mountains to the sea",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
   },
   "review": "draft"
 }

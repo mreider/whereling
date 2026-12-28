@@ -929,8 +929,9 @@
   "image": {
     "file": "wild-boar",
     "alt": "A dark hairy wild pig",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Joe Carmichael, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/669755984"
   },
   "review": "draft"
 }

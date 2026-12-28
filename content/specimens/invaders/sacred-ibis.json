@@ -561,9 +561,10 @@
   ],
   "image": {
     "file": "sacred-ibis",
-    "alt": "A white bird with a bare black head and curved bill",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Two white birds with bare black heads and curved bills",
+    "credit": "Sri Srikumar, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/681915582"
   },
   "review": "draft"
 }

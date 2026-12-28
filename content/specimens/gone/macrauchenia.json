@@ -111,9 +111,10 @@
   ],
   "image": {
     "file": "macrauchenia",
-    "alt": "The skeleton of a tall animal with a long neck",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A painting of an animal with a long neck and a short trunk",
+    "credit": "Martinelli and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/15724365"
   },
   "review": "draft"
 }

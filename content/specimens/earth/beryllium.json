@@ -109,9 +109,10 @@
   ],
   "image": {
     "file": "beryllium",
-    "alt": "A long, pale green crystal",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A long, green crystal",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3496f9731-ee2d-422f-a6a5-8b7bd27e6562"
   },
   "review": "draft"
 }

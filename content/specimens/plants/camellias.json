@@ -186,9 +186,10 @@
   ],
   "image": {
     "file": "camellias",
-    "alt": "A pink camellia flower",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A red camellia flower",
+    "credit": "りなべる, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/631337863"
   },
   "review": "draft"
 }

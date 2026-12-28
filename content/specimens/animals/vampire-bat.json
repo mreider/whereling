@@ -205,8 +205,9 @@
   "image": {
     "file": "vampire-bat",
     "alt": "A common vampire bat",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Aiva Noringseth, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/614748834"
   },
   "review": "draft"
 }

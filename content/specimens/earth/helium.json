@@ -109,9 +109,10 @@
   ],
   "image": {
     "file": "helium",
-    "alt": "A party balloon floating",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A red party balloon in the sky",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

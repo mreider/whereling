@@ -114,8 +114,9 @@
   "image": {
     "file": "australopithecus",
     "alt": "A small, early human-like skull",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322208838"
   },
   "review": "draft"
 }

@@ -130,8 +130,9 @@
   "image": {
     "file": "arabian-ostrich",
     "alt": "A tall ostrich",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Darren Obbard, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/725108983"
   },
   "review": "draft"
 }

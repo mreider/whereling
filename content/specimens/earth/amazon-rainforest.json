@@ -91,9 +91,10 @@
   ],
   "image": {
     "file": "amazon-rainforest",
-    "alt": "A thick, green forest",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A drawing of a brown river winding through thick forest",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

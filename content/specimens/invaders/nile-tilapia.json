@@ -816,9 +816,10 @@
   ],
   "image": {
     "file": "nile-tilapia",
-    "alt": "A gray striped fish seen from the side",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A gray fish held in a hand",
+    "credit": "Daniel Estabrooks, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/658672108"
   },
   "review": "draft"
 }

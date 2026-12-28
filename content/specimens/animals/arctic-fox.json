@@ -99,9 +99,10 @@
   ],
   "image": {
     "file": "arctic-fox",
-    "alt": "An Arctic fox",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A white Arctic fox",
+    "credit": "Andreas Neumann, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/735105013"
   },
   "review": "draft"
 }

@@ -204,8 +204,9 @@
   "image": {
     "file": "coqui",
     "alt": "A small brown tree frog",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Jack Forrester, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/612761591"
   },
   "review": "draft"
 }

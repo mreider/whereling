@@ -304,9 +304,10 @@
   ],
   "image": {
     "file": "sucker-catfish",
-    "alt": "A dark spotted catfish with a tall fin",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A gray catfish with hard scales",
+    "credit": "EstebanMH, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/521076630"
   },
   "review": "draft"
 }

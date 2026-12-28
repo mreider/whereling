@@ -110,9 +110,10 @@
   ],
   "image": {
     "file": "toxodon",
-    "alt": "A heavy skeleton like that of a hippo or rhino",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A painting of a big, heavy animal like a hippo",
+    "credit": "Martinelli and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/15724365"
   },
   "review": "draft"
 }

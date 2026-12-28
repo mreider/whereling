@@ -473,9 +473,10 @@
   ],
   "image": {
     "file": "butterfly-bush",
-    "alt": "Long purple flower spikes with a butterfly",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A long purple flower spike",
+    "credit": "Brian O'Meara, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/705433651"
   },
   "review": "draft"
 }

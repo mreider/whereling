@@ -398,7 +398,7 @@ wiki: Musa acuminata, Banana
 disputed: BN = Kew lists it with its neighbors on Borneo, so we cannot tell. {data}
 story: Bananas are farmed all over the tropics, but the wild plant comes from Asia. People began to grow them in New Guinea thousands of years ago. {New Guinea}
 fact: Wild bananas are full of very hard seeds, about 5 mm wide. {seeds of wild M\. acuminata are around 5–6 mm}
-alt: A banana plant with a hanging flower
+alt: A big bunch of green bananas on the plant
 
 @ mango | Mango | Mangifera indica | Where does the mango tree come from? | Farms don't count
 rule: Its natural home, as listed by Kew. Countries that only farm it do not count.
@@ -410,7 +410,7 @@ wiki: Mango
 disputed: BD = The mango is its national tree, but Kew does not list it as native here. {national tree of Bangladesh}
 story: It comes from the area between northeast India and Myanmar. People have farmed it there since ancient times. {northeastern part of the Indian subcontinent and Myanmar ++ since ancient times}
 fact: The mango is the national fruit of three countries: India, Pakistan and the Philippines. {national fruit of India, Pakistan, and the Philippines}
-alt: Mangoes on a tree
+alt: A pink mango hanging from a tree
 
 @ papaya | Papaya | Carica papaya | Where does the papaya come from? | Farms don't count
 rule: Its natural home, as listed by Kew. Countries that only farm it do not count.
@@ -423,7 +423,7 @@ wiki: Papaya
 disputed: US = Some say it has been in southern Florida since the year 300, but people brought it. {native to southern Florida, introduced by predecessors of the Calusa}
 story: People in Mexico and Central America were the first to farm it. {first domesticated in Mesoamerica}
 fact: Green papayas hold an enzyme that makes tough meat soft. {used to tenderize meat}
-alt: Papayas on a tree
+alt: Green papayas on a tree
 
 @ tomato | Tomato | Solanum lycopersicum | Where do wild tomatoes come from? | Farms don't count
 rule: The home of the tomato and its closest wild relative. Countries that only farm it do not count.
@@ -450,7 +450,7 @@ out: IE = It only came here in the 1500s. {Spanish.{0,80}16th century|second hal
 out: US = Wild cousins grow here, but not the potato itself. {United States}
 story: People in the Andes began to farm it 7,000 to 10,000 years ago. {7,000–10,000 years ago}
 fact: Almost all potatoes eaten today come from a kind that grew in the lowlands of Chile. {more than 99% of all current varieties of potatoes}
-alt: A potato plant in flower
+alt: White potato flowers with yellow centers
 
 @ chili | Chili pepper | Capsicum annuum | Where do chili peppers come from? | Farms don't count
 rule: Its natural home, as listed by Kew. Countries that only farm it do not count.
@@ -465,7 +465,7 @@ wiki: Capsicum annuum, Chili pepper
 out: IN = It only came to Asia after 1492. {Portuguese}
 story: Chilies are eaten all over the world today, but until 1492 they grew only in the Americas. People in Mexico farmed them about 6,000 years ago. {around 6,000 years ago in regions of Mexico}
 fact: Birds cannot feel the heat of chilies, so they eat them and spread the seeds. {birds}
-alt: Red chili peppers on a plant
+alt: A red chili pepper on a plant
 
 @ pistachio | Pistachio | Pistacia vera | Where do pistachio trees grow wild? | Farms don't count
 rule: Its natural home, as listed by Kew. Countries that only farm it do not count.
@@ -479,7 +479,7 @@ out: TR = It is one of the biggest growers, but the wild tree comes from further
 out: US = It is one of the biggest growers, but the trees were brought here. {United States, Iran, and Turkey combined accounting for 87%}
 story: The tree loves hot summers and cold winters, and can live in salty desert soil. {desert}
 fact: When a pistachio is ripe, its shell splits open with a pop you can hear. {audible pop}
-alt: Pistachios on a branch
+alt: Red pistachios on a branch
 
 @ foxglove | Foxglove | Digitalis purpurea | Where is the common foxglove native? | Garden plants don't count
 rule: Its natural home, as listed by Kew. Places where it escaped from gardens do not count.
@@ -495,7 +495,7 @@ out: US = It escaped from gardens here. {naturali[sz]ed|introduced}
 out: NZ = People brought it here. {introduced to the island nations of New Zealand}
 story: Bees climb right inside the flowers to reach the nectar. {climb right inside the flower tube}
 fact: A heart medicine, digoxin, was first made from it. {original source of the heart medicine digoxin}
-alt: Tall purple foxglove flowers
+alt: Pink foxglove flowers shaped like bells
 
 @ bluebell | Common bluebell | Hyacinthoides non-scripta | Where do common bluebells grow wild? | Garden plants don't count
 rule: Its natural home, as listed by Kew. Places where it escaped from gardens do not count.
@@ -509,7 +509,7 @@ disputed: DE = It grows here, but probably came from gardens. {Germany}
 disputed: IT = It grows here, but people brought it. {Italy}
 story: In old woods it can cover the whole ground in blue. {carpets of violet–blue flowers}
 fact: The plant is protected by law in the United Kingdom. {protected under UK law}
-alt: Bluebells in a wood
+alt: Hanging blue bluebell flowers
 
 @ moth-orchids | Moth orchids | Phalaenopsis | Where do moth orchids grow wild? | House plants don't count
 rule: Any wild kind of moth orchid, the orchid most often sold in shops.
@@ -560,7 +560,7 @@ wiki: Fuchsia
 4: FR = One kind grows on Tahiti, in French Polynesia. {Tahiti}
 story: Most are fed on by hummingbirds, which like their red, hanging flowers. {hummingbird}
 fact: The fuchsia, and so the color, is named after Leonhart Fuchs, a German plant expert of the 1500s. {Leonhart Fuchs}
-alt: Hanging pink and purple fuchsia flowers
+alt: Hanging red and purple fuchsia flowers
 
 @ agaves | Agaves | Agave | Where do agaves grow wild? | Garden plants don't count
 rule: Any wild kind of agave, in its natural home.
@@ -605,7 +605,7 @@ wiki: Aloe
 out: AU = They grow wild in places, but people brought them. {Australia}
 story: There are almost 600 kinds. Some of those in South Africa grow like trees. {594 species ++ tree-like}
 fact: The ancient Greeks and Romans used aloe vera to treat wounds. {Greeks and Romans used Aloe vera to treat wounds}
-alt: An aloe with orange flowers
+alt: An aloe with red flowers
 
 @ living-stones | Living stones | Lithops | Where do living stones grow wild? | House plants don't count
 rule: Any wild kind of Lithops, the plants that look like pebbles.
@@ -617,7 +617,7 @@ wiki: Lithops
 disputed: AO = One source says they may grow here, Kew does not list it. {Angola}
 story: They look like stones, so animals do not eat them. {avoid being eaten|blending}
 fact: Most of the plant is under the ground. Light shines in through a window on top of each leaf. {window}
-alt: Two living stones that look like pebbles
+alt: Living stones that look like brown pebbles
 
 @ mahogany | Big-leaf mahogany | Swietenia macrophylla | Where does big-leaf mahogany grow wild? | Plantations don't count
 rule: Its natural home, as listed by Kew. Countries that only plant it do not count.
@@ -629,7 +629,7 @@ wiki: Swietenia macrophylla
 out: PH = It grows here, but people brought it. {naturalized in the Philippines}
 story: Its strong wood is used for furniture, ships and musical instruments. {furniture, musical instruments, ships}
 fact: Its leaves can be 45 cm long, about as long as an adult's lower leg. {up to 45 cm}
-alt: Mahogany leaves and a brown pod
+alt: A mahogany tree with a brown pod
 
 @ balsa | Balsa | Ochroma pyramidale | Where do balsa trees grow wild? | Plantations don't count
 rule: Its natural home, as listed by Kew. Countries that only plant it do not count.
@@ -654,7 +654,7 @@ wiki: Quinoa
 3: AR = It grows in the high northwest. {data}
 story: People by Lake Titicaca first fed it to their animals, and later ate it too. {first used to feed livestock}
 fact: Quinoa is not a grass like wheat. It is a relative of spinach. {not a grass, but a pseudocereal botanically related to spinach}
-alt: A quinoa plant with colored seeds
+alt: A quinoa plant with a red seed head
 
 @ yerba-mate | Yerba mate | Ilex paraguariensis | Where does the yerba mate tree grow wild? | Farms don't count
 rule: Its natural home, as listed by Kew.
@@ -667,7 +667,7 @@ out: CL = People here drink it, but the tree does not grow wild. {Chile}
 out: SY = It drinks a lot of mate, but it all comes from South America. {Syria}
 story: Its dried leaves make mate, a drink full of caffeine that friends pass around in one cup. {caffeine ++ shared|sharing}
 fact: The tree is a kind of holly. {holly}
-alt: Yerba mate leaves
+alt: Yerba mate leaves and small yellow flowers
 
 @ cinchona | Quinine tree | Cinchona | Where do quinine trees grow wild? | Plantations don't count
 rule: Any wild kind of Cinchona, in its natural home.
@@ -681,7 +681,7 @@ out: ID = It was planted on the island of Java. {cultivated in India and Java}
 out: IN = It was planted here. {cultivated in India and Java}
 story: Its bark holds quinine, for a long time the only good medicine for malaria. {only effective treatments against malaria}
 fact: The national tree of Peru is a quinine tree. {national tree of Peru is in the genus Cinchona}
-alt: Pink and white cinchona flowers
+alt: A pale pink cinchona flower
 
 @ papyrus | Papyrus | Cyperus papyrus | Where does papyrus grow wild? | Garden plants don't count
 rule: Its natural home, as listed by Kew.
@@ -720,7 +720,7 @@ out: NZ = It was planted here, and now spreads too well. {New Zealand}
 out: DE = It grows in much of Europe, but people planted it first. {naturalised throughout Europe}
 story: It has been a favorite Christmas tree since the 1920s. {used as a Christmas tree since the 1920s}
 fact: It is not a true fir, and not a spruce, a pine or a hemlock either. {not a true fir ++ not a hemlock}
-alt: Douglas fir cones on a branch
+alt: A long cone held in a hand
 
 @ kapok | Kapok tree | Ceiba pentandra | Where does the kapok tree grow wild? | Planted trees don't count
 rule: Its natural home in the Americas, as listed by Kew.
@@ -734,7 +734,7 @@ wiki: Ceiba pentandra
 disputed: NG GH = It is planted in West Africa, and may be native there too. {possibly native from Cape Verde eastwards to Chad}
 story: It is a sacred tree in the stories of the Maya. {sacred symbol in Maya mythology}
 fact: The fluff around its seeds floats, so it was used to fill life jackets. {previously popularly used in life jackets}
-alt: A giant kapok tree with wide roots
+alt: A tall, bare kapok tree
 
 @ shea | Shea tree | Vitellaria paradoxa | Where does the shea tree grow wild? | Planted trees don't count
 rule: Its natural home, as listed by Kew.
@@ -748,7 +748,7 @@ disputed: NE = One source lists it, but Kew does not. {Niger\b|data}
 disputed: SD SS = Kew lists the two together, so we cannot tell. {data}
 story: Shea butter comes from the oily seed inside its fruit. {oil-rich seed from which shea butter is extracted}
 fact: Its belt of dry woodland is more than 5,000 km long. {more than 5000 km}
-alt: Shea nuts and leaves on a branch
+alt: A wide shea tree in dry land
 
 @ cola-nut | Cola nut trees | Cola acuminata | Where do cola nut trees grow wild? | Farms elsewhere don't count
 rule: The two trees whose nuts people chew, in their natural home.
@@ -761,7 +761,7 @@ disputed: ST GQ = Kew lists these places together, so we cannot tell. {data}
 out: BR = People use cola nuts here, but the trees come from Africa. {Brazilians and people of the West Indies use the nut}
 story: People have traded the nuts across West Africa since at least the 11th century. {West African trade from at least the 11th century}
 fact: The nuts hold caffeine, and cola drinks are named after them. {caffeine-containing seeds ++ name "cola" for a variety of soft drink}
-alt: Cola nuts in an open pod
+alt: Pale cola flowers with dark red centers
 
 @ gum-arabic | Gum arabic tree | Senegalia senegal | Where does the gum arabic tree grow wild? | Planted trees don't count
 rule: Its natural home, as listed by Kew.
@@ -775,7 +775,7 @@ wiki: Senegalia senegal, Gum arabic
 disputed: SD SS = Kew lists the two together. Sudan makes most of the world's gum. {produced in Sudan}
 story: People cut the bark and collect the gum that comes out. One tree gives 200 to 300 grams. {drained from cuts in the bark ++ 200 to 300 grams}
 fact: The gum is in soft drinks, sweets and watercolor paint. {soft drink ++ paint}
-alt: A thorny tree with drops of gum
+alt: A branch with pale, fluffy flower spikes
 
 @ sundews | Sundews | Drosera | Where do sundews grow wild? | Garden plants don't count
 rule: Any wild kind of sundew, in its natural home.
@@ -790,7 +790,7 @@ wiki: Drosera
 3: MN KZ = They grow this far from any sea. {data}
 story: Sticky tentacles on their leaves catch insects, then bend inward to hold them. {topped with sticky secretions ++ bend toward the centre of the leaf}
 fact: Charles Darwin studied them for years, and was the first to prove that plants can eat animals. {first to confirm carnivory in plants}
-alt: A sundew leaf with sticky red drops
+alt: Round sundew plants with sticky red leaves
 
 @ giant-water-lilies | Giant water lilies | Victoria | Where do giant water lilies grow wild? | Garden ponds don't count
 rule: Any wild kind of Victoria, the water lily with the biggest leaves.
@@ -830,7 +830,7 @@ disputed: PH = It is farmed here, and one source lists wild ones. {Philippines}
 out: SG = People love it here, but it comes from the lands around. {Singapore}
 story: It is thought to come from Borneo and Sumatra. Bats visit the flowers for nectar and pollen. {thought to be in the region of Borneo and Sumatra ++ bats that eat nectar and pollen}
 fact: It smells so strong that some hotels and trains in Asia do not let it in. {hotels and public transportation services in Southeast Asia}
-alt: A spiky durian fruit
+alt: Two spiky durian fruits
 
 @ lychee | Lychee | Litchi chinensis | Where does the lychee come from? | Farms elsewhere don't count
 rule: Its natural home, as listed by Kew. There are three kinds, and all count.
@@ -846,7 +846,7 @@ disputed: BN = Kew lists it with its neighbors on Borneo, so we cannot tell. {da
 disputed: KH = One source says it grows wild here, but Kew does not list it. {grows wild in southern China, northern Vietnam, and Cambodia}
 story: An emperor of China had fresh lychees rushed to his court by riders on fast horses. {horse}
 fact: People in China have farmed it since the 11th century. {since the 11th century}
-alt: Red lychees on a branch
+alt: A bunch of red and pink lychees
 
 @ magnolias | Magnolias | Magnolia | Where do magnolias grow wild? | Garden plants don't count
 rule: Any wild kind of magnolia, in its natural home.
@@ -879,7 +879,7 @@ wiki: Hydrangea
 disputed: KR KP = Kew lists the two together, so we cannot tell. {data}
 story: Some are bushes, others climb trees as high as 30 meters. {reaching up to 30 m by climbing up trees}
 fact: The soil can change the color. Sour soil makes the flowers blue, other soil makes them pink. {pH of 5\.5 or lower will produce blue flowers}
-alt: Blue hydrangea flowers
+alt: Two balls of blue hydrangea flowers
 
 @ camellias | Camellias | Camellia | Where do camellias grow wild? | Garden plants don't count
 rule: Any wild kind of camellia, in its natural home. The tea plant is one of them.
@@ -894,7 +894,7 @@ disputed: KR KP = Kew lists the two together, so we cannot tell. {data}
 disputed: MY BN = Kew lists these places together, so we cannot tell. {data}
 story: Almost all of the 220 kinds grow in southern China and the lands just south of it. {more than 220 described species}
 fact: Tea is made from the leaves of a camellia. {tea}
-alt: A pink camellia flower
+alt: A red camellia flower
 
 @ puya | Puyas | Puya | Where do puyas grow wild? | Garden plants don't count
 rule: Any wild kind of puya, spiky mountain plants from the pineapple family.
@@ -907,7 +907,7 @@ wiki: Puya (plant), Puya raimondii
 4: BR = Kew lists one here, far from the Andes. {data}
 story: The biggest, the Queen of the Andes, lives 40 to 100 years, flowers once and dies. {lasts 40 to 100 years}
 fact: Its flower spike can be 10 meters tall, the height of a three-floor house. {flower spike 9–10 m tall}
-alt: A puya with a giant flower spike
+alt: A spiky puya plant with a tall flower spike
 
 @ calla-lilies | Calla lilies | Zantedeschia | Where do calla lilies grow wild? | Garden plants don't count
 rule: Any wild kind of calla lily, in its natural home. They are also called arum lilies.
@@ -937,7 +937,7 @@ wiki: Pelargonium
 4: TH = Kew lists one kind here, which is very far from the rest. {data}
 story: Nine out of ten kinds come from southern Africa. {Southern Africa contains 90% of the genus}
 fact: The leaves of some kinds smell of apple, mint or lemon. {Apple/Mint - Pelargonium ++ Lemon - Pelargonium}
-alt: Red pelargonium flowers
+alt: Pink pelargonium flowers with dark lines
 
 @ frangipani | Frangipani | Plumeria | Where is frangipani native? | Garden plants don't count
 rule: Any wild kind of Plumeria, in its natural home.
@@ -953,7 +953,7 @@ out: ID = The Spanish brought it to Asia, and it is often planted by graves. {fr
 out: TH = It is planted all over Asia, but comes from the Americas. {native to the Neotropical}
 story: Hawaii and other Pacific islands use it for flower garlands, but it only came there in the late 1800s. {introduced in the late 19th century ++ making leis}
 fact: Its scent is strongest at night, and tricks moths into coming. They find no nectar. {especially at night ++ yield no nectar}
-alt: White and yellow frangipani flowers
+alt: White frangipani flowers with yellow centers
 
 @ kauri | Kauri trees | Agathis | Where do kauri trees grow wild? | Planted trees don't count
 rule: Any wild kind of Agathis, in its natural home.
@@ -981,7 +981,7 @@ wiki: Yucca
 4: GB = Kew lists it on Bermuda, a British island. {data}
 story: Each yucca needs its own small moth. The moth carries the pollen, and lays its eggs in the flower. {moth}
 fact: The Joshua tree is a yucca, and can grow 15 meters tall. {Joshua tree can reach up to 15 m}
-alt: A yucca with sharp leaves and white flowers
+alt: A tall yucca with spiky leaves on bent arms
 
 @ cattleya | Cattleya orchids | Cattleya | Where do cattleya orchids grow wild? | House plants don't count
 rule: Any wild kind of cattleya, in its natural home.
@@ -1009,7 +1009,7 @@ wiki: Paphiopedilum
 disputed: BN = Kew lists it with its neighbors on Borneo, so we cannot tell. {data}
 story: Insects slip into the pouch, and must squeeze past the pollen to get out. {pouch}
 fact: A golden one was only discovered in 1979. {discovered in 1979}
-alt: A slipper orchid with a pouch
+alt: A slipper orchid with a red-brown pouch
 
 @ monstera | Monsteras | Monstera | Where do monsteras grow wild? | House plants don't count
 rule: Any wild kind of monstera, or Swiss cheese plant, in its natural home.
@@ -1022,7 +1022,7 @@ wiki: Monstera, Monstera deliciosa
 4: NL = At least one kind grows on its Caribbean islands. {data}
 story: In the wild it climbs trees, up to 20 meters high. {up to 20 m high in the wild}
 fact: Its ripe fruit is said to taste like pineapple and banana together. {combination of pineapples and bananas}
-alt: A monstera leaf with holes
+alt: Large monstera leaves with deep cuts
 
 @ anthuriums | Flamingo flowers | Anthurium | Where do flamingo flowers grow wild? | House plants don't count
 rule: Any wild kind of anthurium, in its natural home.
@@ -1069,7 +1069,7 @@ disputed: BN = Kew lists it with its neighbors on Borneo, so we cannot tell. {da
 out: NG = It grows here now, but it comes from Asia. {naturalized in Nigeria}
 story: Its trunk grows under the ground, so you only see leaves and flowers. The seeds float away on the tide. {trunk grows beneath the ground ++ float away on the tide}
 fact: It is the only palm made for life in mangrove swamps. Fossils of its pollen are 70 million years old. {only palm considered adapted to the mangrove ++ 70 million years ago}
-alt: Nipa palms along a river
+alt: The round, brown fruit of a nipa palm
 
 @ desert-rose | Desert rose | Adenium obesum | Where does the desert rose grow wild? | House plants don't count
 rule: The plant with thick stems, not the crystal. Its natural home, as listed by Kew.
@@ -1083,7 +1083,7 @@ wiki: Adenium obesum
 disputed: SD SS = Kew lists the two together, so we cannot tell. {data}
 story: It stores water in its fat trunk, and can swell to more than 2 meters wide. {8 ft in diameter at the base}
 fact: Hunters in Africa put its poisonous sap on their arrows. {arrow poison|arrow}
-alt: A desert rose with a fat trunk and pink flowers
+alt: A pink desert rose flower
 
 @ sausage-tree | Sausage tree | Kigelia africana | Where does the sausage tree grow wild? | Planted trees don't count
 rule: Its natural home, as listed by Kew.
@@ -1124,7 +1124,7 @@ wiki: Alstroemeria
 3: PY UY = At least one kind grows wild here. {data}
 story: Despite the name, most kinds grow in Chile and Brazil. {more than 50 recognized ++ home to more than 40 species}
 fact: They are named after Clas Alströmer, a Swedish baron who was a friend of Linnaeus. {Clas Alströmer}
-alt: Pink Peruvian lilies with striped petals
+alt: Yellow Peruvian lilies with dark stripes
 
 @ staghorn-ferns | Staghorn ferns | Platycerium | Where do staghorn ferns grow wild? | House plants don't count
 rule: Any wild kind of staghorn fern, in its natural home.
@@ -1173,7 +1173,7 @@ disputed: BT = Kew lists Bhutan and part of India as one region, so we cannot te
 out: GB = The Welsh poppy was once put in the same group, but is no longer. {Welsh poppy}
 story: All of them live in the Himalayas and the mountains around, and most are blue. {native to the Himalayas and surrounding regions ++ usually blue flowers}
 fact: Many of them flower only once and then die. {monocarpic|die after flowering}
-alt: A sky-blue poppy
+alt: Sky-blue poppies
 
 @ oil-palm | African oil palm | Elaeis guineensis | Where does the oil palm grow wild? | Plantations don't count
 rule: Its natural home in Africa, as listed by Kew.
@@ -1189,7 +1189,7 @@ out: ID = It makes the most palm oil, but the trees came from Africa. {Indonesia
 out: MY = It makes a lot of palm oil, but the trees came from Africa. {Malaysia was the world.s largest producer}
 story: Oil is pressed from both the fruit and the seed. It goes into food and soap. {used in foods and for soap manufacture}
 fact: It gives about nine times more oil than soy on the same land. {nine times more than soy}
-alt: Red fruits of the oil palm
+alt: Bunches of dark red oil palm fruits
 
 @ acai | Açaí palm | Euterpe oleracea | Where does the açaí palm grow wild? | Farms don't count
 rule: Its natural home, as listed by Kew.
@@ -1203,7 +1203,7 @@ wiki: Euterpe oleracea
 4: TT = It grows wild on the island of Trinidad. {data}
 story: It grows in swamps and flooded forests. Brazil makes 99 percent of the world's açaí. {swamps and floodplains ++ Brazil holding 99% of global production}
 fact: In parts of the Amazon, açaí can be up to 42 percent of what people eat. {up to 42% of the total food intake by weight}
-alt: Dark açaí berries on a palm
+alt: Tall, thin palm trees against the sky
 
 @ panama-hat-plant | Panama hat plant | Carludovica palmata | Where does the Panama hat plant grow wild? | Garden plants don't count
 rule: Its natural home, as listed by Kew.

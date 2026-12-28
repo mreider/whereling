@@ -89,9 +89,10 @@
   ],
   "image": {
     "file": "dunkleosteus",
-    "alt": "A huge armored fish skull with blade-like jaws",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "An armored fish skull with blades for teeth",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3ec33152b-62d5-4288-86fc-7f445189e3ab"
   },
   "review": "draft"
 }

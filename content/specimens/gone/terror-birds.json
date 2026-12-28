@@ -134,9 +134,10 @@
   ],
   "image": {
     "file": "terror-birds",
-    "alt": "A bird skull with a huge hooked beak",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A bird skull with a huge, hooked beak",
+    "credit": "Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039429746"
   },
   "review": "draft"
 }

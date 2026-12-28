@@ -64,8 +64,9 @@
   "image": {
     "file": "atlas-bear",
     "alt": "A brown bear",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Лариса Артемьева, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/736263273"
   },
   "review": "draft"
 }

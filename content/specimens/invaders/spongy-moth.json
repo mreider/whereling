@@ -379,9 +379,10 @@
   ],
   "image": {
     "file": "spongy-moth",
-    "alt": "A brown moth with feathery antennae",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A brown moth with wavy marks on its wings",
+    "credit": "Kari Moreland, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/703917421"
   },
   "review": "draft"
 }

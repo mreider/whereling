@@ -484,7 +484,7 @@ sightings: Myiopsitta monachus
 out: AR BO PY UY BR = This is its home. {found in Argentina}
 story: Escaped pets started wild flocks in cities. In Barcelona, some nests are shared by three to five birds. {breeding units are composed of three to five birds}
 fact: They build big nests of their own in trees and on buildings. Most parrots just use a hole in a tree. {large, external nests in trees or manmade structures}
-alt: A green parrot with a pale gray face
+alt: Two green parrots with pale gray faces
 
 @ spongy-moth | Spongy moth | Lymantria dispar | Where has the spongy moth spread? | Its native home doesn't count
 rule: Places outside Europe and Asia where it now lives wild.
@@ -497,7 +497,7 @@ out: CN DE FR IT ES PL RU JP KR UA RO HU HR RS CZ SK AT CH BG GR TR PT UZ KZ GE 
 disputed: LV MD MN = A register calls it an invader here, but it is close to home. {data}
 story: A man brought it to America in 1869 to cross it with silk moths and make silk. Some got away. {interbreeding them with silk moths}
 fact: It is on a list of the 100 worst invaders in the world. {100 worst invasive alien species}
-alt: A brown moth with feathery antennae
+alt: A brown moth with wavy marks on its wings
 
 @ mosquitofish | Mosquitofish | Gambusia affinis | Where have mosquitofish been let go? | Its native home doesn't count
 rule: Places outside the United States and Mexico where it now lives wild.
@@ -513,7 +513,7 @@ out: US MX = This is its home. {native to the southeastern United States}
 disputed: GB = One source mentions it, but we could not confirm it. {data}
 story: People set this small fish free to eat mosquito larvae and stop malaria. {mosquito larvae ++ malaria}
 fact: Females grow to 7 cm, almost twice as long as males. {maximum length of 7 cm and males a maximum length of 4 cm}
-alt: A small silver fish with a round belly
+alt: A tiny silver fish on a hand
 
 @ nile-tilapia | Nile tilapia | Oreochromis niloticus | Where has the Nile tilapia been let go? | Its native home doesn't count
 rule: Places outside its home in Africa where it now lives wild.
@@ -527,7 +527,7 @@ sightings: Oreochromis niloticus
 out: EG SD ET UG KE TZ RW BI ML NE NG TD SN GM GN CI GH BJ TG BF CM SS ER CD IL SL LR = It is at home in part of this country. {native to larger parts of Africa}
 story: Farms all over the warm world raise it for food, and it often gets out. {widely aquacultured across the world}
 fact: The mother carries her eggs and young in her mouth. {mouthbrooding, oral incubation of the eggs and larvae}
-alt: A gray striped fish seen from the side
+alt: A gray fish held in a hand
 
 @ nile-perch | Nile perch | Lates niloticus | Which countries have Nile perch in Lake Victoria? | Only Lake Victoria counts
 rule: Countries with a shore on Lake Victoria, where people let this fish go.
@@ -539,7 +539,7 @@ out: EG SD ET ML NE NG TD SN GH CD = It lives here too, but this is its home, no
 disputed: ID US CU = A register lists it, but this is not Lake Victoria. {data}
 story: People put it in the lake to catch for food. It is blamed for wiping out several hundred kinds of fish that lived there. {extinction or near-extinction of several hundred native species}
 fact: It can grow to nearly 2 meters and weigh 200 kg. {nearly 2 m, weighing up to 200 kg}
-alt: A large silver fish with a big mouth
+alt: A large silver fish lying on wood
 
 @ chinese-mitten-crab | Chinese mitten crab | Eriocheir sinensis | Where has the Chinese mitten crab spread? | Its native home doesn't count
 rule: Places outside China and Korea where it now lives wild.
@@ -554,7 +554,7 @@ all: yes
 out: CN KR KP = This is its home. {originates from Hong Kong to the border of Korea}
 story: It reached Germany by 1912, and has been found in the River Thames in London. {Germans? official|official German reports in 1912 ++ River Thames}
 fact: It is named for its furry claws, which look like mittens. {furry claws, which resemble mittens}
-alt: A brown crab with furry claws
+alt: A dark crab on dry ground
 
 @ green-crab | Green crab | Carcinus maenas | Where has the European green crab spread? | Its native home doesn't count
 rule: Places outside Europe and North Africa where it now lives wild.
@@ -571,7 +571,7 @@ out: GB IE FR ES PT NL BE DE DK NO SE IS PL = This is part of its home. {native 
 out: NZ = It is not here. The government works to keep it out. {prevent colonisation}
 story: It crossed the oceans on ships and with shellfish. It eats clams that people want to catch. {ships' hulls ++ clam fisheries}
 fact: Some people fight it by eating it. There is even a green crab cookbook. {The Green Crab Cookbook}
-alt: A green crab with a jagged shell
+alt: A crab with a jagged shell, held in a hand
 
 @ signal-crayfish | Signal crayfish | Pacifastacus leniusculus | Where has the signal crayfish spread? | North America doesn't count
 rule: Places outside North America where it now lives wild.
@@ -586,7 +586,7 @@ out: US CA = This is its home. {native to western North America}
 disputed: IE = Our sources say that no foreign crayfish live here. {not in Ireland}
 story: Sweden and Finland brought it in the 1960s, after a disease killed their own crayfish. But it carries that disease. {Sweden and Finland in the 1960s ++ carriers}
 fact: Young ones are no threat to fish, but grown ones win: fish won only 4 percent of fights with adults. {only 4% of encounters with adult}
-alt: A brown crayfish with big claws
+alt: A gray-brown crayfish with one big claw raised
 
 @ red-swamp-crayfish | Red swamp crayfish | Procambarus clarkii | Where has the red swamp crayfish spread? | Its native home doesn't count
 rule: Places outside the US and Mexico where it now lives wild.
@@ -601,7 +601,7 @@ sightings: Procambarus clarkii
 out: US MX = This is its home. {native to freshwater bodies of northern Mexico}
 story: China now farms more crayfish than anywhere else, often in rice fields. {world's leading producer of farmed crayfish}
 fact: In the Netherlands, people trap it and birds help by eating it. {easy prey for the birds}
-alt: A dark red crayfish with raised claws
+alt: A dark red crayfish on a hand
 
 @ canada-goose | Canada goose | Branta canadensis | Where has the Canada goose been brought? | North America doesn't count
 rule: Places outside North America where it now lives wild.
@@ -654,7 +654,7 @@ out: IQ IR KW = This is part of its home. {small parts of Iraq, Iran and Kuwait}
 out: ZA KE TZ UG ET SD SS ZM ZW BW NA MZ MW AO CD CF CG CM TD NE NG GH SN GM GN GW ML MR BF BJ TG CI ER DJ SO RW BI LS SZ LR SL GA = This is its home. {native to much of Africa}
 story: From the 1970s, zoos let their ibises fly free in the day. Some flocks settled in the wild. {free-flying colonies ++ feral breeding}
 fact: The first ones in Europe came to France from Egypt in the 1700s. {two imported from Egypt to France}
-alt: A white bird with a bare black head and curved bill
+alt: Two white birds with bare black heads and curved bills
 
 @ house-crow | House crow | Corvus splendens | Where has the house crow spread? | South Asia doesn't count
 rule: Places outside South Asia where it now lives wild.
@@ -719,7 +719,7 @@ out: TR = This is its home. {native to Turkey}
 disputed: IT GR BA AL MK ME BG HR RS XK = It may be at home here too. {possibly the Italian Peninsula, Balkan Peninsula}
 story: The Romans spread it across Europe. It was living in Britain by the 300s. {spread across Central Europe by the Romans ++ Britain by the fourth century AD}
 fact: It can jump 1.75 meters high and 5 meters far. {jump up to 1\.75 m high and up to 5 m}
-alt: A spotted deer with broad flat antlers
+alt: Two spotted deer eating grass
 
 @ sika-deer | Sika deer | Cervus nippon | Where have sika deer been brought? | East Asia doesn't count
 rule: Places outside East Asia where it now lives wild.
@@ -735,7 +735,7 @@ all: yes
 out: JP CN KR TW VN RU KP = This is its home, now or in the past. {native to much of East Asia}
 story: It can have young with red deer. In Scotland people fear that the pure red deer will be lost. {interbreeding of native Scottish red deer with introduced sika}
 fact: In Chinese its name means "plum blossom deer", after its white spots. {plum blossom deer}
-alt: A brown deer with white spots
+alt: A dark brown deer with antlers
 
 @ american-beaver | North American beaver | Castor canadensis | Where has the North American beaver been brought? | North America doesn't count
 rule: Places outside North America where it now lives wild.
@@ -750,7 +750,7 @@ out: US CA MX = This is its home. {across the continental United States, Canada}
 disputed: SE = A register lists it, but the beavers here are thought to be the European kind. {data}
 story: In 1946 Argentina let 20 go at the tip of South America, to sell the fur. There may be more than 100,000 now. {imported 20 beavers from Canada ++ in excess of 100,000}
 fact: The plan to remove them from South America is called the largest of its kind ever tried. {largest eradication project ever attempted}
-alt: A brown beaver by the water
+alt: A brown beaver in the water
 
 @ clawed-frog | African clawed frog | Xenopus laevis | Where has the African clawed frog spread? | Its native home doesn't count
 rule: Places outside its home in Africa where it now lives wild.
@@ -766,7 +766,7 @@ out: ZA NA BW ZW MZ LS SZ MW ZM AO NG SD KE CD CM RW BI UG TZ CF = It is at home
 disputed: ID EC = A register lists it, but we could not confirm it. {data}
 story: Laboratories keep it, and some got out. In Wales they have moved up to 2 km from pond to pond. {animals for laboratories ++ travel up to 2 km}
 fact: It has no tongue, so it stuffs food into its mouth with its hands. {no tongue to extend}
-alt: A flat gray frog with long back toes
+alt: A flat brown frog seen from above
 
 @ coqui | Coquí frog | Eleutherodactylus coqui | Where has the common coquí frog spread? | Puerto Rico doesn't count
 rule: Places outside Puerto Rico where it now lives wild.
@@ -793,7 +793,7 @@ sightings: Euglandina rosea
 disputed: ID = A register lists it, but we could not confirm it. {data}
 story: It was brought to Hawaii to eat giant African snails. It ate the small local ones instead, and wiped out about eight kinds. {extinction of an estimated eight native snail species}
 fact: It hunts by following the slime trails of other snails. {use slime trails to track their prey}
-alt: A pink snail shell with a long body
+alt: A brown snail with a long body
 
 @ mudsnail | New Zealand mud snail | Potamopyrgus antipodarum | Where has the New Zealand mud snail spread? | New Zealand doesn't count
 rule: Places outside New Zealand where it now lives wild.
@@ -810,7 +810,7 @@ sightings: Potamopyrgus antipodarum
 out: NZ = This is its home. {native to New Zealand}
 story: It reached England by 1859, and now lives in rivers across Europe. {since 1859 in England}
 fact: There can be more than 500,000 of them in one square meter. {500,000 per m2}
-alt: Tiny dark snail shells
+alt: Two snail shells, seen very close up
 
 @ asian-clam | Asian clam | Corbicula fluminea | Where has the Asian clam spread? | East Asia doesn't count
 rule: Places outside East Asia where it now lives wild.
@@ -825,7 +825,7 @@ all: yes
 out: CN JP KR TW TH PH KH RU VN LA MM KP ID MY = This is part of its home. {native to freshwater environments of Eastern Asia}
 story: It has spread to the Americas, Europe and New Zealand. Ships are one way it travels. {South America, North America and Europe ++ ballast wat}
 fact: One clam can make young by itself, and release more than 68,000 a year. {self-fertile ++ 68,000 per year}
-alt: A small yellow-brown clam shell with ridges
+alt: A small brown clam shell with ridges, on a hand
 
 @ apple-snail | Golden apple snail | Pomacea canaliculata | Where has the golden apple snail spread? | South America doesn't count
 rule: Places outside South America where it now lives wild.
@@ -842,7 +842,7 @@ out: AR BO PY UY BR = This is its home. {Argentina, Bolivia, Paraguay, Uruguay, 
 disputed: DO MX = A register lists it, but we could not confirm it. {data}
 story: It came to Asia in 1980 as food and for fish tanks. It got out, and now it harms rice fields. {food item and aquarium pet ++ negatively impacts rice}
 fact: It is on a list of the 100 worst invaders in the world. {100.{0,40}worst}
-alt: A round golden brown snail
+alt: A dark, round snail shell held in a hand
 
 @ sea-walnut | Sea walnut | Mnemiopsis leidyi | Where has the sea walnut spread? | Its native home doesn't count
 rule: Places outside The American Atlantic where it now lives wild.
@@ -859,7 +859,7 @@ disputed: JO = A register lists it, but we could not confirm it. {data}
 out: US AR BR = The Atlantic coast of the Americas is its home. {native to western Atlantic}
 story: It looks like a jellyfish, but is not one. It came to the Black Sea in the 1980s in water carried by ships. {ballast water ++ Black Sea in the 1980s}
 fact: A grown sea walnut can turn back into a young one. {reverse development}
-alt: A see-through sea animal with glowing lines
+alt: A see-through sea animal
 
 @ himalayan-balsam | Himalayan balsam | Impatiens glandulifera | Where has Himalayan balsam spread? | The Himalayas don't count
 rule: Places outside the Himalayas where it now lives wild.
@@ -874,7 +874,7 @@ all: yes
 out: IN PK NP BT = This is its home. {native to the Himalayas}
 story: It grows along rivers. In the UK, people meet for "balsam bashing" to pull it out. {balsam bashing}
 fact: Its seed pods burst at a touch and throw the seeds up to 7 meters. {scattering the seeds up to 7 m}
-alt: Pink flowers shaped like little helmets
+alt: Hanging pink flowers
 
 @ goldenrod | Goldenrod | Solidago canadensis | Where has American goldenrod spread? | North America doesn't count
 rule: Places outside North America where it now lives wild.
@@ -889,7 +889,7 @@ all: yes
 out: US CA MX = This is its home. {native to northeastern and north-central North America}
 story: In Shanghai it is blamed for pushing out 30 kinds of local plants. {local extinction of 30 native plants in Shanghai}
 fact: One plant can spread under the ground into a large group of copies of itself. {large colonies of clones}
-alt: Tall plants with bright yellow flowers
+alt: Bright yellow flowers on long stems
 
 @ black-locust | Black locust | Robinia pseudoacacia | Where has the black locust tree spread? | Its native home doesn't count
 rule: Places outside the United States where it now lives wild.
@@ -904,7 +904,7 @@ all: yes
 out: US = This is its home. {native to a few small areas of the United States}
 story: It is named after Jean Robin, the French king's gardener. {royal French gardeners Jean Robin}
 fact: British settlers in Jamestown used its wood to build houses in 1607. {1607 at Jamestown}
-alt: White hanging flowers and small round leaves
+alt: Hanging white flowers
 
 @ tree-of-heaven | Tree of heaven | Ailanthus altissima | Where has the tree of heaven spread? | Its native home doesn't count
 rule: Places outside China and Taiwan where it now lives wild.
@@ -920,7 +920,7 @@ out: CN TW KP = This is its home. {native to}
 disputed: KR = Our sources do not agree on whether it is at home here. {northern Korea}
 story: It can grow 15 meters in 25 years. Its flowers smell bad. {15 m in 25 years ++ foul-smelling odor while flowering}
 fact: The tree in the American novel "A Tree Grows in Brooklyn" is this one. {A Tree Grows in Brooklyn}
-alt: A tree with long feathery leaves and red seeds
+alt: Long, feathery leaves
 
 @ prickly-pear | Prickly pear | Opuntia ficus-indica | Where has the prickly pear spread? | The Americas don't count
 rule: Places outside the Americas where it now grows wild.
@@ -935,7 +935,7 @@ all: yes
 out: MX US AR BR BO PE EC CL CO VE NI CU BS PY CR DO GT = This is in the Americas. {Mexico}
 story: It came to Australia on the first British ships, to raise insects for red dye. It got away and spread. {First Fleet as hosts of cochineal insects}
 fact: In 1925 Australia let a small moth loose on it. The moth almost wiped it out. {introduced in 1925 and almost wiped out}
-alt: Flat green cactus pads with red fruit
+alt: A flat green cactus pad with a flower bud on top
 
 @ leucaena | Leucaena | Leucaena leucocephala | Where has the leucaena tree spread? | Its native home doesn't count
 rule: Places outside Mexico and Central America where it now lives wild.
@@ -950,7 +950,7 @@ out: MX GT BZ = This is its home. {native to southern Mexico}
 disputed: HN SV NI CR PA = It is not clear if it is at home here. {northern Central America \(Belize and Guatemala\)}
 story: In the 1970s and 1980s it was called the "miracle tree", because it had so many uses. {"miracle tree"}
 fact: Its seeds and leaves are toxic to many animals. {toxic to nonruminant}
-alt: White round flowers and feathery leaves
+alt: Long brown seed pods hanging from a tree
 
 @ mesquite | Mesquite | Prosopis juliflora | Where has the mesquite tree spread? | The Americas don't count
 rule: Places outside the Americas where this mesquite (Neltuma juliflora) now grows wild.
@@ -964,7 +964,7 @@ sightings: Prosopis juliflora
 out: MX CO VE PE EC CR NI PA GT HN SV US BR CU CV DO HT JM TT BS BB AG LC BO = This is in the Americas. {native to Mexico, South America and the Caribbean}
 story: It is good for firewood and makes a strong fence. But it takes over grassland and uses up water. {widely used for firewood and to make barriers ++ takes over pastoral grasslands and uses scarce water}
 fact: Its roots go very deep to find water. {great depth in search of water}
-alt: A thorny tree with yellow flower spikes
+alt: Feathery leaves and a yellow flower spike
 
 @ black-wattle | Black wattle | Acacia mearnsii | Where has the black wattle spread? | Australia doesn't count
 rule: Places outside Australia where it now lives wild.
@@ -979,7 +979,7 @@ all: yes
 out: AU = This is its home. {native ecosystem of Australia}
 story: People plant it for firewood, and for the tannin in its bark. {source of tannin or a source of firewood}
 fact: Its seeds can wait in the soil for up to 50 years. {viable for up to 50 years}
-alt: Pale yellow fluffy flowers and feathery leaves
+alt: Yellow, fluffy flowers like little balls
 
 @ giant-salvinia | Giant salvinia | Salvinia molesta | Where has giant salvinia spread? | Brazil doesn't count
 rule: Places outside Brazil where it now lives wild.
@@ -994,7 +994,7 @@ all: yes
 out: BR = This is its home. {native to southeastern Brazil}
 story: It is a fern that floats. People grew it in ponds and fish tanks, and it got out. {free-floating aquatic fern ++ aquariums and garden ponds}
 fact: It can double in weight in less than three days. {every 2\.2–2\.5 days}
-alt: Small green floating leaves
+alt: Clumps of small green floating leaves
 
 @ parthenium | Famine weed | Parthenium hysterophorus | Where has famine weed spread? | The Americas don't count
 rule: Places outside the Americas where it now grows wild.
@@ -1008,7 +1008,7 @@ sightings: Parthenium hysterophorus
 out: MX US JM CU GY AR BO BZ CO CR DO EC HT NI PY GT HN BR TT VE = This is in the Americas. {native to the American tropics}
 story: It got the name famine weed because it ruins fields and leaves less to eat. {names such as famine weed}
 fact: Touching it can give people a rash. {contact dermatitis}
-alt: A weed with tiny white flowers
+alt: A thin weed with tiny white flowers
 
 @ mile-a-minute | Mile-a-minute vine | Mikania micrantha | Where has the mile-a-minute vine spread? | The Americas don't count
 rule: Places outside the Americas where this vine (Mikania micrantha) now grows wild.
@@ -1023,7 +1023,7 @@ sightings: Mikania micrantha
 out: US BR CO DO SV GD GT HN PE VE MX CR PA EC BO AR PY GY SR JM NI TT CU = This is in the Americas. {native to the sub-tropical zones of North, Central, and South America}
 story: It climbs over other plants, even trees. It does best in warm, wet places. {shrubs and even trees ++ high humidity}
 fact: One stalk can make up to 40,000 seeds in a season. {between 20 and 40 thousand seeds}
-alt: A vine with heart-shaped leaves
+alt: A vine with small white flowers
 
 @ siam-weed | Siam weed | Chromolaena odorata | Where has Siam weed spread? | The Americas don't count
 rule: Places outside the Americas where it now grows wild.
@@ -1038,7 +1038,7 @@ sightings: Chromolaena odorata
 out: CU MX US BR SV GT HN TT AR BO BZ CO CR DO EC JM NI PA PE PY SR VE GY = This is in the Americas. {native to the Americas}
 story: In the 1800s it escaped from botanical gardens in Bangladesh, Java and Sri Lanka. {escaped from the botanical gardens}
 fact: It can grow more than 3 cm in a day. {more than 3 cm per day}
-alt: Fluffy pale flowers on a bushy weed
+alt: Small white, fluffy flowers
 
 @ butterfly-bush | Butterfly bush | Buddleja davidii | Where has the butterfly bush spread? | China doesn't count
 rule: Places outside China where it now lives wild.
@@ -1055,7 +1055,7 @@ out: CN = This is its home. {native to most of China}
 disputed: JP IN = It may not be the same kind, or may only grow in gardens. {data}
 story: It grows on old walls, empty lots and along railway lines. {along railway lines}
 fact: Butterflies love its flowers, but their caterpillars cannot eat the plant. {does not provide food for butterfly larvae}
-alt: Long purple flower spikes with a butterfly
+alt: A long purple flower spike
 
 @ rhododendron | Common rhododendron | Rhododendron ponticum | Where has the common rhododendron spread? | Its native home doesn't count
 rule: Places outside its home in Spain, Portugal and the Black Sea region where it now grows wild.
@@ -1069,7 +1069,7 @@ sightings: Rhododendron ponticum
 out: ES PT TR GE BG RU LB = This is part of its home. {native to the Iberian Peninsula}
 story: It covers whole hillsides in Wales and Scotland. Animals will not eat it, because it is toxic. {Snowdonia and western Scotland ++ avoided by grazing animals}
 fact: Honey made from its flowers can make people ill. It is called mad honey. {mad honey}
-alt: A bush with purple flowers
+alt: Pink and purple rhododendron flowers
 
 @ longhorn-beetle | Asian longhorn beetle | Anoplophora glabripennis | Where has the Asian longhorn beetle spread? | East Asia doesn't count
 rule: Places outside East Asia where it now lives wild.
@@ -1133,7 +1133,7 @@ out: IN CN MY TH VN KH LA MM PH LK SG = It is probably at home here. {thought to
 disputed: ID JP TL TW BN = It may be at home here. {thought to be native to Asia}
 story: Its nests can join up into supercolonies, and the ants kill land crabs. {supercolonies ++ land crabs}
 fact: It is called crazy because it runs about in all directions when disturbed. {erratic movements when disturbed}
-alt: A thin yellow ant with long legs
+alt: A thin brown ant with long legs
 
 @ german-wasp | German wasp | Vespula germanica | Where has the German wasp spread? | Its native home doesn't count
 rule: Places outside Europe, North Africa and western Asia where it now lives wild.
@@ -1162,7 +1162,7 @@ all: yes
 out: US CA MX RU = This is its home. {Pacific Ocean in North America and Asia}
 story: People raise it to eat and to catch, and have let it go in at least 45 countries. {at least 45 countries}
 fact: Some swim to the sea and come back to lay eggs. Those are called steelheads. {returns to freshwater to spawn}
-alt: A spotted fish with a pink stripe
+alt: A small spotted fish with dark marks along its side
 
 @ brown-trout | Brown trout | Salmo trutta | Where has the brown trout been let go? | Its native home doesn't count
 rule: Places outside Europe, western Asia and North Africa where it now lives wild.
@@ -1180,7 +1180,7 @@ out: GB IE FR DE ES PT IT CH AT NO SE FI DK IS NL BE LU LI PL CZ SK HU SI HR RS 
 disputed: PK = Its home may reach this far. {Afghanistan and Pakistan}
 story: In 1864, 1,500 eggs went from England to Australia by sailing ship. Only 300 were still alive after four months. {300 of 1500 brown trout eggs}
 fact: A mother fish lays about 2,000 eggs for every kilogram she weighs. {2,000 eggs per kg}
-alt: A golden brown fish with dark spots
+alt: A golden brown fish with dark spots, held in two hands
 
 @ largemouth-bass | Largemouth bass | Micropterus salmoides | Where has the largemouth bass been let go? | North America doesn't count
 rule: Places outside North America where it now lives wild.
@@ -1195,7 +1195,7 @@ all: yes
 out: US CA MX = This is its home. {native to the eastern and central United States}
 story: People who fish for fun took it around the world. In Japan, there are now far fewer local fish because of it. {native fish populations in Japan}
 fact: The heaviest ever caught came from Lake Biwa in Japan, in 2009. It weighed 10.12 kg. {Lake Biwa in Japan on July 2, 2009, and weighed 10\.12 kg}
-alt: A green fish with a huge open mouth
+alt: A dark green fish held in two hands
 
 @ sucker-catfish | Suckermouth catfish | Hypostomus plecostomus | Where have suckermouth catfish spread? | South America doesn't count
 rule: Places outside South America where pet suckermouth catfish now live wild.
@@ -1215,7 +1215,7 @@ out: BR TT GY SR CO PE BO VE EC PY AR = South America is their home. {naturally 
 disputed: CR IT RS SG ZA TR CN = A register lists it, but we could not confirm it. {data}
 story: People buy them to eat the algae in fish tanks, and then let them go in rivers. {alga eater in aquaria ++ due to releases}
 fact: In the Philippines they are called janitor fish. {janitor fish}
-alt: A dark spotted catfish with a tall fin
+alt: A gray catfish with hard scales
 
 @ ruddy-duck | Ruddy duck | Oxyura jamaicensis | Where has the ruddy duck spread? | The Americas don't count
 rule: Places outside The Americas where it now lives wild.
@@ -1230,7 +1230,7 @@ all: yes
 out: AG BB BO BS BZ CA CO CR CU DO FI GD GT HN HT JM KN MX NI PE SV US EC CL AR = It is at home here, or was only seen as a visitor. {Outside the Americas}
 story: It mixed with Spain's rare white-headed duck, so Britain set out to remove its own ruddy ducks. {willingness to interbreed with the endangered native white-headed duck}
 fact: Finding and removing the last few in Britain was said to cost 3,000 pounds for each bird. {£3,000 per bird}
-alt: A small red-brown duck with a blue bill
+alt: A small duck with a dark cap and white cheeks
 
 @ green-iguana | Green iguana | Iguana iguana | Where has the green iguana spread? | Its native home doesn't count
 rule: Places outside its home in Central and South America where it now lives wild.
@@ -1248,7 +1248,7 @@ out: MX BZ GT HN SV NI CR PA CO VE EC PE BR BO PY GY SR TT = This is its home. {
 disputed: LC VC GD KN DM DO FR NL GB = Some are at home on islands here, and some were brought. {Caribbean}
 story: People buy them as pets, and some get away. They swim well and spread to new islands. {kept as exotic pets ++ swim}
 fact: It can fall 15 meters from a tree and land unhurt. {fall up to 50 ft and land unhurt}
-alt: A green lizard with a spiny back
+alt: A large orange and white iguana on the ground
 
 @ house-gecko | Common house gecko | Hemidactylus frenatus | Where has the common house gecko spread? | Its native home doesn't count
 rule: Places outside its home in South and Southeast Asia where it now lives wild.
@@ -1279,7 +1279,7 @@ out: CN TW = This is its home. {south-eastern China}
 disputed: FR = A register lists it, but does not call it an invader. {data}
 story: This small deer is named after John Reeves, who worked for a British trading company. {John Reeves, a naturalist employed by the British East India Company}
 fact: It barks like a dog, so it is also called the barking deer. {distinctive barking sound}
-alt: A small brown deer with short antlers
+alt: A small dark brown deer
 
 @ pallas-squirrel | Pallas's squirrel | Callosciurus erythraeus | Where has Pallas's squirrel spread? | Its native home doesn't count
 rule: Places outside its home in Asia where it now lives wild.
@@ -1294,7 +1294,7 @@ out: CN TW IN BT MM TH VN LA KH MY BD = This is its home. {native to China, Taiw
 disputed: SE = A register lists it, but we could not confirm it. {data}
 story: It chews the bark off trees, and may push out red squirrels. {considerable damage to trees ++ red squirrel}
 fact: It is also called the red-bellied tree squirrel, after its color underneath. {red-bellied tree squirrel}
-alt: A brown squirrel with a red belly
+alt: A brown squirrel on a branch
 
 @ gorse | Gorse | Ulex europaeus | Where has gorse spread? | Western Europe doesn't count
 rule: Places outside Western Europe where it now lives wild.
@@ -1309,7 +1309,7 @@ out: GB IE FR ES PT BE NL DE IT CH DK NO SE AT = It is at home in this part of t
 disputed: ID JM JP = A register lists it, but we could not confirm it. {data}
 story: It burns easily, but comes back fast: it sprouts again, and its seeds live through fire. {readily catches fire ++ seeds remain viable after fire}
 fact: Its yellow flowers smell of coconut. {coconut-scented}
-alt: Yellow flowers on a spiny bush
+alt: Bright yellow flowers
 
 @ ice-plant | Ice plant | Carpobrotus edulis | Where has the ice plant spread? | South Africa doesn't count
 rule: Places outside South Africa where it now lives wild.
@@ -1326,7 +1326,7 @@ out: ZA = This is its home. {native to South Africa}
 disputed: LS = It is next to its home, so our sources may be unsure. {data}
 story: In California it was planted to hold the soil along railways and highways. {railroad tracks}
 fact: After rain it gets so heavy that it can make a slope slide down. {added weight on unstable}
-alt: Yellow and pink flowers on thick leaves
+alt: A yellow flower with many thin petals
 
 @ ash-borer | Emerald ash borer | Agrilus planipennis | Where has the emerald ash borer spread? | East Asia doesn't count
 rule: Places outside East Asia where it now lives wild.
@@ -1355,7 +1355,7 @@ all: yes
 out: US MX = This is its home. {native to the Central Coast of California}
 story: It is rare at home, but it is the main timber tree in New Zealand and Chile. {major plantation species}
 fact: One in New Zealand grew 61 meters in 41 years. {61 m in 41 years}
-alt: A pine branch with big brown cones
+alt: A big brown pine cone on the ground
 
 @ red-necked-wallaby | Red-necked wallaby | Macropus rufogriseus | Where have red-necked wallabies been brought? | Australia doesn't count
 rule: Places outside Australia where it now lives wild.

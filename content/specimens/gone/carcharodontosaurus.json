@@ -108,9 +108,10 @@
   ],
   "image": {
     "file": "carcharodontosaurus",
-    "alt": "A long skull with rows of sharp teeth",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A large, brown, curved tooth",
+    "credit": "National Museum of Natural History Luxembourg",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/4978671096"
   },
   "review": "draft"
 }

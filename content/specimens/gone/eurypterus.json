@@ -125,9 +125,10 @@
   ],
   "image": {
     "file": "eurypterus",
-    "alt": "A flat sea creature with a long tail and paddles, in rock",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A sea scorpion fossil with a pointed tail",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3c27172ae-c678-4bbe-a0d0-c84b308b0be9"
   },
   "review": "draft"
 }

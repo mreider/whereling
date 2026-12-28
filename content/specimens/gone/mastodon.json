@@ -100,8 +100,9 @@
   "image": {
     "file": "mastodon",
     "alt": "A big tooth with rows of bumps",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3b092982a-1e73-487b-b78e-5fb50e1d38d8"
   },
   "review": "draft"
 }

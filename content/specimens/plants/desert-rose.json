@@ -217,9 +217,10 @@
   ],
   "image": {
     "file": "desert-rose",
-    "alt": "A desert rose with a fat trunk and pink flowers",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A pink desert rose flower",
+    "credit": "dune_ninja, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/476181710"
   },
   "review": "draft"
 }

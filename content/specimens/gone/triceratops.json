@@ -55,9 +55,10 @@
   ],
   "image": {
     "file": "triceratops",
-    "alt": "A huge skull with three horns and a wide frill",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A skull with two long horns and a wide frill",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3ad1ec3da-127e-400b-aaf9-8ec0a69b36e5"
   },
   "review": "draft"
 }

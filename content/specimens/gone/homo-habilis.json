@@ -91,9 +91,10 @@
   ],
   "image": {
     "file": "homo-habilis",
-    "alt": "An early human skull",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "An early human skull, put together from pieces",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322468852"
   },
   "review": "draft"
 }

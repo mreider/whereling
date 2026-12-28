@@ -64,9 +64,10 @@
   ],
   "image": {
     "file": "naked-mole-rat",
-    "alt": "A pink, wrinkled naked mole-rat with long front teeth",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A pink, wrinkled naked mole-rat",
+    "credit": "Smithsonian's National Zoo",
+    "license": "CC0",
+    "url": "https://nationalzoo.si.edu/object/nzp_NZP-20111005-162MM-000001"
   },
   "review": "draft"
 }

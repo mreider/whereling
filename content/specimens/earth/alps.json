@@ -141,9 +141,10 @@
   ],
   "image": {
     "file": "alps",
-    "alt": "Snowy peaks above green valleys",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A painting of a steep mountain above a green valley",
+    "credit": "Cooper Hewitt, Smithsonian Design Museum",
+    "license": "CC0",
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22425"
   },
   "review": "draft"
 }

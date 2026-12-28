@@ -343,7 +343,7 @@
     }
   ],
   "ruledOut": [],
-  "story": "It is glass, made by lava that cooled fast. Broken edges are so sharp that a doctors have tested it for surgery.",
+  "story": "It is glass, made by lava that cooled fast. Broken edges are so sharp that doctors have tested it for surgery.",
   "fact": {
     "text": "Long ago, traders carried it thousands of kilometers from where it formed.",
     "source": "w1"
@@ -358,9 +358,10 @@
   ],
   "image": {
     "file": "obsidian",
-    "alt": "A piece of shiny, black glass",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A piece of black volcanic glass with gray spots",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/393e450af-0a91-4a56-beeb-8a1fa22ff807"
   },
   "review": "draft"
 }

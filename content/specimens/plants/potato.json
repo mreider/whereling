@@ -102,9 +102,10 @@
   ],
   "image": {
     "file": "potato",
-    "alt": "A potato plant in flower",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "White potato flowers with yellow centers",
+    "credit": "tracks73, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/318482681"
   },
   "review": "draft"
 }

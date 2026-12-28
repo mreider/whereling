@@ -461,7 +461,7 @@ wiki: Black rhinoceros
 out: TD = It was wiped out here in the 1970s. {wiped out from Chad in the 1970s}
 story: One kind, the western black rhino, was declared extinct in 2011. {declared extinct by the International Union .{0,60}in 2011}
 fact: A black rhino runs on its toes, at up to 55 km an hour. {55 km/h running on their toes}
-alt: A black rhinoceros
+alt: A black rhinoceros in dry grass
 
 @ leopard | Leopard | Panthera pardus | Where do leopards live wild? | Zoos don't count
 rule: Living wild today, even if only a few remain. Snow leopards and clouded leopards are different animals.
@@ -480,7 +480,7 @@ disputed: LA = One source says it has died out here, another recorded it. {local
 4: OM YE = Only about 100 Arabian leopards are left, all in these two countries. {100–120 individuals in Oman and Yemen}
 story: Leopards can live almost anywhere, from rainforest to dry plains and mountains. {ranging from rainforest to steppe, including arid and montane areas}
 fact: Black panthers are not a separate animal. In Africa and Asia, they are dark leopards. {melanis}
-alt: A leopard
+alt: A leopard resting on a branch
 
 @ cougar | Cougar | Puma concolor | Where do cougars live wild? | Zoos don't count
 rule: Living wild today. The cougar, the puma and the mountain lion are the same animal.
@@ -537,7 +537,7 @@ wiki: Sloth bear
 out: BD = It has died out here. {regionally extinct in Bangladesh}
 story: It eats fruit, ants and termites, and lives only in and around India. {feeds on fruits, ants and termites}
 fact: A sloth bear can smell grubs almost a meter under the ground. {detect grubs 3 ft below ground}
-alt: A shaggy black sloth bear
+alt: A shaggy black sloth bear on a road
 
 @ sun-bear | Sun bear | Helarctos malayanus | Where do sun bears live wild? | Zoos don't count
 rule: Living wild today, even if only a few remain.
@@ -552,7 +552,7 @@ wiki: Sun bear
 out: SG = It is extinct here. {extinct in Singapore}
 story: It is the smallest bear, and spends much of its time in trees. {smallest}
 fact: Sun bears sunbathe and sleep in trees, up to 7 meters above the ground. {sleeps in trees 2–7 m}
-alt: A sun bear with a pale patch on its chest
+alt: A small black sun bear
 
 @ spectacled-bear | Spectacled bear | Tremarctos ornatus | Where do spectacled bears live wild? | Zoos don't count
 rule: Living wild today, in its natural range.
@@ -565,7 +565,7 @@ disputed: AR = Some live near the border with Bolivia, but sources do not agree 
 disputed: PA = A few wander in from Colombia. {spilling-over into eastern Panama}
 story: It is the only bear that comes from South America, and the last of the short-faced bears. {last remaining short-faced bear}
 fact: Paddington Bear, from the children's books, is a spectacled bear from Peru. {Paddington Bear is a spectacled bear from Peru}
-alt: A spectacled bear with pale rings around its eyes
+alt: A black bear with pale marks on its face, standing up
 
 @ clouded-leopard | Clouded leopard | Neofelis | Where do clouded leopards live wild? | Zoos don't count
 rule: Either kind of clouded leopard, living wild today.
@@ -637,7 +637,7 @@ wiki: Eurasian lynx
 disputed: IT = A few are seen in the north, but sources do not agree on how settled they are. {Northern Italy}
 story: It is the largest of the four kinds of lynx. Its favorite food is roe deer. {largest of the four lynx species ++ roe deer appear to be the preferred prey}
 fact: It lives as high as 5,500 meters above the sea. {elevation of 5500 m}
-alt: A lynx with black ear tufts
+alt: A lynx walking through grass
 
 @ fennec-fox | Fennec fox | Vulpes zerda | Where do fennec foxes live wild? | Pets don't count
 rule: Living wild today, in its natural range.
@@ -661,7 +661,7 @@ wiki: Arctic fox
 3: DK = Greenland is part of the Kingdom of Denmark. {data}
 story: It is made for the cold: its winter coat is twice as long as its summer coat, and white as snow. {winter coat is twice the length ++ camouflage against snow}
 fact: The Arctic fox is the only land mammal that reached Iceland without people. {only land mammal native to Iceland}
-alt: An Arctic fox
+alt: A white Arctic fox
 
 @ dhole | Dhole | Cuon alpinus | Where do dholes live wild? | Zoos don't count
 rule: Living wild today, even if only a few remain. The dhole is also called the Asian wild dog.
@@ -827,7 +827,7 @@ wiki: Saiga antelope
 out: UA = It was wiped out here in the 18th century. {Ukraine were driven to extirpation in the 18th century}
 story: In 2015 an illness killed more than 120,000 in a few weeks. By 2025 Kazakhstan had about 3.9 million. {more than 120,000 saigas had been confirmed dead ++ reached 3\.9 million}
 fact: In the Ice Age, saigas lived from Britain all the way to Alaska and Canada. {British Isles through Central Asia and the Bering Strait into Alaska}
-alt: A saiga with a big, drooping nose
+alt: The face of a saiga, with its big, soft nose
 
 @ chamois | Chamois | Rupicapra | Where do chamois live wild? | Zoos don't count
 rule: Either kind of chamois, living wild today. Places where people brought it count.
@@ -893,7 +893,7 @@ wiki: Gibbon
 3: BN = A small country on Borneo, with its own gibbons. {data}
 story: Gibbons are apes, not monkeys. Pairs sing duets that can be heard 1 km away. {lesser apes ++ distances up to 1 km, consists of a duet}
 fact: A gibbon can swing through the trees at up to 55 km an hour. {as fast as 55 km/h}
-alt: A gibbon hanging from a branch
+alt: Two gibbons sitting in a tree
 
 @ baboons | Baboons | Papio | Where do baboons live wild? | Zoos don't count
 rule: Any of the six kinds of baboon, living wild today.
@@ -920,7 +920,7 @@ wiki: Howler monkey, Mantled howler
 disputed: UY = The mammal database is not certain that they live here. {data}
 story: They are named for their loud howls. They eat mainly leaves, but not too many of one kind, as some are poisonous. {famous for their howls|howls ++ toxins that can poison them}
 fact: They can smell ripe fruit and nuts from up to 2 kilometers away. {smell out food \(primarily fruit and nuts\) up to 2 km}
-alt: A howler monkey
+alt: A dark howler monkey in a tree
 
 @ mandrill | Mandrill | Mandrillus sphinx | Where do mandrills live wild? | Zoos don't count
 rule: Living wild today, in its natural range.
@@ -931,7 +931,7 @@ wiki: Mandrill
 3: GQ = Only on the mainland, and fewer than before. {habitat has declined in Cameroon and Equatorial Guinea}
 story: Mandrills live in huge groups. In Gabon, one had 845 animals. {as large as 845}
 fact: The mandrill is the largest monkey in the world. {largest monkey}
-alt: A mandrill with a red and blue face
+alt: A mandrill's face, with a red nose and blue cheeks
 
 @ eurasian-beaver | Eurasian beaver | Castor fiber | Where do Eurasian beavers live wild? | American ones don't count
 rule: The Eurasian beaver, living wild today. Places where people brought it back count.
@@ -968,7 +968,7 @@ wiki: Naked mole-rat
 3: DJ = A small country at the north end of its range. {data}
 story: They live a bit like ants: only a few have young, and the others work for the group. {eusociality, a complex social structure}
 fact: A naked mole-rat can live for about 30 years. A mouse lives for about 3. {120, 30 and 3 years}
-alt: A pink, wrinkled naked mole-rat with long front teeth
+alt: A pink, wrinkled naked mole-rat
 
 @ warthog | Warthogs | Phacochoerus | Where do warthogs live wild? | Zoos don't count
 rule: Either kind of warthog, common or desert, living wild today in its natural range.
@@ -1027,7 +1027,7 @@ wiki: Pteropus
 disputed: CN = The mammal database is not certain that they live here. {data}
 story: There are about 60 kinds. Unlike most bats they cannot find their way by echo, and use sharp eyes instead. {at least 60 extant species ++ cannot echolocate}
 fact: The largest flying fox has a wingspan of up to 1.5 meters. {wingspan is up to 1\.5 m}
-alt: A flying fox, a large fruit bat
+alt: A flying fox hanging upside down in a tree
 
 @ pygmy-hippo | Pygmy hippopotamus | Choeropsis liberiensis | Where do pygmy hippos live wild? | Zoos don't count
 rule: Living wild today, even if only a few remain.
@@ -1039,7 +1039,7 @@ wiki: Pygmy hippopotamus
 out: NG = A kind that lived here is thought to be extinct. {Heslop}
 story: It is shy and comes out at night. In 2024 one in a zoo in Thailand, Moo Deng, became famous online. {reclusive and nocturnal ++ Moo Deng}
 fact: A pygmy hippo weighs less than a quarter as much as a common hippo. {weighs less than 1/4 as much}
-alt: A pygmy hippopotamus
+alt: A hippo skull with a short snout
 
 @ sable-antelope | Sable antelope | Hippotragus niger | Where do sable antelopes live wild? | Zoos don't count
 rule: Living wild today, in its natural range.
@@ -1052,7 +1052,7 @@ wiki: Sable antelope
 4: CD = Only in the far southeast. {data}
 story: Males turn black after three years. Females and young are brown. {males begin darkening and turn black after three years}
 fact: Males fight on their knees, horn against horn. {drop to their knees and use their horns}
-alt: A dark sable antelope with long curved horns
+alt: A black sable antelope with long curved horns, lying down
 
 @ ibex | Ibex | Capra | Where do ibexes live wild? | Wild goats don't count
 rule: The Alpine, Iberian, Nubian and Siberian ibex, living wild today.
@@ -1097,7 +1097,7 @@ wiki: Greater flamingo
 4: DE = A few nest in the west, among birds that escaped. {Zwillbrocker Venn in western Germany}
 story: It eats by holding its head upside down and straining tiny food from the water. {shrimp|filter|suck}
 fact: The oldest known greater flamingo lived in a zoo in Australia, and was at least 83 years old. {83}
-alt: A pale pink flamingo
+alt: A pale pink flamingo by the water
 
 @ toco-toucan | Toco toucan | Ramphastos toco | Where do toco toucans live wild? | Other toucans don't count
 rule: The toco toucan, the one with the big orange beak, living wild today.
@@ -1145,7 +1145,7 @@ out: US = A few escaped pets live in Florida, but it does not come from there. {
 disputed: SV = One source lists it here, but there are few or no sightings. {range extends from the Yucatán Peninsula .{0,120}El Salvador}
 story: It spends almost all its time high in the treetops, and is rarely seen on the ground. {rarely seen near or on the ground}
 fact: It is the national bird of Honduras. {national bird of Honduras}
-alt: A red, yellow and blue macaw
+alt: Two red, yellow and blue macaws in a tree
 
 @ nile-crocodile | Nile crocodile | Crocodylus niloticus | Where do Nile crocodiles live wild? | Farmed ones don't count
 rule: Living wild today, in its natural range.
@@ -1205,7 +1205,7 @@ wiki: Green anaconda
 4: TT = It lives in a swamp on Trinidad, its only island home. {Nariva Swamp, Trinidad}
 story: It is not venomous. It squeezes its prey and swallows it whole. {non-venomous constrictor}
 fact: It is one of the longest and heaviest snakes alive. {one of the longest and heaviest extant snakes}
-alt: A thick green snake with dark spots
+alt: A thick, shiny snake coiled up under a tree
 
 @ poison-frogs | Poison dart frogs | Dendrobatidae | Where do poison dart frogs live wild? | Introduced ones don't count
 rule: Any kind of poison dart frog, in its natural range.
@@ -1219,7 +1219,7 @@ wiki: Poison dart frog
 out: US = People set some free in Hawaii, but they are not from there. {Hawaii \(introduced\)}
 story: Some people of the forest rub their darts on the frogs' skin. Only a few kinds are strong enough for that. {blowgun|blow ?dart|darts}
 fact: Frogs raised in captivity are not poisonous. The poison comes from the insects they eat in the wild. {captiv ++ diet}
-alt: A brightly colored poison dart frog
+alt: A yellow and black poison dart frog
 
 @ snowy-owl | Snowy owl | Bubo scandiacus | Where do snowy owls nest? | Only nesting places count
 rule: Places where snowy owls breed today. Places they only visit in winter do not count.

@@ -444,9 +444,10 @@
   ],
   "image": {
     "file": "goldenrod",
-    "alt": "Tall plants with bright yellow flowers",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Bright yellow flowers on long stems",
+    "credit": "ubiezis, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/690280066"
   },
   "review": "draft"
 }

@@ -279,8 +279,9 @@
   "image": {
     "file": "ibex",
     "alt": "An ibex with long ridged horns",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "edkeyser, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/468648106"
   },
   "review": "draft"
 }

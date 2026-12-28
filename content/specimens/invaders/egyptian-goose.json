@@ -649,8 +649,9 @@
   "image": {
     "file": "egyptian-goose",
     "alt": "A brown goose with a dark patch around its eye",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "John Ashburner, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/604760002"
   },
   "review": "draft"
 }

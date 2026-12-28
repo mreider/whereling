@@ -298,9 +298,10 @@
   ],
   "image": {
     "file": "clawed-frog",
-    "alt": "A flat gray frog with long back toes",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A flat brown frog seen from above",
+    "credit": "Ivan M Andersen, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/470757782"
   },
   "review": "draft"
 }

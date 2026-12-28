@@ -254,9 +254,10 @@
   ],
   "image": {
     "file": "green-crab",
-    "alt": "A green crab with a jagged shell",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A crab with a jagged shell, held in a hand",
+    "credit": "Jamie O'Neill, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/611958449"
   },
   "review": "draft"
 }

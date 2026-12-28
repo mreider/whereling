@@ -82,9 +82,10 @@
   ],
   "image": {
     "file": "saiga",
-    "alt": "A saiga with a big, drooping nose",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "The face of a saiga, with its big, soft nose",
+    "credit": "Лариса Артемьева, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/522473756"
   },
   "review": "draft"
 }

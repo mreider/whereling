@@ -82,8 +82,9 @@
   "image": {
     "file": "tomato",
     "alt": "Small ripe tomatoes on a vine",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Robert H. Wardell, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/740432129"
   },
   "review": "draft"
 }

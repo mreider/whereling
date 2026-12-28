@@ -211,9 +211,10 @@
   ],
   "image": {
     "file": "abelisaurs",
-    "alt": "A short, tall dinosaur skull",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A neck bone with long points",
+    "credit": "Méndez",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/13277504"
   },
   "review": "draft"
 }

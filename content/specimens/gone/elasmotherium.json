@@ -123,9 +123,10 @@
   ],
   "image": {
     "file": "elasmotherium",
-    "alt": "A drawing of a big, shaggy rhino",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A long, thick tooth",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1057383094"
   },
   "review": "draft"
 }

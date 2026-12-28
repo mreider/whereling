@@ -577,9 +577,10 @@
   ],
   "image": {
     "file": "tree-of-heaven",
-    "alt": "A tree with long feathery leaves and red seeds",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Long, feathery leaves",
+    "credit": "Tiffany, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/702804881"
   },
   "review": "draft"
 }

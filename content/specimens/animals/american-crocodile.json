@@ -169,8 +169,9 @@
   "image": {
     "file": "american-crocodile",
     "alt": "An American crocodile",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Carter Dorscht, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/619900846"
   },
   "review": "draft"
 }

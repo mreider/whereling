@@ -91,8 +91,9 @@
   "image": {
     "file": "caspian-sea",
     "alt": "A map drawing of a long, curved lake",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
   },
   "review": "draft"
 }

@@ -303,8 +303,9 @@
   "image": {
     "file": "nile-crocodile",
     "alt": "A Nile crocodile",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/707510763"
   },
   "review": "draft"
 }

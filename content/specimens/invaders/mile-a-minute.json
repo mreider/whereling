@@ -431,9 +431,10 @@
   ],
   "image": {
     "file": "mile-a-minute",
-    "alt": "A vine with heart-shaped leaves",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A vine with small white flowers",
+    "credit": "Richard Fuller, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/706540485"
   },
   "review": "draft"
 }

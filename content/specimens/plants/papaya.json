@@ -115,9 +115,10 @@
   ],
   "image": {
     "file": "papaya",
-    "alt": "Papayas on a tree",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Green papayas on a tree",
+    "credit": "Robert H. Wardell, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/545700003"
   },
   "review": "draft"
 }

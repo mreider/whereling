@@ -561,9 +561,10 @@
   ],
   "image": {
     "file": "largemouth-bass",
-    "alt": "A green fish with a huge open mouth",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark green fish held in two hands",
+    "credit": "David Emmanuel, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/463449938"
   },
   "review": "draft"
 }

@@ -273,9 +273,10 @@
   ],
   "image": {
     "file": "ice-plant",
-    "alt": "Yellow and pink flowers on thick leaves",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A yellow flower with many thin petals",
+    "credit": "P Holroyd, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/630010372"
   },
   "review": "draft"
 }

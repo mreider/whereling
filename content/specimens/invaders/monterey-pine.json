@@ -230,9 +230,10 @@
   ],
   "image": {
     "file": "monterey-pine",
-    "alt": "A pine branch with big brown cones",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A big brown pine cone on the ground",
+    "credit": "Patrick Le Mao, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/614771151"
   },
   "review": "draft"
 }

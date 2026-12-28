@@ -480,8 +480,9 @@
   "image": {
     "file": "caracal",
     "alt": "A caracal with long black ear tufts",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Christiaan Viljoen, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/109451869"
   },
   "review": "draft"
 }

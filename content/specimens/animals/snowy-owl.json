@@ -164,8 +164,9 @@
   "image": {
     "file": "snowy-owl",
     "alt": "A white snowy owl",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Лариса Артемьева, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/464493691"
   },
   "review": "draft"
 }

@@ -217,9 +217,10 @@
   ],
   "image": {
     "file": "monstera",
-    "alt": "A monstera leaf with holes",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Large monstera leaves with deep cuts",
+    "credit": "Frank Thomas Sautter, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/610866181"
   },
   "review": "draft"
 }

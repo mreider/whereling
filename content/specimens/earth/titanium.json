@@ -179,9 +179,10 @@
   ],
   "image": {
     "file": "titanium",
-    "alt": "A black, shiny, heavy mineral",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A black, heavy mineral with flat sides",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3a4ac688f-d659-4da6-b7cb-a1f3e02675a0"
   },
   "review": "draft"
 }

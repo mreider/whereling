@@ -276,9 +276,10 @@
   ],
   "image": {
     "file": "chili",
-    "alt": "Red chili peppers on a plant",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A red chili pepper on a plant",
+    "credit": "gcschmidt911, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/426417797"
   },
   "review": "draft"
 }

@@ -262,9 +262,10 @@
   ],
   "image": {
     "file": "signal-crayfish",
-    "alt": "A brown crayfish with big claws",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A gray-brown crayfish with one big claw raised",
+    "credit": "Drew Meyer, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/632699576"
   },
   "review": "draft"
 }

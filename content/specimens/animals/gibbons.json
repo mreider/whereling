@@ -116,9 +116,10 @@
   ],
   "image": {
     "file": "gibbons",
-    "alt": "A gibbon hanging from a branch",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Two gibbons sitting in a tree",
+    "credit": "Dan Vickers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/628475248"
   },
   "review": "draft"
 }

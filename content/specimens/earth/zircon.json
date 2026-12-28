@@ -157,9 +157,10 @@
   ],
   "image": {
     "file": "zircon",
-    "alt": "A small, reddish brown crystal",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark red, cut gem",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/39ef40cb0-1e2d-413d-9144-5730e46dfa2f"
   },
   "review": "draft"
 }

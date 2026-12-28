@@ -78,9 +78,10 @@
   ],
   "image": {
     "file": "doedicurus",
-    "alt": "A large domed animal with a clubbed tail",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A painting of a giant armadillo-like animal with a spiked tail",
+    "credit": "Martinelli and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/15724361"
   },
   "review": "draft"
 }

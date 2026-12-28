@@ -108,9 +108,10 @@
   ],
   "image": {
     "file": "massospondylus",
-    "alt": "A long-necked dinosaur skeleton",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A curled-up baby skeleton in red-brown stone",
+    "credit": "Mooney and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/16972573"
   },
   "review": "draft"
 }

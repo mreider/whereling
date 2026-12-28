@@ -225,9 +225,10 @@
   ],
   "image": {
     "file": "frangipani",
-    "alt": "White and yellow frangipani flowers",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "White frangipani flowers with yellow centers",
+    "credit": "Dan Vickers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/635813677"
   },
   "review": "draft"
 }

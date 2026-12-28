@@ -206,9 +206,10 @@
   ],
   "image": {
     "file": "tourmaline",
-    "alt": "A long crystal that is pink and green",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A long, deep pink crystal",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3ff6e21bd-aa98-48fa-8a9c-b1800cffa2c5"
   },
   "review": "draft"
 }

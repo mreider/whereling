@@ -114,9 +114,10 @@
   ],
   "image": {
     "file": "bromine",
-    "alt": "A dark, red-brown liquid in glass",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark red liquid in a round glass bottle",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

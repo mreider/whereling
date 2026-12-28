@@ -55,8 +55,9 @@
   "image": {
     "file": "echidnas",
     "alt": "A spiny echidna with a long snout",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "John Cull, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/615945051"
   },
   "review": "draft"
 }

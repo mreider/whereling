@@ -98,9 +98,10 @@
   ],
   "image": {
     "file": "gallium",
-    "alt": "A shiny, silvery metal that is starting to melt",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A block of shiny metal, melting into a puddle",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

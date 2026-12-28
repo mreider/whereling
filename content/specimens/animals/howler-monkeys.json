@@ -191,9 +191,10 @@
   ],
   "image": {
     "file": "howler-monkeys",
-    "alt": "A howler monkey",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark howler monkey in a tree",
+    "credit": "Carter Dorscht, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/618583407"
   },
   "review": "draft"
 }

@@ -225,9 +225,10 @@
   ],
   "image": {
     "file": "aquamarine",
-    "alt": "A pale blue-green crystal",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A blue-green crystal",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/329363029-f51d-4428-801e-836f8a0e9ff0"
   },
   "review": "draft"
 }

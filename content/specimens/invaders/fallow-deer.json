@@ -431,9 +431,10 @@
   ],
   "image": {
     "file": "fallow-deer",
-    "alt": "A spotted deer with broad flat antlers",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Two spotted deer eating grass",
+    "credit": "Stephen James McWilliam, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/526086827"
   },
   "review": "draft"
 }

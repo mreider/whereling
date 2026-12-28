@@ -107,9 +107,10 @@
   ],
   "image": {
     "file": "gorgonops",
-    "alt": "A skull with long fangs",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A pale, long skull",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1883671054"
   },
   "review": "draft"
 }

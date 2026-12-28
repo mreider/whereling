@@ -351,8 +351,9 @@
   "image": {
     "file": "baboons",
     "alt": "A baboon",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Sri Srikumar, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/679434004"
   },
   "review": "draft"
 }

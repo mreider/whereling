@@ -114,8 +114,9 @@
   "image": {
     "file": "red-necked-wallaby",
     "alt": "A brown wallaby with a reddish neck",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Cowirrie, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/628790275"
   },
   "review": "draft"
 }

@@ -579,8 +579,9 @@
   "image": {
     "file": "gray-wolf",
     "alt": "A gray wolf",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "JD Flores, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/607190588"
   },
   "review": "draft"
 }

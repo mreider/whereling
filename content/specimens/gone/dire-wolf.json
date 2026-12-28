@@ -146,9 +146,10 @@
   ],
   "image": {
     "file": "dire-wolf",
-    "alt": "A dire wolf skeleton",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A wolf-like skull with its jaws open",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3787c620c-d48a-4ac2-b7c4-c73513768cb6"
   },
   "review": "draft"
 }

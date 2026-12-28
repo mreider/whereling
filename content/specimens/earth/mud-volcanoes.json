@@ -303,9 +303,10 @@
   ],
   "image": {
     "file": "mud-volcanoes",
-    "alt": "A small gray cone with wet mud running down",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A drawing of a gray cone with wet mud running down",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

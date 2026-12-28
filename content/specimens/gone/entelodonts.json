@@ -153,9 +153,10 @@
   ],
   "image": {
     "file": "entelodonts",
-    "alt": "A big skull with bony lumps and long jaws",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A long, pale skull with big teeth",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3d12af314-2038-4932-8c0f-70aade836447"
   },
   "review": "draft"
 }

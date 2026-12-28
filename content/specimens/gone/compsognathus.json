@@ -56,9 +56,10 @@
   ],
   "image": {
     "file": "compsognathus",
-    "alt": "The fossil skeleton of a very small dinosaur in a slab of stone",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A model of a small dinosaur on two legs, with a long tail",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322465770"
   },
   "review": "draft"
 }

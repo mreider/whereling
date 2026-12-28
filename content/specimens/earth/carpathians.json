@@ -98,9 +98,10 @@
   ],
   "image": {
     "file": "carpathians",
-    "alt": "Green, wooded mountains",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A green, wooded mountain ridge",
+    "credit": "Iorgu and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/993009"
   },
   "review": "draft"
 }

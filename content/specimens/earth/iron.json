@@ -251,9 +251,10 @@
   ],
   "image": {
     "file": "iron",
-    "alt": "A dark, heavy, reddish rock",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark gray cluster of shiny crystals",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/35fa8818a-5906-41ce-a0b6-fc1018d3612c"
   },
   "review": "draft"
 }

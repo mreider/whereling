@@ -411,8 +411,9 @@
   "image": {
     "file": "manatees",
     "alt": "A manatee under water",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "trudope, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/617298348"
   },
   "review": "draft"
 }

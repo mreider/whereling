@@ -195,9 +195,10 @@
   ],
   "image": {
     "file": "talc",
-    "alt": "A pale green, soapy-looking stone",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A pale, soft, layered rock",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3ff086d6e-c77a-485f-97d7-702b0713f6ef"
   },
   "review": "draft"
 }

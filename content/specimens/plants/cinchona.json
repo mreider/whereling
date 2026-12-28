@@ -102,9 +102,10 @@
   ],
   "image": {
     "file": "cinchona",
-    "alt": "Pink and white cinchona flowers",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A pale pink cinchona flower",
+    "credit": "葉子, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/363328570"
   },
   "review": "draft"
 }

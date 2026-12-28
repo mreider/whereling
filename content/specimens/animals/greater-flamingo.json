@@ -627,9 +627,10 @@
   ],
   "image": {
     "file": "greater-flamingo",
-    "alt": "A pale pink flamingo",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A pale pink flamingo by the water",
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/722790411"
   },
   "review": "draft"
 }

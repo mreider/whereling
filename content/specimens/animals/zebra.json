@@ -178,8 +178,9 @@
   "image": {
     "file": "zebra",
     "alt": "A zebra",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Sri Srikumar, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/677483514"
   },
   "review": "draft"
 }

@@ -74,9 +74,10 @@
   ],
   "image": {
     "file": "pygmy-hippo",
-    "alt": "A pygmy hippopotamus",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A hippo skull with a short snout",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/2432512495"
   },
   "review": "draft"
 }

@@ -203,9 +203,10 @@
   ],
   "image": {
     "file": "southern-mammoth",
-    "alt": "A huge skeleton with curved tusks",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A long, dark tooth with many ridges",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1057061549"
   },
   "review": "draft"
 }

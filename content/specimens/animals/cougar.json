@@ -204,8 +204,9 @@
   "image": {
     "file": "cougar",
     "alt": "A cougar",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Zoltán Stekkelpak, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/468305695"
   },
   "review": "draft"
 }

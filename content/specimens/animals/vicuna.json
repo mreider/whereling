@@ -73,8 +73,9 @@
   "image": {
     "file": "vicuna",
     "alt": "A slender vicuña",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Andra Waagmeester, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/218946756"
   },
   "review": "draft"
 }

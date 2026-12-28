@@ -286,9 +286,10 @@
   ],
   "image": {
     "file": "homotherium",
-    "alt": "A cat skull with long, flat fangs",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Two long, curved teeth",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1056926284"
   },
   "review": "draft"
 }

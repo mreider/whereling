@@ -131,9 +131,10 @@
   ],
   "image": {
     "file": "sun-bear",
-    "alt": "A sun bear with a pale patch on its chest",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A small black sun bear",
+    "credit": "James Eaton, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/742034924"
   },
   "review": "draft"
 }

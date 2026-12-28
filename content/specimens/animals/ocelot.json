@@ -190,8 +190,9 @@
   "image": {
     "file": "ocelot",
     "alt": "An ocelot with dark spots and stripes",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Jim, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/415939391"
   },
   "review": "draft"
 }

@@ -178,9 +178,10 @@
   ],
   "image": {
     "file": "scarlet-macaw",
-    "alt": "A red, yellow and blue macaw",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Two red, yellow and blue macaws in a tree",
+    "credit": "Лариса Артемьева, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/621270672"
   },
   "review": "draft"
 }

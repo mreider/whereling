@@ -100,9 +100,10 @@
   ],
   "image": {
     "file": "sarcosuchus",
-    "alt": "A very long, narrow crocodile-like skull",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A tall, black, pointed tooth",
+    "credit": "Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039389416"
   },
   "review": "draft"
 }

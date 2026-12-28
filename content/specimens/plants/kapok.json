@@ -275,9 +275,10 @@
   ],
   "image": {
     "file": "kapok",
-    "alt": "A giant kapok tree with wide roots",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A tall, bare kapok tree",
+    "credit": "Lauren Bosch, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/606510852"
   },
   "review": "draft"
 }

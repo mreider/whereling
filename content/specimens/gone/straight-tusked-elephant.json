@@ -206,9 +206,10 @@
   ],
   "image": {
     "file": "straight-tusked-elephant",
-    "alt": "An elephant skeleton with long, straight tusks",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Part of a big, brown tooth with ridges",
+    "credit": "Isaak Eijkelboom",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/2570379487"
   },
   "review": "draft"
 }

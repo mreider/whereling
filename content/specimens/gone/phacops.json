@@ -239,9 +239,10 @@
   ],
   "image": {
     "file": "phacops",
-    "alt": "A trilobite with large, bumpy eyes",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A trilobite with a ridged shell",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/331ff2021-0314-45a6-8f16-96d271d728da"
   },
   "review": "draft"
 }

@@ -262,9 +262,10 @@
   ],
   "image": {
     "file": "machairodus",
-    "alt": "A cat skull with long upper fangs",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A cat skull with long, curved front teeth",
+    "credit": "Geraads and Spassov",
+    "license": "CC0",
+    "url": "https://zenodo.org/records/3768765"
   },
   "review": "draft"
 }

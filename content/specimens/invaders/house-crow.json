@@ -447,8 +447,9 @@
   "image": {
     "file": "house-crow",
     "alt": "A gray and black crow",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Nathan Ruser, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/634187092"
   },
   "review": "draft"
 }

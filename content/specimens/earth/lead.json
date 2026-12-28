@@ -210,9 +210,10 @@
   ],
   "image": {
     "file": "lead",
-    "alt": "Shiny gray crystals shaped like cubes",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A shiny gray crystal with flat sides",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/366f80c7e-f2d9-4f93-b281-13397e8686be"
   },
   "review": "draft"
 }

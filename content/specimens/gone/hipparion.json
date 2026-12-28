@@ -407,9 +407,10 @@
   ],
   "image": {
     "file": "hipparion",
-    "alt": "A long horse-like skull",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A tall, brown horse tooth",
+    "credit": "Peter Massicard, MNHN",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/774703603"
   },
   "review": "draft"
 }

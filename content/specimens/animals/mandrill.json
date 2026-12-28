@@ -65,9 +65,10 @@
   ],
   "image": {
     "file": "mandrill",
-    "alt": "A mandrill with a red and blue face",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A mandrill's face, with a red nose and blue cheeks",
+    "credit": "Natural Sciences Museum of Barcelona",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1802524680"
   },
   "review": "draft"
 }

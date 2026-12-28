@@ -105,8 +105,9 @@
   "image": {
     "file": "nile",
     "alt": "A map drawing of a long river that runs north to a delta",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
   },
   "review": "draft"
 }

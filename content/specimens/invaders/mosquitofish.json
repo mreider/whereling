@@ -753,9 +753,10 @@
   ],
   "image": {
     "file": "mosquitofish",
-    "alt": "A small silver fish with a round belly",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A tiny silver fish on a hand",
+    "credit": "Utain Pummarin, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/624926438"
   },
   "review": "draft"
 }

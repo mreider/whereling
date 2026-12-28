@@ -126,9 +126,10 @@
   ],
   "image": {
     "file": "mahogany",
-    "alt": "Mahogany leaves and a brown pod",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A mahogany tree with a brown pod",
+    "credit": "Robert H. Wardell, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/521204007"
   },
   "review": "draft"
 }

@@ -192,9 +192,10 @@
   ],
   "image": {
     "file": "silicon",
-    "alt": "A shiny, gray, broken lump",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Clear quartz crystals, which silicon is made from",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/381eb18fe-e216-42bc-83bd-4966feb0709b"
   },
   "review": "draft"
 }

@@ -158,8 +158,9 @@
   "image": {
     "file": "impala",
     "alt": "An impala with long curved horns",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Andy Wallace, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/616617749"
   },
   "review": "draft"
 }

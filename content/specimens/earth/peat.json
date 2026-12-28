@@ -211,9 +211,10 @@
   ],
   "image": {
     "file": "peat",
-    "alt": "Dark brown, crumbly soil full of plant bits",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A stack of dark brown peat blocks",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

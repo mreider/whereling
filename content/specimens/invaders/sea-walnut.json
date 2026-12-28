@@ -303,9 +303,10 @@
   ],
   "image": {
     "file": "sea-walnut",
-    "alt": "A see-through sea animal with glowing lines",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A see-through sea animal",
+    "credit": "Zoltán Stekkelpak, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/580825356"
   },
   "review": "draft"
 }

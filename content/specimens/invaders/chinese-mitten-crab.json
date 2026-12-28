@@ -267,9 +267,10 @@
   ],
   "image": {
     "file": "chinese-mitten-crab",
-    "alt": "A brown crab with furry claws",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark crab on dry ground",
+    "credit": "birdwoodquest, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/433024317"
   },
   "review": "draft"
 }

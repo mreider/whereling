@@ -106,9 +106,10 @@
   ],
   "image": {
     "file": "short-faced-bear",
-    "alt": "The skeleton of a very tall bear",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A big, dark brown bear skull with its jaws open",
+    "credit": "Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039396509"
   },
   "review": "draft"
 }

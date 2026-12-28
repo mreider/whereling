@@ -193,9 +193,10 @@
   ],
   "image": {
     "file": "feldspar",
-    "alt": "A pale green, blocky crystal",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Pale green, blocky crystals",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3438895f7-17e6-4ea8-99f0-3d1c4df1be1a"
   },
   "review": "draft"
 }

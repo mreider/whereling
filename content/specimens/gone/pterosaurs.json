@@ -483,9 +483,10 @@
   ],
   "image": {
     "file": "pterosaurs",
-    "alt": "A flying reptile's skeleton pressed flat in stone",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A small fossil with a long neck and thin bones, in blue-gray stone",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/351973d5a-fc0b-4154-a620-bbb881ea53f9"
   },
   "review": "draft"
 }

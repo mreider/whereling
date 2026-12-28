@@ -150,9 +150,10 @@
   ],
   "image": {
     "file": "equator",
-    "alt": "A globe with a line around the middle",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A globe with a red line around the middle",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
   },
   "review": "draft"
 }

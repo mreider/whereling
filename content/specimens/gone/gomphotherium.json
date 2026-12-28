@@ -351,9 +351,10 @@
   ],
   "image": {
     "file": "gomphotherium",
-    "alt": "A skeleton like an elephant's with four tusks",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A model of an elephant-like animal with a long jaw",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/4538605591"
   },
   "review": "draft"
 }

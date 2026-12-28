@@ -177,9 +177,10 @@
   ],
   "image": {
     "file": "chalicotherium",
-    "alt": "A skeleton with long, clawed front legs",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A skeleton with long front legs and a sloping back",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3789e6f86-72f7-4e29-97fd-ccccc89022c9"
   },
   "review": "draft"
 }

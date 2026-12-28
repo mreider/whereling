@@ -260,9 +260,10 @@
   ],
   "image": {
     "file": "ankylosaurs",
-    "alt": "A dinosaur skeleton with bony armor",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A wide, round, bony tail club",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1316825009"
   },
   "review": "draft"
 }

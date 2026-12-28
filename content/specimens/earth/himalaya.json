@@ -91,9 +91,10 @@
   ],
   "image": {
     "file": "himalaya",
-    "alt": "Very high, snowy mountain peaks",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A drawing of high, snowy mountain peaks",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

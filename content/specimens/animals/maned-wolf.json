@@ -83,8 +83,9 @@
   "image": {
     "file": "maned-wolf",
     "alt": "A long-legged red maned wolf",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Fernando Sessegolo, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/756363657"
   },
   "review": "draft"
 }

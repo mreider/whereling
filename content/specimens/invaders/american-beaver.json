@@ -146,9 +146,10 @@
   ],
   "image": {
     "file": "american-beaver",
-    "alt": "A brown beaver by the water",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A brown beaver in the water",
+    "credit": "Aidan Hamilton, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/661642839"
   },
   "review": "draft"
 }

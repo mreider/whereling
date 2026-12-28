@@ -509,8 +509,9 @@
   "image": {
     "file": "house-gecko",
     "alt": "A pale lizard with wide toes on a wall",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Lauren Bosch, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/615912205"
   },
   "review": "draft"
 }

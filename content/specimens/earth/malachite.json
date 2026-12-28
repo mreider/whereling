@@ -227,8 +227,9 @@
   "image": {
     "file": "malachite",
     "alt": "A green stone with dark and light bands",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/35a9d0218-266c-4d37-bc74-c92ff92f335e"
   },
   "review": "draft"
 }

@@ -115,9 +115,10 @@
   ],
   "image": {
     "file": "placodus",
-    "alt": "A skull with flat, round crushing teeth",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A piece of jaw with flat, black teeth",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/4154404301"
   },
   "review": "draft"
 }

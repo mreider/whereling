@@ -69,9 +69,10 @@
   ],
   "image": {
     "file": "protoceratops",
-    "alt": "A small dinosaur skeleton with a beak and a frill",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dinosaur skull with a beak and a frill",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/2446354923"
   },
   "review": "draft"
 }

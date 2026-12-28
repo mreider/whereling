@@ -201,9 +201,10 @@
   ],
   "image": {
     "file": "perlite",
-    "alt": "A gray, glassy rock",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A flat, dark brown rock with tiny specks",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3cf21412a-e06f-4afa-bbc4-601bce779948"
   },
   "review": "draft"
 }

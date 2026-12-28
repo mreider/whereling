@@ -101,9 +101,10 @@
   ],
   "image": {
     "file": "muntjac",
-    "alt": "A small brown deer with short antlers",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A small dark brown deer",
+    "credit": "Goober Fox, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/613215543"
   },
   "review": "draft"
 }

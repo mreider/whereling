@@ -231,8 +231,9 @@
   "image": {
     "file": "tapirs",
     "alt": "A tapir with a short trunk",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "lallen, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/587025051"
   },
   "review": "draft"
 }

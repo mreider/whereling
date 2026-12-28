@@ -157,8 +157,9 @@
   "image": {
     "file": "barbary-sheep",
     "alt": "A sandy brown sheep with big curved horns",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "TheMongrelKoi, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/197008104"
   },
   "review": "draft"
 }

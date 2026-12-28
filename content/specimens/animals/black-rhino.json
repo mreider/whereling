@@ -143,9 +143,10 @@
   ],
   "image": {
     "file": "black-rhino",
-    "alt": "A black rhinoceros",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A black rhinoceros in dry grass",
+    "credit": "Лариса Артемьева, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/471223393"
   },
   "review": "draft"
 }

@@ -76,9 +76,10 @@
   ],
   "image": {
     "file": "passenger-pigeon",
-    "alt": "A slim pigeon with a blue-gray back and a pink breast",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A pigeon with a gray back, an orange chest and a long tail",
+    "credit": "Natural History Museum, University of Oslo",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1208944701"
   },
   "review": "draft"
 }

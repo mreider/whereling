@@ -241,9 +241,10 @@
   ],
   "image": {
     "file": "sapphire",
-    "alt": "A deep blue gem",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A blue, six-sided cut gem",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/384f5ff4d-6350-4e45-95c8-da45cf9301cc"
   },
   "review": "draft"
 }

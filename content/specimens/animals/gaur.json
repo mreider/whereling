@@ -125,8 +125,9 @@
   "image": {
     "file": "gaur",
     "alt": "A gaur, a huge dark wild ox",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Darren Obbard, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/624564508"
   },
   "review": "draft"
 }

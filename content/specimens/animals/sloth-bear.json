@@ -73,9 +73,10 @@
   ],
   "image": {
     "file": "sloth-bear",
-    "alt": "A shaggy black sloth bear",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A shaggy black sloth bear on a road",
+    "credit": "Sri Srikumar, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/701564126"
   },
   "review": "draft"
 }

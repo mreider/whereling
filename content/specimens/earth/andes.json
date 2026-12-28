@@ -119,9 +119,10 @@
   ],
   "image": {
     "file": "andes",
-    "alt": "Snowy mountain peaks",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A painting of a snowy mountain above brown hills",
+    "credit": "Cooper Hewitt, Smithsonian Design Museum",
+    "license": "CC0",
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22351"
   },
   "review": "draft"
 }

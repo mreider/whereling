@@ -191,9 +191,10 @@
   ],
   "image": {
     "file": "sivatherium",
-    "alt": "A heavy skull with wide horns",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A model of a heavy animal with wide, flat horns",
+    "credit": "Martinelli and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/15724578"
   },
   "review": "draft"
 }

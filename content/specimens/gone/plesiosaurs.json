@@ -373,9 +373,10 @@
   ],
   "image": {
     "file": "plesiosaurs",
-    "alt": "The skeleton of a sea reptile with four flippers",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A skeleton with paddles, laid out flat",
+    "credit": "Ketchum and Benson",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/12197893"
   },
   "review": "draft"
 }

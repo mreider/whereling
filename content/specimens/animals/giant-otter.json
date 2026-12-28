@@ -131,8 +131,9 @@
   "image": {
     "file": "giant-otter",
     "alt": "A giant otter",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Darren Obbard, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/428517504"
   },
   "review": "draft"
 }

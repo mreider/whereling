@@ -256,9 +256,10 @@
   ],
   "image": {
     "file": "apple-snail",
-    "alt": "A round golden brown snail",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark, round snail shell held in a hand",
+    "credit": "Damien Wallace, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/551631589"
   },
   "review": "draft"
 }

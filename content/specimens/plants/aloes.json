@@ -399,9 +399,10 @@
   ],
   "image": {
     "file": "aloes",
-    "alt": "An aloe with orange flowers",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "An aloe with red flowers",
+    "credit": "George, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/696329742"
   },
   "review": "draft"
 }

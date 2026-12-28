@@ -71,9 +71,10 @@
   ],
   "image": {
     "file": "baryonyx",
-    "alt": "A big, curved claw",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dinosaur skeleton on a wall",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1291324945"
   },
   "review": "draft"
 }

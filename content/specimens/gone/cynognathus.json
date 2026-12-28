@@ -87,9 +87,10 @@
   ],
   "image": {
     "file": "cynognathus",
-    "alt": "A skull with dog-like teeth",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A brown skull seen from above",
+    "credit": "Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039441455"
   },
   "review": "draft"
 }

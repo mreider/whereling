@@ -133,9 +133,10 @@
   ],
   "image": {
     "file": "banana",
-    "alt": "A banana plant with a hanging flower",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A big bunch of green bananas on the plant",
+    "credit": "Robert H. Wardell, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/771480477"
   },
   "review": "draft"
 }

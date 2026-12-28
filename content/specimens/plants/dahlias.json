@@ -103,8 +103,9 @@
   "image": {
     "file": "dahlias",
     "alt": "A red dahlia",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "lot, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/426249650"
   },
   "review": "draft"
 }

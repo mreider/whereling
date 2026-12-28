@@ -329,8 +329,9 @@
   "image": {
     "file": "african-elephant",
     "alt": "An African elephant with wide ears",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/699582375"
   },
   "review": "draft"
 }

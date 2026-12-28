@@ -393,8 +393,9 @@
   "image": {
     "file": "black-swan",
     "alt": "A black swan with a red bill",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "peresol, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/606078670"
   },
   "review": "draft"
 }

@@ -199,9 +199,10 @@
   ],
   "image": {
     "file": "diatomite",
-    "alt": "A light, white, crumbly rock",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A white, chalky quarry under a blue sky",
+    "credit": "Cerasoni and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/13176276"
   },
   "review": "draft"
 }

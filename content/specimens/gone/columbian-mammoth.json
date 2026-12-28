@@ -110,9 +110,10 @@
   ],
   "image": {
     "file": "columbian-mammoth",
-    "alt": "A mammoth skeleton with long, curved tusks",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A big, yellow-brown tooth with many ridges",
+    "credit": "Peter Houde, Teresa J. Mayfield-Meyer",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1638520335"
   },
   "review": "draft"
 }

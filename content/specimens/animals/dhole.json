@@ -154,8 +154,9 @@
   "image": {
     "file": "dhole",
     "alt": "A red-brown dhole",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Darren Obbard, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/628598657"
   },
   "review": "draft"
 }

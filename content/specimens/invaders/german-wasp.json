@@ -400,8 +400,9 @@
   "image": {
     "file": "german-wasp",
     "alt": "A black and yellow wasp",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Scott, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/613278838"
   },
   "review": "draft"
 }

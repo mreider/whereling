@@ -165,9 +165,10 @@
   ],
   "image": {
     "file": "pallas-squirrel",
-    "alt": "A brown squirrel with a red belly",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A brown squirrel on a branch",
+    "credit": "Dan Vickers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/635430915"
   },
   "review": "draft"
 }

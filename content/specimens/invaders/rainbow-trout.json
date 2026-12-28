@@ -803,9 +803,10 @@
   ],
   "image": {
     "file": "rainbow-trout",
-    "alt": "A spotted fish with a pink stripe",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A small spotted fish with dark marks along its side",
+    "credit": "Ken-ichi Ueda, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/630842543"
   },
   "review": "draft"
 }

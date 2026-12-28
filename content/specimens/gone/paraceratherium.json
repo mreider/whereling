@@ -149,9 +149,10 @@
   ],
   "image": {
     "file": "paraceratherium",
-    "alt": "A drawing or model of a giant rhino without horns",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A long, gray skull without horns",
+    "credit": "Deng and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/5013644"
   },
   "review": "draft"
 }

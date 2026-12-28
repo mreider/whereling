@@ -335,8 +335,9 @@
   "image": {
     "file": "warthog",
     "alt": "A warthog with curved tusks",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/703777622"
   },
   "review": "draft"
 }

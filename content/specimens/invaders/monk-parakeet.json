@@ -271,9 +271,10 @@
   ],
   "image": {
     "file": "monk-parakeet",
-    "alt": "A green parrot with a pale gray face",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "Two green parrots with pale gray faces",
+    "credit": "Dan Vickers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/607272388"
   },
   "review": "draft"
 }

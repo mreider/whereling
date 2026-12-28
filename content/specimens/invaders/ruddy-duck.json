@@ -394,9 +394,10 @@
   ],
   "image": {
     "file": "ruddy-duck",
-    "alt": "A small red-brown duck with a blue bill",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A small duck with a dark cap and white cheeks",
+    "credit": "Chuck Wilson, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/608095098"
   },
   "review": "draft"
 }

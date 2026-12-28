@@ -434,9 +434,10 @@
   ],
   "image": {
     "file": "asian-clam",
-    "alt": "A small yellow-brown clam shell with ridges",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A small brown clam shell with ridges, on a hand",
+    "credit": "Conway Hawn, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/607309632"
   },
   "review": "draft"
 }

@@ -173,9 +173,10 @@
   ],
   "image": {
     "file": "hyaenodon",
-    "alt": "A long skull with sharp teeth",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A long, low skull with sharp teeth",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/365db5088-cadd-4d76-a29d-f36a6c3400c6"
   },
   "review": "draft"
 }

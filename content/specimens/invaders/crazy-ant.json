@@ -315,9 +315,10 @@
   ],
   "image": {
     "file": "crazy-ant",
-    "alt": "A thin yellow ant with long legs",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A thin brown ant with long legs",
+    "credit": "Jean-Paul Boerekamps, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/336625650"
   },
   "review": "draft"
 }

@@ -167,8 +167,9 @@
   "image": {
     "file": "longhorn-beetle",
     "alt": "A shiny black beetle with white spots and long antennae",
-    "credit": "Original",
-    "license": "Original"
+    "credit": "observe-syz, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/552161300"
   },
   "review": "draft"
 }

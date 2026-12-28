@@ -139,9 +139,10 @@
   ],
   "image": {
     "file": "sahara",
-    "alt": "Tall, golden sand dunes",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A drawing of tall, golden sand dunes",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
   },
   "review": "draft"
 }

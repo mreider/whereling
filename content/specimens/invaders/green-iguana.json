@@ -337,9 +337,10 @@
   ],
   "image": {
     "file": "green-iguana",
-    "alt": "A green lizard with a spiny back",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A large orange and white iguana on the ground",
+    "credit": "Daten Schutz, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/612484853"
   },
   "review": "draft"
 }

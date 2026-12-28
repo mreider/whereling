@@ -85,9 +85,10 @@
   ],
   "image": {
     "file": "ceratosaurus",
-    "alt": "A dinosaur skull with a horn on the nose",
-    "credit": "Original",
-    "license": "Original"
+    "alt": "A dark, curved claw",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1317056868"
   },
   "review": "draft"
 }
