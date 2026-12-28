@@ -5,6 +5,7 @@
   "name": "Lion",
   "scientific": "Panthera leo",
   "question": "Where do lions still live wild?",
+  "tag": "Not in zoos",
   "rule": "A wild population today. Lions brought back to a park count. Zoos do not.",
   "countries": [
     {
@@ -456,9 +457,9 @@
     }
   ],
   "image": {
-    "file": "lion.jpg",
+    "file": "lion",
     "alt": "A male lion with a full mane",
-    "credit": "Iconographia Zoologica, University of Amsterdam, cropped",
+    "credit": "Iconographia Zoologica, University of Amsterdam",
     "license": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:Felis_leo_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22100019.tif"
   },

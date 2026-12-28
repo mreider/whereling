@@ -1,0 +1,121 @@
+{
+  "id": "vanilla",
+  "specimen": "vanilla",
+  "wing": "plants",
+  "name": "Vanilla",
+  "scientific": "Vanilla planifolia",
+  "question": "Where does the vanilla orchid grow wild?",
+  "tag": "Not farms",
+  "rule": "Its natural home. Countries that only farm it do not count.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "It climbs trees in the lowland forests of Central America.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "It climbs trees in the lowland forests of Central America.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "It climbs trees in the lowland forests of Central America.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "It climbs trees in the lowland forests of Central America.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 4,
+      "why": "Its range crosses into South America here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It grows wild in the north.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Vanilla is the pod of an orchid. Each flower opens in the morning and usually fades that same afternoon.",
+  "fact": {
+    "text": "Left to nature, only about 1 in 100 vanilla flowers gets pollinated.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Vanilla planifolia",
+      "url": "https://en.wikipedia.org/wiki/Vanilla_planifolia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "vanilla",
+    "alt": "A pale green vanilla flower",
+    "credit": "Rosalinda Melendrez, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/646038855"
+  },
+  "review": "draft"
+}

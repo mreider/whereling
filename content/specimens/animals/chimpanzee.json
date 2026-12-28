@@ -1,0 +1,220 @@
+{
+  "id": "chimpanzee",
+  "specimen": "chimpanzee",
+  "wing": "animals",
+  "name": "Chimpanzee",
+  "scientific": "Pan troglodytes",
+  "question": "Where do chimpanzees live wild?",
+  "tag": "Not bonobos",
+  "rule": "Living wild today. Bonobos are a different species and do not count.",
+  "countries": [
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "Part of a population that is now split into many patches.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "Part of a population that is now split into many patches.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "Part of a population that is now split into many patches.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "Part of a population that is now split into many patches.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "Part of a population that is now split into many patches.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "Part of a population that is now split into many patches.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "Part of a population that is now split into many patches.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "Chimpanzees here sharpen sticks with their teeth to spear bushbabies.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 4,
+      "why": "It belongs to the western kind of chimpanzee, along with those of Guinea.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "Western chimpanzees live here, along with those of Guinea and Senegal.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 4,
+      "why": "Eastern chimpanzees live here too.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ZM",
+      "why": "One list includes it, but the mammal database does not.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Chimpanzees live in forest and in savanna. There are at least four kinds, spread from Senegal to Tanzania.",
+  "fact": {
+    "text": "Chimpanzees have been seen sharpening sticks with their teeth and using them as spears.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Chimpanzee",
+      "url": "https://en.wikipedia.org/wiki/Chimpanzee",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chimpanzee",
+    "alt": "A chimpanzee sitting",
+    "credit": "Stan Rullman, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/406258849"
+  },
+  "review": "draft"
+}

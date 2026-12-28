@@ -1,0 +1,193 @@
+{
+  "id": "starling",
+  "specimen": "starling",
+  "wing": "invaders",
+  "name": "Common starling",
+  "scientific": "Sturnus vulgaris",
+  "question": "Where have people brought starlings?",
+  "tag": "A noisy settler",
+  "rule": "Places outside its home in Europe and Asia where it now lives wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "They spread south from the United States.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "They have settled around Buenos Aires and are spreading.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 4,
+      "why": "They were brought to these Pacific islands.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "Europe is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Europe is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Europe is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Farmers in Australia and New Zealand wanted starlings to eat insects. They put up nest boxes for them. Now the birds are pests there.",
+  "fact": {
+    "text": "It copies other birds. Some wild starlings have copied a sound after hearing it once.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Common starling",
+      "url": "https://en.wikipedia.org/wiki/Common_starling",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "starling",
+    "alt": "A dark bird with pale spots",
+    "credit": "Anne P, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/610740137"
+  },
+  "review": "draft"
+}

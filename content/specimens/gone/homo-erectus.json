@@ -1,0 +1,213 @@
+{
+  "id": "homo-erectus",
+  "specimen": "homo-erectus",
+  "wing": "gone",
+  "name": "Homo erectus",
+  "scientific": "Homo erectus",
+  "question": "Where have Homo erectus fossils been found?",
+  "tag": "First out of Africa",
+  "rule": "Bones or teeth found inside today's borders. Finds that scientists still argue about are marked as disputed.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w2",
+        "w3",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w4"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Fossils have been found in the Rift Valley.",
+      "sources": [
+        "pbdb",
+        "w2"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Fossils have been found in the Rift Valley.",
+      "sources": [
+        "pbdb",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "The oldest one known, a skull about 2 million years old, was found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "The oldest human bones outside Africa that we can date well are from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "Bones from here were once put in this group. Many scientists now disagree.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "There may be finds here, but our sources do not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "why": "There may be finds here, but our sources do not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "There may be finds here, but our sources do not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "There may be finds here, but our sources do not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "There may be finds here, but our sources do not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "There may be finds here, but our sources do not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "There may be finds here, but our sources do not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They were the first people to leave Africa. The first bones were found on the island of Java in the 1890s.",
+  "fact": {
+    "text": "They were the first people we know of to use fire.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homo%20erectus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Homo erectus",
+      "url": "https://en.wikipedia.org/wiki/Homo_erectus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Dmanisi hominins",
+      "url": "https://en.wikipedia.org/wiki/Dmanisi_hominins",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Turkana Boy",
+      "url": "https://en.wikipedia.org/wiki/Turkana_Boy",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: Peking Man",
+      "url": "https://en.wikipedia.org/wiki/Peking_Man",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "homo-erectus",
+    "alt": "A long brown leg bone",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322205780"
+  },
+  "review": "draft"
+}

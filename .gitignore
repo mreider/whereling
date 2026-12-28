@@ -160,3 +160,4 @@ vite.config.ts.timestamp-*
 .dev.vars
 .wrangler/
 dist-solo/
+__pycache__/

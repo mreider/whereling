@@ -1,0 +1,83 @@
+{
+  "id": "rafflesia",
+  "specimen": "rafflesia",
+  "wing": "plants",
+  "name": "Rafflesia",
+  "scientific": "Rafflesia",
+  "question": "Where does the giant corpse flower grow?",
+  "tag": "Rafflesia",
+  "rule": "Any wild species of Rafflesia.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It has more kinds than most people expect, many on the island of Luzon.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "One kind reaches the south.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Kew lists all of Borneo as one area, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Rafflesia has no stem, leaves or roots. It lives inside a vine and shows itself only when it flowers.",
+  "fact": {
+    "text": "The biggest one ever measured was 111 cm across.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rafflesia",
+      "url": "https://en.wikipedia.org/wiki/Rafflesia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rafflesia",
+    "alt": "A huge red flower with pale spots",
+    "credit": "Simon Colenutt, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/548201011"
+  },
+  "review": "draft"
+}

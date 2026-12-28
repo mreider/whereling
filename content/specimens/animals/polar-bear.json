@@ -1,0 +1,90 @@
+{
+  "id": "polar-bear",
+  "specimen": "polar-bear",
+  "wing": "animals",
+  "name": "Polar bear",
+  "scientific": "Ursus maritimus",
+  "question": "Where do polar bears live wild?",
+  "tag": "Residents only",
+  "rule": "Places with a lasting population. A bear that drifts in on the ice does not count.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Greenland is part of the Kingdom of Denmark, and has bears on both coasts.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IS",
+      "why": "They visit when sea ice reaches the coast, but do not stay.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Only five countries have polar bears, and in 1973 all five signed an agreement to protect them.",
+  "fact": {
+    "text": "Under its white fur, a polar bear's skin is black.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Polar bear",
+      "url": "https://en.wikipedia.org/wiki/Polar_bear",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "polar-bear",
+    "alt": "A polar bear walking on ice",
+    "credit": "Dan Vickers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/458949616"
+  },
+  "review": "draft"
+}

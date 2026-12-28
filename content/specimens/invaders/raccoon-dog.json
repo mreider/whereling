@@ -1,0 +1,333 @@
+{
+  "id": "raccoon-dog",
+  "specimen": "raccoon-dog",
+  "wing": "invaders",
+  "name": "Raccoon dog",
+  "scientific": "Nyctereutes procyonoides",
+  "question": "Where have raccoon dogs spread?",
+  "tag": "Not a raccoon",
+  "rule": "Places outside its home in East Asia where it now lives wild.",
+  "countries": [
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "It has been moving in from its neighbors.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "It has been moving in from its neighbors.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It has been moving in from its neighbors.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "It has been seen here, far from East Asia.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It has been seen here, far from East Asia.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "It has been seen here, far from East Asia.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "It has been seen here, far from East Asia.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "It has been seen here, far from East Asia.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "It has been seen here, far from East Asia.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It has now been seen this far west.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It has now been seen this far west.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "It has now been seen this far west.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has now been seen this far west.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "It has now been seen this far west.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AT",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "JP",
+      "why": "East Asia is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "East Asia is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "East Asia is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "East Asia is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "East Asia is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The Soviet Union let 10,000 of them go for their fur. They have since spread across much of Europe.",
+  "fact": {
+    "text": "It is the only member of the dog family that sleeps through the winter.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Common raccoon dog",
+      "url": "https://en.wikipedia.org/wiki/Common_raccoon_dog",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "raccoon-dog",
+    "alt": "A furry animal with a dark mask, in tall grass",
+    "credit": "Ксения Волянская, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/225637857"
+  },
+  "review": "draft"
+}

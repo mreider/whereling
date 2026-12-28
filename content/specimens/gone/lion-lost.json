@@ -5,6 +5,7 @@
   "name": "Lost lions",
   "scientific": "Panthera leo",
   "question": "Which countries have lost their wild lions?",
+  "tag": "Last 10,000 years",
   "rule": "Lions lived wild here within the last 10,000 years, and none do now. Ice age cave lions do not count.",
   "countries": [
     {
@@ -689,9 +690,9 @@
     }
   ],
   "image": {
-    "file": "lion-lost.jpg",
+    "file": "lion-lost",
     "alt": "A gray engraving of a male lion",
-    "credit": "Iconographia Zoologica, University of Amsterdam, cropped",
+    "credit": "Iconographia Zoologica, University of Amsterdam",
     "license": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:Felis_leo_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ22100019.tif"
   },

@@ -20,6 +20,8 @@ export const Specimen = z
     name: text,
     scientific: z.string().optional(),
     question: text,
+    /** The rule in a few words, shown beside the question. */
+    tag: text.max(20),
     /** What counts, in one or two plain sentences. Shown to the player before guessing. */
     rule: text,
     /** Surprise: 1 Familiar, 2 Lesser known, 3 Surprising, 4 Astonishing. */
@@ -33,7 +35,8 @@ export const Specimen = z
     fact: z.object({ text, source: text }),
     sources: z.array(z.object({ id: text, title: text, url: z.url(), license: text })).min(1),
     image: z.object({
-      file: text,
+      /** Name of the plate in content/plates and of the art made from it. */
+      file: z.string().regex(/^[a-z0-9-]+$/),
       alt: text,
       credit: text,
       license: z.enum(IMAGE_LICENSES),

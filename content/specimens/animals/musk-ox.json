@@ -1,0 +1,98 @@
+{
+  "id": "musk-ox",
+  "specimen": "musk-ox",
+  "wing": "animals",
+  "name": "Muskox",
+  "scientific": "Ovibos moschatus",
+  "question": "Where do muskoxen live wild?",
+  "tag": "Reintroduced counts",
+  "rule": "Herds living wild today, including those that people brought back.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Greenland is part of the Kingdom of Denmark, and is one of its main homes.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "People brought them back to the Dovre mountains.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Animals were released in Taymyr and on Wrangel Island in 1974 and 1975.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 4,
+      "why": "A few walked over from Norway in 1971.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "IS",
+      "why": "They were brought here around 1930, but died out.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Its name comes from the strong smell males give off in the mating season. It now lives in Norway, Sweden and Russia because people moved some there.",
+  "fact": {
+    "text": "Its Inuktitut name, umingmak, means \"the bearded one\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Muskox",
+      "url": "https://en.wikipedia.org/wiki/Muskox",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "musk-ox",
+    "alt": "A muskox with a long shaggy coat",
+    "credit": "Dan Vickers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/458951626"
+  },
+  "review": "draft"
+}

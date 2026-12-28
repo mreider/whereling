@@ -1,0 +1,367 @@
+{
+  "id": "phosphate",
+  "specimen": "phosphate",
+  "wing": "earth",
+  "name": "Phosphate rock",
+  "question": "Where is phosphate rock mined?",
+  "tag": "It feeds the world",
+  "rule": "Named as mining phosphate in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "It mines millions of tons a year.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "It mines millions of tons a year.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "It mines millions of tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It mines millions of tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It mines millions of tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It has working phosphate mines.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It has working phosphate mines.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It has working phosphate mines.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It has working phosphate mines.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has working phosphate mines.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It has working phosphate mines.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "It has working phosphate mines.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It has working phosphate mines.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "It has working phosphate mines.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 4,
+      "why": "This small country mined about 1.6 million tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 4,
+      "why": "It mines about 1 million tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NR",
+      "why": "This tiny island was famous for phosphate, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Phosphate rock often forms on the sea floor. It is dug up to make fertilizer, and Morocco has most of what is left.",
+  "fact": {
+    "text": "Morocco holds about two thirds of the reserves in the report.",
+    "source": "mcs"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Phosphorite",
+      "url": "https://en.wikipedia.org/wiki/Phosphorite",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "phosphate",
+    "alt": "A pale, rough piece of phosphate rock",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3243b7985-f905-4b82-8f9f-82096780dcfe"
+  },
+  "review": "draft"
+}

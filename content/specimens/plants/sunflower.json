@@ -1,0 +1,81 @@
+{
+  "id": "sunflower",
+  "specimen": "sunflower",
+  "wing": "plants",
+  "name": "Sunflower",
+  "scientific": "Helianthus annuus",
+  "question": "Where do sunflowers come from?",
+  "tag": "Natural home",
+  "rule": "Where the common sunflower grew wild, as listed by Kew.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "Seeds from about 2600 BCE were found here, so it may have been farmed here first.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "It grows here, but Kew does not list it as native.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "UA",
+      "why": "It is a huge crop here, but came from the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It is a huge crop here, but came from the Americas.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Fields of sunflowers make people think of Ukraine or France, but the plant is American. Its seeds reached Europe in the 1500s.",
+  "fact": {
+    "text": "Only young sunflowers follow the sun. Once grown, they face east.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Common sunflower",
+      "url": "https://en.wikipedia.org/wiki/Common_sunflower",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sunflower",
+    "alt": "A large yellow sunflower",
+    "credit": "natgrace18, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/684946821"
+  },
+  "review": "draft"
+}

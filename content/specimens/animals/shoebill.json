@@ -1,0 +1,135 @@
+{
+  "id": "shoebill",
+  "specimen": "shoebill",
+  "wing": "animals",
+  "name": "Shoebill",
+  "scientific": "Balaeniceps rex",
+  "question": "Where do shoebills live wild?",
+  "tag": "Great swamps",
+  "rule": "Living wild today, in swamps it uses regularly.",
+  "countries": [
+    {
+      "code": "UG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "Its range reaches the swamps here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KE",
+      "why": "Only a few scattered records exist.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "why": "Only a few scattered records exist.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "why": "Only a few scattered records exist.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "Only a few scattered records exist.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "Only a few scattered records exist.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "Only strays have been seen here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "why": "Only strays have been seen here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "It lives near the southern border, but we could not confirm that it stays.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The shoebill can stay so still that people call it statue-like. It lives in swamps full of papyrus.",
+  "fact": {
+    "text": "It hunts big fish, such as lungfish, 60 to 80 cm long.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Shoebill",
+      "url": "https://en.wikipedia.org/wiki/Shoebill",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "shoebill",
+    "alt": "A gray bird with a huge bill",
+    "credit": "Annika Lindqvist, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/48493423"
+  },
+  "review": "draft"
+}

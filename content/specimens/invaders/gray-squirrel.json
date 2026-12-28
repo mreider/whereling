@@ -5,6 +5,7 @@
   "name": "Eastern gray squirrel",
   "scientific": "Sciurus carolinensis",
   "question": "Where has the eastern gray squirrel invaded?",
+  "tag": "Brought by people",
   "rule": "Anywhere people introduced it and it still lives, even if another part of that country is its natural home.",
   "countries": [
     {
@@ -138,9 +139,9 @@
     }
   ],
   "image": {
-    "file": "gray-squirrel.jpg",
+    "file": "gray-squirrel",
     "alt": "A gray squirrel digging among leaves",
-    "credit": "Ernest Seton Thompson, Four-footed Americans and Their Kin, 1898, cropped",
+    "credit": "Ernest Seton Thompson, Four-footed Americans and Their Kin, 1898",
     "license": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:Four-footed_Americans_and_their_kin_%28Plate_28%29_BHL9418497.jpg"
   },

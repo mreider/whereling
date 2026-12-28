@@ -1,0 +1,128 @@
+{
+  "id": "wolverine",
+  "specimen": "wolverine",
+  "wing": "animals",
+  "name": "Wolverine",
+  "scientific": "Gulo gulo",
+  "question": "Where do wolverines live wild?",
+  "tag": "Not the superhero",
+  "rule": "Living wild today, even if only a few remain.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It lives across the northern countries of Europe.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "Only in the far north-east.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "It reaches the cold north.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EE",
+      "why": "The mammal database lists it, but we could not confirm that any live here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "People have reported seeing them, but the latest video was unclear.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "UA",
+      "why": "Their remains are known, but the animals are gone.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The wolverine is the biggest land animal in the weasel family. It can kill prey many times its own size.",
+  "fact": {
+    "text": "Its sharp upper teeth can tear meat that is frozen solid.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Wolverine",
+      "url": "https://en.wikipedia.org/wiki/Wolverine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wolverine",
+    "alt": "A wolverine",
+    "credit": "Dennis Vollmar, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/429001711"
+  },
+  "review": "draft"
+}

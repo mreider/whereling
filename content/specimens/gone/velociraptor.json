@@ -1,0 +1,72 @@
+{
+  "id": "velociraptor",
+  "specimen": "velociraptor",
+  "wing": "gone",
+  "name": "Velociraptor",
+  "scientific": "Velociraptor",
+  "question": "Where have Velociraptor fossils been found?",
+  "tag": "Small and feathered",
+  "rule": "Fossils of Velociraptor found inside today's borders.",
+  "countries": [
+    {
+      "code": "MN",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "One old find is on record, but the animal is known only from Asia.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The real one was the size of a turkey, and had feathers. The big ones in the films are not to scale.",
+  "fact": {
+    "text": "One fossil shows a Velociraptor locked in a fight with a Protoceratops.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Velociraptor",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Velociraptor",
+      "url": "https://en.wikipedia.org/wiki/Velociraptor",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "velociraptor",
+    "alt": "A drawing of a long, low skull with many small teeth",
+    "credit": "Foth and Rauhut",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/12779786"
+  },
+  "review": "draft"
+}

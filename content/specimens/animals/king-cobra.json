@@ -1,0 +1,155 @@
+{
+  "id": "king-cobra",
+  "specimen": "king-cobra",
+  "wing": "animals",
+  "name": "King cobra",
+  "scientific": "Ophiophagus",
+  "question": "Where do king cobras live wild?",
+  "tag": "Any king cobra",
+  "rule": "Living wild in its natural range. Scientists now split it into several species, and all of them count.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Its range runs through here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "Its range runs through here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Its range runs through here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It reached these islands too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It reaches the city state too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "It lives in the southern lowlands.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "It lives in the Brahmaputra basin.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PK",
+      "why": "It may reach the far east of the country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "Our source mentions it in local stories, not as living wild here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The king cobra is the longest venomous snake in the world. It mostly hunts other snakes.",
+  "fact": {
+    "text": "It is the only snake that builds a nest above ground for its eggs.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: King cobra",
+      "url": "https://en.wikipedia.org/wiki/King_cobra",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "king-cobra",
+    "alt": "A king cobra rearing up, seen from behind",
+    "credit": "Max Tibby, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/752123858"
+  },
+  "review": "draft"
+}

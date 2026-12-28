@@ -1,0 +1,367 @@
+{
+  "id": "copper",
+  "specimen": "copper",
+  "wing": "earth",
+  "name": "Copper",
+  "question": "Which countries mine the most copper?",
+  "tag": "The top miners",
+  "rule": "Named as a copper miner in the 2026 US Geological Survey report. Smaller miners are not named there.",
+  "countries": [
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "It mined about 3.2 million tons in 2025, second only to Chile.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "It mined about 940,000 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It mined about 710,000 tons in 2025.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It mined about 710,000 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "It mines more copper than any other country in the European Union on the list.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "It is on the list, but mines only about 23,000 tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "JP",
+      "why": "It refines copper, but the report shows no mining.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It refines copper, but the report shows no mining.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It refines copper, but the report shows no mining.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "story": "The metal is named after Cyprus, where the Romans got much of theirs. Today Chile mines the most.",
+  "fact": {
+    "text": "The green roofs on old buildings are copper that has aged. The Statue of Liberty is copper too.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Copper",
+      "url": "https://en.wikipedia.org/wiki/Copper",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "copper",
+    "alt": "A lumpy orange-brown piece of natural copper",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/36793a3dd-1a5a-461a-a3d8-eeb745aa48c8"
+  },
+  "review": "draft"
+}

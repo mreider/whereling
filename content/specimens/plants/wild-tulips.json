@@ -1,0 +1,425 @@
+{
+  "id": "wild-tulips",
+  "specimen": "wild-tulips",
+  "wing": "plants",
+  "name": "Wild tulips",
+  "scientific": "Tulipa",
+  "question": "Where do wild tulips grow?",
+  "tag": "Not garden bulbs",
+  "rule": "Any kind of tulip in its natural range, as listed by Kew.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "Wild tulips grow in the mountains and steppes of Asia.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "Wild tulips grow in the mountains and steppes of Asia.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Wild tulips grow in the mountains and steppes of Asia.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Wild tulips grow in the mountains and steppes of Asia.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "Wild tulips grow in the mountains and steppes of Asia.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "Wild tulips grow in the mountains and steppes of Asia.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Wild tulips reach eastern Europe.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Wild tulips reach eastern Europe.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Wild tulips reach eastern Europe.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Wild tulips reach eastern Europe.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Wild tulips reach eastern Europe.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "Wild tulips reach eastern Europe.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "Wild tulips reach eastern Europe.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "Wild tulips grow on this island.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "Wild tulips cross into North Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "Wild tulips cross into North Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "Wild tulips cross into North Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 4,
+      "why": "Wild tulips cross into North Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 4,
+      "why": "One kind is native to this end of Europe.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "One kind is native to this end of Europe.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "Kew counts one or more kinds as native here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "Kew counts one or more kinds as native here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 4,
+      "why": "Kew counts one or more kinds as native here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "They grow in the Sinai.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "Kew lists wild tulips in this desert country.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IL",
+      "why": "Our sources say yes, but Kew lists the area as one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "Our sources say yes, but Kew lists the area as one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Our sources say yes, but Kew lists the area as one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Our sources say yes, but Kew lists the area as one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Our sources say yes, but Kew lists the area as one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "NL",
+      "why": "The famous fields are full of garden tulips, first brought from the east.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Tulips are the pride of the Netherlands, but none grew there at first. The Persians and Turks were the first to grow them.",
+  "fact": {
+    "text": "The name may come from a Turkish word for turban.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tulip",
+      "url": "https://en.wikipedia.org/wiki/Tulip",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wild-tulips",
+    "alt": "A red wild tulip with pointed petals",
+    "credit": "Stefan C, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/641850583"
+  },
+  "review": "draft"
+}

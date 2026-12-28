@@ -1,0 +1,532 @@
+{
+  "id": "mistletoe-cactus",
+  "specimen": "mistletoe-cactus",
+  "wing": "plants",
+  "name": "Mistletoe cactus",
+  "scientific": "Rhipsalis baccifera",
+  "question": "Where does the mistletoe cactus grow wild?",
+  "tag": "A great traveler",
+  "rule": "Living wild in its natural range, as listed by Kew.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It grows wild in Florida.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana and other French territories have it.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "It is the only cactus that grows naturally outside the Americas.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 4,
+      "why": "It is a cactus, yet it is native to an island in the Indian Ocean.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 4,
+      "why": "It is a cactus, yet it grows wild on this Indian Ocean island.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "It is a cactus, yet it grows wild on this Indian Ocean island.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "It is a cactus, yet it grows wild on this Indian Ocean island.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 4,
+      "why": "It is a cactus, yet it grows wild on this Indian Ocean island.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "Kew lists it as native to the Cayman Islands, a British territory.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ST",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AG",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KN",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DM",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LC",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VC",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GD",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Every other wild cactus on Earth comes from the Americas. This one also grows in Africa and Sri Lanka, and nobody is sure how.",
+  "fact": {
+    "text": "One idea is that birds carried its seeds across the ocean long ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rhipsalis baccifera",
+      "url": "https://en.wikipedia.org/wiki/Rhipsalis_baccifera",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mistletoe-cactus",
+    "alt": "Thin green stems with round white berries",
+    "credit": "Tiago Lubiana, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/344667287"
+  },
+  "review": "draft"
+}

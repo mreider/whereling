@@ -1,0 +1,247 @@
+{
+  "id": "european-bison",
+  "specimen": "european-bison",
+  "wing": "animals",
+  "name": "European bison",
+  "scientific": "Bison bonasus",
+  "question": "Where do European bison roam free?",
+  "tag": "Not in pens",
+  "rule": "Herds that roam free today, all of them started by people. Fenced reserves do not count.",
+  "countries": [
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Bison were released in the Tarcu Mountains in 2014.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "A free herd lives in Poloniny National Park.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "They were brought back to a nature reserve in 2007.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Eight were released near Bad Berleburg in 2013.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 4,
+      "why": "About 150 live in the north-east.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 4,
+      "why": "Free-ranging herds are found here today.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ES",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "We could not confirm a herd that roams free here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The last wild European bison was killed in 1927. Only 48 were left, all in zoos, and every herd today comes from them.",
+  "fact": {
+    "text": "It is the heaviest wild land animal in Europe.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: European bison",
+      "url": "https://en.wikipedia.org/wiki/European_bison",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "european-bison",
+    "alt": "A European bison",
+    "credit": "Francesco Cecere, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/6463949"
+  },
+  "review": "draft"
+}

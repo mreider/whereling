@@ -1,0 +1,395 @@
+{
+  "id": "aurochs",
+  "specimen": "aurochs",
+  "wing": "gone",
+  "name": "Aurochs",
+  "scientific": "Bos primigenius",
+  "question": "Where did the aurochs once live?",
+  "tag": "The first cattle",
+  "rule": "Places with aurochs bones or sure records, inside today's borders.",
+  "countries": [
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "Its bones are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Its bones are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Its bones are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Its bones are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It moved in after the ice melted, about 11,000 years ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "It moved in after the ice melted, about 11,000 years ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Old temple carvings here show people hunting it.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It had its own kind here, the ancestor of cattle with humps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "A North African kind lived north of the Sahara.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "A North African kind lived north of the Sahara.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "A North African kind lived north of the Sahara.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It lived in the north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 4,
+      "why": "Its bones are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 4,
+      "why": "Its bones are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "Its bones are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "Its bones are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TR",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "It lived across Europe, Asia and North Africa, but our sources did not let us confirm this country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "All our cattle come from this wild ox. The last known one died in a forest in Poland in 1627.",
+  "fact": {
+    "text": "Bulls stood up to 1.8 meters tall at the shoulder.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bos%20primigenius",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Aurochs",
+      "url": "https://en.wikipedia.org/wiki/Aurochs",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "aurochs",
+    "alt": "A bull skull with two huge curved horns",
+    "credit": "Division of Vertebrate Paleontology, Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039441607"
+  },
+  "review": "draft"
+}

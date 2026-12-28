@@ -1,0 +1,98 @@
+{
+  "id": "cork-oak",
+  "specimen": "cork-oak",
+  "wing": "plants",
+  "name": "Cork oak",
+  "scientific": "Quercus suber",
+  "question": "Where does the cork oak grow wild?",
+  "tag": "Wine stoppers",
+  "rule": "Its natural range.",
+  "countries": [
+    {
+      "code": "PT",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "It grows up to 2,000 meters high in the Atlas.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It grows near the Mediterranean coast.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "It grows near the Mediterranean coast.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Cork is the bark of this tree. It is cut off and grows back, so the tree is not harmed.",
+  "fact": {
+    "text": "A tree must be about 25 years old before its first harvest, then waits 9 to 12 years for the next.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Quercus suber",
+      "url": "https://en.wikipedia.org/wiki/Quercus_suber",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cork-oak",
+    "alt": "A tree trunk with thick, rough bark",
+    "credit": "prodewald, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/655306461"
+  },
+  "review": "draft"
+}

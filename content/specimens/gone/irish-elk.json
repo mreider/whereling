@@ -1,0 +1,218 @@
+{
+  "id": "irish-elk",
+  "specimen": "irish-elk",
+  "wing": "gone",
+  "name": "Irish elk",
+  "scientific": "Megaloceros giganteus",
+  "question": "Where have Irish elk bones been found?",
+  "tag": "Not only Ireland",
+  "rule": "Bones of Megaloceros giganteus found inside today's borders.",
+  "countries": [
+    {
+      "code": "IE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "The youngest bones of all come from the west of this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 4,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 4,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It ranged from Ireland to Siberia, but our sources do not name a find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "More than 100 of them were found in one bog near Dublin. They also lived all the way to Siberia.",
+  "fact": {
+    "text": "Its antlers could spread more than 4 meters, wider than any other deer's.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megaloceros%20giganteus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Irish elk",
+      "url": "https://en.wikipedia.org/wiki/Irish_elk",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "irish-elk",
+    "alt": "The skeleton of a huge deer with very wide antlers",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3fe876831-e08b-4cbe-ad16-00073d2e9ada"
+  },
+  "review": "draft"
+}

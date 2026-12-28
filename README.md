@@ -1,9 +1,11 @@
 # Whereling
 A daily game about where things on Earth are found: animals, plants, minerals and fossils, things that are gone, and invaders.
 
-Each day has five specimens. Name a country where one is found and points go in your pot, with more for a surprising answer. Then bank the pot or name another country. One wrong country loses it.
+Each day has five specimens. You get five tries to name countries where each one is found. Surprising answers score more, and a wrong one only uses up a try.
 
-**Status: pilot.** Ten draft records and one playable round. No collection, boards or deployment yet.
+**Status: pilot.** Ten draft records and one playable round. No collection or boards yet.
+
+Deployed at [wherel.ing](https://wherel.ing), marked so search engines do not list it.
 
 ## Run it
 Needs Node 22.
@@ -19,10 +21,17 @@ npm run dev
 | `npm run check` | Types, content rules and tests |
 | `npm run test:browser` | Plays a full set in a real browser (needs Playwright) |
 | `npm run build:solo` | Playtest build with no server. It contains the answers, so never deploy it as the game |
+| `python3 tools/art.py` | Remakes the game's pictures from the plates (needs Pillow and numpy) |
 | `npm run simulate` | Tests the points against players of different skill |
 
+## Release
+Merge to `main`, then push a tag such as `v0.2.0` or publish a GitHub release with it. GitHub Actions checks, builds and deploys it. This needs a `CLOUDFLARE_API_TOKEN` repository secret.
+
 ## How it fits together
+`AGENTS.md` has the rules that must stay true, and `docs/design.md` the reasons and the roadmap.
+
 - `content/specimens` holds one file per question. See `content/SOURCES.md` for the rules.
 - `shared` holds the game rules, used by both the server and the playtest build.
 - `worker` is a Cloudflare Worker with a D1 database. It scores every guess, and sends answers only after a round ends.
+- `content/plates` holds the source pictures. `tools/art.py` turns each one into three pixel versions and a sharp one, using `content/art.json`.
 - `web` is the Preact interface. `web/map.json` is made by `tools/build-map.ts`.

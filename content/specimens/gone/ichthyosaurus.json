@@ -1,0 +1,145 @@
+{
+  "id": "ichthyosaurus",
+  "specimen": "ichthyosaurus",
+  "wing": "gone",
+  "name": "Ichthyosaurus",
+  "scientific": "Ichthyosaurus",
+  "question": "Where have Ichthyosaurus fossils been found?",
+  "tag": "Not a dolphin",
+  "rule": "Fossils of Ichthyosaurus itself, not of its many relatives.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Its fossils have been found in rocks from the early Jurassic.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "Our source lists it here, far from the famous English cliffs.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 4,
+      "why": "Our source lists it here, far from the famous English cliffs.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CH",
+      "why": "Some fossils here were put in this group by mistake.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Older finds are on record, but many have since been moved to other names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "Older finds are on record, but many have since been moved to other names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Older finds are on record, but many have since been moved to other names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "Older finds are on record, but many have since been moved to other names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "Older finds are on record, but many have since been moved to other names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "Older finds are on record, but many have since been moved to other names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "Older finds are on record, but many have since been moved to other names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "Older finds are on record, but many have since been moved to other names.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Mary Anning found the first complete ones on the English coast in the early 1800s.",
+  "fact": {
+    "text": "Its name means \"fish lizard\", but it was a reptile that breathed air.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ichthyosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ichthyosaurus",
+      "url": "https://en.wikipedia.org/wiki/Ichthyosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ichthyosaurus",
+    "alt": "A fossil sea reptile with a long snout and flippers",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3d480da47-d802-4507-823d-c0971f0b2cfb"
+  },
+  "review": "draft"
+}

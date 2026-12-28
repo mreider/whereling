@@ -4,6 +4,7 @@
   "wing": "earth",
   "name": "Precious opal",
   "question": "Where is precious opal found?",
+  "tag": "Only if it flashes",
   "rule": "Natural deposits of the kind that flashes with color. Plain opal, without the flashes, does not count.",
   "countries": [
     {
@@ -203,7 +204,7 @@
     }
   ],
   "image": {
-    "file": "opal.jpg",
+    "file": "opal",
     "alt": "A rough opal in dark stone, flashing blue, green, orange and pink",
     "credit": "James St. John",
     "license": "CC BY 2.0",

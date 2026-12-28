@@ -1,0 +1,81 @@
+{
+  "id": "kangaroo",
+  "specimen": "kangaroo",
+  "wing": "animals",
+  "name": "Kangaroos and wallabies",
+  "scientific": "Macropodidae",
+  "question": "Where do kangaroos and wallabies come from?",
+  "tag": "Natural range",
+  "rule": "Any member of the family, wallabies and tree-kangaroos included, where they live naturally.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "The island of New Guinea has wallabies and tree-kangaroos.",
+      "sources": [
+        "mdd",
+        "w2",
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "Western New Guinea and nearby islands belong to Indonesia, and have several kinds.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Australia is not the only home of kangaroos. New Guinea has them too, and some there live in trees.",
+  "fact": {
+    "text": "A tree-kangaroo can jump to the ground from about 18 meters up without being hurt.",
+    "source": "w3"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Macropodidae",
+      "url": "https://en.wikipedia.org/wiki/Macropodidae",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Agile wallaby",
+      "url": "https://en.wikipedia.org/wiki/Agile_wallaby",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Tree-kangaroo",
+      "url": "https://en.wikipedia.org/wiki/Tree-kangaroo",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kangaroo",
+    "alt": "A kangaroo",
+    "credit": "themaskedlapwing, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/487393501"
+  },
+  "review": "draft"
+}

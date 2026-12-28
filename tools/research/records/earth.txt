@@ -1,0 +1,457 @@
+@ lithium | Lithium |  | Where is lithium mined? | In your phone
+rule: Named as mining lithium in the 2026 US Geological Survey report.
+data: mcs LITHIUM
+wiki: Lithium
+1: AU CL
+2: AR CN US
+3: ZW = It mined about 28,000 tons in 2025, the most in Africa. {Zimbabwe +20,000 +28,000}
+3: CA BR = It has working mines, far behind Australia and Chile. {Canada +4,820}
+4: ML = Its first two lithium mines opened in 2024. {two new operations started in 2024}
+4: PT = It is the only European country on the list. {Portugal +380 +380}
+disputed: BO = It has some of the most lithium on Earth, but hardly mines any of it. {Bolivia, 23 million tons}
+disputed: RU DE FR CZ RS NA ES NG GH MX CD PE = It has lithium in the ground, but the report does not list a working mine. {Resources are distributed as follows|resources}
+story: Chile, Bolivia and Argentina share the "Lithium Triangle", where lithium comes from salty water under huge salt flats. {Lithium Triangle}
+fact: Some lithium is as old as the universe. It was made in the Big Bang. {Big Bang nucleosynthesis}
+alt: A tall purple crystal of spodumene, a lithium mineral
+
+@ cobalt | Cobalt |  | Where is cobalt mined? | The blue metal
+rule: Named as mining cobalt in the 2026 US Geological Survey report.
+data: mcs COBALT
+wiki: Cobalt
+1: CD
+2: AU CA RU CN US
+3: ID = It is now the second biggest producer, far behind Congo. {Indonesia +35,000 +44,000}
+3: PH CU = Its cobalt comes from the same ground as its nickel. {nickel-bearing laterite deposits}
+3: TR = It mined about 1,900 tons in 2025. {Turkey +2,200 +1,900}
+4: MG = It mined about 3,900 tons in 2025. {Madagascar +3,100 +3,900}
+4: PG = It mined about 2,800 tons in 2025. {Papua New Guinea +2,630 +2,800}
+disputed: ZM MA ZA FI ZW FR BR VN = The report does not name it. It may be among the smaller producers it counts together. {Other countries}
+story: About three quarters of the world's cobalt comes from one country. Much of it ends up in batteries. {Congo .Kinshasa. +226,000 +230,000 ++ lithium-ion batteries, the leading global use for cobalt}
+fact: It is named after a goblin that German miners blamed for bad ore. {spirit or goblin}
+alt: Thin pink crystals of a cobalt mineral in gray rock
+
+@ copper | Copper |  | Which countries mine the most copper? | The top miners
+rule: Named as a copper miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs COPPER
+wiki: Copper
+1: CL US
+2: PE AU CN MX CA RU
+3: CD = It mined about 3.2 million tons in 2025, second only to Chile. {Congo .Kinshasa. +2,990 +3,200}
+3: ZM = It mined about 940,000 tons in 2025. {Zambia +823 +940}
+3: ID KZ = It mined about 710,000 tons in 2025. {Indonesia +1,010 +710 ++ Kazakhstan +724 +710}
+4: PL = It mines more copper than any other country in the European Union on the list. {Poland +400 +410}
+4: IN = It is on the list, but mines only about 23,000 tons a year. {India +27 +23}
+out: JP DE KR = It refines copper, but the report shows no mining. {Japan +\u2014 ++ Germany +\u2014 ++ Korea, Republic of +\u2014}
+disputed: MN PA IR BR ES BG RS SE FI PT PH PG UZ TR LA MM ZA NA BW AR SA AM GE MA EC AL ZW CY = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: The metal is named after Cyprus, where the Romans got much of theirs. Today Chile mines the most. {metal of Cyprus ++ Chile +5,510 +5,300}
+fact: The green roofs on old buildings are copper that has aged. The Statue of Liberty is copper too. {roofing of many older buildings and the Statue of Liberty}
+alt: A lumpy orange-brown piece of natural copper
+
+@ tin | Tin |  | Where is tin mined? | More than cans
+rule: Named as mining tin in the 2026 US Geological Survey report.
+data: mcs TIN
+wiki: Tin
+1: CN ID
+2: MY BO PE BR
+3: MM = It mined about 12,000 tons in 2025. {Burma}
+3: VN = It mined about 11,000 tons in 2025. {Vietnam}
+3: AU = It mined about 12,000 tons in 2025. {Australia +11,300 +12,000}
+3: RU = It mined about 4,500 tons in 2025. {Russia +3,260 +4,500}
+3: CD = It mined about 27,000 tons in 2025, more than Bolivia. {Congo .Kinshasa.}
+4: LA = It mined about 1,800 tons in 2025. {Laos +1,860 +1,800}
+4: NG = It mined about 3,500 tons in 2025. {Nigeria}
+4: RW = This small country mined about 4,600 tons in 2025. {Rwanda}
+disputed: TH GB PT ES NA MN BI UG TZ = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Tin goes on the inside of food cans to stop rust. A broad belt of it runs through South-East Asia. {tin-plated steel is widely used for food packaging ++ southeastern Asia}
+fact: Bend a bar of tin and it crackles. This is called the "tin cry". {tin cry}
+alt: Dark shiny crystals of cassiterite, the main tin ore
+
+@ tungsten | Tungsten |  | Where is tungsten mined? | Hardest to melt
+rule: Named as mining tungsten in the 2026 US Geological Survey report.
+data: mcs TUNGSTEN
+wiki: Tungsten
+1: CN
+2: RU VN BO AU
+3: KZ = Its new mine started in 2025. {Kazakhstan +\u2014 +2,400}
+3: ES PT = It is one of only three European Union countries on the list. {Portugal +650 ++ Spain +700 ++ Austria +840}
+4: AT = It mines about 840 tons a year in the Alps. {Austria +840}
+4: KP = It mined about 2,000 tons in 2025, says the report. {Korea, North +1,900 +2,000}
+4: RW = It mines about 1,300 tons a year. {Rwanda +1,300}
+disputed: US = It has tungsten, but mined none in 2024 or 2025. {United States +\u2014 +\u2014}
+disputed: MN KR GB BR CD UG MM TH PE CA = The report does not name it as a miner. It may be among those it counts together. {Other countries}
+story: China mines about four fifths of the world's tungsten. The symbol W comes from its other name, wolfram. {China +67,000 +67,000 ++ from Wolfram}
+fact: No other metal is harder to melt. It takes 3,422 °C. {highest melting point .3422 C}
+alt: An orange crystal of scheelite, a tungsten ore
+
+@ platinum | Platinum |  | Which countries mine the most platinum? | Only five named
+rule: Named as mining platinum in the 2026 US Geological Survey report.
+data: mcs PLATINUM-GROUP_METALS
+wiki: Platinum
+1: ZA RU
+2: CA US
+3: ZW = It mined about as much as Russia in 2025. {Zimbabwe +15,200 +15,000 +18,400 +18,000}
+disputed: CO AU FI BW CN ET PL = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Most of the world's platinum lies in one place, the Bushveld in South Africa. Much of it is used to clean car exhaust. {Bushveld Complex in South Africa ++ catalytic converters}
+fact: Its name is Spanish for "little silver". {platina, a diminutive of .silver}
+alt: A nugget of natural platinum
+
+@ nickel | Nickel |  | Which countries mine the most nickel? | Coins and batteries
+rule: Named as mining nickel in the 2026 US Geological Survey report.
+data: mcs NICKEL
+wiki: Nickel
+1: CA RU
+2: AU US CN
+3: PH = It mined about 270,000 tons in 2025, more than Russia or Canada. {Philippines +354,000 +270,000}
+3: ID = It mined about 2.6 million tons in 2025, far more than anyone else. {Indonesia +2,310,000 +2,600,000}
+3: BR = It mined about 70,000 tons in 2025. {Brazil +67,500 +70,000}
+4: FR = New Caledonia, a French island in the Pacific, mined about 140,000 tons in 2025. {New Caledonia}
+disputed: CU CO ZA FI ZW BW MG GT DO GR AL TR MM PG KZ XK MK NO ZM CI TZ VN = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Indonesia now mines well over half of the world's nickel. It goes into stainless steel, coins and batteries. {Indonesia +2,310,000 +2,600,000 ++ widely used in coins ++ electric vehicles}
+fact: People made things from meteorites with nickel in them as early as 3500 BCE. {3500 BCE}
+alt: A bumpy, yellow-green piece of nickel ore
+
+@ silver | Silver |  | Which countries mine the most silver? | The top miners
+rule: Named as mining silver in the 2026 US Geological Survey report.
+data: mcs SILVER
+wiki: Silver
+1: MX PE
+2: CN BO CL US AU CA
+3: RU AR = It mined between 800 and 1,300 tons in 2025. {Russia +1,280 ++ Argentina +774}
+3: PL = It mined about 1,300 tons in 2025, more than the United States. {Poland +1,320 +1,300}
+3: KZ = It mined hundreds of tons in 2025. {Kazakhstan}
+3: IN = It mined about 800 tons in 2025. {India +700 +800}
+4: SE = It mined about 400 tons in 2025. {Sweden +432 +400}
+disputed: MA TR UZ ID IR GT DO ES PT GR FI MN PG KP HN ZA RO BG JP = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Silver mines helped make ancient Athens powerful. Most silver now comes up as a side product of lead, zinc and copper mines. {silver mines at Laurium ++ byproduct from lead-zinc, copper, and gold mines}
+fact: Mexico mined about 6,300 tons of silver in 2025, more than any other country. {Mexico +5,780 +6,300}
+alt: A knobbly gray lump of natural silver
+
+@ graphite | Graphite |  | Where is graphite mined? | It is in pencils
+rule: Named as mining natural graphite in the 2026 US Geological Survey report.
+data: mcs GRAPHITE_(NATURAL)
+wiki: Graphite
+1: CN
+2: BR CA IN RU MX
+3: MG MZ TZ = It is one of the biggest miners after China. {Madagascar +85,000 +80,000 ++ Mozambique +39,000 +60,000 ++ Tanzania}
+3: UA TR KR VN = It is one of the smaller miners on the list. {Ukraine +900 ++ Turkey +2,600 ++ Korea, Republic of +1,000 ++ Vietnam +500}
+3: NO = It mined about 6,600 tons in 2025, the most in Europe outside Russia. {Norway +5,340 +6,600}
+4: LK = It mined about 3,200 tons in 2025. {Sri Lanka +3,000 +3,200}
+4: KP = It mined about 8,000 tons in 2025, says the report. {Korea, North}
+4: AT DE = It still mines a little, a few hundred tons a year at most. {Austria +100 +200 ++ Germany +140}
+out: US = The report shows no natural graphite mining here. {United States +\u2014 +\u2014}
+disputed: GB = A famous mine in Cumbria once supplied it, but it is not on today's list. {Borrowdale parish, Cumbria}
+disputed: ZW NA SE PK = The report does not name it, so we cannot be sure. {Mine production}
+story: About 500 years ago, people in the English hills found a soft black rock that was good for marking sheep. It was graphite. {useful for marking sheep}
+fact: The British once lined cannonball molds with it, which made the balls rounder and smoother. {rounder, smoother balls}
+alt: A dark gray shiny lump of graphite
+
+@ rare-earths | Rare earths |  | Where are rare earths mined? | Magnets and screens
+rule: Named as mining rare earths in the 2026 US Geological Survey report.
+data: mcs RARE_EARTHS
+wiki: Rare-earth element
+1: CN
+2: US AU IN RU
+3: MM = It mined about 22,000 tons in 2025, one of the biggest amounts after China. {Burma}
+3: BR = It mined about 2,000 tons in 2025, up from 560 the year before. {Brazil +560 +2,000}
+3: VN TH MY = It is on the list, though it mines far less than China. {Vietnam ++ Thailand ++ Malaysia}
+4: MG = It mined about 2,700 tons in 2025. {Madagascar}
+4: NG = It mines about 1,500 tons a year. {Nigeria +1,500}
+disputed: DK CA ZA TZ = It has rare earths in the ground, but the report shows no mining. {Greenland +\u2014 ++ Canada +\u2014 ++ South Africa +\u2014 ++ Tanzania +\u2014}
+disputed: SE = Four of these metals are named after one Swedish village, but the report lists no mine. {village of Ytterby in Sweden}
+story: Rare earths are not that rare. They are just spread so thin that they are hard to collect. {relatively plentiful in the entire Earth.s crust ++ spread thinly}
+fact: Four of them are named after the same small Swedish village, Ytterby. {Four of the rare-earth elements bear names derived from this single location}
+alt: A brown rock that holds rare earth metals
+
+@ bauxite | Bauxite |  | Where is bauxite mined? | It makes aluminum
+rule: Named as mining bauxite in the 2026 US Geological Survey report.
+data: mcs BAUXITE_AND_ALUMINA
+wiki: Bauxite
+1: AU BR
+2: CN IN RU US
+3: ID KZ SA TR = It mined millions of tons in 2025. {Indonesia ++ Kazakhstan ++ Saudi Arabia ++ Turkey}
+3: JM = It mined about 6.2 million tons in 2025. That is a lot for an island this size. {Jamaica +1,480 +1,500 +5,890 +6,200}
+3: GN = It mines more than any other country, about 150 million tons in 2025. {Guinea +351 +360 +142,000 +150,000}
+4: GR = It mined just under 1 million tons in 2025. {Greece}
+out: CA DE IE ES AE = It works with bauxite dug up elsewhere. The report shows no mining here. {Canada +1,460 +1,500 +\u2014 ++ Ireland}
+disputed: FR = The rock was named after a French village, but the report lists no mine there now. {village of Les Baux}
+disputed: GY SR SL GH MY VN GW ME HR HU BA SB DO TZ MZ PK IR = The report does not name it. It may be among the smaller miners it counts together. {Bauxite}
+story: Bauxite is the red rock that aluminum comes from. It is named after Les Baux, a village in the south of France. {village of Les Baux ++ main source of aluminium}
+fact: Guinea, in West Africa, mines more of it than any other country. {Guinea +351 +360 +142,000 +150,000}
+alt: A pale brown rock full of round lumps
+
+@ chromium | Chromium |  | Which countries mine the most chromium? | It makes chrome
+rule: Named as mining chromium in the 2026 US Geological Survey report.
+data: mcs CHROMIUM
+wiki: Chromium
+1: ZA
+2: IN KZ
+3: TR = It mined about 9 million tons in 2025, second only to South Africa. {Turkey +9,300 +9,000}
+3: ZW BR = It mined about 2 million tons in 2025. {Zimbabwe +1,600 +2,000 ++ Brazil}
+4: FI = It mined about 1.9 million tons in 2025. {Finland +1,940 +1,900}
+disputed: AL PK IR MG OM PH RU CN AU GR SD CU XK VN PG AF = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Chromium keeps stainless steel from rusting. Nearly all the world's supply lies in Kazakhstan and southern Africa. {stainless steel ++ 95%. in Kazakhstan and southern Africa}
+fact: Its name comes from the Greek word for color, because so many of its compounds are bright. {meaning color, because many chromium compounds are intensely colored}
+alt: A shiny black piece of chromite, the main chromium ore
+
+@ manganese | Manganese |  | Which countries mine the most manganese? | Strong steel
+rule: Named as mining manganese in the 2026 US Geological Survey report.
+data: mcs MANGANESE
+wiki: Manganese
+1: ZA AU
+2: CN IN BR
+3: GH = It mined about 2 million tons in 2025, more than Australia or China. {Ghana +1,280 +2,000}
+4: GA = It is the second biggest miner in the world. {Gabon +4,640 +5,000}
+out: US = It has almost none worth digging, and mines none. {United States +\u2014 +\u2014}
+4: CI = It mined about 350,000 tons in 2025. {Côte d.Ivoire +340 +350}
+disputed: UA KZ MX MY GE MM VN NA ZM MA RU IR TR KE BF CD BG EG PE = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Cave painters used manganese for dark brown and black 30,000 years ago. Today most of it goes into steel. {30,000 to 24,000 years old ++ stainless steels}
+fact: South Africa holds about 70% of the world's manganese. {estimated 70% of the world.s manganese resources}
+alt: Red, blocky crystals of rhodochrosite, a manganese mineral
+
+@ mercury | Mercury |  | Where is mercury still mined? | The liquid metal
+rule: Listed with an amount of mercury produced in the 2026 US Geological Survey report.
+data: mcs MERCURY
+wiki: Mercury (element)
+1: CN
+3: KG = It mines about 5 tons a year. {Kyrgyzstan +5 +5}
+3: TJ = It mines about 4 tons a year. {Tajikistan +4 +4}
+4: MA = It produces about 2 tons a year. {Morocco +2 +2}
+4: NO = It produces about 1 ton a year. {Norway +1 +1}
+disputed: PE US = It is on the list, but no amount is given. {Peru .exports. +NA ++ United States +NA}
+disputed: MX = It gets mercury back out of old silver mine waste. {Mexico reclaims mercury}
+disputed: ID RU SI UA AR CL = We could not confirm any mining here today. {World total}
+out: ES = The famous mine at Almaden closed in 2003. {Almaden Mine stopped in 2003}
+story: For centuries Spain was a leading source of mercury. Its famous mine closed in 2003, and now nearly all of it comes from China. {once a leading producer of mercury ++ China +200 +200}
+fact: Mercury is the only metal that is liquid at room temperature. {only metallic element that is known to be liquid}
+alt: A dark red piece of cinnabar, the main mercury ore
+
+@ antimony | Antimony |  | Where is antimony mined? | Ancient eye makeup
+rule: Named as mining antimony in the 2026 US Geological Survey report.
+data: mcs ANTIMONY
+wiki: Antimony
+1: CN RU
+2: TR AU US BO MX KZ VN MM IR
+3: KG = It mined about 700 tons in 2025. {Kyrgyzstan}
+3: TJ = It is the third biggest miner in the world. {Tajikistan}
+4: LA = It mined about 200 tons in 2025. {Laos}
+4: PK = It mines about 260 tons a year. {Pakistan +260}
+4: GT = It mines about 50 tons a year. {Guatemala}
+disputed: CA = It has antimony, but the report shows no mining. {Canada +\u2014 +\u2014}
+disputed: ZA EC TH HN SK IT FR OM = The report does not name it, so we cannot be sure. {Mine production}
+story: The Egyptians ground up its ore, stibnite, for black eye makeup more than 5,000 years ago. {eye cosmetic .kohl. as early as about 3100 BC}
+fact: China mined about 40,000 tons in 2025, more than any other country. {China}
+alt: Long shiny needles of stibnite, the main antimony ore
+
+@ diamond | Diamonds |  | Which countries mine gem diamonds? | Not lab-made
+rule: Named as mining gem-quality diamonds in the 2026 US Geological Survey report.
+data: mcs GEMSTONES
+wiki: Diamond
+1: ZA BW RU
+2: AO CD NA SL CA
+3: ZW TZ GH = It mined a few hundred thousand carats in 2025. {Zimbabwe +529 ++ Tanzania +318 ++ Ghana +333}
+4: LS = This small mountain country mined about 700,000 carats in 2025. {Lesotho +696 +700}
+out: US = Diamonds have been found here, but the report shows no mining. {United States +\u2014 +\u2014}
+disputed: AU = It was a big miner once, but the report no longer lists it by name. {Other countries}
+disputed: IN BR GN LR CF CI GY VE CN CG CM TG ID GA = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: India was the first place to mine diamonds, long before Africa. Today Russia, Canada and southern Africa lead. {first recognized and mined in India ++ Russia +20,900}
+fact: Diamonds were carried up from deep in the Earth by volcanoes. {carried to the surface in volcanic eruptions}
+alt: A pile of small rough diamonds
+
+@ potash | Potash |  | Where is potash mined? | It feeds the world
+rule: Named as mining potash in the 2026 US Geological Survey report.
+data: mcs POTASH
+wiki: Potash, Dead Sea
+1: CA RU
+2: DE US CN CL
+3: BY = It mined about 6 million tons in 2025, one of the most in the world. {Belarus}
+3: IL JO = It comes from the salty water of the Dead Sea. {Israel +2,260 ++ Potash City}
+3: BR ES = It has working mines, but small ones. {Brazil +331 ++ Spain +489}
+4: LA = It mined about 2.4 million tons in 2025, more than Israel. {Laos}
+disputed: GB UZ BO TM = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Potash is salt left by ancient seas. Farmers spread it on fields to help crops grow. {evaporite deposits ++ used as fertilizer}
+fact: The name is just "pot ash". People once made it by soaking wood ash in a pot. {pot ash}
+alt: An orange-red lump of potash salt
+
+@ boron | Boron |  | Where are boron minerals mined? | Heatproof glass
+rule: Named as producing boron in the 2026 US Geological Survey report.
+data: mcs BORON
+wiki: Boron
+1: TR US
+2: CL AR CN
+3: BO PE = It comes from high, dry basins in the Andes. {Andean belt of South America}
+3: RU = It mines a boron mineral called datolite. {Russia, datolite ore}
+disputed: DE = It makes boron compounds, but the report does not say it has a mine. {Germany, compounds}
+disputed: RS KZ IR MX IN = It has boron in the ground or once mined it, but the report does not name it. {Production}
+story: Boron minerals form where salty lakes dry out near volcanoes. Turkey has most of the world's supply. {associated with volcanic activity and arid climates ++ 72% of the world.s known deposits}
+fact: Turkey holds about 72% of all the boron deposits we know of. {72% of the world.s known deposits}
+alt: White and gray crystals of a boron mineral
+
+@ iodine | Iodine |  | Where is iodine produced? | Purple gas
+rule: Named as producing iodine in the 2026 US Geological Survey report.
+data: mcs IODINE
+wiki: Iodine
+1: CL JP
+2: US RU
+3: IR = It produces about 700 tons a year. {Iran +700}
+3: ID = It produced about 50 tons in 2025. {Indonesia +30 +50}
+4: TM = It is the fourth biggest producer on the list with an amount given. {Turkmenistan +800}
+4: AZ = It produces about 210 tons a year. {Azerbaijan +210}
+disputed: CN FR = The report does not name it, though iodine was first found in seaweed ash from the French coast. {seaweed collected on the coasts of Normandy}
+story: In 1811 a French chemist was working with seaweed ash when a cloud of violet gas rose up. It was a new element. {cloud of violet vapour arose}
+fact: Its name comes from the Greek word for violet. {meaning .violet}
+alt: A flask of purple gas above dark crystals
+
+@ phosphate | Phosphate rock |  | Where is phosphate rock mined? | It feeds the world
+rule: Named as mining phosphate in the 2026 US Geological Survey report.
+data: mcs PHOSPHATE_ROCK
+wiki: Phosphorite
+1: MA US CN
+2: RU TN BR EG DZ
+3: JO SA IL AU PE = It mines millions of tons a year. {Jordan +11,500 ++ Saudi Arabia +10,000 ++ Israel +2,380 ++ Australia +2,500 ++ Peru +4,800}
+3: ZA IN MX KZ TR VN = It has working phosphate mines. {South Africa +2,220 ++ India +1,700 ++ Mexico +365 ++ Kazakhstan +1,700 ++ Turkey +1,220 ++ Vietnam +3,000}
+3: SN SY UZ = It has working phosphate mines. {Senegal +2,800 ++ Syria +800 ++ Uzbekistan +950}
+4: TG = This small country mined about 1.6 million tons in 2025. {Togo +1,560 +1,600}
+4: FI = It mines about 1 million tons a year. {Finland +974}
+disputed: NR = This tiny island was famous for phosphate, but the report does not name it. {Other countries}
+disputed: IR IQ LK NO VE CO CL ZW BF ML NG GW CD KP PH CU PK MN = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Phosphate rock often forms on the sea floor. It is dug up to make fertilizer, and Morocco has most of what is left. {seamounts ++ Morocco +35,300 +36,000 +50,000,000}
+fact: Morocco holds about two thirds of the reserves in the report. {Morocco +35,300 +36,000 +50,000,000}
+alt: A pale, rough piece of phosphate rock
+
+@ tantalum | Tantalum |  | Where is tantalum mined? | Tiny phone parts
+rule: Named as mining tantalum in the 2026 US Geological Survey report.
+data: mcs TANTALUM
+wiki: Tantalum
+1: CD
+2: RW AU BR CN
+3: NG = It mines about 390 tons a year, one of the most in the world. {Nigeria +390}
+3: ET = It mines about 40 tons a year. {Ethiopia +40}
+3: RU = It mines about 30 tons a year. {Russia +29}
+4: MZ = It mined about 55 tons in 2024, but only 1 in 2025. {Mozambique}
+4: BI = It mines about 2 tons a year. {Burundi +2}
+4: BO = It mines about 2 tons a year. {Bolivia +2}
+out: US = The report shows no mining here. {United States +\u2014 +\u2014}
+disputed: CA UG NA ZW SL FR TH MY ES = The report does not name it as a miner, so we cannot be sure. {Mine production}
+story: Tantalum is found in an ore called coltan. Most of it comes from Congo and its neighbor Rwanda. {coltan ++ Congo .Kinshasa. +1,270 ++ Rwanda +374}
+fact: It is named after Tantalus, who in Greek myth stood in water he could never drink. {condemned to stand knee-deep in water}
+alt: A dark heavy crystal of tantalum ore
+
+@ gold | Gold |  | Which countries mine the most gold? | The top miners
+rule: Named as mining gold in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs GOLD
+wiki: Gold
+1: ZA AU US
+2: CN RU CA PE BR
+3: GH = It mined about 150 tons in 2025, more than South Africa. {Ghana +149 +150}
+3: MX ID = It mined about 100 tons or more in 2025. {Mexico +140 ++ Indonesia}
+3: KZ = It mined about 130 tons in 2025. {Kazakhstan}
+4: UZ = It mined about 130 tons in 2025, more than South Africa. {Uzbekistan +129 +130}
+disputed: ML BF CI SD TZ GN PG CO AR TR PH ZW BO KG MN SE FI CL VE GY SR EC DO NI CD ET EG SN MR LR NE CM IR IN JP SA NZ FJ BG RS ES LA KH MY TH VN MM KP ZM MZ KE UG RW MG SL TG BJ NG NA ER GT HN CU = It may mine gold, but the report does not name it. {Other countries}
+story: South Africa is famous for gold, but it is no longer near the top. China mined about 380 tons in 2025, and South Africa about 90. {China +377 +380 ++ South Africa +90}
+fact: Some of the gold on Earth was made when neutron stars crashed into each other. {neutron star collisions produce significant quantities of gold}
+alt: A ragged, twisted piece of natural gold
+
+@ emerald | Emerald |  | Where are emeralds found? | Green beryl
+rule: Natural emeralds are known from here, mined or not.
+wiki: Emerald
+1: CO {Colombia is historically the world.s largest producer}
+2: BR ZM ZA IN EG {such as Afghanistan, Australia, Austria, Brazil ++ South Africa}
+3: PK AF = Emeralds are found in its mountains. {Afghanistan, Australia, Austria}
+3: RU ZW MG ET MZ NG TZ = Emeralds are found here too. {Zambia, and Zimbabwe}
+3: AU CN = Emeralds are found here too. {Afghanistan, Australia, Austria ++ Canada, China, Egypt}
+3: US = They have been found in North Carolina and other states. {North Carolina}
+4: AT = Emeralds have been dug here since at least the 1300s. {Austria since at least the 14th century}
+4: CA = They were found in the Yukon in 1998. {Yukon Territory of Canada}
+4: NO CH ES FR DE BG = Emeralds are known from here, which few people expect in Europe. {Austria, Brazil, Bulgaria ++ Norway, Pakistan ++ Spain, Switzerland ++ France, Germany}
+4: KZ KH NA SO = Emeralds are known from here. {Kazakhstan, Madagascar ++ Cambodia ++ Namibia ++ Somalia}
+story: Ancient Egypt had its own emerald mines. They closed once better stones were found in Colombia. {mined in Ancient Egypt ++ ceased with the discovery of the Colombian deposits}
+fact: Colombia is the world's most famous source. Zambia is second. {Zambia is the world.s second biggest producer}
+alt: A tall green emerald crystal
+
+@ ruby | Ruby |  | Where are rubies found? | Red corundum
+rule: Natural rubies have been mined or found here.
+wiki: Ruby, Ratnapura
+1: MM
+2: TH IN VN {rubies have been mined in Thailand}
+3: LK = They are mined around Ratnapura, along with sapphires. {precious stone mining including rubies}
+3: KH = They were mined in the west, around Pailin. {Pailin and Samlout District of Cambodia}
+3: AF PK TJ NP = Rubies are mined in the mountains here. {Jegdalek ++ Nepal, Pakistan, Tajikistan}
+3: MG TZ = Rubies were found here after the Second World War. {ruby deposits were found in Madagascar, Mozambique, Nepal, Pakistan, Tajikistan, Tanzania}
+3: MZ = Rubies were only found here in 2009, and it quickly became a top source. {discovered here for the first time in 2009}
+3: AU BR CO = Rubies have been mined here. {Afghanistan, Australia, Brazil, Colombia}
+4: US = A few turn up in Montana, Wyoming and the Carolinas. {Montana, North Carolina, South Carolina and Wyoming}
+4: DK = A ruby mine ran in Greenland, which is part of the Kingdom of Denmark. {Aappaluttoq mine in Greenland}
+4: MK = Its rubies have an unusual raspberry color. {Macedonian rubies have a unique raspberry color}
+4: JP NA GB = Our source lists it among places where rubies were once mined. {Namibia, Japan, and Scotland}
+story: For centuries most rubies came from one valley in Myanmar. Now Mozambique has some of the richest ruby ground in the world. {Mogok Valley ++ one of the most significant ruby deposits}
+fact: The famous "Black Prince's Ruby" in the British crown is not a ruby. It is a spinel. {Black Prince.s Ruby in the British Imperial State Crown, are actually spinels}
+alt: A red ruby crystal in rock
+
+@ lapis-lazuli | Lapis lazuli |  | Where is lapis lazuli found? | The deepest blue
+rule: Natural lapis has been mined or found here.
+wiki: Lapis lazuli
+1: AF
+3: CL = It comes from the Andes here. The Inca carved it. {source that the Inca used}
+3: RU = It is mined west of Lake Baikal. {west of Lake Baikal}
+3: PK = Smaller amounts are mined here. {mined in Pakistan, Italy}
+4: US = Small amounts come from California and Colorado. {California and Colorado}
+4: IT CA MN = Small amounts are mined here. {mined in Pakistan, Italy, Mongolia, the United States, and Canada}
+4: AO AR MM ET IN = Small amounts are mined here. {Angola, Argentina, Burma, Ethiopia, Pakistan, Canada, Italy, India}
+disputed: EG IR IQ TR = It was treasured here in ancient times, but came from Afghanistan. {source of lapis for the ancient Persian, Egyptian and Mesopotamian}
+story: Lapis was ground up to make ultramarine, the best blue paint in old Europe. Painters often saved it for the robes of the Virgin Mary. {ultramarine ++ Virgin Mary}
+fact: Afghan mines have been worked for over 6,000 years. Their lapis is in the mask of Tutankhamun. {more than 6,000 years ++ funeral mask of Tutankhamun}
+alt: A deep blue stone with white patches
+
+@ geysers | Geysers |  | Which countries have natural geysers? | Hot ones only
+rule: A natural hot spring that erupts. Cold ones driven by gas do not count.
+wiki: Geyser, List of geysers
+1: IS US {home to some of the most famous geysers ++ Yellowstone is the largest geyser locale}
+2: NZ {only one geyser basin at Whakarewarewa}
+3: RU = The Valley of Geysers in Kamchatka has about 200 of them. {about 200 geysers in the area}
+3: CL = El Tatio, high in the Andes, has about 80. {approximately 80 geysers}
+4: MX = One is known at Maguarichi, in Chihuahua. {Maguarichi}
+4: AR = It has a few, in Salta and Neuquén. {Varvarco}
+disputed: BG RS BR = It has a spring that is called a geyser, but we could not confirm it is a natural hot one. {Sapareva ++ Sijarinska ++ Floriano}
+disputed: DE SK UA = Its geyser is a cold one, driven by gas. {carbon dioxide-generated cold water geysers}
+disputed: JP ET KE BO PE ID PG FJ CN MM CD TZ = Our sources do not list a natural geyser here, but there may be one. {very few have erupting geysers}
+story: A geyser needs heat, water and just the right plumbing underground. Few places have all three, and about half of all geysers are in Yellowstone. {heat, water, and ++ half of the world.s total number of geysers}
+fact: The word comes from one spring in Iceland, called Geysir. {comes from Geysir}
+alt: A tall column of steam and water
+
+@ turquoise | Turquoise |  | Where is turquoise found? | Blue-green stone
+rule: Natural turquoise has been mined or found here.
+wiki: Turquoise
+1: IR US
+2: EG {mined by them in the Sinai Peninsula}
+2: CN
+3: AF = Our source lists it as a place where turquoise is found. {localities include: Afghanistan}
+3: CL = It turns up at the huge Chuquicamata copper mine. {Chuquicamata}
+3: AU = It is found in Victoria and Queensland. {Victoria and Queensland}
+3: IN = It is found in the north. {north India}
+4: ES = It was found in mines that people dug in prehistoric times. {In Spain, turquoise has been found as a minor mineral}
+4: GB = It is found in Cornwall. {Cornwall}
+4: DE = It is found in Saxony. {Saxony}
+4: PL = It is found in Silesia. {Silesia}
+disputed: BG = Turquoise beads 7,000 years old were found here. The stone may be local. {source for the raw material is possibly related}
+disputed: MX PE = The Aztecs and others here prized it, but our source does not say it was mined here. {turquoise}
+disputed: KZ UZ TJ TM KG = Our source lists "Turkestan", an old name for a wide area. {Turkestan}
+out: TR = The name means "Turkish", but the stone only passed through here on its way from Iran. {is not found in Turkey}
+story: Turquoise is named after a country it does not come from. It reached Europe through Turkey, but was mined in Iran. {brought to Europe through the Ottoman Empire ++ is not found in Turkey}
+fact: Palace domes in Iran were covered in turquoise, because its blue stood for heaven. {cover the domes of palaces}
+alt: A slice of brown rock with a blue-green middle
+
+@ jadeite | Jade (jadeite) |  | Where is jadeite jade found? | The rarer jade
+rule: Natural jadeite. Nephrite, the more common kind of jade, does not count.
+wiki: Jadeite
+1: MM
+3: JP = Our source lists natural jadeite here. {Russia, California, Japan, and Guatemala}
+3: GT = It comes from the Motagua Valley. The Olmec and the Maya carved it. {Jadeite from the Motagua Valley}
+3: RU = Our source lists natural jadeite here. {the Alps, Russia, California}
+3: US = It is found in California. {Franciscan Complex of California}
+4: IT = Stone Age people dug it in the north. Axe heads made from it reached Britain. {jadeitite quarried in northern Italy}
+disputed: CH FR AT = Our source says "the Alps", but not which countries. {the Alps, Russia}
+disputed: KZ CU TR GR IR DO MX = Our source does not list it here, but we could not rule it out. {Deposits are found in}
+out: CN = Jade is loved here, but this kind comes mostly from Myanmar. {prized in China}
+story: Two different stones are called jade. The best jadeite nearly all comes from northern Myanmar, and is prized most in China. {Most gem-quality jadeite jade comes from northern Myanmar ++ different mineral that also shares the common name jade}
+fact: Over 180 jade axe heads found in Britain and Ireland came from the Italian Alps. {Over 180 axe heads made from jadeitite quarried in northern Italy}
+alt: A pale green stone with black patches

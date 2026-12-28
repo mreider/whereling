@@ -1,0 +1,92 @@
+{
+  "id": "eucalyptus",
+  "specimen": "eucalyptus",
+  "wing": "plants",
+  "name": "Eucalyptus",
+  "scientific": "Eucalyptus",
+  "question": "Where are eucalyptus trees native?",
+  "tag": "Natural home",
+  "rule": "Any wild species of Eucalyptus. Planted trees do not count.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "A few kinds grow wild in and around New Guinea.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "A few kinds grow wild in and around New Guinea.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 4,
+      "why": "One kind, the rainbow eucalyptus, reaches this far north.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TL",
+      "why": "Kew lists it together with nearby Indonesian islands.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "PT",
+      "why": "It is home to the tallest measured tree in Europe, a planted eucalyptus.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "There are more than 700 kinds, and nearly all are Australian. They grow fast, so people have planted them all over the world.",
+  "fact": {
+    "text": "The tallest flowering plant on Earth is a eucalyptus, just over 100 meters high.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Eucalyptus",
+      "url": "https://en.wikipedia.org/wiki/Eucalyptus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "eucalyptus",
+    "alt": "A eucalyptus branch with cream flowers and blue-gray buds",
+    "credit": "Chuck Wilson, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/614381204"
+  },
+  "review": "draft"
+}

@@ -5,6 +5,7 @@
   "name": "Venus flytrap",
   "scientific": "Dionaea muscipula",
   "question": "Where do Venus flytraps grow natively?",
+  "tag": "Not planted",
   "rule": "Where the plant grows wild without help from people.",
   "countries": [
     {
@@ -47,9 +48,9 @@
     }
   ],
   "image": {
-    "file": "venus-flytrap.jpg",
+    "file": "venus-flytrap",
     "alt": "A Venus flytrap with red toothed traps and white flowers",
-    "credit": "John Ellis, 1769, cropped",
+    "credit": "John Ellis, 1769",
     "license": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:Dionaea_muscipula02.jpg"
   },

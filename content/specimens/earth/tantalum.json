@@ -1,0 +1,203 @@
+{
+  "id": "tantalum",
+  "specimen": "tantalum",
+  "wing": "earth",
+  "name": "Tantalum",
+  "question": "Where is tantalum mined?",
+  "tag": "Tiny phone parts",
+  "rule": "Named as mining tantalum in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "CD",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "It mines about 390 tons a year, one of the most in the world.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It mines about 40 tons a year.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It mines about 30 tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 4,
+      "why": "It mined about 55 tons in 2024, but only 1 in 2025.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 4,
+      "why": "It mines about 2 tons a year.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 4,
+      "why": "It mines about 2 tons a year.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "The report does not name it as a miner, so we cannot be sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "The report does not name it as a miner, so we cannot be sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "The report does not name it as a miner, so we cannot be sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "The report does not name it as a miner, so we cannot be sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "why": "The report does not name it as a miner, so we cannot be sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "The report does not name it as a miner, so we cannot be sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "The report does not name it as a miner, so we cannot be sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "The report does not name it as a miner, so we cannot be sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "The report does not name it as a miner, so we cannot be sure.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "The report shows no mining here.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "story": "Tantalum is found in an ore called coltan. Most of it comes from Congo and its neighbor Rwanda.",
+  "fact": {
+    "text": "It is named after Tantalus, who in Greek myth stood in water he could never drink.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tantalum",
+      "url": "https://en.wikipedia.org/wiki/Tantalum",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tantalum",
+    "alt": "A dark heavy crystal of tantalum ore",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/35c756eec-1085-4b39-a545-08c92d2a2922"
+  },
+  "review": "draft"
+}

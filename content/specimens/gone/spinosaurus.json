@@ -1,0 +1,106 @@
+{
+  "id": "spinosaurus",
+  "specimen": "spinosaurus",
+  "wing": "gone",
+  "name": "Spinosaurus",
+  "scientific": "Spinosaurus",
+  "question": "Where have Spinosaurus fossils been found?",
+  "tag": "A sail on its back",
+  "rule": "Fossils of Spinosaurus found inside today's borders.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "A second species was named from here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "Its fossils have been found here, though often just small pieces.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "Its fossils have been found here, though often just small pieces.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TD",
+      "why": "Its fossils come from the lands around it, but our sources do not confirm any here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "Its fossils come from the lands around it, but our sources do not confirm any here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Spinosaurus was longer than T. rex and probably spent part of its time in the water.",
+  "fact": {
+    "text": "The first bones were lost in 1944, when bombs hit a museum in Munich.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spinosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Spinosaurus",
+      "url": "https://en.wikipedia.org/wiki/Spinosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "spinosaurus",
+    "alt": "A drawing of a long, narrow skull like a crocodile's",
+    "credit": "Ibrahim and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/6356647"
+  },
+  "review": "draft"
+}

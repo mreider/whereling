@@ -1,0 +1,172 @@
+{
+  "id": "tiger",
+  "specimen": "tiger",
+  "wing": "animals",
+  "name": "Tiger",
+  "scientific": "Panthera tigris",
+  "question": "Where do tigers still live wild?",
+  "tag": "Not in zoos",
+  "rule": "A wild population today. Zoos and tiger farms do not count.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "One was recorded 4,200 meters up in its mountain forests.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "A few remain in the northern forests.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "The mammal database still lists it, though few places here have seen a tiger lately.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KH",
+      "why": "Tigers may be gone from here. The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "Tigers may be gone from here. The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "Tigers may be gone from here. The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "TR",
+      "why": "Tigers once lived here, but are gone.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "Tigers once lived here, but are gone.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "Tigers once lived here, but are gone.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Tigers once ranged from Turkey to Siberia and Bali. They now hold on in scattered pockets, from tropical swamps to snowy forests.",
+  "fact": {
+    "text": "No two tigers have the same pattern of stripes.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tiger",
+      "url": "https://en.wikipedia.org/wiki/Tiger",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tiger",
+    "alt": "A striped tiger",
+    "credit": "Jagdish Singh Negi, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/681509691"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,191 @@
+{
+  "id": "turquoise",
+  "specimen": "turquoise",
+  "wing": "earth",
+  "name": "Turquoise",
+  "question": "Where is turquoise found?",
+  "tag": "Blue-green stone",
+  "rule": "Natural turquoise has been mined or found here.",
+  "countries": [
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "Our source lists it as a place where turquoise is found.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It turns up at the huge Chuquicamata copper mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It is found in Victoria and Queensland.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It is found in the north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 4,
+      "why": "It was found in mines that people dug in prehistoric times.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "It is found in Cornwall.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 4,
+      "why": "It is found in Saxony.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "It is found in Silesia.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BG",
+      "why": "Turquoise beads 7,000 years old were found here. The stone may be local.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "The Aztecs and others here prized it, but our source does not say it was mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "The Aztecs and others here prized it, but our source does not say it was mined here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Our source lists \"Turkestan\", an old name for a wide area.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "Our source lists \"Turkestan\", an old name for a wide area.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "Our source lists \"Turkestan\", an old name for a wide area.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "Our source lists \"Turkestan\", an old name for a wide area.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "Our source lists \"Turkestan\", an old name for a wide area.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "TR",
+      "why": "The name means \"Turkish\", but the stone only passed through here on its way from Iran.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Turquoise is named after a country it does not come from. It reached Europe through Turkey, but was mined in Iran.",
+  "fact": {
+    "text": "Palace domes in Iran were covered in turquoise, because its blue stood for heaven.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Turquoise",
+      "url": "https://en.wikipedia.org/wiki/Turquoise",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "turquoise",
+    "alt": "A slice of brown rock with a blue-green middle",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/35127011c-933e-4cd6-88f4-87923c36437d"
+  },
+  "review": "draft"
+}

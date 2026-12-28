@@ -1,0 +1,220 @@
+{
+  "id": "geysers",
+  "specimen": "geysers",
+  "wing": "earth",
+  "name": "Geysers",
+  "question": "Which countries have natural geysers?",
+  "tag": "Hot ones only",
+  "rule": "A natural hot spring that erupts. Cold ones driven by gas do not count.",
+  "countries": [
+    {
+      "code": "IS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "The Valley of Geysers in Kamchatka has about 200 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "El Tatio, high in the Andes, has about 80.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "One is known at Maguarichi, in Chihuahua.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "It has a few, in Salta and Neuquén.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BG",
+      "why": "It has a spring that is called a geyser, but we could not confirm it is a natural hot one.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It has a spring that is called a geyser, but we could not confirm it is a natural hot one.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It has a spring that is called a geyser, but we could not confirm it is a natural hot one.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Its geyser is a cold one, driven by gas.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "Its geyser is a cold one, driven by gas.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "Its geyser is a cold one, driven by gas.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Our sources do not list a natural geyser here, but there may be one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A geyser needs heat, water and just the right plumbing underground. Few places have all three, and about half of all geysers are in Yellowstone.",
+  "fact": {
+    "text": "The word comes from one spring in Iceland, called Geysir.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Geyser",
+      "url": "https://en.wikipedia.org/wiki/Geyser",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: List of geysers",
+      "url": "https://en.wikipedia.org/wiki/List_of_geysers",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "geysers",
+    "alt": "A tall column of steam and water",
+    "credit": "Smithsonian American Art Museum",
+    "license": "CC0",
+    "url": "https://americanart.si.edu/collections/search/artwork/?id=73930"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "teak",
+  "specimen": "teak",
+  "wing": "plants",
+  "name": "Teak",
+  "scientific": "Tectona grandis",
+  "question": "Where does teak grow wild?",
+  "tag": "Not plantations",
+  "rule": "Natural forests, as listed by Kew. Plantations do not count.",
+  "countries": [
+    {
+      "code": "MM",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Its natural forests reach the north-west.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Kew counts it as native here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "Kew counts it as native here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Kew counts it as native here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "Some sources say yes, but others think people brought it long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "Some sources say yes, but others think people brought it long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "Some sources say yes, but others think people brought it long ago.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Teak lasts for years in sun and rain, so people use it for boats and garden furniture. It is now planted across the tropics.",
+  "fact": {
+    "text": "Nearly half of the world's natural teak is in Myanmar.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Teak",
+      "url": "https://en.wikipedia.org/wiki/Teak",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "teak",
+    "alt": "A young teak tree with large leaves",
+    "credit": "葉子, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/216211229"
+  },
+  "review": "draft"
+}

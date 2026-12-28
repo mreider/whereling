@@ -1,0 +1,356 @@
+{
+  "id": "cheetah",
+  "specimen": "cheetah",
+  "wing": "animals",
+  "name": "Cheetah",
+  "scientific": "Acinonyx jubatus",
+  "question": "Where do cheetahs still live wild?",
+  "tag": "Not in zoos",
+  "rule": "Living wild today, even if only a few remain.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "About 238 live in these two countries together.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "About 238 live in these two countries together.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "About 25 live in a group of parks where these three countries meet.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "About 25 live in a group of parks where these three countries meet.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "About 25 live in a group of parks where these three countries meet.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "The mammal database lists it here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "The mammal database lists it in this small country.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "The last cheetahs in Asia live here. Only 12 were thought to be left in 2022.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "Cameras found four in the Ahaggar mountains, deep in the Sahara.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 4,
+      "why": "They live in the desert mountains of the north-east.",
+      "sources": [
+        "mdd",
+        "w2",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "The last three were killed in 1947. We have not confirmed whether any live wild again.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "why": "The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ER",
+      "why": "The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "The mammal database marks it as uncertain.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "MA",
+      "why": "Cheetahs are thought to be gone from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "Cheetahs are thought to be gone from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "GN",
+      "why": "Cheetahs are thought to be gone from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "GW",
+      "why": "Cheetahs are thought to be gone from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "SL",
+      "why": "Cheetahs are thought to be gone from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "Cheetahs are thought to be gone from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "Cheetahs are thought to be gone from here.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "Cheetahs once lived here, but are gone.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Cheetahs once lived here, but are gone.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "Cheetahs once lived here, but are gone.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "Cheetahs once lived here, but are gone.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Cheetahs once lived across Asia, from Arabia to India. Nearly all are now in Africa, with a last few in Iran.",
+  "fact": {
+    "text": "A cheetah purrs like a house cat, but much louder.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cheetah",
+      "url": "https://en.wikipedia.org/wiki/Cheetah",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Northwest African cheetah",
+      "url": "https://en.wikipedia.org/wiki/Northwest_African_cheetah",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cheetah",
+    "alt": "A cheetah",
+    "credit": "Christine Stone, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/531115249"
+  },
+  "review": "draft"
+}

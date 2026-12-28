@@ -1,0 +1,58 @@
+{
+  "id": "welwitschia",
+  "specimen": "welwitschia",
+  "wing": "plants",
+  "name": "Welwitschia",
+  "scientific": "Welwitschia mirabilis",
+  "question": "Where does welwitschia grow?",
+  "tag": "Desert survivor",
+  "rule": "Living wild.",
+  "countries": [
+    {
+      "code": "NA",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "The Namib Desert does not stop at the border.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It looks like a heap of old leaves, but it has only two. They keep growing for its whole life, and can be several meters long.",
+  "fact": {
+    "text": "Some of these plants are thousands of years old.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Welwitschia",
+      "url": "https://en.wikipedia.org/wiki/Welwitschia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "welwitschia",
+    "alt": "A low desert plant with long torn leaves",
+    "credit": "Petra Holland, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/343253161"
+  },
+  "review": "draft"
+}

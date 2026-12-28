@@ -1,0 +1,187 @@
+{
+  "id": "smilodon",
+  "specimen": "smilodon",
+  "wing": "gone",
+  "name": "Saber-toothed cat",
+  "scientific": "Smilodon",
+  "question": "Where have Smilodon fossils been found?",
+  "tag": "Not really a tiger",
+  "rule": "Fossils of Smilodon found inside today's borders.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It crossed into South America and spread widely there.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "It crossed into South America and spread widely there.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It crossed into South America and spread widely there.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It crossed into South America and spread widely there.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "It crossed into South America and spread widely there.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 4,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 4,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 4,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "Old records exist, but this cat lived only in the Americas.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "It lived nearby, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It lived nearby, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "It lived nearby, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It lived nearby, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It lived nearby, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Hundreds of them got stuck in natural tar in what is now Los Angeles.",
+  "fact": {
+    "text": "It was not closely related to tigers, or to any cat alive today.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Smilodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Smilodon",
+      "url": "https://en.wikipedia.org/wiki/Smilodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "smilodon",
+    "alt": "A skull with two very long teeth",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/385ce6072-eaf4-4894-ae8f-c3421c108504"
+  },
+  "review": "draft"
+}

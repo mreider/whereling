@@ -1,0 +1,92 @@
+{
+  "id": "tea",
+  "specimen": "tea",
+  "wing": "plants",
+  "name": "Tea",
+  "scientific": "Camellia sinensis",
+  "question": "Where does the tea plant come from?",
+  "tag": "Natural home",
+  "rule": "Its natural home, as listed by Kew. Countries that only farm it do not count.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Kew counts the hills here as part of its natural home.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Kew counts the hills here as part of its natural home.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Kew counts the hills here as part of its natural home.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Tea has been grown for so long that nobody is sure exactly where it began. Most experts look to the hills where China, India and Myanmar meet.",
+  "fact": {
+    "text": "Tea bushes are kept about 1 meter high. Left alone, one can grow to 20 meters.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Camellia sinensis",
+      "url": "https://en.wikipedia.org/wiki/Camellia_sinensis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tea",
+    "alt": "A white tea flower with a yellow center",
+    "credit": "りなべる, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/581081072"
+  },
+  "review": "draft"
+}

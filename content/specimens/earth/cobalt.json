@@ -1,0 +1,189 @@
+{
+  "id": "cobalt",
+  "specimen": "cobalt",
+  "wing": "earth",
+  "name": "Cobalt",
+  "question": "Where is cobalt mined?",
+  "tag": "The blue metal",
+  "rule": "Named as mining cobalt in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "CD",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It is now the second biggest producer, far behind Congo.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Its cobalt comes from the same ground as its nickel.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "Its cobalt comes from the same ground as its nickel.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It mined about 1,900 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 4,
+      "why": "It mined about 3,900 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It mined about 2,800 tons in 2025.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ZM",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "About three quarters of the world's cobalt comes from one country. Much of it ends up in batteries.",
+  "fact": {
+    "text": "It is named after a goblin that German miners blamed for bad ore.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cobalt",
+      "url": "https://en.wikipedia.org/wiki/Cobalt",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cobalt",
+    "alt": "Thin pink crystals of a cobalt mineral in gray rock",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/382159c51-eefe-477c-b946-6e9e60c4c094"
+  },
+  "review": "draft"
+}

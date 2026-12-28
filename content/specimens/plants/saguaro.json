@@ -1,0 +1,57 @@
+{
+  "id": "saguaro",
+  "specimen": "saguaro",
+  "wing": "plants",
+  "name": "Saguaro",
+  "scientific": "Carnegiea gigantea",
+  "question": "Where does the saguaro cactus grow wild?",
+  "tag": "The movie cactus",
+  "rule": "Living wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "In films it stands for the whole American West. In truth it grows only in the Sonoran Desert, in Arizona, Mexico and a corner of California.",
+  "fact": {
+    "text": "A saguaro may be 75 years old before it grows its first arm.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Saguaro",
+      "url": "https://en.wikipedia.org/wiki/Saguaro",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "saguaro",
+    "alt": "A tall cactus with arms",
+    "credit": "Rod, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/178460657"
+  },
+  "review": "draft"
+}

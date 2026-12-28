@@ -1,0 +1,194 @@
+{
+  "id": "pitcher-plant",
+  "specimen": "pitcher-plant",
+  "wing": "plants",
+  "name": "Tropical pitcher plants",
+  "scientific": "Nepenthes",
+  "question": "Where do tropical pitcher plants grow wild?",
+  "tag": "The Asian kind",
+  "rule": "Any wild Nepenthes. American pitcher plants are a different family.",
+  "countries": [
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "A few kinds grow here, at the northern edge.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "A few kinds grow here, at the northern edge.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "A few kinds grow here, at the northern edge.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "A few kinds grow here, at the northern edge.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "Only in the far north of Queensland.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "It has one kind. It was the first one science described.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "One kind grows in the hills of the north-east.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 4,
+      "why": "It just reaches the hills here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 4,
+      "why": "It has two kinds, far from all the others.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "One kind lives on these tiny islands.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "New Caledonia is a French territory, and has one kind.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "Kew lists it on these Pacific islands.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Kew lists all of Borneo as one area, so we cannot tell from it.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Insects slip into the pitcher and are digested. The biggest kinds sometimes catch frogs, birds and small mammals.",
+  "fact": {
+    "text": "Three kinds feed treeshrews with nectar, and use their droppings as food.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nepenthes",
+      "url": "https://en.wikipedia.org/wiki/Nepenthes",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pitcher-plant",
+    "alt": "A plant with a tall orange-red pitcher and a lid",
+    "credit": "relet, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/526078742"
+  },
+  "review": "draft"
+}

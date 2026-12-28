@@ -10,9 +10,8 @@ export interface DayView {
 export interface Api {
   today(): Promise<DayView>;
   guess(day: string, id: string, code: string): Promise<DayView>;
-  bank(day: string, id: string): Promise<DayView>;
   /** Only in the solo build, where you can move between the pilot sets. */
-  solo?: { label(): string; next(): void; restart(): void };
+  solo?: { label(): string; other(): number; next(): void };
 }
 
 async function call(path: string, body?: unknown): Promise<DayView> {
@@ -25,5 +24,4 @@ async function call(path: string, body?: unknown): Promise<DayView> {
 export const httpApi: Api = {
   today: () => call("/api/today"),
   guess: (day, id, code) => call("/api/guess", { day, id, code }),
-  bank: (day, id) => call("/api/bank", { day, id }),
 };

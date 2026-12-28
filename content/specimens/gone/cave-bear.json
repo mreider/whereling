@@ -1,0 +1,325 @@
+{
+  "id": "cave-bear",
+  "specimen": "cave-bear",
+  "wing": "gone",
+  "name": "Cave bear",
+  "scientific": "Ursus spelaeus",
+  "question": "Where have cave bear bones been found?",
+  "tag": "It ate plants",
+  "rule": "Bones found inside today's borders.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "One cave here held bones from many of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Its bones have been found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Its bones have been found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Its bones have been found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Its bones have been found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Its bones have been found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "It lived here, but not in the north.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "It lived in the Caucasus too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "Its range reached the north of the country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 4,
+      "why": "Even this tiny country has cave bear bones.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "HR",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "It lived in the Balkans and the Caucasus, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "SE",
+      "why": "No trace of it has been found this far north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "No trace of it has been found this far north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "No trace of it has been found this far north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "No trace of it has been found this far north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "No trace of it has been found this far north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "No trace of it has been found this far north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "No trace of it has been found this far north.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "In one cave in Romania, 140 skeletons were found in 1983. They used caves for their winter sleep.",
+  "fact": {
+    "text": "During World War I, earth full of their bones was dug from caves to make use of its phosphate.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ursus%20spelaeus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cave bear",
+      "url": "https://en.wikipedia.org/wiki/Cave_bear",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cave-bear",
+    "alt": "A heavy brown jaw bone",
+    "credit": "Marilyn Fox",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039401009"
+  },
+  "review": "draft"
+}

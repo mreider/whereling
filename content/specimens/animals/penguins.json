@@ -1,0 +1,184 @@
+{
+  "id": "penguins",
+  "specimen": "penguins",
+  "wing": "animals",
+  "name": "Penguins",
+  "scientific": "Spheniscidae",
+  "question": "Where do penguins breed?",
+  "tag": "Colonies only",
+  "rule": "Any kind of penguin. There must be a colony that breeds there. Antarctica is not a country, so it does not count.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w4",
+        "w5"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Humboldt penguins nest along its dry coast.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "African penguins breed here.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 4,
+      "why": "The Galápagos penguin lives almost on the equator.",
+      "sources": [
+        "w7"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "Penguins breed in the Falkland Islands, a British territory.",
+      "sources": [
+        "w4",
+        "w5",
+        "w6"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "One of its remote southern islands had 2 million penguins. About 200,000 are left.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 4,
+      "why": "Bouvet Island, near Antarctica, is Norwegian. Tens of thousands of penguins breed there.",
+      "sources": [
+        "w6",
+        "w8"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "BR",
+      "why": "Magellanic penguins visit in winter, but breed farther south.",
+      "sources": [
+        "w4"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "Magellanic penguins visit in winter, but breed farther south.",
+      "sources": [
+        "w4"
+      ]
+    }
+  ],
+  "story": "Penguins are not only birds of the ice. One kind lives at the equator, and another nests along the edge of the Atacama Desert.",
+  "fact": {
+    "text": "A penguin's swimming looks very much like a bird's flight.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Penguin",
+      "url": "https://en.wikipedia.org/wiki/Penguin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: African penguin",
+      "url": "https://en.wikipedia.org/wiki/African_penguin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Humboldt penguin",
+      "url": "https://en.wikipedia.org/wiki/Humboldt_penguin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: Magellanic penguin",
+      "url": "https://en.wikipedia.org/wiki/Magellanic_penguin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w5",
+      "title": "Wikipedia: King penguin",
+      "url": "https://en.wikipedia.org/wiki/King_penguin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w6",
+      "title": "Wikipedia: Western rockhopper penguin",
+      "url": "https://en.wikipedia.org/wiki/Western_rockhopper_penguin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w7",
+      "title": "Wikipedia: Galapagos penguin",
+      "url": "https://en.wikipedia.org/wiki/Galapagos_penguin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w8",
+      "title": "Wikipedia: Bouvet Island",
+      "url": "https://en.wikipedia.org/wiki/Bouvet_Island",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "penguins",
+    "alt": "A group of penguins standing close together",
+    "credit": "Julia Ariadna, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/615848860"
+  },
+  "review": "draft"
+}

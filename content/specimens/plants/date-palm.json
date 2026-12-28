@@ -1,0 +1,153 @@
+{
+  "id": "date-palm",
+  "specimen": "date-palm",
+  "wing": "plants",
+  "name": "Date palm",
+  "scientific": "Phoenix dactylifera",
+  "question": "Where is the date palm native?",
+  "tag": "Before farming",
+  "rule": "Its natural home, as listed by Kew. Later plantings do not count.",
+  "countries": [
+    {
+      "code": "IQ",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It is native from Iraq all the way to here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AE",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "QA",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BH",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KW",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "Some sources stretch its natural home this far, but Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "Some think it began between here and Mesopotamia, but Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "MA",
+      "why": "Dates have been farmed here since ancient times, but the palm was brought here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "Dates have been farmed here since ancient times, but the palm was brought here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "Dates have been farmed here since ancient times, but the palm was brought here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "Dates have been farmed here since ancient times, but the palm was brought here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Date palms have fed desert people for thousands of years, so they now grow far beyond their first home.",
+  "fact": {
+    "text": "Seven seeds about 2,000 years old have been made to grow.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Date palm",
+      "url": "https://en.wikipedia.org/wiki/Date_palm",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "date-palm",
+    "alt": "A date palm with a wide crown of leaves",
+    "credit": "Augusto Olmos Mercado, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/472432249"
+  },
+  "review": "draft"
+}

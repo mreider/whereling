@@ -1,0 +1,212 @@
+{
+  "id": "lithium",
+  "specimen": "lithium",
+  "wing": "earth",
+  "name": "Lithium",
+  "question": "Where is lithium mined?",
+  "tag": "In your phone",
+  "rule": "Named as mining lithium in the 2026 US Geological Survey report.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "It mined about 28,000 tons in 2025, the most in Africa.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "It has working mines, far behind Australia and Chile.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It has working mines, far behind Australia and Chile.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 4,
+      "why": "Its first two lithium mines opened in 2024.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "It is the only European country on the list.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BO",
+      "why": "It has some of the most lithium on Earth, but hardly mines any of it.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "It has lithium in the ground, but the report does not list a working mine.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Chile, Bolivia and Argentina share the \"Lithium Triangle\", where lithium comes from salty water under huge salt flats.",
+  "fact": {
+    "text": "Some lithium is as old as the universe. It was made in the Big Bang.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lithium",
+      "url": "https://en.wikipedia.org/wiki/Lithium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lithium",
+    "alt": "A tall purple crystal of spodumene, a lithium mineral",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3e89ae4eb-4fad-407d-bd66-9b49a86e4a6c"
+  },
+  "review": "draft"
+}

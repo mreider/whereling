@@ -1,0 +1,67 @@
+{
+  "id": "dimetrodon",
+  "specimen": "dimetrodon",
+  "wing": "gone",
+  "name": "Dimetrodon",
+  "scientific": "Dimetrodon",
+  "question": "Where have Dimetrodon fossils been found?",
+  "tag": "Not a dinosaur",
+  "rule": "Fossils of Dimetrodon found inside today's borders.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 4,
+      "why": "A small kind was found here. Before that, it was only known from North America.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 4,
+      "why": "A jaw found here long ago was only later seen to be a Dimetrodon.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It looks like a dinosaur, but died out about 40 million years before the first one lived.",
+  "fact": {
+    "text": "It is more closely related to us than to any dinosaur.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dimetrodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dimetrodon",
+      "url": "https://en.wikipedia.org/wiki/Dimetrodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dimetrodon",
+    "alt": "A skeleton with big teeth and a tall sail of spines",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3cd79f7de-95dc-4bc6-a624-f577839d13ee"
+  },
+  "review": "draft"
+}

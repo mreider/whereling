@@ -1,0 +1,97 @@
+{
+  "id": "lystrosaurus",
+  "specimen": "lystrosaurus",
+  "wing": "gone",
+  "name": "Lystrosaurus",
+  "scientific": "Lystrosaurus",
+  "question": "Where have Lystrosaurus fossils been found?",
+  "tag": "A great survivor",
+  "rule": "Fossils of Lystrosaurus found inside today's borders. Antarctica has them too, but is not a country.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It has been found in the European part of the country.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "It has been found here too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AU",
+      "why": "It is possible, but not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "It is possible, but not certain.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This digger lived through the worst extinction ever. Its bones in Africa, India and Antarctica helped show that they were once one land.",
+  "fact": {
+    "text": "For a time, it was by far the most common land animal with a backbone.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lystrosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lystrosaurus",
+      "url": "https://en.wikipedia.org/wiki/Lystrosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lystrosaurus",
+    "alt": "The skull and front legs of a stout animal, in rock",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/392c8153f-be49-4d5c-ad71-3c3aee58a855"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "avocado",
+  "specimen": "avocado",
+  "wing": "plants",
+  "name": "Avocado",
+  "scientific": "Persea americana",
+  "question": "Where is the avocado native?",
+  "tag": "Before farming",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "Kew counts it as native here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "Kew counts it as native here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "Kew counts it as native here.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PE",
+      "why": "Some sources stretch its natural home this far, but Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "Some sources stretch its natural home this far, but Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "Some sources stretch its natural home this far, but Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "Some sources stretch its natural home this far, but Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "why": "Some sources stretch its natural home this far, but Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The avocado has a huge seed for its size. It may have grown that way so that giant animals, now extinct, could swallow it and spread it.",
+  "fact": {
+    "text": "People in Peru were eating avocados about 10,500 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Avocado",
+      "url": "https://en.wikipedia.org/wiki/Avocado",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "avocado",
+    "alt": "An avocado branch with fruit",
+    "credit": "Debra Miyamoto, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/346242784"
+  },
+  "review": "draft"
+}

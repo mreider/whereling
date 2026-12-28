@@ -1,0 +1,73 @@
+{
+  "id": "lebanon-cedar",
+  "specimen": "lebanon-cedar",
+  "wing": "plants",
+  "name": "Cedar of Lebanon",
+  "scientific": "Cedrus libani",
+  "question": "Where does the cedar of Lebanon grow wild?",
+  "tag": "More than one",
+  "rule": "Natural forests, including the Cyprus cedar.",
+  "countries": [
+    {
+      "code": "LB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It grows in the mountains of the south, with more forest than Lebanon itself.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It grows in the mountains of the west.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 4,
+      "why": "Its own small kind grows high in the Troodos Mountains.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The Phoenicians built ships from this wood and traded it with Egypt, Greece and Rome. It is now the national emblem of Lebanon.",
+  "fact": {
+    "text": "It can reach 40 meters tall, with a trunk 2.5 meters wide.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cedrus libani",
+      "url": "https://en.wikipedia.org/wiki/Cedrus_libani",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lebanon-cedar",
+    "alt": "A broad cedar with flat layers of branches",
+    "credit": "Bob, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/251705799"
+  },
+  "review": "draft"
+}

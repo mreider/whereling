@@ -1,0 +1,86 @@
+{
+  "id": "quetzal",
+  "specimen": "quetzal",
+  "wing": "animals",
+  "name": "Resplendent quetzal",
+  "scientific": "Pharomachrus mocinno",
+  "question": "Where do resplendent quetzals live?",
+  "tag": "Cloud forests",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "GT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "It lives in the north-west.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 4,
+      "why": "Only in the far north.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The Aztecs and the Maya honored its green tail feathers. Killing one was forbidden, so people caught it, took the feathers and let it go.",
+  "fact": {
+    "text": "The money of Guatemala is named after this bird.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Resplendent quetzal",
+      "url": "https://en.wikipedia.org/wiki/Resplendent_quetzal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "quetzal",
+    "alt": "A green and red bird on a branch, with two very long tail feathers",
+    "credit": "Лариса Артемьева, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/625500353"
+  },
+  "review": "draft"
+}

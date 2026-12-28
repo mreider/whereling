@@ -1,0 +1,144 @@
+{
+  "id": "asian-elephant",
+  "specimen": "asian-elephant",
+  "wing": "animals",
+  "name": "Asian elephant",
+  "scientific": "Elephas maximus",
+  "question": "Where do Asian elephants live wild?",
+  "tag": "Wild herds only",
+  "rule": "Wild herds today. Working and temple elephants do not count.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "It lives here, at the northern edge of its range.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "It lives here, at the northern edge of its range.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "The mammal database lists wild elephants here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Isolated herds are known from the hills in the south-east.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "Only in the south of Yunnan, beside Laos and Myanmar.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Asian elephants are smaller than African ones, with smaller ears. They live from India to Borneo.",
+  "fact": {
+    "text": "In north-east India, some wild elephants climb above 3,000 meters in summer.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Asian elephant",
+      "url": "https://en.wikipedia.org/wiki/Asian_elephant",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "asian-elephant",
+    "alt": "An Asian elephant",
+    "credit": "Sri Srikumar, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/701952925"
+  },
+  "review": "draft"
+}

@@ -5,6 +5,7 @@
   "name": "Atlantic puffin",
   "scientific": "Fratercula arctica",
   "question": "Where do Atlantic puffins nest?",
+  "tag": "Nesting only",
   "rule": "Breeding colonies count. Places where puffins only pass by or winter at sea do not.",
   "countries": [
     {
@@ -159,9 +160,9 @@
     }
   ],
   "image": {
-    "file": "atlantic-puffin.jpg",
+    "file": "atlantic-puffin",
     "alt": "An Atlantic puffin with a bright orange bill",
-    "credit": "Nozeman and Sepp, Nederlandsche vogelen, 1770 to 1829, cropped",
+    "credit": "Nozeman and Sepp, Nederlandsche vogelen, 1770 to 1829",
     "license": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:Nederlandsche_vogelen_%28KB%29_-_Fratercula_arctica_%28358b%29.jpg"
   },

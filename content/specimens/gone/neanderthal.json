@@ -1,0 +1,334 @@
+{
+  "id": "neanderthal",
+  "specimen": "neanderthal",
+  "wing": "gone",
+  "name": "Neanderthals",
+  "scientific": "Homo neanderthalensis",
+  "question": "Where have Neanderthal remains been found?",
+  "tag": "Our lost cousins",
+  "rule": "Bones or teeth found inside today's borders.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "Bones of many of them were found on one hill at Krapina.",
+      "sources": [
+        "w4"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "A skull was found in Gibraltar in 1848, before anyone knew what it was.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "The most complete body skeleton we have was found in Kebara Cave.",
+      "sources": [
+        "w5"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Their remains are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Their remains are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "A toe bone in a Siberian cave held a complete genome.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 4,
+      "why": "One man in Shanidar Cave lived on after terrible injuries. Others may have cared for him.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "A child was found here with goat horns around it.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 4,
+      "why": "Two children were found in Dederiyeh Cave, and seem to have been buried.",
+      "sources": [
+        "w6"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PL",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "There may be finds here, but our sources do not name them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "One skull here looks a little like theirs, but may be a different people.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They were named after the Neander Valley in Germany, where bones turned up in 1856.",
+  "fact": {
+    "text": "Many people alive today carry a little Neanderthal DNA, because the two groups had children together.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homo%20neanderthalensis",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Neanderthal",
+      "url": "https://en.wikipedia.org/wiki/Neanderthal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Shanidar Cave",
+      "url": "https://en.wikipedia.org/wiki/Shanidar_Cave",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Teshik-Tash 1",
+      "url": "https://en.wikipedia.org/wiki/Teshik-Tash_1",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: Krapina Neanderthal site",
+      "url": "https://en.wikipedia.org/wiki/Krapina_Neanderthal_site",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w5",
+      "title": "Wikipedia: Kebara Cave",
+      "url": "https://en.wikipedia.org/wiki/Kebara_Cave",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w6",
+      "title": "Wikipedia: Dederiyeh Cave",
+      "url": "https://en.wikipedia.org/wiki/Dederiyeh_Cave",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "neanderthal",
+    "alt": "A small dark piece of a Neanderthal skull",
+    "credit": "Isaak Eijkelboom",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/2570380345"
+  },
+  "review": "draft"
+}

@@ -1,76 +1,153 @@
-import { useMemo, useState } from "preact/hooks";
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import map from "./map.json";
 import { countryName } from "../shared/countries";
-import { LEVELS, type Reveal, type Round } from "../shared/engine";
+import { LEVELS } from "../shared/engine";
+import type { Wing } from "../shared/schema";
 
-interface Mark {
-  cls: string;
-  note: string;
+export interface Mark {
+  code: string;
+  look: "level1" | "level2" | "level3" | "level4" | "disputed" | "miss";
+  /** Named by the player, so it shines. */
+  mine?: boolean;
 }
-const spots = map.spots as Record<string, { x: number; y: number; small?: boolean }>;
+export interface Box { x: number; y: number; w: number; h: number }
 
-/** Smallest frame that holds every marked country, in the map's own proportions. */
-function frame(codes: string[]) {
-  const pts = codes.map((c) => spots[c]!).filter(Boolean);
-  if (!pts.length) return null;
-  const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
-  const ratio = map.width / map.height;
-  const w = Math.min(map.width, Math.max(320, Math.max(...xs) - Math.min(...xs) + 130, (Math.max(...ys) - Math.min(...ys) + 110) * ratio));
-  const h = w / ratio;
-  const clamp = (v: number, max: number) => Math.max(0, Math.min(v, max));
-  const x = clamp((Math.max(...xs) + Math.min(...xs)) / 2 - w / 2, map.width - w);
-  const y = clamp((Math.max(...ys) + Math.min(...ys)) / 2 - h / 2, map.height - h);
-  return w > map.width * 0.8 ? null : { x, y, w, h };
+const spots = map.spots as unknown as Record<string, { x: number; y: number; small?: boolean; box: [number, number, number, number] }>;
+const COLS = map.width / map.cell, ROWS = map.height / map.cell;
+/** Canvas pixels per block. */
+const P = 4;
+const grid = new Uint8Array(COLS * ROWS);
+for (let i = 0, at = 0; i < map.runs.length; i += 2) {
+  grid.fill(map.runs[i + 1]!, at, at + map.runs[i]!);
+  at += map.runs[i]!;
 }
+const cell = (x: number, y: number) => (x < 0 || y < 0 || x >= COLS || y >= ROWS ? 0 : grid[y * COLS + x]!);
+const blocks = new Map<number, [number, number][]>();
+grid.forEach((id, i) => {
+  if (!id) return;
+  if (!blocks.has(id)) blocks.set(id, []);
+  blocks.get(id)!.push([i % COLS, Math.floor(i / COLS)]);
+});
 
-export function WorldMap({ round, reveal }: { round: Round; reveal?: Reveal }) {
-  const marks = useMemo(() => {
-    const m = new Map<string, Mark>();
-    for (const c of reveal?.disputed ?? []) m.set(c.code, { cls: "disputed", note: "disputed" });
-    for (const c of reveal?.countries ?? []) m.set(c.code, { cls: `level${c.level}`, note: LEVELS[c.level]! });
-    for (const g of round.guesses) {
-      if (g.kind === "found") m.set(g.code, { cls: `level${g.level} mine`, note: `${LEVELS[g.level!]}, named by you` });
-      if (g.kind === "disputed") m.set(g.code, { cls: "disputed mine", note: "disputed" });
-      if (g.kind === "miss") m.set(g.code, { cls: "miss", note: "not found here" });
+/** Hue and strength of the land in each wing. It stays dark so that answers stand out. */
+const LAND: Record<Wing, [number, number]> = { animals: [262, 34], plants: [186, 46], earth: [285, 34], gone: [222, 36], invaders: [335, 34] };
+
+function paintLand(c: CanvasRenderingContext2D, wing: Wing) {
+  const [h, s] = LAND[wing];
+  c.clearRect(0, 0, COLS * P, ROWS * P);
+  for (let y = 0; y < ROWS; y++)
+    for (let x = 0; x < COLS; x++) {
+      const id = cell(x, y), px = x * P, py = y * P;
+      if (!id) {
+        // The side of the land above, so the world looks raised.
+        if (cell(x, y - 1)) { c.fillStyle = `hsl(${h} ${s}% 13%)`; c.fillRect(px, py, P, P); }
+        else if ((x * 73 + y * 151 + ((x * y) % 89)) % 211 === 0) { c.fillStyle = `hsl(${h} 60% 70% / .13)`; c.fillRect(px, py, P * 3, P); }
+        continue;
+      }
+      const l = 38 + ((id * 7) % 5) * 3;
+      c.fillStyle = `hsl(${h} ${s}% ${l}%)`;
+      c.fillRect(px, py, P, P);
+      if (!cell(x, y - 1)) { c.fillStyle = `hsl(${h} ${s + 14}% 72%)`; c.fillRect(px, py, P, 2); }
+      const right = cell(x + 1, y), below = cell(x, y + 1);
+      c.fillStyle = `hsl(${h} ${s}% 23%)`;
+      if (right && right !== id) c.fillRect(px + P - 1, py, 1, P);
+      if (below && below !== id) c.fillRect(px, py + P - 1, P, 1);
     }
-    return m;
-  }, [round, reveal]);
-  const near = useMemo(() => (reveal ? frame([...marks].filter(([, m]) => m.cls !== "disputed").map(([c]) => c)) : null), [marks, reveal]);
-  const [whole, setWhole] = useState(false);
-  const f = !whole && near ? near : { x: 0, y: 0, w: map.width, h: map.height };
-  const zoom = map.width / f.w;
+}
 
+/** [bright, dark] for each kind of answer. The pattern differs too, so color is never the only sign. */
+const INK: Record<Mark["look"], [string, string]> = {
+  level1: ["#5fe3ff", "#5fe3ff"], level2: ["#7df58b", "#2c8a4d"], level3: ["#ff86d4", "#96347f"],
+  level4: ["#ffd23f", "#b87a10"], disputed: ["#c3cbe6", "#59648c"], miss: ["#ff5c6c", "#5a1a34"],
+};
+const BRIGHT: Record<Mark["look"], (x: number, y: number) => boolean> = {
+  level1: () => true,
+  level2: (x, y) => (x + y) % 3 > 0,
+  level3: (x, y) => (x + y) % 2 === 0,
+  level4: (_, y) => y % 3 > 0,
+  disputed: (x, y) => x % 3 === 0 && y % 2 === 0,
+  miss: (x, y) => (x + y) % 4 === 0 || (x - y + 400) % 4 === 0,
+};
+function paintMark(c: CanvasRenderingContext2D, m: Mark) {
+  const id = map.codes.indexOf(m.code), list = blocks.get(id) ?? [];
+  const [ink, under] = INK[m.look];
+  for (const [x, y] of list) {
+    c.fillStyle = list.length < 6 || BRIGHT[m.look](x, y) ? ink : under;
+    c.fillRect(x * P, y * P, P, P);
+  }
+  c.fillStyle = m.mine ? "#fff" : ink;
+  const edge = m.mine ? 2 : 1;
+  for (const [x, y] of list) {
+    if (cell(x, y - 1) !== id) c.fillRect(x * P, y * P, P, edge);
+    if (cell(x, y + 1) !== id) c.fillRect(x * P, y * P + P - edge, P, edge);
+    if (cell(x - 1, y) !== id) c.fillRect(x * P, y * P, edge, P);
+    if (cell(x + 1, y) !== id) c.fillRect(x * P + P - edge, y * P, edge, P);
+  }
+  const s = spots[m.code]!;
+  if (s.small) {
+    // A ring around places too small to see.
+    const r = m.mine ? 14 : 10, x = Math.round((s.x / map.cell) * P), y = Math.round((s.y / map.cell) * P);
+    c.strokeStyle = m.mine ? "#fff" : ink;
+    c.lineWidth = m.mine ? 4 : 2;
+    c.strokeRect(x - r, y - r, r * 2, r * 2);
+  }
+}
+
+/** Frames the marked countries, or the whole world, inside `view`: the part of the screen nothing else covers. */
+function camera(codes: string[], stage: { w: number; h: number }, view: Box, wide: boolean) {
+  // On a wide screen the world may pass behind the picture at the side, but never off the screen.
+  const area = stage.w >= 760 ? { x: 8, w: stage.w - 16 } : { x: view.x, w: view.w };
+  const high = Math.max(view.h, 90);
+  const whole = Math.min(area.w / map.width, high / map.height);
+  const boxes = codes.map((c) => spots[c]!.box);
+  if (boxes.length) {
+    const x0 = Math.min(...boxes.map((b) => b[0])), y0 = Math.min(...boxes.map((b) => b[1]));
+    const x1 = Math.max(...boxes.map((b) => b[2])), y1 = Math.max(...boxes.map((b) => b[3]));
+    const pad = wide ? 8 : 24;
+    const near = (stage.w / map.width) * (stage.w < 760 ? 3.8 : 1.9);
+    const zoom = Math.min(near, view.w / (x1 - x0 + pad * 2), high / (y1 - y0 + pad));
+    if (zoom > whole) return { zoom, left: view.x + view.w / 2 - ((x0 + x1) / 2) * zoom, top: view.y + high / 2 - ((y0 + y1) / 2) * zoom };
+  }
+  return { zoom: whole, left: area.x + (area.w - map.width * whole) / 2, top: view.y + (high - map.height * whole) / 2 };
+}
+const say = (m: Mark) => `${countryName(m.code)}: ${m.look === "miss" ? "wrong" : m.look === "disputed" ? "disputed" : LEVELS[Number(m.look.at(-1))]}`;
+
+export function WorldMap({ wing, marks, stage, view, wide }: { wing: Wing; marks: Mark[]; stage: { w: number; h: number }; view: Box; wide: boolean }) {
+  const codes = marks.map((m) => m.code).join();
+  const cam = useMemo(() => camera(codes ? codes.split(",") : [], stage, view, wide), [codes, stage.w, stage.h, view.x, view.y, view.w, view.h, wide]);
+  const land = useRef<HTMLCanvasElement>(null), rest = useRef<HTMLCanvasElement>(null), mine = useRef<HTMLCanvasElement>(null);
+  useEffect(() => paintLand(land.current!.getContext("2d")!, wing), [wing]);
+
+  // Answers the player missed light up one after another, west to east.
+  const others = useMemo(() => marks.filter((m) => !m.mine).sort((a, b) => spots[a.code]!.x - spots[b.code]!.x), [marks]);
+  const [lit, setLit] = useState(0);
+  useEffect(() => {
+    if (!others.length) return setLit(0);
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return setLit(others.length);
+    const step = Math.max(1, Math.ceil(others.length / 30));
+    const t = setInterval(() => setLit((n) => { if (n + step >= others.length) clearInterval(t); return Math.min(others.length, n + step); }), 35);
+    return () => clearInterval(t);
+  }, [others]);
+  useEffect(() => {
+    const c = rest.current!.getContext("2d")!;
+    c.clearRect(0, 0, COLS * P, ROWS * P);
+    others.slice(0, lit).forEach((m) => paintMark(c, m));
+  }, [others, lit]);
+  useEffect(() => {
+    const c = mine.current!.getContext("2d")!;
+    c.clearRect(0, 0, COLS * P, ROWS * P);
+    marks.filter((m) => m.mine).forEach((m) => paintMark(c, m));
+  }, [marks]);
+
+  const scale = (cam.zoom * map.cell) / P;
+  const size = { width: COLS * P, height: ROWS * P };
   return (
-    <figure class="map">
-      <svg viewBox={`${f.x} ${f.y} ${f.w} ${f.h}`} role="img" aria-label={reveal ? "Map of every country that counts. The same list is below." : "World map of the countries you have named."}>
-        <defs>
-          <pattern id="hatch" width={5 / zoom} height={5 / zoom} patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
-            <rect width={5 / zoom} height={5 / zoom} class="hatch-back" />
-            <rect width={1.8 / zoom} height={5 / zoom} class="hatch-line" />
-          </pattern>
-        </defs>
-        {map.shapes.map((s) => (
-          <path d={s.d} class={`land ${(s.code && marks.get(s.code)?.cls) || ""}`} stroke-width={0.5 / zoom} />
-        ))}
-        {[...marks].map(([code, m]) => {
-          const p = spots[code]!;
-          return (
-            <g class={m.cls}>
-              <title>{`${countryName(code)}: ${m.note}`}</title>
-              {p.small && <circle class="land dot" cx={p.x} cy={p.y} r={5 / zoom} stroke-width={1 / zoom} />}
-              {m.cls === "miss" && (
-                <path class="cross" d={`M${p.x - 6 / zoom},${p.y - 6 / zoom}l${12 / zoom},${12 / zoom}m0,${-12 / zoom}l${-12 / zoom},${12 / zoom}`} stroke-width={3 / zoom} />
-              )}
-            </g>
-          );
-        })}
-      </svg>
-      {near && (
-        <button class="quiet map-zoom" onClick={() => setWhole(!whole)}>
-          {whole ? "Zoom to range" : "Whole world"}
-        </button>
-      )}
-      {reveal && <figcaption>Each country is colored whole, territories included, even where only one part counts.</figcaption>}
-    </figure>
+    <div class="world" role="img" aria-label={marks.length ? `World map. ${marks.map(say).join(". ")}` : "World map"}>
+      <div class={`camera ${scale >= 1 ? "crisp" : ""}`} style={{ width: `${size.width}px`, height: `${size.height}px`, transform: `translate(${cam.left}px, ${cam.top}px) scale(${scale})` }}>
+        <canvas class="land" ref={land} {...size} />
+        <canvas class="rest" ref={rest} {...size} />
+        <canvas class="mine" ref={mine} {...size} />
+      </div>
+    </div>
   );
 }

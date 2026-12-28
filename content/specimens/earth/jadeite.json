@@ -1,0 +1,160 @@
+{
+  "id": "jadeite",
+  "specimen": "jadeite",
+  "wing": "earth",
+  "name": "Jade (jadeite)",
+  "question": "Where is jadeite jade found?",
+  "tag": "The rarer jade",
+  "rule": "Natural jadeite. Nephrite, the more common kind of jade, does not count.",
+  "countries": [
+    {
+      "code": "MM",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "Our source lists natural jadeite here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "It comes from the Motagua Valley. The Olmec and the Maya carved it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Our source lists natural jadeite here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It is found in California.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "Stone Age people dug it in the north. Axe heads made from it reached Britain.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CH",
+      "why": "Our source says \"the Alps\", but not which countries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Our source says \"the Alps\", but not which countries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "Our source says \"the Alps\", but not which countries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Our source does not list it here, but we could not rule it out.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "Our source does not list it here, but we could not rule it out.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Our source does not list it here, but we could not rule it out.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "Our source does not list it here, but we could not rule it out.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "Our source does not list it here, but we could not rule it out.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "why": "Our source does not list it here, but we could not rule it out.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "Our source does not list it here, but we could not rule it out.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "Jade is loved here, but this kind comes mostly from Myanmar.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Two different stones are called jade. The best jadeite nearly all comes from northern Myanmar, and is prized most in China.",
+  "fact": {
+    "text": "Over 180 jade axe heads found in Britain and Ireland came from the Italian Alps.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Jadeite",
+      "url": "https://en.wikipedia.org/wiki/Jadeite",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "jadeite",
+    "alt": "A pale green stone with black patches",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3c8230d48-cccd-4d63-b766-6ad6e7867fa4"
+  },
+  "review": "draft"
+}

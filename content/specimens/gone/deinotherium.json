@@ -1,0 +1,280 @@
+{
+  "id": "deinotherium",
+  "specimen": "deinotherium",
+  "wing": "gone",
+  "name": "Deinotherium",
+  "scientific": "Deinotherium",
+  "question": "Where have Deinotherium fossils been found?",
+  "tag": "Tusks upside down",
+  "rule": "Fossils of Deinotherium found inside today's borders.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It lived on in East Africa after it was gone from Europe and Asia.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "It lived on in East Africa after it was gone from Europe and Asia.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It lived on in East Africa after it was gone from Europe and Asia.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It lived in this part of Asia until about 8 million years ago.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It lived in this part of Asia until about 8 million years ago.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "It lived across much of Europe and nearby.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "Fossils of the African kind were found here, far from East Africa.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 4,
+      "why": "Few people expect a giant elephant cousin here, but its fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 4,
+      "why": "Few people expect a giant elephant cousin here, but its fossils are on record.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "Few people expect a giant elephant cousin here, but its fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NA",
+      "why": "A few finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "A few finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "A few finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "A few finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In 1613, huge bones dug up in France were shown around the country as those of a giant king.",
+  "fact": {
+    "text": "Its tusks grew from the lower jaw and curved down and back.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Deinotherium",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Deinotherium",
+      "url": "https://en.wikipedia.org/wiki/Deinotherium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "deinotherium",
+    "alt": "A jaw bone with two tusks that curve sharply",
+    "credit": "Division of Vertebrate Paleontology, Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039444528"
+  },
+  "review": "draft"
+}
