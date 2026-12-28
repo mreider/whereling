@@ -70,3 +70,20 @@ test("a day has one record per wing, never the same specimen twice, and depends 
   const seeds = await Promise.all(["a", "b", "c", "d", "e", "f"].map((s) => pickDay(all, "2027-02-01", s)));
   assert.ok(new Set(seeds.map(String)).size > 1);
 });
+test("sets do not repeat, and every question rests before it returns", async () => {
+  const wings = ["animals", "plants", "earth", "gone", "invaders"] as const;
+  const size = 30;
+  const all = wings.flatMap((wing) => Array.from({ length: size }, (_, i) => ({ id: `${wing}-${i}`, specimen: `${wing}-${i}`, wing }) as Specimen));
+  const seen = new Map<string, number>();
+  const sets = new Set<string>();
+  for (let d = 0; d < 365; d++) {
+    const ids = await pickDay(all, new Date(Date.UTC(2027, 0, 1 + d)).toISOString().slice(0, 10), "a");
+    sets.add(String(ids));
+    for (const id of ids) {
+      if (seen.has(id)) assert.ok(d - seen.get(id)! > size / 2, `${id} came back after ${d - seen.get(id)!} days`);
+      seen.set(id, d);
+    }
+  }
+  assert.equal(sets.size, 365);
+  assert.equal(seen.size, all.length);
+});
