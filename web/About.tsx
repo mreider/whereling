@@ -25,7 +25,8 @@ export function About({ onClose }: { onClose: () => void }) {
         <p>A daily game about where things on Earth are found. Each day brings an animal, a plant, something from the earth, something that is gone, and an invader.</p>
         <p>Name three countries for each one. The more surprising a right answer is, the more it scores. Wrong answers cost nothing.</p>
         <Key />
-        <p>Everyone gets the same five. New ones come at 00:00 UTC. When you finish, sign the high scores with three letters and see what everyone else answered.</p>
+        <p>Everyone gets the same five. New ones come at midnight in New York. When you finish, see the high scores and what everyone else answered.</p>
+        <p>Points also fill your wallet with wherebucks. Spend them on new wherelings, or send one to a friend. Your wallet has a secret code, so you can open it on any device.</p>
         <p>The answers come from open sources, such as Kew Gardens, GBIF, the US Geological Survey and Wikipedia. "Read more" lists them for each question. Think one is wrong? <a href={`${CODE}/issues`} target="_blank" rel="noreferrer">Tell us on GitHub</a>.</p>
         <p class="links">
           <a class="go coffee" href="https://buymeacoffee.com/mreider" target="_blank" rel="noreferrer">Buy me a coffee</a>

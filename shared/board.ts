@@ -18,29 +18,29 @@ export function countsOf(rounds: Round[]): Counts {
 }
 
 export const TOP = 10;
-export interface Row { initials: string; score: number; me: boolean }
+export interface Row { name: string; avatar: string; score: number; me: boolean }
 /** The end of a day, for a player who has finished it. */
 export interface Board {
   top: Row[];
-  me: { initials: string | null; score: number; rank: number; /** Percent of the other players with fewer points, or null when there are none. */ beat: number | null };
+  me: { score: number; rank: number; /** Percent of the other players with fewer points, or null when there are none. */ beat: number | null };
   players: number;
   average: number;
   rounds: { average: number; allRight: number; picks: Record<string, number> }[];
 }
-export function boardOf(counts: Counts, rounds: number, top: Row[], me: { initials: string | null; score: number }): Board {
+export function boardOf(counts: Counts, rounds: number, top: Row[], score: number): Board {
   // Someone who finished just before the first count was kept is not in it.
   const players = Math.max(1, counts.n ?? 0);
   let above = 0, below = 0;
   for (const [k, v] of Object.entries(counts)) {
     if (k[0] !== "h") continue;
-    if (Number(k.slice(1)) > me.score) above += v;
-    else if (Number(k.slice(1)) < me.score) below += v;
+    if (Number(k.slice(1)) > score) above += v;
+    else if (Number(k.slice(1)) < score) below += v;
   }
   return {
     top,
-    me: { ...me, rank: above + 1, beat: players > 1 ? Math.floor((below / (players - 1)) * 100) : null },
+    me: { score, rank: above + 1, beat: players > 1 ? Math.floor((below / (players - 1)) * 100) : null },
     players,
-    average: counts.n ? Math.round(counts.t! / counts.n) : me.score,
+    average: counts.n ? Math.round(counts.t! / counts.n) : score,
     rounds: Array.from({ length: rounds }, (_, i) => ({
       average: Math.round((counts[`p${i}`] ?? 0) / players),
       allRight: counts[`a${i}`] ?? 0,
@@ -52,11 +52,6 @@ export function boardOf(counts: Counts, rounds: number, top: Row[], me: { initia
 /** Percentages of a handful of people say little, so small groups are shown as they are. */
 export const shareOf = (count: number, players: number) =>
   players < 10 ? `${count}/${players}` : count && count / players < 0.01 ? "<1%" : `${Math.round((count / players) * 100)}%`;
-
-/** Three letters can still be rude. */
-const RUDE = new Set("ASS AZZ ARS BUM CUM COK COC COQ DIK DIC DIX DYK FAG FAP FUC FUK FUQ FUX FCK FKU GAY GOK GUK HOE HOR JAP JEW JIZ JIS KKK KIK KYK KNT KUM LIK NAZ NGR NIG NGA NIP PAK PIS PEE POO PUS RAP SEX SHT SHI SLT SUK SUC TIT TWT VAG WOG WTF WNK XXX CNT KUK KYS".split(" "));
-export const initialsError = (s: unknown): string | null =>
-  typeof s !== "string" || !/^[A-Z]{3}$/.test(s) ? "Use three letters." : RUDE.has(s) ? "Try other letters." : null;
 
 export interface Entry {
   code: string;

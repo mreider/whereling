@@ -1,10 +1,13 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
-import { highlights, initialsError, shareOf, TOP, type Board } from "../shared/board";
+import { highlights, shareOf, TOP, type Board } from "../shared/board";
 import { countryName } from "../shared/countries";
+import { dayNumber, endOf } from "../shared/day";
 import { found } from "../shared/engine";
+import { money, owns } from "../shared/wallet";
+import { SHELVES } from "../shared/wherelings";
 import type { Api, DayView } from "./api";
 import { More } from "./More";
-import { lookOf, moodOf, Shape, Trophy, Whereling, WING } from "./parts";
+import { Avatar, Coin, lookOf, moodOf, Pencil, Shape, Trophy, Whereling, WING } from "./parts";
 import { Count, fly, still } from "./Showcase";
 import { useGap, WorldMap, type Mark, type Tag } from "./WorldMap";
 
@@ -12,29 +15,26 @@ interface Stage { w: number; h: number }
 const SQUARE = ["", "🟦", "🟩", "🟪", "🟨"];
 /** How long each screen stays before the next one, while nobody touches anything. */
 const SCORES_MS = 12_000, BEAT_MS = 850, HOLD_MS = 5_000;
-/** The last letters used here, to save typing them again tomorrow. */
-const letters = {
-  read: () => { try { return localStorage.getItem("initials") ?? ""; } catch { return ""; } },
-  write: (s: string) => { try { localStorage.setItem("initials", s); } catch {} },
-};
 const nth = (n: number) => `${n}${n % 100 > 10 && n % 100 < 14 ? "th" : (["th", "st", "nd", "rd"][n % 10] ?? "th")}`;
 
 /**
- * The end of the day. First the player signs with three letters. After that the screen goes round by itself,
+ * The end of the day. First the points go into the wallet. After that the screen goes round by itself,
  * like an arcade machine nobody is playing: the high scores, then each of the five answers.
  */
-export function End({ day, api, stage, onReload }: { day: DayView; api: Api; stage: Stage; onReload: () => void }) {
+export function End({ day, api, stage, pay, onPaid, onShop, onName, onReload }: {
+  day: DayView; api: Api; stage: Stage; /** What was just earned, or null when the player only came back to look. */ pay: number | null; onPaid: () => void; onShop: () => void; onName: () => void; onReload: () => void;
+}) {
   const [board, setBoard] = useState<Board>();
   const [error, setError] = useState("");
   /** 0 is the scores, 1 to 5 the answers. */
   const [stop, setStop] = useState(0);
   const [auto, setAuto] = useState(!still());
-  const [skipped, setSkipped] = useState(false);
-  const [signedNow, setSignedNow] = useState(false);
+  const [landing, setLanding] = useState(false);
   const box = useRef<HTMLElement>(null);
 
   const load = () => { setError(""); api.board(day.day).then(setBoard, (e: Error) => setError(e.message)); };
-  useEffect(load, []);
+  // A new name or a new look shows in the list right away.
+  useEffect(load, [day.wallet.name, day.wallet.avatar]);
   useEffect(() => {
     // Someone who comes back to an open page sees the newest scores.
     const back = () => document.visibilityState === "visible" && api.board(day.day).then(setBoard, () => {});
@@ -42,11 +42,12 @@ export function End({ day, api, stage, onReload }: { day: DayView; api: Api; sta
     return () => document.removeEventListener("visibilitychange", back);
   }, []);
 
-  const signing = !!board && !board.me.initials && !skipped;
+  const part = (s: string) => box.current?.querySelectorAll(s) ?? [];
+  const paying = pay !== null;
   const view = day.rounds[stop - 1];
   const shown = useMemo(() => (board && view ? highlights(view.reveal!, view.round, board.rounds[stop - 1]!.picks) : []), [board, stop]);
   const lasts = stop ? BEAT_MS * (shown.length + 1) + HOLD_MS : SCORES_MS;
-  const running = auto && !!board && !signing;
+  const running = auto && !!board && !paying;
   useEffect(() => {
     if (!running) return;
     const t = setTimeout(() => setStop((stop + 1) % (day.rounds.length + 1)), lasts);
@@ -54,12 +55,6 @@ export function End({ day, api, stage, onReload }: { day: DayView; api: Api; sta
   }, [running, stop, lasts]);
 
   const go = (to: number) => { setAuto(false); setStop((to + day.rounds.length + 1) % (day.rounds.length + 1)); };
-  const sign = async (initials: string) => {
-    const b = await api.sign(day.day, initials);
-    letters.write(initials);
-    setSignedNow(true);
-    setBoard(b);
-  };
   /** Everything the player found today lights up behind the scores. */
   const all = useMemo<Mark[]>(() => {
     const best = new Map<string, Mark>();
@@ -69,12 +64,12 @@ export function End({ day, api, stage, onReload }: { day: DayView; api: Api; sta
 
   return (
     <section
-      class={`end ${stop ? "tour" : signing ? "signing" : "scores"}`} ref={box} aria-label="The day is done"
+      class={`end ${stop ? "tour" : paying ? "paying" : "scores"}`} ref={box} aria-label="The day is done"
       onKeyDown={(e) => {
         // Anyone using the keys sets the pace.
-        if (!signing && e.key !== "Shift" && !(e.target as Element).closest?.(".pace")) setAuto(false);
+        if (!paying && e.key !== "Shift" && !(e.target as Element).closest?.(".pace")) setAuto(false);
         const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-        if (step && !(signing && !stop) && !(e.target as Element).closest?.("dialog")) go(stop + step);
+        if (step && !paying && !(e.target as Element).closest?.("dialog")) go(stop + step);
       }}
     >
       {!stop && <WorldMap wing="gone" marks={all} frame={[]} stage={stage} view={{ x: 0, y: 0, w: stage.w, h: stage.h }} wide={false} />}
@@ -82,78 +77,52 @@ export function End({ day, api, stage, onReload }: { day: DayView; api: Api; sta
         {[...Array(day.rounds.length + 1).keys()].map((i) => {
           const r = day.rounds[i - 1];
           return (
-            <button key={i} class={i === stop ? "on" : ""} aria-current={i === stop ? "true" : undefined} aria-label={r ? `${WING[r.question.wing].name}: the answers` : "High scores"} onClick={() => go(i)}>
+            <button key={i} class={i === stop ? "on" : ""} aria-current={i === stop ? "true" : undefined} aria-label={r ? `${WING[r.question.wing].name}: the answers` : "High scores"} disabled={paying} onClick={() => go(i)}>
               {r ? <Whereling wing={r.question.wing} mood={moodOf(r.round, false)} score={i === stop ? r.round.score : 0} /> : <Trophy />}
               <span class="bar"><i key={`${running}${stop}`} class={i === stop ? (running ? "run" : "full") : ""} style={{ animationDuration: `${lasts}ms` }} /></span>
             </button>
           );
         })}
-        {!signing && board && (
+        {!paying && board && (
           <button class="pace" aria-label={auto ? "Pause the tour" : "Play the tour"} onClick={() => setAuto(!auto)}>
             <svg viewBox="0 0 8 8" aria-hidden="true" shape-rendering="crispEdges"><path d={auto ? "M1 1h2v6H1zM5 1h2v6H5z" : "M2 0h1v1h1v1h1v1h1v2H5v1H4v1H3v1H2z"} fill="currentColor" /></svg>
           </button>
         )}
       </nav>
-      {error ? <p class="error" role="alert">{error}<button class="go" onClick={load}>Try again</button></p>
+      {paying ? <Payday day={day} pay={pay} part={part} onName={onName} onDone={() => { setLanding(true); onPaid(); }} />
+        : error ? <p class="error" role="alert">{error}<button class="go" onClick={load}>Try again</button></p>
         : !board ? <p class="unseen" role="status">Loading the scores</p>
         : view ? <Answer key={stop} day={day} at={stop - 1} board={board} shown={shown} stage={stage} onRead={() => setAuto(false)} />
-        : signing ? <Sign board={board} onSign={sign} onSkip={() => setSkipped(true)} />
-        : <Scores board={board} day={day} api={api} fresh={signedNow} onLanded={() => setSignedNow(false)} onSign={() => setSkipped(false)} onReload={onReload} part={(s) => box.current?.querySelectorAll(s) ?? []} />}
+        : <Scores board={board} day={day} api={api} fresh={landing} onLanded={() => setLanding(false)} onShop={() => { setAuto(false); onShop(); }} onReload={onReload} part={part} />}
     </section>
   );
 }
 
-/** Three letters, the way the old machines asked for them. Works by touch, mouse, arrows or typing. */
-const ALPHABET = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
-function Sign({ board, onSign, onSkip }: { board: Board; onSign: (s: string) => Promise<void>; onSkip: () => void }) {
-  const [text, setText] = useState(letters.read);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState("");
-  const pad = useRef<HTMLDivElement>(null);
-  const latest = useRef(text);
-  const set = (s: string) => { latest.current = s; setText(s); setError(""); };
-  const add = (l: string) => latest.current.length < 3 && set(latest.current + l);
-  const back = () => set(latest.current.slice(0, -1));
-  const done = async () => {
-    const bad = initialsError(latest.current);
-    if (bad) return setError(bad);
-    if (busy) return;
-    setBusy(true);
-    await onSign(latest.current).catch((e: Error) => { setError(e.message); setBusy(false); });
-  };
-  const keys = () => [...pad.current!.querySelectorAll<HTMLButtonElement>("button")];
-  // Before the screen is drawn, so that typing three letters and Enter always works.
-  useLayoutEffect(() => { keys()[text.length === 3 ? 27 : 0]!.focus({ preventScroll: true }); }, [text.length === 3]);
-  const { me } = board, listed = board.top.length < TOP || me.score > board.top.at(-1)!.score;
+/** The five throw the day's points into the wallet, and they come out as wherebucks. */
+function Payday({ day, pay, onDone, onName, part }: { day: DayView; pay: number; onDone: () => void; onName: () => void; part: (s: string) => ArrayLike<Element> }) {
+  const { wallet } = day;
+  const [step, setStep] = useState(still() ? 2 : 0);
+  const button = useRef<HTMLButtonElement>(null);
+  useLayoutEffect(() => button.current!.focus({ preventScroll: true }), []);
+  useEffect(() => {
+    if (step > 1) return;
+    const t = setTimeout(() => {
+      if (!step) Array.from(part(".reel .whereling")).forEach((pet, i) => setTimeout(() => fly(pet, part(".till .avatar")[0] ?? null, day.rounds[i]!.round.score, i % 2 ? "#ff86d4" : "#ffd23f"), i * 170));
+      setStep(step + 1);
+    }, step ? 700 : 900);
+    return () => clearTimeout(t);
+  }, [step]);
+  const next = SHELVES.find((s) => s.price > wallet.bucks), can = SHELVES.some((s) => s.price <= wallet.bucks && s.items.some((w) => !owns(wallet, w.id)));
   return (
-    <div
-      class="sign"
-      onKeyDown={(e) => {
-        if (e.ctrlKey || e.metaKey || e.altKey) return;
-        if (/^[a-z]$/i.test(e.key)) return e.repeat ? undefined : add(e.key.toUpperCase());
-        if (e.key === "Backspace") { e.preventDefault(); return back(); }
-        if (e.key === "Enter" && e.repeat) return e.preventDefault();
-        const step = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: 7, ArrowUp: -7 }[e.key], list = keys(), at = list.indexOf(document.activeElement as HTMLButtonElement);
-        if (step && at >= 0) { e.preventDefault(); list[(at + step + 28) % 28]!.focus(); }
-      }}
-    >
-      <div class="result">
-        <h1>{listed ? "New high score" : "Your score"}</h1>
-        <p class="sum"><Tally to={me.score} /><span class="unseen"> points</span></p>
-        <p class="ask-for" id="ask-for">Enter your initials</p>
-        <p class="cells" aria-live="polite" aria-label={text ? `Initials: ${[...text].join(" ")}` : "No letters yet"}>
-          {[0, 1, 2].map((i) => <span key={`${i}${text[i] ?? ""}`} class={text[i] ? "set" : i === text.length ? "now" : ""} aria-hidden="true">{text[i] ?? "_"}</span>)}
-        </p>
-        {error && <p class="oops" role="alert">{error}</p>}
+    <div class="payday">
+      <div><h1>Today's five are done</h1><p class="sum"><Tally to={pay} /><span class="unseen"> points</span></p></div>
+      <div class={`till ${step ? "fed" : ""}`}>
+        <Avatar id={wallet.avatar} />
+        <button class="nameplate" aria-label={`Your name: ${wallet.name}. Change it`} onClick={onName}><span>{wallet.name}</span><Pencil /></button>
+        <p class="purse"><Coin /><Count to={step > 1 ? wallet.bucks : wallet.bucks - pay} /><span class="unseen"> wherebucks</span></p>
+        <p class="hope">{can ? "Enough for a new whereling" : next ? `${money(next.price - wallet.bucks)} more for a new whereling` : ""}</p>
       </div>
-      <div class="pad" ref={pad} role="group" aria-labelledby="ask-for">
-        {ALPHABET.map((l) => <button aria-disabled={text.length === 3} onClick={() => add(l)}>{l}</button>)}
-        <button class="back" aria-label="Delete a letter" onClick={back}>
-          <svg viewBox="0 0 9 7" aria-hidden="true" shape-rendering="crispEdges"><path d="M3 0h1v2h5v3H4v2H3V6H2V5H1V4H0V3h1V2h1V1h1z" fill="currentColor" /></svg>
-        </button>
-        <button class="fin" aria-disabled={text.length < 3 || busy} onClick={done}>End</button>
-      </div>
-      <button class="skip" onClick={onSkip}>No thanks</button>
+      <button class="go" ref={button} onKeyDown={(e) => e.repeat && e.preventDefault()} onClick={onDone}>High scores</button>
     </div>
   );
 }
@@ -164,13 +133,13 @@ function Tally({ to }: { to: number }) {
   return <Count to={n} />;
 }
 
-function Scores({ board, day, api, fresh, onLanded, onSign, onReload, part }: {
-  board: Board; day: DayView; api: Api; fresh: boolean; onLanded: () => void; onSign: () => void; onReload: () => void; part: (s: string) => ArrayLike<Element>;
+function Scores({ board, day, api, fresh, onLanded, onShop, onReload, part }: {
+  board: Board; day: DayView; api: Api; fresh: boolean; onLanded: () => void; onShop: () => void; onReload: () => void; part: (s: string) => ArrayLike<Element>;
 }) {
   const { me, top } = board;
   const listed = top.some((r) => r.me);
   const [joined] = useState(fresh);
-  const date = api.solo ? api.solo.label() : new Date(`${day.day}T00:00Z`).toLocaleDateString("en", { day: "numeric", month: "short", timeZone: "UTC" });
+  const date = api.solo ? api.solo.label() : `Day ${dayNumber(day.day)}`;
   useEffect(() => {
     if (!fresh) return;
     onLanded();
@@ -181,23 +150,23 @@ function Scores({ board, day, api, fresh, onLanded, onSign, onReload, part }: {
     }, 950);
     return () => clearTimeout(t);
   }, []);
-  const line = (place: string, initials: string, score: number | null, mine: boolean, i: number) => (
+  const line = (place: string, name: string, avatar: string, score: number | null, mine: boolean, i: number) => (
     <li key={place} class={`row ${mine ? "me" : ""} ${score === null ? "free" : ""}`} style={{ "--i": i }} aria-hidden={score === null ? "true" : undefined}>
-      <span class="place">{place}</span><span class="who">{initials}{mine && <span class="unseen"> (you)</span>}</span><b>{score ?? "0"}</b>
+      <span class="place">{place}</span>{avatar ? <Avatar id={avatar} /> : <i />}<span class="who">{name}{mine && <span class="unseen"> (you)</span>}</span><b>{score ?? "0"}</b>
     </li>
   );
   return (
     <div class={`list ${joined ? "joined" : ""}`}>
-      <h1>High scores <small>{date}</small></h1>
-      <ol class="rows">{Array.from({ length: TOP }, (_, i) => line(nth(i + 1), top[i]?.initials ?? "---", top[i]?.score ?? null, !!top[i]?.me, i))}</ol>
-      {!listed && <ol class="rows below">{line(nth(me.rank), me.initials ?? "YOU", me.score, true, TOP)}</ol>}
+      <h1>High scores</h1>
+      <ol class="rows">{Array.from({ length: TOP }, (_, i) => line(nth(i + 1), top[i]?.name ?? "---", top[i]?.avatar ?? "", top[i]?.score ?? null, !!top[i]?.me, i))}</ol>
+      {!listed && <ol class="rows below">{line(nth(me.rank), day.wallet.name || "You", day.wallet.avatar, me.score, true, TOP)}</ol>}
       <dl class="facts">
         <div><dt>Players</dt><dd>{board.players}</dd></div>
         <div><dt>Average</dt><dd>{board.average}</dd></div>
         <div><dt>You beat</dt><dd>{me.beat === null ? "-" : `${me.beat}%`}</dd></div>
       </dl>
       <div class="buttons">
-        {!me.initials && <button class="go add" onClick={onSign}>Add initials</button>}
+        <button class="go shop" aria-haspopup="dialog" onClick={onShop}>Shop <small><Coin />{money(day.wallet.bucks)}<span class="unseen"> wherebucks</span></small></button>
         <Share day={day} api={api} date={date} />
         {api.solo && <button class="go" onClick={() => { api.solo!.next(); onReload(); }}>Set {api.solo.other()}</button>}
       </div>
@@ -208,7 +177,7 @@ function Scores({ board, day, api, fresh, onLanded, onSign, onReload, part }: {
 
 /** Counts down to the next five. */
 function Soon({ day, onReload }: { day: string; onReload: () => void }) {
-  const end = Date.parse(`${day}T00:00Z`) + 86_400_000;
+  const end = endOf(day);
   const [now, setNow] = useState(Date.now());
   useEffect(() => { const t = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(t); }, []);
   const s = Math.ceil((end - now) / 1000);

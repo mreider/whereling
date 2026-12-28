@@ -8,5 +8,6 @@ export default defineConfig({
   publicDir: "web/public",
   plugins: [preact()],
   define: { __VERSION__: JSON.stringify(version) },
-  build: { outDir: "dist-solo", rollupOptions: { input: "solo.html" } },
+  // The playtest page cannot load pictures from files, so the sheet goes inside the script.
+  build: { assetsInlineLimit: (f) => (f.endsWith(".png") ? true : undefined), outDir: "dist-solo", rollupOptions: { input: "solo.html" } },
 });

@@ -1,8 +1,7 @@
--- The day's high scores. Initials are three letters, set once, after a player finishes.
-ALTER TABLE runs ADD COLUMN initials TEXT;
+-- The day's high scores.
 ALTER TABLE runs ADD COLUMN finished_at INTEGER;
--- Only signed runs are in this index, so playing a round still writes one row.
-CREATE INDEX runs_board ON runs (day, score DESC, finished_at) WHERE initials IS NOT NULL;
+-- Only finished runs are in this index, so playing a round still writes one row.
+CREATE INDEX runs_board ON runs (day, score DESC, finished_at) WHERE finished = 1;
 
 -- One row per day, added to when a player finishes, so that nobody has to count all the runs.
 -- counts is a flat JSON object. shared/board.ts says what its keys mean.

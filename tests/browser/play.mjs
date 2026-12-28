@@ -10,6 +10,69 @@ const records = readdirSync("content/specimens", { recursive: true }).filter((f)
 const PORT = 4188;
 
 let players = 0;
+/** Buys a whereling, sends it to someone in another browser, and opens the same wallet in a third. */
+async function trade(browser, page, bucks, onScreen) {
+  const visit = async () => {
+    const p = await (await browser.newContext({ viewport: page.viewportSize(), reducedMotion: "reduce", extraHTTPHeaders: { "cf-connecting-ip": `198.51.100.${++players}` } })).newPage();
+    await p.goto(`http://localhost:${PORT}/`);
+    await p.waitForSelector("#country");
+    return p;
+  };
+  const holds = (p) => p.waitForFunction((n) => parseInt(document.querySelector(".den .purse").textContent) === n, bucks - 100, { timeout: 4000 });
+  const friend = await visit();
+  await friend.click(".chip");
+  await friend.waitForFunction(() => document.querySelector(".den .nameplate span").textContent.length > 3);
+  const to = await friend.textContent(".den .nameplate span");
+  await page.click(".end .shop");
+  await page.waitForSelector(".den[open]");
+  await page.click(".card:has-text('Phoenix Nick')");
+  assert.equal(await page.locator(".sheet .buy").count(), 0, "too dear");
+  await page.keyboard.press("Escape");
+  await page.click(".card:has-text('Frog Doug')");
+  await onScreen(".sheet .buy");
+  await page.keyboard.press("Enter"); // yes
+  await page.waitForSelector(".sheet.new");
+  await page.keyboard.press("Enter"); // wear it
+  await page.waitForSelector(".card.worn:has-text('Frog Doug')");
+  await holds(page);
+  await page.click(".card:has-text('Frog Doug')");
+  await page.click(".sheet .plain");
+  await page.keyboard.type("Nobody At All");
+  await page.keyboard.press("Enter");
+  await page.waitForSelector(".sheet .oops");
+  await page.fill(".sheet input", to.toLowerCase());
+  await page.keyboard.press("Enter");
+  await page.waitForSelector(".sheet.sure");
+  await page.keyboard.press("Enter");
+  await page.waitForSelector(".sheet.sent");
+  await page.keyboard.press("Enter");
+  await page.waitForSelector(".card.worn", { state: "detached" });
+  await friend.reload();
+  await friend.waitForSelector(".gift .go");
+  assert.match(await friend.textContent(".gift .from"), /sent you Frog Doug$/);
+  await friend.keyboard.press("Enter"); // keep it
+  await friend.waitForSelector(".gift", { state: "detached" });
+  await friend.click(".chip");
+  await friend.click(".tabs button:nth-child(2)");
+  await friend.waitForSelector(".card.worn:has-text('Frog Doug')");
+  // The code opens the same wallet, and its finished day, somewhere else. A wrong one changes nothing.
+  await page.click(".tabs button:nth-child(3)");
+  await page.click(".code .read");
+  const code = await page.textContent(".code code");
+  await page.click(".den .close");
+  await friend.click(".tabs button:nth-child(3)");
+  await friend.fill("#other-code", "WB-1234-1234-1234-1234");
+  await friend.keyboard.press("Enter");
+  await friend.waitForSelector(".papers .oops");
+  assert.equal(await friend.textContent(".den .nameplate span"), to);
+  await friend.fill("#other-code", code.toLowerCase());
+  await friend.keyboard.press("Enter");
+  await friend.waitForSelector(".papers .good");
+  await holds(friend);
+  await friend.click(`.papers .read:has-text("Go back to ${to}")`);
+  await friend.waitForFunction((n) => document.querySelector(".den .nameplate span").textContent === n, to);
+  await friend.context().close();
+}
 async function play(browser, viewport, calm) {
   // Each player has an address, because the server limits requests from any one.
   const extraHTTPHeaders = { "cf-connecting-ip": `192.0.2.${++players}` };
@@ -17,7 +80,7 @@ async function play(browser, viewport, calm) {
   const where = `${viewport.width}x${viewport.height}`;
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
-  page.on("response", (r) => r.status() >= 400 && errors.push(`${r.status()} ${r.url()}`));
+  page.on("response", (r) => r.status() >= 400 && !r.url().endsWith("who?name=Nobody%20At%20All") && errors.push(`${r.status()} ${r.url()}`));
   await page.goto(`http://localhost:${PORT}/`);
   const onScreen = async (...parts) => {
     for (const p of parts) {
@@ -34,7 +97,7 @@ async function play(browser, viewport, calm) {
     const title = await page.textContent("#question");
     const s = records.find((r) => r.question === title);
     assert.ok(s, `no record asks "${title}"`);
-    if (viewport.height > 430) await onScreen(".hud"); // a phone on its side has no room for it
+    if (viewport.height > 430) await onScreen(".hud", ".chip"); // a phone on its side has no room for it
     await onScreen(".bubble", ".tag", ".plate", ".slots", "#country");
     const picked = (n) => page.waitForFunction((n) => document.querySelectorAll(".slots .picked").length === n, n, { timeout: 8000 });
     const say = async (code, n) => {
@@ -139,25 +202,23 @@ async function play(browser, viewport, calm) {
       await page.keyboard.press("Enter");
     }
   }
-  // The day is over: sign it by typing three letters, with a slip on the way.
-  await page.waitForSelector(".sign");
-  await page.waitForFunction((n) => Number(document.querySelector(".sum").firstChild.textContent) === n, expected, { timeout: 4000 });
-  await page.waitForTimeout(300);
-  await onScreen(".reel", ".sign h1", ".sum", ".cells", ".pad", ".pad button:last-child", ".skip");
+  // The day is over: the points go into the wallet.
+  await page.waitForSelector(".payday");
+  await page.waitForFunction((n) => Number(document.querySelector(".till .purse").childNodes[1].textContent) === n, expected, { timeout: 6000 });
+  await onScreen(".reel", ".payday h1", ".sum", ".till", ".till .nameplate", ".payday .go");
   assert.equal(await page.locator(".shares, .rows").count(), 0);
-  for (const k of ["a", "s", "s", "Enter"]) await page.keyboard.press(k);
-  assert.equal(await page.textContent(".oops"), "Try other letters.");
-  for (const k of ["Backspace", "Backspace", "b", "c"]) await page.keyboard.press(k);
-  await focused(".pad .fin");
+  const name = await page.textContent(".till .nameplate");
+  await focused(".payday .go");
   await page.keyboard.press("Enter");
   await page.waitForSelector(".row.me");
   await page.waitForTimeout(calm ? 0 : 2300); // the row lands
-  assert.match(await page.textContent(".row.me"), new RegExp(`ABC \\(you\\)${expected}$`));
-  await onScreen(".list h1", ".row", ".row.me", ".list .facts", ".end .share", ".soon");
+  assert.match(await page.textContent(".row.me"), new RegExp(`${name} \\(you\\)${expected}$`));
+  await onScreen(".list h1", ".row", ".row.me", ".list .facts", ".end .share", ".end .shop", ".soon");
+  if (viewport.width === 1280 || viewport.width === 360) await trade(browser, page, expected, onScreen);
   // Coming back shows the scores at once, and nothing to play.
   await page.reload();
   await page.waitForSelector(".row.me");
-  assert.equal(await page.locator(".sign, #country").count(), 0);
+  assert.equal(await page.locator(".payday, #country").count(), 0);
   if (calm) assert.equal(await page.locator(".bar .run").count(), 0, "nothing moves on by itself with reduced motion");
   else if (viewport.width === 1280) {
     await page.waitForSelector(".answer", { timeout: 14_000 }); // it goes round by itself

@@ -19,10 +19,10 @@ test("a round shows the player's answers, the favorite, the usual mistake and wh
 });
 test("a player on their own still gets a board", () => {
   const r = submit(s, newRound(), ["KE", "TZ", "UG"]);
-  const b = boardOf(countsOf([r]), 1, [], { initials: null, score: r.score });
+  const b = boardOf(countsOf([r]), 1, [], r.score);
   assert.deepEqual([b.players, b.me.rank, b.me.beat, b.average, b.rounds[0]!.allRight], [1, 1, null, r.score, 1]);
   assert.deepEqual(b.rounds[0]!.picks, { KE: 1, TZ: 1, UG: 1 });
-  assert.equal(boardOf({}, 1, [], { initials: null, score: 5 }).players, 1);
+  assert.equal(boardOf({}, 1, [], 5).players, 1);
 });
 test("shares are plain numbers for a few players, and percentages for many", () => {
   assert.deepEqual([shareOf(3, 7), shareOf(5, 10), shareOf(1, 400), shareOf(0, 400)], ["3/7", "50%", "<1%", "0%"]);

@@ -13,6 +13,8 @@
     "simulate": "tsx tools/simulate.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test tests/*.test.ts",
+    "reap": "wrangler d1 execute whereling --yes --command \"$(grep -v '^--' tools/reap.sql)\"",
+    "reap:count": "wrangler d1 execute whereling --yes --command \"$(grep -v '^--' tools/reap.sql | sed 's/^DELETE FROM/SELECT COUNT(*) AS inactive FROM/')\"",
     "test:browser": "npm run db:local && node tests/browser/play.mjs",
     "check": "npm run typecheck && npm run validate && npm test"
   },

@@ -1,0 +1,33 @@
+# Removes wallets nobody uses. tools/reap.sql has the rules. Run it from the Actions tab.
+# It only counts them unless "delete" is ticked. Each release also does this.
+name: reap
+on:
+  workflow_dispatch:
+    inputs:
+      delete:
+        description: Delete them (otherwise only count)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  reap:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Count
+        run: npm run reap:count -- --remote
+      - name: Delete
+        if: inputs.delete
+        run: npm run reap -- --remote

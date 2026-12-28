@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import { countryName, type Choice } from "../shared/countries";
+import { dayLabel } from "../shared/day";
 import { bonus, RULES, type RoundView } from "../shared/engine";
 import type { Wing } from "../shared/schema";
 import { About, Foot } from "./About";
@@ -10,6 +11,8 @@ import { More } from "./More";
 import { lookOf, moodOf, Pencil, Shape, Whereling, WING } from "./parts";
 import { Picture } from "./Picture";
 import { Key, Showcase, wordOf } from "./Showcase";
+import type { Wallet } from "../shared/wallet";
+import { Chip, Den, GiftBox } from "./Wallet";
 import { useGap, WorldMap, type Mark } from "./WorldMap";
 
 /** The visible part of the window. On phones this shrinks when the keyboard opens. */
@@ -41,7 +44,14 @@ export function App({ api }: { api: Api }) {
   const [hidden, setHidden] = useState<number | null>(null);
   const [about, setAbout] = useState(location.hash === "#about");
 
+  /** Points on their way into the wallet, from finishing the day until they have landed. */
+  const [pay, setPay] = useState<number | null>(null);
+  const [den, setDen] = useState<"shop" | "wallet" | null>(null);
+  const [later, setLater] = useState(false);
+  const setWallet = (wallet: Wallet) => setDay((d) => d && { ...d, wallet });
+
   const open = (d: DayView) => {
+    setPay(null);
     setDay(d);
     const next = d.rounds.findIndex((r) => r.round.status === "open");
     setAt(next < 0 ? d.rounds.length : next);
@@ -59,8 +69,12 @@ export function App({ api }: { api: Api }) {
     const i = day.rounds.findIndex((r) => r.round.status === "open");
     setAt(i < 0 ? day.rounds.length : i);
   };
+  const { wallet } = day, bucks = wallet.bucks - (pay ?? 0);
+  const enterDay = (d: DayView) => { if (d.finished && !day.finished) setPay(d.score); setDay(d); };
+  const gift = wallet.gifts[0];
   return (
     <main class={`stage ${size} ${view?.question.wing ?? "final"} ${stage.h < 430 ? "tight" : size === "desk" && stage.h < 620 ? "short" : ""}`} style={style}>
+      <p class="daytag">{api.solo ? api.solo.label() : dayLabel(day.day)}</p>
       <header class="top">
         <p class="logo">Whereling</p>
         <nav class="hud" aria-label="Today's five">
@@ -76,15 +90,19 @@ export function App({ api }: { api: Api }) {
             );
           })}
         </nav>
-        <p class="total"><span class="unseen">Points today:</span>{day.score - (hidden ?? 0)}</p>
-        <button class="ask" aria-label="About Whereling" aria-haspopup="dialog" onClick={() => setAbout(true)}>?</button>
+        <div class="corner">
+          <p class="total"><span class="unseen">Points today:</span>{day.score - (hidden ?? 0)}</p>
+          <Chip wallet={wallet} bucks={bucks} onOpen={() => setDen("shop")} />
+        </div>
       </header>
       {view ? (
-        <Play key={view.question.id} view={view} at={at} day={day} api={api} stage={stage} size={size} onDay={setDay} onHidden={setHidden} onNext={next} upNext={day.rounds.find((r) => r.round.status === "open")?.question.wing} />
+        <Play key={view.question.id} view={view} at={at} day={day} api={api} stage={stage} size={size} onDay={enterDay} onHidden={setHidden} onNext={next} upNext={day.rounds.find((r) => r.round.status === "open")?.question.wing} />
       ) : (
-        <End key={day.day} day={day} api={api} stage={stage} onReload={start} />
+        <End key={`${day.day}${wallet.code}`} day={day} api={api} stage={stage} pay={pay} onPaid={() => setPay(null)} onShop={() => setDen("shop")} onName={() => setDen("wallet")} onReload={start} />
       )}
       <Foot onAbout={() => setAbout(true)} />
+      {den && <Den start={den} wallet={wallet} api={api} onWallet={setWallet} onDay={open} onAbout={() => { setDen(null); setAbout(true); }} onClose={() => setDen(null)} />}
+      {gift && !later && !den && !about && hidden === null && pay === null && <GiftBox key={gift.id} gift={gift} count={wallet.gifts.length} wallet={wallet} api={api} onWallet={setWallet} onLater={() => setLater(true)} />}
       {about && <About onClose={() => setAbout(false)} />}
     </main>
   );

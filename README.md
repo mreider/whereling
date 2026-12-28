@@ -3,7 +3,7 @@ A daily game about where things on Earth are found: animals, plants, minerals an
 
 Each day has five specimens. You name three countries where each one is found, and can change them until you submit. Surprising answers score more.
 
-**Status: pilot.** 600 draft records. No collection or boards yet.
+**Status: pilot.** 600 draft records, daily high scores, and a wallet with wherelings to buy and send. No private boards yet.
 
 Deployed at [wherel.ing](https://wherel.ing), marked so search engines do not list it.
 

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { matchExact, suggest } from "../shared/countries";
 import { bonus, newRound, resume, RoundClosed, RULES, submit, view } from "../shared/engine";
+import { dayNumber, dayOf, endOf } from "../shared/day";
 import { pickDay } from "../shared/daily";
 import type { Specimen } from "../shared/schema";
 import { load } from "../tools/content";
@@ -84,4 +85,21 @@ test("sets do not repeat, and every question rests before it returns", async () 
   }
   assert.equal(sets.size, 365);
   assert.equal(seen.size, all.length);
+});
+
+test("the day changes at midnight in New York, in winter and summer", () => {
+  assert.equal(dayOf(Date.parse("2027-01-10T04:59:59Z")), "2027-01-09");
+  assert.equal(dayOf(Date.parse("2027-01-10T05:00:00Z")), "2027-01-10");
+  assert.equal(dayOf(Date.parse("2027-07-10T04:00:00Z")), "2027-07-10");
+  assert.equal(dayNumber("2026-12-28"), 1);
+  for (let t = Date.parse("2027-01-01T12:00Z"), i = 0; i < 366; i++, t += 86_400_000) {
+    const day = dayOf(t), end = endOf(day);
+    assert.equal(dayOf(end - 1), day);
+    assert.equal(dayNumber(dayOf(end)), dayNumber(day) + 1);
+  }
+});
+test("no question comes back until all of them have been asked", async () => {
+  const all = load(), days = all.length / 5, seen = new Set<string>();
+  for (let d = 0; d < days; d++) for (const id of await pickDay(all, new Date(Date.UTC(2026, 11, 28 + d)).toISOString().slice(0, 10), "a")) seen.add(id);
+  assert.ok(seen.size >= all.length - 5, `${seen.size} of ${all.length}`);
 });
