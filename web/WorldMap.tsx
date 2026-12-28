@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import map from "./map.json";
 import { countryName } from "../shared/countries";
 import { LEVELS } from "../shared/engine";
@@ -11,6 +11,28 @@ export interface Mark {
   mine?: boolean;
 }
 export interface Box { x: number; y: number; w: number; h: number }
+
+/** A label beside a country, such as how many people named it. */
+export interface Tag { code: string; text: string; look: Mark["look"]; on: boolean }
+
+/** The gap a layout leaves free is where the camera points. Returns a ref for the gap and its place on the stage. */
+export function useGap(stage: { w: number; h: number }, changes: unknown[]) {
+  const gap = useRef<HTMLDivElement>(null);
+  const [box, setBox] = useState<Box>({ x: 0, y: stage.h * 0.3, w: stage.w, h: stage.h * 0.4 });
+  useLayoutEffect(() => {
+    const el = gap.current;
+    if (!el) return;
+    const measure = () => {
+      const r = el.getBoundingClientRect(), o = el.closest(".stage")!.getBoundingClientRect();
+      setBox({ x: r.x - o.x, y: r.y - o.y, w: r.width, h: r.height });
+    };
+    measure();
+    const seen = new ResizeObserver(measure);
+    seen.observe(el);
+    return () => seen.disconnect();
+  }, [...changes, stage.w, stage.h]);
+  return [gap, box] as const;
+}
 
 const spots = map.spots as unknown as Record<string, { x: number; y: number; small?: boolean; box: [number, number, number, number] }>;
 const COLS = map.width / map.cell, ROWS = map.height / map.cell;
@@ -113,9 +135,9 @@ function countryAt(x: number, y: number, near: number): string | null {
 }
 
 /** Frames the marked countries, or the whole world, inside `view`: the part of the screen nothing else covers. */
-function camera(codes: string[], stage: { w: number; h: number }, view: Box, wide: boolean) {
+function camera(codes: string[], stage: { w: number; h: number }, view: Box, wide: boolean, inside: boolean) {
   // On a wide screen the world may pass behind the picture at the side, but never off the screen.
-  const area = stage.w >= 760 ? { x: 8, w: stage.w - 16 } : { x: view.x, w: view.w };
+  const area = stage.w >= 760 && !inside ? { x: 8, w: stage.w - 16 } : { x: view.x, w: view.w };
   const high = Math.max(view.h, 90);
   const whole = Math.min(area.w / map.width, high / map.height);
   const boxes = codes.map((c) => spots[c]!.box);
@@ -129,12 +151,25 @@ function camera(codes: string[], stage: { w: number; h: number }, view: Box, wid
   }
   return { zoom: whole, left: area.x + (area.w - map.width * whole) / 2, top: view.y + (high - map.height * whole) / 2 };
 }
+/** Puts each label next to its country, on whichever side is free. One with no free side is left out. */
+function place(tags: Tag[], cam: ReturnType<typeof camera>, view: Box) {
+  const taken: Box[] = [];
+  return tags.flatMap((t) => {
+    const w = 14 + t.text.length * 10, h = 22, s = spots[t.code]!, x = cam.left + s.x * cam.zoom, y = cam.top + s.y * cam.zoom;
+    const tries = [[-w / 2, -h - 9], [-w / 2, 9], [11, -h / 2], [-w - 11, -h / 2], [6, -h - 6], [-w - 6, -h - 6], [6, 6], [-w - 6, 6], [-w / 2, -h - 32], [-w / 2, 32]];
+    const free = tries.map(([dx, dy]) => ({ x: x + dx!, y: y + dy!, w, h })).find((b) =>
+      b.x >= view.x && b.y >= view.y - 6 && b.x + w <= view.x + view.w && b.y + h <= view.y + view.h + 6 && !taken.some((o) => b.x < o.x + o.w + 3 && o.x < b.x + w + 3 && b.y < o.y + h + 3 && o.y < b.y + h + 3));
+    if (!free) return [];
+    taken.push(free);
+    return [{ ...t, x: free.x, y: free.y }];
+  });
+}
 const say = (m: Mark) => `${countryName(m.code)}: ${m.look === "pick" ? "your pick" : m.look === "miss" ? "wrong" : m.look === "disputed" ? "disputed" : LEVELS[Number(m.look.at(-1))]}`;
 
-export function WorldMap({ wing, marks, stage, view, wide, onClick }: { wing: Wing; marks: Mark[]; stage: { w: number; h: number }; view: Box; wide: boolean; onClick?: (code: string) => void }) {
+export function WorldMap({ wing, marks, stage, view, wide, onClick, frame, tags }: { wing: Wing; marks: Mark[]; stage: { w: number; h: number }; view: Box; wide: boolean; onClick?: (code: string) => void; /** What to keep in view, when it is not simply what is marked. */ frame?: string[]; tags?: Tag[] }) {
   // While countries can be clicked, the whole world stays in view.
-  const codes = onClick ? "" : marks.map((m) => m.code).join();
-  const cam = useMemo(() => camera(codes ? codes.split(",") : [], stage, view, wide), [codes, stage.w, stage.h, view.x, view.y, view.w, view.h, wide]);
+  const codes = onClick ? "" : (frame ?? marks.map((m) => m.code)).join();
+  const cam = useMemo(() => camera(codes ? codes.split(",") : [], stage, view, wide, !!tags), [codes, stage.w, stage.h, view.x, view.y, view.w, view.h, wide]);
   const land = useRef<HTMLCanvasElement>(null), rest = useRef<HTMLCanvasElement>(null), mine = useRef<HTMLCanvasElement>(null), over = useRef<HTMLCanvasElement>(null);
   const [aim, setAim] = useState<string | null>(null);
   const at = (e: MouseEvent) => {
@@ -170,6 +205,7 @@ export function WorldMap({ wing, marks, stage, view, wide, onClick }: { wing: Wi
     marks.filter((m) => m.mine).forEach((m) => paintMark(c, m));
   }, [marks]);
 
+  const labels = useMemo(() => (tags ? place(tags, cam, view) : []), [tags, cam]);
   const scale = (cam.zoom * map.cell) / P;
   const size = { width: COLS * P, height: ROWS * P };
   return (
@@ -185,6 +221,7 @@ export function WorldMap({ wing, marks, stage, view, wide, onClick }: { wing: Wi
         <canvas class="over" ref={over} {...size} />
         <canvas class="mine" ref={mine} {...size} />
       </div>
+      {labels.map((t) => t.on && <span key={t.code} class={`share-tag ${t.look}`} style={{ left: `${Math.round(t.x)}px`, top: `${Math.round(t.y)}px` }}>{t.text}</span>)}
     </div>
   );
 }

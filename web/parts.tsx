@@ -1,6 +1,14 @@
-import type { Guess } from "../shared/engine";
+import type { Guess, Round } from "../shared/engine";
 import type { Wing } from "../shared/schema";
 import type { Mark } from "./WorldMap";
+
+export const WING: Record<Wing, { name: string; emoji: string }> = {
+  animals: { name: "Animal", emoji: "🦊" },
+  plants: { name: "Plant", emoji: "🌱" },
+  earth: { name: "Earth", emoji: "💎" },
+  gone: { name: "Gone", emoji: "🐚" },
+  invaders: { name: "Invader", emoji: "🦠" },
+};
 
 /** One shape and color for each kind of answer, on chips, the map and the score card. */
 const SHAPE: Record<string, string> = {
@@ -15,6 +23,7 @@ export const Shape = ({ look }: { look: string }) => <svg class={`shape ${look}`
 export const lookOf = (g: Guess): Mark["look"] => (g.kind === "found" ? (`level${g.level}` as Mark["look"]) : g.kind);
 
 export type Mood = "waiting" | "playing" | "done" | "sad";
+export const moodOf = (r: Round, current: boolean): Mood => (r.status !== "open" ? (r.score ? "done" : "sad") : current ? "playing" : "waiting");
 export function Whereling({ wing, mood, score = 0 }: { wing: Wing; mood: Mood; score?: number }) {
   const file = mood === "waiting" ? `${wing}-waiting` : mood === "sad" ? `${wing}-lost` : wing;
   const shine = mood === "done" ? (score >= 100 ? "gold" : score >= 40 ? "bright" : "") : "";
@@ -24,4 +33,13 @@ export function Whereling({ wing, mood, score = 0 }: { wing: Wing; mood: Mood; s
 /** Marks a pick that can be changed. */
 export const Pencil = () => (
   <svg class="pencil" viewBox="0 0 8 8" aria-hidden="true" shape-rendering="crispEdges"><path d="M5 0h2v1h1v2H7v1H6v1H5v1H4v1H3v1H0V5h1V4h1V3h1V2h1V1h1z" fill="currentColor" /></svg>
+);
+
+/** The trophy that stands for the score list, drawn in the same blocks as the characters. */
+const TROPHY = ["..############..", "..#aabbbbbbcc#..", "###aabbbbbbcc###", "#.#aabbbbbbcc#.#", "#.#aabbbbbbcc#.#", "#.#aabbbbbbcc#.#", ".##aabbbbbbcc##.", "...#aabbbbcc#...", "....#abbbcc#....", ".....##bc##.....", "......#bc#......", "......#bc#......", ".....#abbc#.....", "....########....", "....#abbbbc#....", "....########...."];
+const METAL: Record<string, string> = { "#": "#7a4a08", a: "#fff3b0", b: "#ffd23f", c: "#e0982a" };
+export const Trophy = () => (
+  <svg class="trophy" viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges">
+    {TROPHY.flatMap((row, y) => [...row.matchAll(/(.)\1*/g)].filter((m) => m[1] !== ".").map((m) => <rect x={m.index} y={y} width={m[0].length} height="1" fill={METAL[m[1]!]} />))}
+  </svg>
 );

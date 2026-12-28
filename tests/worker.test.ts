@@ -121,3 +121,58 @@ test("bad requests are refused", async () => {
   assert.equal((await go("nothing")).status, 404);
   assert.equal((await go("guess", { day: t.day, id, code: "KE" })).status, 410);
 });
+
+/** Plays the whole day with right answers in the first `good` rounds. */
+async function finish(go: ReturnType<typeof client>, good: number) {
+  let { data } = await go("today");
+  for (const [i, r] of data.rounds.entries()) {
+    const id = r.question.id;
+    data = (await go("submit", { day: data.day, id, codes: i < good ? [answers(id).countries[0]!.code, ...wrong(id).slice(0, 2)] : wrong(id) })).data;
+  }
+  return data;
+}
+test("the scores and what others said wait until the day is finished", async () => {
+  clock = Date.parse("2027-02-01T12:00:00Z");
+  const go = client();
+  const { data: t } = await go("today");
+  assert.equal((await go(`board?day=${t.day}`)).status, 403);
+  await go("submit", { day: t.day, id: t.rounds[0].question.id, codes: wrong(t.rounds[0].question.id) });
+  assert.equal((await go(`board?day=${t.day}`)).status, 403);
+  assert.equal((await go("sign", { day: t.day, initials: "ABC" })).status, 403);
+  assert.equal((await go("board?day=x")).status, 400);
+  await finish(go, 0);
+  assert.equal((await go(`board?day=${t.day}`)).status, 200);
+});
+test("the board lists the day's best, and counts every player once", async () => {
+  clock = Date.parse("2027-02-02T12:00:00Z");
+  const people = Array.from({ length: 12 }, client);
+  const done = [];
+  for (const [i, go] of people.entries()) { clock += 1000; done.push(await finish(go, i % 6)); }
+  const day = done[0].day;
+  // Six copies of the last round at once still count once.
+  const last = client();
+  let { data: t } = await last("today");
+  for (const r of t.rounds.slice(0, 4)) await last("submit", { day, id: r.question.id, codes: wrong(r.question.id) });
+  await Promise.all(Array.from({ length: 6 }, () => last("submit", { day, id: t.rounds[4].question.id, codes: wrong(t.rounds[4].question.id) })));
+  for (const [i, go] of people.entries()) assert.equal((await go("sign", { day, initials: `AA${"ABCDEFGHIJKL"[i]}` })).status, 200);
+  const { data: b } = await people[5]!(`board?day=${day}`);
+  assert.equal(b.players, 13);
+  assert.equal(b.top.length, 10);
+  assert.deepEqual(b.top.map((r: any) => r.score), done.map((d) => d.score).sort((x, y) => y - x).slice(0, 10));
+  assert.deepEqual(b.top.slice(0, 2).map((r: any) => [r.initials, r.me]), [["AAF", true], ["AAL", false]], "of two equal scores, the earlier one is first");
+  assert.equal(b.me.rank, 1);
+  assert.equal(b.me.beat, Math.floor((11 / 12) * 100));
+  assert.equal(b.average, Math.round(done.reduce((n, d) => n + d.score, 0) / 13));
+  const first = answers(t.rounds[0].question.id).countries[0]!.code;
+  assert.equal(b.rounds[0].picks[first], 10);
+  assert.equal((await last(`board?day=${day}`)).data.me.beat, 0);
+  assert.ok(!JSON.stringify(b).includes("player_id"));
+});
+test("initials are three clean letters, and stay as first written", async () => {
+  clock = Date.parse("2027-02-03T12:00:00Z");
+  const go = client();
+  const { day } = await finish(go, 1);
+  for (const bad of ["AB", "ABCD", "abc", "A1C", "ASS", 5, undefined]) assert.equal((await go("sign", { day, initials: bad })).status, 400, String(bad));
+  assert.equal((await go("sign", { day, initials: "MAT" })).data.me.initials, "MAT");
+  assert.equal((await go("sign", { day, initials: "TAM" })).data.me.initials, "MAT");
+});

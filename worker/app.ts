@@ -1,3 +1,4 @@
+import { boardOf, countsOf, initialsError, TOP, type Counts } from "../shared/board";
 import { isCountry } from "../shared/countries";
 import { dayOf, pickDay } from "../shared/daily";
 import { resume, RULES, submit, view, type Round } from "../shared/engine";
@@ -34,7 +35,13 @@ interface RunRow {
   score: number;
   finished: number;
   version: number;
+  initials: string | null;
 }
+const isDay = (d: unknown): d is string => typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d);
+/** Adds one player's counts to the day's. It runs in one batch with the save, and only if that save changed something, so nobody counts twice. */
+const TALLY = `INSERT INTO tallies (day, counts) SELECT ?1, ?2 WHERE changes() = 1
+  ON CONFLICT (day) DO UPDATE SET counts = (SELECT json_group_object(key, n) FROM (SELECT key, SUM(value) AS n FROM
+    (SELECT key, value FROM json_each(tallies.counts) UNION ALL SELECT key, value FROM json_each(excluded.counts)) GROUP BY key))`;
 
 export function createApp(specimens: Specimen[], now: () => number = Date.now) {
   const byId = new Map(specimens.map((s) => [s.id, s]));
@@ -71,7 +78,7 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
   }
 
   const loadRun = (db: D1Database, playerId: string, day: string) =>
-    db.prepare("SELECT rounds, score, finished, version FROM runs WHERE player_id = ? AND day = ?").bind(playerId, day).first<RunRow>();
+    db.prepare("SELECT rounds, score, finished, version, initials FROM runs WHERE player_id = ? AND day = ?").bind(playerId, day).first<RunRow>();
 
   const dayView = (day: string, set: Specimen[], rounds: Round[]) => ({
     day,
@@ -95,7 +102,7 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
   /** Scores one round. The version check makes a double tap or a second tab harmless. */
   async function play(env: Env, playerId: string, body: { day?: unknown; id?: unknown }, codes: string[]) {
     const { day, id } = body;
-    if (typeof day !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(day) || typeof id !== "string") throw new HttpError(400, "bad request");
+    if (!isDay(day) || typeof id !== "string") throw new HttpError(400, "bad request");
     for (let attempt = 0; attempt < 4; attempt++) {
       const run = await loadRun(env.DB, playerId, day);
       // A run started before midnight can be finished after it. A new one must be for today.
@@ -107,30 +114,55 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
       if (rounds[i]!.status !== "open") return dayView(day, set, rounds);
       rounds[i] = submit(set[i]!, rounds[i]!, codes);
       const next = dayView(day, set, rounds);
-      const saved = run
-        ? await env.DB.prepare("UPDATE runs SET rounds = ?, score = ?, finished = ?, version = version + 1 WHERE player_id = ? AND day = ? AND version = ?")
-            .bind(JSON.stringify(rounds), next.score, Number(next.finished), playerId, day, run.version)
-            .run()
-        : await env.DB.prepare("INSERT OR IGNORE INTO runs (player_id, day, rounds, score, finished) VALUES (?, ?, ?, ?, ?)")
-            .bind(playerId, day, JSON.stringify(rounds), next.score, Number(next.finished))
-            .run();
-      if (saved.meta.changes) return next;
+      const save = run
+        ? env.DB.prepare("UPDATE runs SET rounds = ?, score = ?, finished = ?, finished_at = ?, version = version + 1 WHERE player_id = ? AND day = ? AND version = ?")
+            .bind(JSON.stringify(rounds), next.score, Number(next.finished), next.finished ? now() : null, playerId, day, run.version)
+        : env.DB.prepare("INSERT OR IGNORE INTO runs (player_id, day, rounds, score, finished, finished_at) VALUES (?, ?, ?, ?, ?, ?)")
+            .bind(playerId, day, JSON.stringify(rounds), next.score, Number(next.finished), next.finished ? now() : null);
+      const [saved] = await env.DB.batch(next.finished ? [save, env.DB.prepare(TALLY).bind(day, JSON.stringify(countsOf(rounds)))] : [save]);
+      if (saved!.meta.changes) return next;
     }
     throw new HttpError(409, "Please try again.");
   }
 
+  /** Scores and answers from everyone, but only for a player who has finished the day. */
+  async function board(env: Env, playerId: string | null, day: unknown) {
+    if (!isDay(day)) throw new HttpError(400, "bad request");
+    const run = playerId && (await loadRun(env.DB, playerId, day));
+    if (!run || !run.finished) throw new HttpError(403, "Finish the five first.");
+    const [tally, top] = await env.DB.batch<any>([
+      env.DB.prepare("SELECT counts FROM tallies WHERE day = ?").bind(day),
+      env.DB.prepare("SELECT player_id, initials, score FROM runs WHERE day = ? AND initials IS NOT NULL ORDER BY score DESC, finished_at LIMIT ?").bind(day, TOP),
+    ]);
+    const counts: Counts = tally!.results[0] ? JSON.parse(tally!.results[0].counts) : {};
+    const rows = top!.results.map((r) => ({ initials: r.initials as string, score: r.score as number, me: r.player_id === playerId }));
+    return boardOf(counts, JSON.parse(run.rounds).length, rows, { initials: run.initials, score: run.score });
+  }
+
+  /** Puts three letters beside a finished score, once. */
+  async function sign(env: Env, playerId: string | null, body: Record<string, unknown>) {
+    const bad = initialsError(body.initials);
+    if (bad) throw new HttpError(400, bad);
+    if (!isDay(body.day)) throw new HttpError(400, "bad request");
+    if (playerId)
+      await env.DB.prepare("UPDATE runs SET initials = ? WHERE player_id = ? AND day = ? AND finished = 1 AND initials IS NULL").bind(body.initials, playerId, body.day).run();
+    return board(env, playerId, body.day);
+  }
+
   async function route(req: Request, env: Env): Promise<Response> {
-    const path = new URL(req.url).pathname;
+    const { pathname: path, searchParams } = new URL(req.url);
     if (req.method === "GET" && path === "/api/today") return json(await today(env, await known(req, env.DB)));
-    if (req.method === "POST" && path === "/api/submit") {
+    if (req.method === "GET" && path === "/api/board") return json(await board(env, await known(req, env.DB), searchParams.get("day")));
+    if (req.method === "POST" && (path === "/api/submit" || path === "/api/sign")) {
       if (!req.headers.get("content-type")?.startsWith("application/json")) throw new HttpError(415, "send JSON");
       const body = (await req.json().catch(() => null)) as Record<string, unknown> | null;
       if (!body || typeof body !== "object") throw new HttpError(400, "bad request");
       const playerId = await known(req, env.DB);
+      if (path === "/api/sign") return json(await sign(env, playerId, body));
       const codes = body.codes;
       if (!Array.isArray(codes) || codes.length !== RULES.picks || new Set(codes).size !== codes.length || !codes.every(isCountry)) throw new HttpError(400, `Pick ${RULES.picks} different countries.`);
       if (playerId) return json(await play(env, playerId, body, codes));
-      if (typeof body.day !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(body.day)) throw new HttpError(400, "bad request");
+      if (!isDay(body.day)) throw new HttpError(400, "bad request");
       if (body.day !== dayOf(now())) throw new HttpError(409, "That day is over.");
       if (!(await setFor(body.day, env)).some((s) => s.id === body.id)) throw new HttpError(404, "That specimen is not in this set.");
       const fresh = await join(env.DB);

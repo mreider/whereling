@@ -139,12 +139,47 @@ async function play(browser, viewport, calm) {
       await page.keyboard.press("Enter");
     }
   }
-  await page.waitForSelector(".end");
-  assert.equal(Number(await page.textContent(".end h1")), expected);
-  await onScreen(".end h1", ".card", ".end .share");
+  // The day is over: sign it by typing three letters, with a slip on the way.
+  await page.waitForSelector(".sign");
+  await page.waitForFunction((n) => Number(document.querySelector(".sum").firstChild.textContent) === n, expected, { timeout: 4000 });
+  await page.waitForTimeout(300);
+  await onScreen(".reel", ".sign h1", ".sum", ".cells", ".pad", ".pad button:last-child", ".skip");
+  assert.equal(await page.locator(".shares, .rows").count(), 0);
+  for (const k of ["a", "s", "s", "Enter"]) await page.keyboard.press(k);
+  assert.equal(await page.textContent(".oops"), "Try other letters.");
+  for (const k of ["Backspace", "Backspace", "b", "c"]) await page.keyboard.press(k);
+  await focused(".pad .fin");
+  await page.keyboard.press("Enter");
+  await page.waitForSelector(".row.me");
+  await page.waitForTimeout(calm ? 0 : 2300); // the row lands
+  assert.match(await page.textContent(".row.me"), new RegExp(`ABC \\(you\\)${expected}$`));
+  await onScreen(".list h1", ".row", ".row.me", ".list .facts", ".end .share", ".soon");
+  // Coming back shows the scores at once, and nothing to play.
+  await page.reload();
+  await page.waitForSelector(".row.me");
+  assert.equal(await page.locator(".sign, #country").count(), 0);
+  if (calm) assert.equal(await page.locator(".bar .run").count(), 0, "nothing moves on by itself with reduced motion");
+  else if (viewport.width === 1280) {
+    await page.waitForSelector(".answer", { timeout: 14_000 }); // it goes round by itself
+    await page.click(".pace");
+    assert.equal(await page.locator(".bar .run").count(), 0);
+  }
+  for (let i = 1; i <= 5; i++) {
+    await page.click(`.reel button:nth-of-type(${i + 1})`);
+    await page.waitForFunction(() => { const l = [...document.querySelectorAll(".shares li")]; return l.length > 2 && l.every((x) => x.classList.contains("lit")); }, null, { timeout: 9000 });
+    await onScreen(".answer h1", ".still", ".answer .facts", ".shares", ".shares li:last-child", ".end .all");
+    assert.equal(await page.locator(".shares .mine-too").count(), 3, "it shows the player's own answers");
+  }
+  await page.click(".end .all");
+  await page.waitForSelector("dialog[open] .yours");
+  await page.keyboard.press("Escape");
+  await page.waitForSelector("dialog", { state: "detached" });
+  await page.keyboard.press("ArrowRight"); // round to the scores again
+  await page.waitForSelector(".list");
   assert.deepEqual(await page.$$eval("img", (l) => l.filter((i) => !i.naturalWidth).map((i) => i.src)), []);
   assert.deepEqual(errors, []);
-  await page.click(".foot button");
+  if (viewport.height > 430) await page.click(".foot button");
+  else await page.evaluate(() => { location.hash = "#about"; location.reload(); });
   await page.waitForSelector("dialog.about[open]");
   assert.match(await page.textContent(".about .version"), /^Version \d+\.\d+\.\d+$/);
   await page.keyboard.press("Escape");

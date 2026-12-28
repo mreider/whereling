@@ -16,7 +16,7 @@ export const Key = ({ lit }: { lit?: number }) => (
 );
 
 /** A number that runs up to its new value. */
-function Count({ to }: { to: number }) {
+export function Count({ to }: { to: number }) {
   const [n, set] = useState(to);
   useEffect(() => {
     if (still() || n === to) return set(to);
@@ -32,8 +32,8 @@ function Count({ to }: { to: number }) {
 }
 
 /** Throws pixels from one thing to another. More points, more pixels. */
-function fly(from: Element | null, to: Element | null, points: number, color: string) {
-  const layer = from?.closest<HTMLElement>(".show");
+export function fly(from: Element | null, to: Element | null, points: number, color: string) {
+  const layer = from?.closest<HTMLElement>(".show, .end");
   if (!layer || !to || !points || still()) return;
   const o = layer.getBoundingClientRect(), a = from!.getBoundingClientRect(), b = to.getBoundingClientRect();
   const count = Math.min(26, 4 + Math.round(points / 5));

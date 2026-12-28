@@ -10,6 +10,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 - A right country scores by how surprising it is: Familiar 5, Lesser known 15, Surprising 40, Astonishing 100. A disputed one earns 5. A wrong one earns nothing and takes nothing away. Naming every country there is earns 25 extra.
 - Then comes the **showcase**: each card opens with its level and points, the points fly into the character, and then up into the day's total. After it, the map shows every answer, with a key to the colors, and the character tells a fact.
 - The game never says how many countries there are.
+- When the day is done, the player signs with three initials and sees the day's ten best scores. Then the screen goes round by itself, darker than the game: the scores, then each answer, where countries light up with the share of players who named them. Coming back later the same day shows only this.
 - One spot at the bottom always holds the next step: type box, Submit, "Where else?" (or "So where?" with none right, "Tell me more" with all found), Next.
 - The picture sharpens with each pick, whether right or wrong: 40, 60, then 96 pixels wide, always recognizable, and full detail on the map screen.
 - Five small characters, the **wherelings**, show progress along the top. The current one asks the question in a speech bubble, then tells the fact.
@@ -21,9 +22,10 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `shared/schema.ts` | The shape of a record, and most content rules |
 | `shared/daily.ts` | Picks each day's set |
 | `shared/countries.ts` | Country names, aliases, territories, search |
-| `worker/app.ts` | The API: `GET /api/today`, `POST /api/submit` |
+| `shared/board.ts` | The high scores, the counts of what everyone answered, and which answers the end of the day shows |
+| `worker/app.ts` | The API: `GET /api/today`, `POST /api/submit`, `GET /api/board`, `POST /api/sign` |
 | `migrations/` | D1 tables. Add new files, never edit an applied one |
-| `web/App.tsx` | All screens. `Showcase`, `Picture`, `WorldMap`, `CountryInput` and `About` sit beside it, and `parts.tsx` holds the shapes and characters |
+| `web/App.tsx` | All screens. `End` (scores and the tour of answers), `More`, `Showcase`, `Picture`, `WorldMap`, `CountryInput` and `About` sit beside it, and `parts.tsx` holds the shapes and characters |
 | `web/style.css` | All styling. The colors and fonts are variables at the top |
 | `web/solo.ts` | Runs the whole game in the browser for playtests |
 | `content/specimens/<wing>/<id>.json` | The questions and answers |
@@ -33,11 +35,11 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `content/SOURCES.md` | Which sources may be used and why. Read it before adding content |
 
 ## Must stay true
-1. **Answers stay on the server until a round ends.** `question()` in `shared/engine.ts` is all a player gets before that. Picture credits wait too, because file names give places away. Never deploy the solo build as the game: it contains every answer.
+1. **Answers stay on the server until a round ends.** `question()` in `shared/engine.ts` is all a player gets before that. Scores and what others answered wait until all five are done. Picture credits wait too, because file names give places away. Never deploy the solo build as the game: it contains every answer.
 2. **`DAILY_SEED` is secret.** The repo is public, so the seed is the only thing hiding which question comes next. It is set in Cloudflare and nobody has a copy. Changing it only reorders future days.
 3. **Nothing that forbids commercial use.** No non-commercial data or pictures. IUCN and Mindat may be linked, never copied.
 4. **Every country needs a source.** Surprising and Astonishing ones also need a `why`. Where sources disagree, mark it `disputed`.
-5. **Looking costs no database write.** A player is saved when they first submit, and each round is one write. The free daily allowance is shared with other sites on the account.
+5. **Looking costs no database write.** A player is saved when they first submit, and each round is one write. The last round adds one to the `tallies` row of the day, and signing is one more. Statistics are read from that row: never count all the runs. The free daily allowance is shared with other sites on the account.
 6. **Little text on screen.** One question, one short tag, one fact. Everything else goes behind "Read more", which follows the fact and starts with the player's own answers. It should be playable without instructions. The tag says what counts, in plain words that end in "count": "Zoos don't count", never "Not in zoos" or a fun fact.
 7. **Our own words and look.** Do not borrow terms, layout or code from other geography games.
 8. **Works for everyone.** Keyboard only, screen readers, reduced motion, and never color alone: each level also has a shape and a map pattern.

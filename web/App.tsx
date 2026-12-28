@@ -1,22 +1,17 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import { countryName, type Choice } from "../shared/countries";
-import { bonus, found, LEVELS, RULES, type Reveal, type Round, type RoundView } from "../shared/engine";
+import { bonus, RULES, type RoundView } from "../shared/engine";
 import type { Wing } from "../shared/schema";
 import { About, Foot } from "./About";
 import type { Api, DayView } from "./api";
 import { CountryInput, hasMouse } from "./CountryInput";
-import { lookOf, Pencil, Shape, Whereling, type Mood } from "./parts";
+import { End } from "./End";
+import { More } from "./More";
+import { lookOf, moodOf, Pencil, Shape, Whereling, WING } from "./parts";
 import { Picture } from "./Picture";
 import { Key, Showcase, wordOf } from "./Showcase";
-import { WorldMap, type Box, type Mark } from "./WorldMap";
+import { useGap, WorldMap, type Mark } from "./WorldMap";
 
-const WING: Record<Wing, { name: string; emoji: string }> = {
-  animals: { name: "Animal", emoji: "🦊" },
-  plants: { name: "Plant", emoji: "🌱" },
-  earth: { name: "Earth", emoji: "💎" },
-  gone: { name: "Gone", emoji: "🐚" },
-  invaders: { name: "Invader", emoji: "🦠" },
-};
 /** The visible part of the window. On phones this shrinks when the keyboard opens. */
 function useStage() {
   const read = () => {
@@ -36,8 +31,6 @@ function useStage() {
   }, []);
   return s;
 }
-
-const moodOf = (r: Round, current: boolean): Mood => (r.status !== "open" ? (r.score ? "done" : "sad") : current ? "playing" : "waiting");
 
 export function App({ api }: { api: Api }) {
   const stage = useStage();
@@ -89,7 +82,7 @@ export function App({ api }: { api: Api }) {
       {view ? (
         <Play key={view.question.id} view={view} at={at} day={day} api={api} stage={stage} size={size} onDay={setDay} onHidden={setHidden} onNext={next} upNext={day.rounds.find((r) => r.round.status === "open")?.question.wing} />
       ) : (
-        <End day={day} api={api} stage={stage} onReload={start} />
+        <End key={day.day} day={day} api={api} stage={stage} onReload={start} />
       )}
       <Foot onAbout={() => setAbout(true)} />
       {about && <About onClose={() => setAbout(false)} />}
@@ -215,20 +208,7 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
     return [...rest, ...mine];
   }, [round, picks, showing]);
 
-  // The gap the layout leaves free is where the camera points.
-  const gap = useRef<HTMLDivElement>(null);
-  const [box, setBox] = useState<Box>({ x: 0, y: stage.h * 0.3, w: stage.w, h: stage.h * 0.4 });
-  useLayoutEffect(() => {
-    const el = gap.current!;
-    const measure = () => {
-      const r = el.getBoundingClientRect(), o = el.closest(".stage")!.getBoundingClientRect();
-      setBox({ x: r.x - o.x, y: r.y - o.y, w: r.width, h: r.height });
-    };
-    measure();
-    const seen = new ResizeObserver(measure);
-    seen.observe(el);
-    return () => seen.disconnect();
-  }, [showing, size, stage.w, stage.h]);
+  const [gap, box] = useGap(stage, [showing, size]);
 
   return (
     <>
@@ -279,101 +259,3 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
   );
 }
 
-/** Everything else there is to know, one tap away. */
-function More({ view, reveal, onClose }: { view: RoundView; reveal: Reveal; onClose: () => void }) {
-  const { question: q, round } = view;
-  const box = useRef<HTMLDialogElement>(null);
-  useEffect(() => box.current!.showModal(), []);
-  const mine = new Set(found(round).map((g) => g.code));
-  const reason = (g: Round["guesses"][number]) =>
-    g.kind === "found" ? reveal.countries.find((c) => c.code === g.code)?.why
-    : g.kind === "disputed" ? reveal.disputed.find((c) => c.code === g.code)?.why
-    : reveal.ruledOut.find((c) => c.code === g.code)?.why ?? "We found no record of it there.";
-  const pic = reveal.image;
-  return (
-    <dialog ref={box} class="more" aria-labelledby="more-title" onClose={onClose} onClick={(e) => e.target === box.current && box.current!.close()}>
-      <div>
-        <button class="info close" aria-label="Close" onClick={() => box.current!.close()}>×</button>
-        <h2 id="more-title">{q.name}{q.scientific && <i>{q.scientific}</i>}</h2>
-        <section class="yours">
-          <h3>Your answers</h3>
-          <ul>
-            {round.guesses.map((g) => (
-              <li class={lookOf(g)}><Shape look={lookOf(g)} /><p><b>{countryName(g.code)}</b> <em>{wordOf(g)}{g.points ? ` +${g.points}` : ""}</em>{reason(g) && <span>{reason(g)}</span>}</p></li>
-            ))}
-          </ul>
-        </section>
-        <p>{reveal.story}</p>
-        {[4, 3, 2, 1].map((level) => {
-          const list = reveal.countries.filter((c) => c.level === level);
-          if (!list.length) return null;
-          return (
-            <section>
-              <h3 class={`level${level}`}><Shape look={`level${level}`} />{LEVELS[level]} {RULES.points[level]}</h3>
-              <ul>
-                {[...Map.groupBy(list, (c) => c.why ?? "")].map(([text, group]) => (
-                  <li>{group.map((c, i) => <>{i > 0 && ", "}<b class={mine.has(c.code) ? "mine" : ""}>{countryName(c.code)}</b></>)}{text && <> <span>{text}</span></>}</li>
-                ))}
-              </ul>
-            </section>
-          );
-        })}
-        {reveal.disputed.length > 0 && (
-          <section>
-            <h3 class="disputed"><Shape look="disputed" />Disputed</h3>
-            <ul>{[...Map.groupBy(reveal.disputed, (d) => d.why)].map(([text, group]) => <li><b>{group.map((d) => countryName(d.code)).join(", ")}</b> <span>{text}</span></li>)}</ul>
-          </section>
-        )}
-        <section>
-          <h3>Sources</h3>
-          <ul>
-            {reveal.sources.map((s) => <li><a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> <span>{s.license}</span></li>)}
-            <li>Picture: {pic.url ? <a href={pic.url} target="_blank" rel="noreferrer">{pic.credit}</a> : pic.credit}. <span>{pic.license}. Cropped, recolored and pixelated by us.</span></li>
-            <li>Map: Natural Earth. <span>Public domain. Countries are lit whole, territories included.</span></li>
-          </ul>
-        </section>
-      </div>
-    </dialog>
-  );
-}
-
-const SQUARE = ["", "🟦", "🟩", "🟪", "🟨"];
-function End({ day, api, stage, onReload }: { day: DayView; api: Api; stage: { w: number; h: number }; onReload: () => void }) {
-  const [copied, setCopied] = useState("");
-  const date = api.solo ? api.solo.label() : new Date(`${day.day}T00:00Z`).toLocaleDateString("en", { day: "numeric", month: "short", timeZone: "UTC" });
-  const share = async () => {
-    const rows = day.rounds.map((r) => WING[r.question.wing].emoji + r.round.guesses.map((g) => (g.level ? SQUARE[g.level] : g.kind === "disputed" ? "⬜" : "⬛")).join(""));
-    const text = [`Whereling, ${date}: ${day.score}`, ...rows, ...(api.solo ? [] : [location.origin])].join("\n");
-    try {
-      if (navigator.share && matchMedia("(pointer: coarse)").matches && !api.solo) await navigator.share({ text });
-      else {
-        await navigator.clipboard.writeText(text);
-        setCopied("Copied");
-      }
-    } catch (e) {
-      if ((e as Error).name !== "AbortError") setCopied("Could not copy");
-    }
-  };
-  return (
-    <>
-      <WorldMap wing="gone" marks={[]} stage={stage} view={{ x: 0, y: 0, w: stage.w, h: stage.h }} wide={false} />
-      <section class="end">
-        <div class="troupe">{day.rounds.map((r, i) => <span style={{ animationDelay: `${i * 0.16}s` }} class={moodOf(r.round, false)}><Whereling wing={r.question.wing} mood={moodOf(r.round, false)} score={r.round.score} /></span>)}</div>
-        <h1 aria-label={`${day.score} points`}>{day.score}</h1>
-        <div class="card">
-          <p>Whereling · {date}</p>
-          <ul>
-            {day.rounds.map((r) => (
-              <li aria-label={`${WING[r.question.wing].name}: ${r.round.score}`}>
-                <Whereling wing={r.question.wing} mood={moodOf(r.round, false)} />
-                {r.round.guesses.map((g) => <Shape look={lookOf(g)} />)}
-              </li>
-            ))}
-          </ul>
-        </div>
-        <button class="go share" onClick={share}>{copied || "Share"}</button>
-        {api.solo && <button class="go" onClick={() => { api.solo!.next(); onReload(); }}>Play set {api.solo.other()}</button>}
-      </section>
-    </>
-  );
-}

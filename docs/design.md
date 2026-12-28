@@ -6,8 +6,8 @@
 - **The points explain themselves.** Players could not tell what the colors meant, so the showcase opens each card with its level name and points, beside a key of all four. The key stays under the map.
 - **Naming, not picking.** Players type a country and the map lights up. A list or a clickable map would give answers away.
 - **Wrong answers teach.** After a round the map shows every country that counts, with one fact. "Read more", right after the fact, says why each of your answers was right or wrong, then lists every country and the sources.
-- **For curious adults, safe for kids.** No accounts, email, ads or free text. A random cookie remembers the player.
-- **Accepted weakness.** Clearing cookies allows another try, and answers can be looked up. So there will be no global leaderboard, only personal bests, percentiles and private groups.
+- **For curious adults, safe for kids.** No accounts, email, ads or free text, except three initials, and rude ones are refused. A random cookie remembers the player.
+- **Accepted weakness.** Clearing cookies allows another try, and answers can be looked up. The owner wanted a high score list anyway, like an old arcade machine. It lasts one day, holds three letters and is for fun. A false score is gone the next day.
 
 ## How it should feel
 A bright pixel world at night. Each wing has its own colors, in flat bands of sky, with a raised map made of blocks. A white speech bubble comes from the character whose round it is, and is the brightest thing on screen. Silkscreen for short labels, Press Start 2P for numbers and big buttons (Silkscreen's 4 looks like a 9), Atkinson Hyperlegible for everything people read. Nothing flashes.
@@ -20,6 +20,7 @@ A bright pixel world at night. Each wing has its own colors, in flat bands of sk
 | Surprising or Astonishing | The card glows, more pixels fly, and it stays a little longer |
 | Wrong | A red cross and a 0, and the character shakes its head |
 | All counted | The points fly up from the character into the day's total. A tap skips to here |
+| The day is done | An arcade machine nobody is playing. Three letters, then the player's five throw their points into the new row. The scores and the five answers take turns, dimmed and behind the lines of an old screen. A touch or a key takes over |
 | Map | The picture is sharp, the character tells a fact, and the other countries light up from west to east |
 
 ## Now: pilot
@@ -29,7 +30,7 @@ A bright pixel world at night. Each wing has its own colors, in flat bands of sk
 
 ## Next
 1. **Feedback on the pilot.** The owner plays it before more is built.
-2. **Full game.** A collection of everything found, with ranges that fill in over time. Themed sets. Past days, playable but unscored. A short review question on something already collected. "Better than X% today". Private boards joined by code. A recovery code to move devices. Delete my data. A credits page. A "this looks wrong" form with fixed choices.
+2. **Full game.** A collection of everything found, with ranges that fill in over time. Themed sets. Past days, playable but unscored. A short review question on something already collected. Private boards joined by code. A recovery code to move devices. Delete my data. A credits page. A "this looks wrong" form with fixed choices.
 3. **A year of days.** The owner wants a new game every day for a year. Five new questions a day would take 1,825 records. If a question may return after about four months, 600 are enough. We have 600. `pickDay` reshuffles each wing on its own, so the sets keep changing and a question never comes back too soon.
 4. **Two more sets of 150.** 30 more per wing each time, made the same way, for six months without a repeat. The 600 we have still need a person to read them before `review` becomes `checked`. A thing can return with a different question.
 5. **Launch.** The list below.
