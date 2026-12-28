@@ -202,7 +202,7 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
       <article class={`play ${showing ? "showing" : isOpen ? "" : "away"}`}>
         <header class="bubble" key={showing ? "fact" : "ask"} style={{ "--at": at - 2 }}>
           <h1 id="question" class={showing ? "unseen" : ""}>{q.question}</h1>
-          {showing ? <p class="fact">{reveal!.fact.text}</p> : <button class="tag" aria-expanded={rule} onClick={() => setRule(!rule)}>{q.tag}</button>}
+          {showing ? <p class="fact">{reveal!.fact.text} <button class="read" aria-label="Read more about your answers" aria-haspopup="dialog" onClick={() => setMore(true)}>Read more</button></p> : <button class="tag" aria-expanded={rule} onClick={() => setRule(!rule)}>{q.tag}</button>}
           {!showing && <p id="rule" class={rule ? "rule" : "unseen"}>{q.rule}</p>}
         </header>
         <Picture file={q.image.file} alt={q.image.alt} score={showing ? round.score : null} picks={isOpen ? picks.length : RULES.picks} done={showing} />
@@ -229,7 +229,6 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
         {isOpen && full && <button class="go submit" ref={submitButton} aria-disabled={busy} onKeyDown={(e) => e.repeat && e.preventDefault()} onClick={submit}>Submit</button>}
         {showing && (
           <div class="onward">
-            <button class="info" aria-label="Every country, sources and picture credit" onClick={() => setMore(true)}>i</button>
             <button class="go next" ref={nextButton} aria-label={upNext ? `Next: ${WING[upNext].name}` : "See your score"} onClick={onNext}>
               {upNext ? "Next" : "Your score"}
               {upNext && <Whereling wing={upNext} mood="done" />}
@@ -251,15 +250,25 @@ function More({ view, reveal, onClose }: { view: RoundView; reveal: Reveal; onCl
   const box = useRef<HTMLDialogElement>(null);
   useEffect(() => box.current!.showModal(), []);
   const mine = new Set(found(round).map((g) => g.code));
-  const missed = round.guesses.filter((g) => g.kind === "miss");
+  const reason = (g: Round["guesses"][number]) =>
+    g.kind === "found" ? reveal.countries.find((c) => c.code === g.code)?.why
+    : g.kind === "disputed" ? reveal.disputed.find((c) => c.code === g.code)?.why
+    : reveal.ruledOut.find((c) => c.code === g.code)?.why ?? "We found no record of it there.";
   const pic = reveal.image;
   return (
     <dialog ref={box} class="more" aria-labelledby="more-title" onClose={onClose} onClick={(e) => e.target === box.current && box.current!.close()}>
       <div>
         <button class="info close" aria-label="Close" onClick={() => box.current!.close()}>×</button>
         <h2 id="more-title">{q.name}{q.scientific && <i>{q.scientific}</i>}</h2>
+        <section class="yours">
+          <h3>Your answers</h3>
+          <ul>
+            {round.guesses.map((g) => (
+              <li class={lookOf(g)}><Shape look={lookOf(g)} /><p><b>{countryName(g.code)}</b> <em>{wordOf(g)}{g.points ? ` +${g.points}` : ""}</em>{reason(g) && <span>{reason(g)}</span>}</p></li>
+            ))}
+          </ul>
+        </section>
         <p>{reveal.story}</p>
-        {missed.map((g) => <p><b>Why not {countryName(g.code)}?</b> {reveal.ruledOut.find((c) => c.code === g.code)?.why ?? "We found no record of it there."}</p>)}
         {[4, 3, 2, 1].map((level) => {
           const list = reveal.countries.filter((c) => c.level === level);
           if (!list.length) return null;

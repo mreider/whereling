@@ -5,7 +5,7 @@
 - **Three picks, then submit.** The first version let players bank points or risk them. The second gave five tries, each scored at once. The owner asked for three picks that can be changed until they are submitted. The choice is now which three to send: safe countries or surprising ones. `npm run simulate` plays the rules at different skill levels: run it before changing points.
 - **The points explain themselves.** Players could not tell what the colors meant, so the showcase opens each card with its level name and points, beside a key of all four. The key stays under the map.
 - **Naming, not picking.** Players type a country and the map lights up. A list or a clickable map would give answers away.
-- **Wrong answers teach.** After a round the map shows every country that counts, with one fact. The "i" panel explains why a wrong guess was wrong and lists the sources.
+- **Wrong answers teach.** After a round the map shows every country that counts, with one fact. "Read more", right after the fact, says why each of your answers was right or wrong, then lists every country and the sources.
 - **For curious adults, safe for kids.** No accounts, email, ads or free text. A random cookie remembers the player.
 - **Accepted weakness.** Clearing cookies allows another try, and answers can be looked up. So there will be no global leaderboard, only personal bests, percentiles and private groups.
 

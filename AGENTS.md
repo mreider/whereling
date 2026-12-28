@@ -37,7 +37,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 3. **Nothing that forbids commercial use.** No non-commercial data or pictures. IUCN and Mindat may be linked, never copied.
 4. **Every country needs a source.** Surprising and Astonishing ones also need a `why`. Where sources disagree, mark it `disputed`.
 5. **Looking costs no database write.** A player is saved when they first submit, and each round is one write. The free daily allowance is shared with other sites on the account.
-6. **Little text on screen.** One question, one short tag, one fact. Everything else goes behind the "i" button. It should be playable without instructions. The tag says what counts, in plain words that end in "count": "Zoos don't count", never "Not in zoos" or a fun fact.
+6. **Little text on screen.** One question, one short tag, one fact. Everything else goes behind "Read more", which follows the fact and starts with the player's own answers. It should be playable without instructions. The tag says what counts, in plain words that end in "count": "Zoos don't count", never "Not in zoos" or a fun fact.
 7. **Our own words and look.** Do not borrow terms, layout or code from other geography games.
 8. **Works for everyone.** Keyboard only, screen readers, reduced motion, and never color alone: each level also has a shape and a map pattern.
 9. **Plain writing.** Short, simple sentences. No em dashes anywhere, in the game, docs or commits.

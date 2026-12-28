@@ -90,12 +90,13 @@ async function play(browser, viewport, calm) {
     await page.keyboard.press("Enter");
     await page.waitForSelector(".fact");
     await onScreen(".slots", ".showing .key");
-    await onScreen(".plate", ".fact", ".info", ".next");
+    await onScreen(".plate", ".fact", ".read", ".next");
     await focused(".next"); // Enter moves on
     if (i === 0) {
-      await page.focus(".info");
+      await page.focus(".read");
       await page.keyboard.press("Enter");
       await page.waitForSelector("dialog[open] h3");
+      assert.equal(await page.locator("dialog .yours li").count(), 3, "it starts with the player's own answers");
       await page.keyboard.press("Escape");
       await page.waitForSelector("dialog", { state: "detached" });
       await page.reload(); // progress survives
