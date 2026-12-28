@@ -1,0 +1,379 @@
+{
+  "id": "gorse",
+  "specimen": "gorse",
+  "wing": "invaders",
+  "name": "Gorse",
+  "scientific": "Ulex europaeus",
+  "question": "Where has gorse spread?",
+  "tag": "Western Europe doesn't count",
+  "rule": "Places outside Western Europe where it now lives wild.",
+  "countries": [
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JM",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HT",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It is at home in this part of the world.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It burns easily, but comes back fast: it sprouts again, and its seeds live through fire.",
+  "fact": {
+    "text": "Its yellow flowers smell of coconut.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ulex europaeus",
+      "url": "https://en.wikipedia.org/wiki/Ulex_europaeus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gorse",
+    "alt": "Yellow flowers on a spiny bush",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

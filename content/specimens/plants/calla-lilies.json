@@ -1,0 +1,153 @@
+{
+  "id": "calla-lilies",
+  "specimen": "calla-lilies",
+  "wing": "plants",
+  "name": "Calla lilies",
+  "scientific": "Zantedeschia",
+  "question": "Where do calla lilies grow wild?",
+  "tag": "Garden plants don't count",
+  "rule": "Any wild kind of calla lily, in its natural home. They are also called arum lilies.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "One kind grows this far to the north.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 4,
+      "why": "One kind grows this far to the north.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "AU",
+      "why": "It spreads like a weed here, but people brought it.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "story": "The white \"petal\" is really a leaf. The flowers are tiny, on the yellow stick in the middle.",
+  "fact": {
+    "text": "Calla lilies are not lilies. They belong to another family, the arums.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Zantedeschia",
+      "url": "https://en.wikipedia.org/wiki/Zantedeschia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Zantedeschia aethiopica",
+      "url": "https://en.wikipedia.org/wiki/Zantedeschia_aethiopica",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "calla-lilies",
+    "alt": "A white calla lily",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

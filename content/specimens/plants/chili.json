@@ -1,0 +1,284 @@
+{
+  "id": "chili",
+  "specimen": "chili",
+  "wing": "plants",
+  "name": "Chili pepper",
+  "scientific": "Capsicum annuum",
+  "question": "Where do chili peppers come from?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew. Countries that only farm it do not count.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "A tiny wild chili grows in Texas and Arizona.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "It grows wild on the north coast of South America.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "It grows wild on the north coast of South America.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "It grows wild on some of the country's Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "It grows wild on some of the country's Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AG",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KN",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DM",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LC",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VC",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GD",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IN",
+      "why": "It only came to Asia after 1492.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "story": "Chilies are eaten all over the world today, but until 1492 they grew only in the Americas. People in Mexico farmed them about 6,000 years ago.",
+  "fact": {
+    "text": "Birds cannot feel the heat of chilies, so they eat them and spread the seeds.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Capsicum annuum",
+      "url": "https://en.wikipedia.org/wiki/Capsicum_annuum",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Chili pepper",
+      "url": "https://en.wikipedia.org/wiki/Chili_pepper",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chili",
+    "alt": "Red chili peppers on a plant",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

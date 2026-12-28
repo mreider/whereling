@@ -1,0 +1,107 @@
+{
+  "id": "arctic-fox",
+  "specimen": "arctic-fox",
+  "wing": "animals",
+  "name": "Arctic fox",
+  "scientific": "Vulpes lagopus",
+  "question": "Where do Arctic foxes live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "Very few are left here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "Very few are left here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Greenland is part of the Kingdom of Denmark.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It is made for the cold: its winter coat is twice as long as its summer coat, and white as snow.",
+  "fact": {
+    "text": "The Arctic fox is the only land mammal that reached Iceland without people.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Arctic fox",
+      "url": "https://en.wikipedia.org/wiki/Arctic_fox",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "arctic-fox",
+    "alt": "An Arctic fox",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

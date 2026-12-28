@@ -1,0 +1,439 @@
+{
+  "id": "mile-a-minute",
+  "specimen": "mile-a-minute",
+  "wing": "invaders",
+  "name": "Mile-a-minute vine",
+  "scientific": "Mikania micrantha",
+  "question": "Where has the mile-a-minute vine spread?",
+  "tag": "The Americas don't count",
+  "rule": "Places outside the Americas where this vine (Mikania micrantha) now grows wild.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "It covers more than a fifth of Chitwan National Park.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "People here have tried to keep it away from tea plants.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AU",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DM",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TV",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "VU",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "This is in the Americas.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It climbs over other plants, even trees. It does best in warm, wet places.",
+  "fact": {
+    "text": "One stalk can make up to 40,000 seeds in a season.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Mikania%20micrantha",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mikania micrantha",
+      "url": "https://en.wikipedia.org/wiki/Mikania_micrantha",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mile-a-minute",
+    "alt": "A vine with heart-shaped leaves",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

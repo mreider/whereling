@@ -1,0 +1,421 @@
+{
+  "id": "palm-weevil",
+  "specimen": "palm-weevil",
+  "wing": "invaders",
+  "name": "Red palm weevil",
+  "scientific": "Rhynchophorus ferrugineus",
+  "question": "Where has the red palm weevil spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside South and Southeast Asia where it now lives wild.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "It has been confirmed here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "It arrived in 2022, and has spread to much of the country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "These records are probably of other weevils.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "These records are probably of other weevils.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "These records are probably of other weevils.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "These records are probably of other weevils.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "These records are probably of other weevils.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "why": "These records are probably of other weevils.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "why": "These records are probably of other weevils.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VU",
+      "why": "These records are probably of other weevils.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IN",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It was reported in California, but it was a different weevil.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Its larvae eat their way through palm trunks, and can kill the tree.",
+  "fact": {
+    "text": "In parts of Southeast Asia, people eat the larvae as a treat.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rhynchophorus ferrugineus",
+      "url": "https://en.wikipedia.org/wiki/Rhynchophorus_ferrugineus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "palm-weevil",
+    "alt": "A rust-red beetle with a long snout",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

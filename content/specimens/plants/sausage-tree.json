@@ -1,0 +1,324 @@
+{
+  "id": "sausage-tree",
+  "specimen": "sausage-tree",
+  "wing": "plants",
+  "name": "Sausage tree",
+  "scientific": "Kigelia africana",
+  "question": "Where does the sausage tree grow wild?",
+  "tag": "Planted trees don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "It grows wild as far west as here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 3,
+      "why": "It grows wild as far west as here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "It grows wild as far north as here.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ST",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The flowers smell bad at night, and that brings the bats that carry their pollen.",
+  "fact": {
+    "text": "Its fruits look like sausages, and can be 60 cm long and weigh 12 kg.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kigelia",
+      "url": "https://en.wikipedia.org/wiki/Kigelia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sausage-tree",
+    "alt": "Long fruits hanging from a sausage tree",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

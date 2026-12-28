@@ -1,0 +1,81 @@
+{
+  "id": "sloth-bear",
+  "specimen": "sloth-bear",
+  "wing": "animals",
+  "name": "Sloth bear",
+  "scientific": "Melursus ursinus",
+  "question": "Where do sloth bears live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "Only in the warmer south.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "BD",
+      "why": "It has died out here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It eats fruit, ants and termites, and lives only in and around India.",
+  "fact": {
+    "text": "A sloth bear can smell grubs almost a meter under the ground.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sloth bear",
+      "url": "https://en.wikipedia.org/wiki/Sloth_bear",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sloth-bear",
+    "alt": "A shaggy black sloth bear",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

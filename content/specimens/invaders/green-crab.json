@@ -1,0 +1,262 @@
+{
+  "id": "green-crab",
+  "specimen": "green-crab",
+  "wing": "invaders",
+  "name": "Green crab",
+  "scientific": "Carcinus maenas",
+  "question": "Where has the European green crab spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside Europe and North Africa where it now lives wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It was first found near Cape Town in 1983.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "It has spread along the coast.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "A close relative, or a mix of the two, lives here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It has been recorded here, but not shown to stay.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "It has been recorded here, but not shown to stay.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "It has been recorded here, but not shown to stay.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It has been recorded here, but not shown to stay.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "It has been recorded here, but not shown to stay.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "It has been recorded here, but not shown to stay.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "It is not here. The government works to keep it out.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It crossed the oceans on ships and with shellfish. It eats clams that people want to catch.",
+  "fact": {
+    "text": "Some people fight it by eating it. There is even a green crab cookbook.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Carcinus%20maenas",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Carcinus maenas",
+      "url": "https://en.wikipedia.org/wiki/Carcinus_maenas",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "green-crab",
+    "alt": "A green crab with a jagged shell",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

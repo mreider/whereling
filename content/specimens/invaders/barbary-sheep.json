@@ -1,0 +1,164 @@
+{
+  "id": "barbary-sheep",
+  "specimen": "barbary-sheep",
+  "wing": "invaders",
+  "name": "Barbary sheep",
+  "scientific": "Ammotragus lervia",
+  "question": "Where have Barbary sheep been brought?",
+  "tag": "North Africa doesn't count",
+  "rule": "Places outside North Africa where it now lives wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "why": "Some live in the dry southwest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "why": "Some were let go here in 1970, to be hunted.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "HR",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "MA",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "This is part of its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is rare at home in North Africa. In Texas, 42 were let go in the 1950s to bring in hunters.",
+  "fact": {
+    "text": "It can get all the water it needs from its food, but it likes to roll in water when it can.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Barbary sheep",
+      "url": "https://en.wikipedia.org/wiki/Barbary_sheep",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "barbary-sheep",
+    "alt": "A sandy brown sheep with big curved horns",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,586 @@
+{
+  "id": "leopard",
+  "specimen": "leopard",
+  "wing": "animals",
+  "name": "Leopard",
+  "scientific": "Panthera pardus",
+  "question": "Where do leopards live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, even if only a few remain. Snow leopards and clouded leopards are different animals.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "The Amur leopard, one of the rarest cats, lives in the far east.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "The island has its own kind of leopard.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "Persian leopards live in the mountains.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Persian leopards live in the mountains.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "A few Persian leopards live in the Caucasus mountains.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "A few Persian leopards live in the Caucasus mountains.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "Only about 100 Arabian leopards are left, all in these two countries.",
+      "sources": [
+        "mdd",
+        "w2",
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "Only about 100 Arabian leopards are left, all in these two countries.",
+      "sources": [
+        "mdd",
+        "w2",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EG",
+      "why": "One killed here in 2014 was the first seen in the area for 65 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "It may have died out here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "It is thought to have died out here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "One source says it has died out here, another recorded it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GM",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LS",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Leopards can live almost anywhere, from rainforest to dry plains and mountains.",
+  "fact": {
+    "text": "Black panthers are not a separate animal. In Africa and Asia, they are dark leopards.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Leopard",
+      "url": "https://en.wikipedia.org/wiki/Leopard",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Arabian leopard",
+      "url": "https://en.wikipedia.org/wiki/Arabian_leopard",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "leopard",
+    "alt": "A leopard",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

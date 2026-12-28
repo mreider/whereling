@@ -1,0 +1,306 @@
+{
+  "id": "clawed-frog",
+  "specimen": "clawed-frog",
+  "wing": "invaders",
+  "name": "African clawed frog",
+  "scientific": "Xenopus laevis",
+  "question": "Where has the African clawed frog spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside its home in Africa where it now lives wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "ZA",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "why": "It is at home in Africa.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Laboratories keep it, and some got out. In Wales they have moved up to 2 km from pond to pond.",
+  "fact": {
+    "text": "It has no tongue, so it stuffs food into its mouth with its hands.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Xenopus%20laevis",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: African clawed frog",
+      "url": "https://en.wikipedia.org/wiki/African_clawed_frog",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "clawed-frog",
+    "alt": "A flat gray frog with long back toes",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

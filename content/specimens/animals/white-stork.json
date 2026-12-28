@@ -1,0 +1,136 @@
+{
+  "id": "white-stork",
+  "specimen": "white-stork",
+  "wing": "animals",
+  "name": "White stork",
+  "scientific": "Ciconia ciconia",
+  "question": "Where do white storks nest?",
+  "tag": "Only nesting places count",
+  "rule": "Places where white storks breed today. Places they only cross or spend the winter in do not count.",
+  "countries": [
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": []
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": []
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": []
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": []
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": []
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "Some nest in North Africa instead of crossing to Europe.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "Some nest in North Africa instead of crossing to Europe.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It was gone for years, and a few pairs have come back.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "In 2020 a pair bred here for the first time in over 600 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "A few pairs nest here, though most storks only visit for the winter.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UZ",
+      "why": "Storks of the same species breed in Central Asia, but our source does not name the country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IL",
+      "why": "Great flocks cross it every year, but they nest elsewhere.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Storks fly to Africa for the winter. They glide on warm air, which does not rise over the sea, so they go around it.",
+  "fact": {
+    "text": "The oldest wild white stork known lived for 39 years.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: White stork",
+      "url": "https://en.wikipedia.org/wiki/White_stork",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "white-stork",
+    "alt": "A white stork with a red beak",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

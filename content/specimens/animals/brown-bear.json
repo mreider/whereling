@@ -1,0 +1,430 @@
+{
+  "id": "brown-bear",
+  "specimen": "brown-bear",
+  "wing": "animals",
+  "name": "Brown bear",
+  "scientific": "Ursus arctos",
+  "question": "Where do brown bears live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, even if only a few remain. The grizzly is a brown bear.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "XK",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "They live on the northern island of Hokkaido.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "A few dozen live in the Pyrenees mountains.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "A few dozen live in the Pyrenees mountains.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "About 50 live in the mountains of central Italy.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "The rare Himalayan brown bear lives high in the mountains.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "The rare Himalayan brown bear lives high in the mountains.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "The rare Himalayan brown bear lives high in the mountains.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 4,
+      "why": "A few still live in the mountains of the Middle East.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 4,
+      "why": "A few still live in the mountains of the Middle East.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AT",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Russia has the most, with about 130,000. The United States and Canada come next.",
+  "fact": {
+    "text": "Brown bears look fierce, but plants make up most of their diet.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Brown bear",
+      "url": "https://en.wikipedia.org/wiki/Brown_bear",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "brown-bear",
+    "alt": "A brown bear",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

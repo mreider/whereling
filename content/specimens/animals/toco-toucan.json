@@ -1,0 +1,116 @@
+{
+  "id": "toco-toucan",
+  "specimen": "toco-toucan",
+  "wing": "animals",
+  "name": "Toco toucan",
+  "scientific": "Ramphastos toco",
+  "question": "Where do toco toucans live wild?",
+  "tag": "Other toucans don't count",
+  "rule": "The toco toucan, the one with the big orange beak, living wild today.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "A second group lives in the northeast, far from the rest.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "A second group lives in the northeast, far from the rest.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France, and the first one named came from there.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Only in one corner of the far southeast.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "It was found here for the first time only a few years ago.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Most toucans live in deep rainforest. This one likes open woodland.",
+  "fact": {
+    "text": "It is the largest toucan of all.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Ramphastos%20toco",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Toco toucan",
+      "url": "https://en.wikipedia.org/wiki/Toco_toucan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "toco-toucan",
+    "alt": "A black and white toucan with a huge orange beak",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,382 @@
+{
+  "id": "eurasian-lynx",
+  "specimen": "eurasian-lynx",
+  "wing": "animals",
+  "name": "Eurasian lynx",
+  "scientific": "Lynx lynx",
+  "question": "Where do Eurasian lynx live wild?",
+  "tag": "Other lynx don't count",
+  "rule": "The Eurasian lynx, living wild today. The Iberian, Canada and bobcat kinds do not count.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It had been wiped out here, and people brought it back.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "It had been wiped out here, and people brought it back.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It had been wiped out here, and people brought it back.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Some live in Tibet.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "It lives high in the northern mountains.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "It lives high in the northern mountains.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "It lives high in the northern mountains.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 4,
+      "why": "It lives in the northern mountains.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IT",
+      "why": "A few are seen in the north, but sources do not agree on how settled they are.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "The mammal database marks this country as possible, not certain.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is the largest of the four kinds of lynx. Its favorite food is roe deer.",
+  "fact": {
+    "text": "It lives as high as 5,500 meters above the sea.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Eurasian lynx",
+      "url": "https://en.wikipedia.org/wiki/Eurasian_lynx",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "eurasian-lynx",
+    "alt": "A lynx with black ear tufts",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

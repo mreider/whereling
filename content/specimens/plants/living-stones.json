@@ -1,0 +1,71 @@
+{
+  "id": "living-stones",
+  "specimen": "living-stones",
+  "wing": "plants",
+  "name": "Living stones",
+  "scientific": "Lithops",
+  "question": "Where do living stones grow wild?",
+  "tag": "House plants don't count",
+  "rule": "Any wild kind of Lithops, the plants that look like pebbles.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "Only in a few places near the border.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AO",
+      "why": "One source says they may grow here, Kew does not list it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They look like stones, so animals do not eat them.",
+  "fact": {
+    "text": "Most of the plant is under the ground. Light shines in through a window on top of each leaf.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lithops",
+      "url": "https://en.wikipedia.org/wiki/Lithops",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "living-stones",
+    "alt": "Two living stones that look like pebbles",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

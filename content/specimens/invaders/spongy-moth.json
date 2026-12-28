@@ -1,0 +1,387 @@
+{
+  "id": "spongy-moth",
+  "specimen": "spongy-moth",
+  "wing": "invaders",
+  "name": "Spongy moth",
+  "scientific": "Lymantria dispar",
+  "question": "Where has the spongy moth spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside Europe and Asia where it now lives wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "why": "It arrived in 1912.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LV",
+      "why": "A register calls it an invader here, but it is close to home.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "A register calls it an invader here, but it is close to home.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "A register calls it an invader here, but it is close to home.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "This is part of its home in Europe and Asia.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "story": "A man brought it to America in 1869 to cross it with silk moths and make silk. Some got away.",
+  "fact": {
+    "text": "It is on a list of the 100 worst invaders in the world.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Lymantria%20dispar",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lymantria dispar",
+      "url": "https://en.wikipedia.org/wiki/Lymantria_dispar",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Lymantria dispar dispar",
+      "url": "https://en.wikipedia.org/wiki/Lymantria_dispar_dispar",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "spongy-moth",
+    "alt": "A brown moth with feathery antennae",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

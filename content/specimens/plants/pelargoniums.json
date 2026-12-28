@@ -1,0 +1,265 @@
+{
+  "id": "pelargoniums",
+  "specimen": "pelargoniums",
+  "wing": "plants",
+  "name": "Garden geraniums",
+  "scientific": "Pelargonium",
+  "question": "Where do pelargoniums grow wild?",
+  "tag": "Garden plants don't count",
+  "rule": "Any wild kind of Pelargonium, the plants people call geraniums and grow in pots.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "Some kinds live along the mountains of East Africa.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "About a tenth of the kinds live outside southern Africa, and some are here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 4,
+      "why": "One kind grows here, far from all the others.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 4,
+      "why": "One kind grows here, far from all the others.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 4,
+      "why": "At least one kind grows wild in the north.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "They grow in the mountains of Arabia.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "They grow in the mountains of Arabia.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 4,
+      "why": "Kew lists one kind here, which is very far from the rest.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SD",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Nine out of ten kinds come from southern Africa.",
+  "fact": {
+    "text": "The leaves of some kinds smell of apple, mint or lemon.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pelargonium",
+      "url": "https://en.wikipedia.org/wiki/Pelargonium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pelargoniums",
+    "alt": "Red pelargonium flowers",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,165 @@
+{
+  "id": "impala",
+  "specimen": "impala",
+  "wing": "animals",
+  "name": "Impala",
+  "scientific": "Aepyceros melampus",
+  "question": "Where do impalas live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "The black-faced impala lives only in this corner of Africa.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "The black-faced impala lives only in this corner of Africa.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "A small country with a few wild herds.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "A small country with a few wild herds.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "A small country with a few wild herds.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 4,
+      "why": "Only in the far southeast.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GA",
+      "why": "People brought some to reserves here, far outside its range.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "BI",
+      "why": "It has disappeared from here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Only the males have horns, which can grow longer than 90 cm.",
+  "fact": {
+    "text": "An impala can jump 3 meters high and 10 meters far.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Impala",
+      "url": "https://en.wikipedia.org/wiki/Impala",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "impala",
+    "alt": "An impala with long curved horns",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

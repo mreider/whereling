@@ -1,0 +1,109 @@
+{
+  "id": "muntjac",
+  "specimen": "muntjac",
+  "wing": "invaders",
+  "name": "Reeves's muntjac",
+  "scientific": "Muntiacus reevesi",
+  "question": "Where has Reeves's muntjac spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside China and Taiwan where it now lives wild.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It lives wild here too.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "A register lists it, but does not call it an invader.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "This small deer is named after John Reeves, who worked for a British trading company.",
+  "fact": {
+    "text": "It barks like a dog, so it is also called the barking deer.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Reeves's muntjac",
+      "url": "https://en.wikipedia.org/wiki/Reeves%27s_muntjac",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "muntjac",
+    "alt": "A small brown deer with short antlers",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

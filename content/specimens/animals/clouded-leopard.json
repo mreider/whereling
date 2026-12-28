@@ -1,0 +1,159 @@
+{
+  "id": "clouded-leopard",
+  "specimen": "clouded-leopard",
+  "wing": "animals",
+  "name": "Clouded leopard",
+  "scientific": "Neofelis",
+  "question": "Where do clouded leopards live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Either kind of clouded leopard, living wild today.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "This is the western end of its range.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It was recorded in the hills of the southeast in 2016.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "VN",
+      "why": "It may have died out here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "TW",
+      "why": "It has died out here. The last confirmed record is from 1989.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "It has died out here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "There are two kinds. One lives on the mainland of Asia, the other only on Borneo and Sumatra.",
+  "fact": {
+    "text": "It can climb down a tree trunk head first.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Clouded leopard",
+      "url": "https://en.wikipedia.org/wiki/Clouded_leopard",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "clouded-leopard",
+    "alt": "A clouded leopard with cloud-shaped spots",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

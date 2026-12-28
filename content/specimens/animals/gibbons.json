@@ -1,0 +1,124 @@
+{
+  "id": "gibbons",
+  "specimen": "gibbons",
+  "wing": "animals",
+  "name": "Gibbons",
+  "scientific": "Hylobatidae",
+  "question": "Where do gibbons live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Any kind of gibbon, living wild today.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "A few of the rarest gibbons live in the far south.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "The hoolock gibbon lives in the northeast.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "The hoolock gibbon lives in the east.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "A small country on Borneo, with its own gibbons.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Gibbons are apes, not monkeys. Pairs sing duets that can be heard 1 km away.",
+  "fact": {
+    "text": "A gibbon can swing through the trees at up to 55 km an hour.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gibbon",
+      "url": "https://en.wikipedia.org/wiki/Gibbon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gibbons",
+    "alt": "A gibbon hanging from a branch",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

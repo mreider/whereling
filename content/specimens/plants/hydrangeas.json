@@ -1,0 +1,303 @@
+{
+  "id": "hydrangeas",
+  "specimen": "hydrangeas",
+  "wing": "plants",
+  "name": "Hydrangeas",
+  "scientific": "Hydrangea",
+  "question": "Where do hydrangeas grow wild?",
+  "tag": "Garden plants don't count",
+  "rule": "Any wild kind of hydrangea, in its natural home.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "Climbing kinds grow in the forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "Climbing kinds grow in the forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "Climbing kinds grow in the forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "Climbing kinds grow in the forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "Climbing kinds grow in the forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Climbing kinds grow in the forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "Climbing kinds grow in the forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Climbing kinds grow in the Andes.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Climbing kinds grow in the Andes.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Climbing kinds grow in the Andes.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "Climbing kinds grow in the Andes.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "Climbing kinds grow in the Andes.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 4,
+      "why": "One climbs trees in the cold rainforest here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "One climbs trees in the cold rainforest here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "It grows on the islands north of Japan.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KR",
+      "why": "Kew lists the two together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "Kew lists the two together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Some are bushes, others climb trees as high as 30 meters.",
+  "fact": {
+    "text": "The soil can change the color. Sour soil makes the flowers blue, other soil makes them pink.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hydrangea",
+      "url": "https://en.wikipedia.org/wiki/Hydrangea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hydrangeas",
+    "alt": "Blue hydrangea flowers",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

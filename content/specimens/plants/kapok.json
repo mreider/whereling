@@ -1,0 +1,283 @@
+{
+  "id": "kapok",
+  "specimen": "kapok",
+  "wing": "plants",
+  "name": "Kapok tree",
+  "scientific": "Ceiba pentandra",
+  "question": "Where does the kapok tree grow wild?",
+  "tag": "Planted trees don't count",
+  "rule": "Its natural home in the Americas, as listed by Kew.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "It grows wild on Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 4,
+      "why": "It grows wild on some of the country's Caribbean islands.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "It grows wild on some of the country's Caribbean islands.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NG",
+      "why": "It is planted in West Africa, and may be native there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "It is planted in West Africa, and may be native there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KN",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DM",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LC",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VC",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GD",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is a sacred tree in the stories of the Maya.",
+  "fact": {
+    "text": "The fluff around its seeds floats, so it was used to fill life jackets.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ceiba pentandra",
+      "url": "https://en.wikipedia.org/wiki/Ceiba_pentandra",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kapok",
+    "alt": "A giant kapok tree with wide roots",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "snowy-owl",
+  "specimen": "snowy-owl",
+  "wing": "animals",
+  "name": "Snowy owl",
+  "scientific": "Bubo scandiacus",
+  "question": "Where do snowy owls nest?",
+  "tag": "Only nesting places count",
+  "rule": "Places where snowy owls breed today. Places they only visit in winter do not count.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "Some years it has up to 100 pairs, other years none.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It nests in the north of Greenland.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "Rarely, in the empty highlands.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "A pair nested on one Scottish island, but not today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "NL",
+      "why": "It only wanders here in some winters.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It only wanders here in some winters.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It only wanders here in some winters.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It only wanders here in some winters.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "It only wanders here in some winters.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It only wanders here in some winters.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "story": "When there are many lemmings, a pair can raise a big family. When there are few, they may not nest at all.",
+  "fact": {
+    "text": "A female can lay up to 11 eggs at a time.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Bubo%20scandiacus",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Snowy owl",
+      "url": "https://en.wikipedia.org/wiki/Snowy_owl",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "snowy-owl",
+    "alt": "A white snowy owl",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

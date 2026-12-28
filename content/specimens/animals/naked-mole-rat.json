@@ -1,0 +1,72 @@
+{
+  "id": "naked-mole-rat",
+  "specimen": "naked-mole-rat",
+  "wing": "animals",
+  "name": "Naked mole-rat",
+  "scientific": "Heterocephalus glaber",
+  "question": "Where do naked mole-rats live wild?",
+  "tag": "Labs and zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 3,
+      "why": "A small country at the north end of its range.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "They live a bit like ants: only a few have young, and the others work for the group.",
+  "fact": {
+    "text": "A naked mole-rat can live for about 30 years. A mouse lives for about 3.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Naked mole-rat",
+      "url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "naked-mole-rat",
+    "alt": "A pink, wrinkled naked mole-rat with long front teeth",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

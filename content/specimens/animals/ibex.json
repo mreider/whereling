@@ -1,0 +1,286 @@
+{
+  "id": "ibex",
+  "specimen": "ibex",
+  "wing": "animals",
+  "name": "Ibex",
+  "scientific": "Capra",
+  "question": "Where do ibexes live wild?",
+  "tag": "Wild goats don't count",
+  "rule": "The Alpine, Iberian, Nubian and Siberian ibex, living wild today.",
+  "countries": [
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "The Iberian ibex came back here from Spain.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "The Nubian ibex lives in the desert mountains.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "The Nubian ibex lives in the desert mountains.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "The Nubian ibex lives in the desert mountains.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "The Nubian ibex lives in the desert mountains.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "The Siberian ibex lives in the high mountains.",
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "The Siberian ibex lives in the high mountains.",
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "The Siberian ibex lives in the high mountains.",
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "The Siberian ibex lives in the high mountains.",
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 4,
+      "why": "One of the smallest countries in the world, high in the Alps.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SY",
+      "why": "It may have died out here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ER",
+      "why": "The mammal database is not certain that it lives here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "The mammal database is not certain that it lives here.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "By the 19th century, hunters had killed almost every Alpine ibex. All those alive today come from fewer than 100 in one Italian park.",
+  "fact": {
+    "text": "Ibexes climb the steep wall of an Italian dam to lick salt from it.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Alpine ibex",
+      "url": "https://en.wikipedia.org/wiki/Alpine_ibex",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Nubian ibex",
+      "url": "https://en.wikipedia.org/wiki/Nubian_ibex",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Siberian ibex",
+      "url": "https://en.wikipedia.org/wiki/Siberian_ibex",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ibex",
+    "alt": "An ibex with long ridged horns",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

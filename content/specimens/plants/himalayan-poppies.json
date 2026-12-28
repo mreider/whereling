@@ -1,0 +1,93 @@
+{
+  "id": "himalayan-poppies",
+  "specimen": "himalayan-poppies",
+  "wing": "plants",
+  "name": "Himalayan blue poppies",
+  "scientific": "Meconopsis",
+  "question": "Where do Himalayan poppies grow wild?",
+  "tag": "Garden plants don't count",
+  "rule": "Any wild kind of Meconopsis, in its natural home.",
+  "countries": [
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Only in the mountains of the far north.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "They grow in the mountains of the north.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BT",
+      "why": "Kew lists Bhutan and part of India as one region, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "The Welsh poppy was once put in the same group, but is no longer.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "All of them live in the Himalayas and the mountains around, and most are blue.",
+  "fact": {
+    "text": "Many of them flower only once and then die.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Meconopsis",
+      "url": "https://en.wikipedia.org/wiki/Meconopsis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "himalayan-poppies",
+    "alt": "A sky-blue poppy",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

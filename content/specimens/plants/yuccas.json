@@ -1,0 +1,126 @@
+{
+  "id": "yuccas",
+  "specimen": "yuccas",
+  "wing": "plants",
+  "name": "Yuccas",
+  "scientific": "Yucca",
+  "question": "Where do yuccas grow wild?",
+  "tag": "House plants don't count",
+  "rule": "Any wild kind of yucca, in its natural home. The Joshua tree is one of them.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "Tall ones grow in Central America.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "Tall ones grow in Central America.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Tall ones grow in Central America.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "Tall ones grow in Central America.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "Tall ones grow in Central America.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "One kind lives on the cold plains in the south.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "Kew lists it on Bermuda, a British island.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Each yucca needs its own small moth. The moth carries the pollen, and lays its eggs in the flower.",
+  "fact": {
+    "text": "The Joshua tree is a yucca, and can grow 15 meters tall.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Yucca",
+      "url": "https://en.wikipedia.org/wiki/Yucca",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "yuccas",
+    "alt": "A yucca with sharp leaves and white flowers",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

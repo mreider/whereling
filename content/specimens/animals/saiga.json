@@ -1,0 +1,90 @@
+{
+  "id": "saiga",
+  "specimen": "saiga",
+  "wing": "animals",
+  "name": "Saiga",
+  "scientific": "Saiga tatarica",
+  "question": "Where do saiga antelopes live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, including places it visits every year.",
+  "countries": [
+    {
+      "code": "KZ",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "Herds come from Kazakhstan for the winter.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "Some herds come here, but not every winter.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "UA",
+      "why": "It was wiped out here in the 18th century.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "In 2015 an illness killed more than 120,000 in a few weeks. By 2025 Kazakhstan had about 3.9 million.",
+  "fact": {
+    "text": "In the Ice Age, saigas lived from Britain all the way to Alaska and Canada.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Saiga antelope",
+      "url": "https://en.wikipedia.org/wiki/Saiga_antelope",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "saiga",
+    "alt": "A saiga with a big, drooping nose",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

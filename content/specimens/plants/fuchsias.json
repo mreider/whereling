@@ -1,0 +1,188 @@
+{
+  "id": "fuchsias",
+  "specimen": "fuchsias",
+  "wing": "plants",
+  "name": "Fuchsias",
+  "scientific": "Fuchsia",
+  "question": "Where do fuchsias grow wild?",
+  "tag": "Garden plants don't count",
+  "rule": "Any wild kind of fuchsia, in its natural home.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "They grow in the cool mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "They grow in the cool mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "They grow in the cool mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "They grow in the cool mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "They grow in the cool mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "They grow in the cool mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "One was found on this island in the 1690s, the first known to science.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 3,
+      "why": "One was found on this island in the 1690s, the first known to science.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 4,
+      "why": "It has the only fuchsia that is a real tree, up to 15 meters tall.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "One kind grows on Tahiti, in French Polynesia.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Most are fed on by hummingbirds, which like their red, hanging flowers.",
+  "fact": {
+    "text": "The fuchsia, and so the color, is named after Leonhart Fuchs, a German plant expert of the 1500s.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fuchsia",
+      "url": "https://en.wikipedia.org/wiki/Fuchsia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fuchsias",
+    "alt": "Hanging pink and purple fuchsia flowers",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

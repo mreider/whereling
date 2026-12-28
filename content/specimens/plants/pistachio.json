@@ -1,0 +1,109 @@
+{
+  "id": "pistachio",
+  "specimen": "pistachio",
+  "wing": "plants",
+  "name": "Pistachio",
+  "scientific": "Pistacia vera",
+  "question": "Where do pistachio trees grow wild?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew. Countries that only farm it do not count.",
+  "countries": [
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "Wild pistachio woods still grow on its dry hills.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "Wild pistachio woods still grow on its dry hills.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "This is the northern edge of its range.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "TR",
+      "why": "It is one of the biggest growers, but the wild tree comes from further east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is one of the biggest growers, but the trees were brought here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The tree loves hot summers and cold winters, and can live in salty desert soil.",
+  "fact": {
+    "text": "When a pistachio is ripe, its shell splits open with a pop you can hear.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pistachio",
+      "url": "https://en.wikipedia.org/wiki/Pistachio",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pistachio",
+    "alt": "Pistachios on a branch",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

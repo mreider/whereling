@@ -1,0 +1,128 @@
+{
+  "id": "green-anaconda",
+  "specimen": "green-anaconda",
+  "wing": "animals",
+  "name": "Green anaconda",
+  "scientific": "Eunectes murinus",
+  "question": "Where do green anacondas live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today. Scientists may split it into two kinds, and both count.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "It lives in the northeast of the continent too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "It lives in the northeast of the continent too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "This is the southern end of its range.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "It lives in a swamp on Trinidad, its only island home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It is not venomous. It squeezes its prey and swallows it whole.",
+  "fact": {
+    "text": "It is one of the longest and heaviest snakes alive.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Eunectes%20murinus",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Green anaconda",
+      "url": "https://en.wikipedia.org/wiki/Green_anaconda",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "green-anaconda",
+    "alt": "A thick green snake with dark spots",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

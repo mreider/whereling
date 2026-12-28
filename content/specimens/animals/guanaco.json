@@ -1,0 +1,87 @@
+{
+  "id": "guanaco",
+  "specimen": "guanaco",
+  "wing": "animals",
+  "name": "Guanaco",
+  "scientific": "Lama guanicoe",
+  "question": "Where do guanacos live wild?",
+  "tag": "Farmed ones don't count",
+  "rule": "Living wild today, including places where people set them free.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "Only a small group lives here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "About 400 live on one of the Falkland Islands, where people brought them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The llama was bred from the guanaco.",
+  "fact": {
+    "text": "A young guanaco is called a chulengo.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Guanaco",
+      "url": "https://en.wikipedia.org/wiki/Guanaco",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "guanaco",
+    "alt": "A guanaco",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

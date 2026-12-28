@@ -1,0 +1,136 @@
+{
+  "id": "kauri",
+  "specimen": "kauri",
+  "wing": "plants",
+  "name": "Kauri trees",
+  "scientific": "Agathis",
+  "question": "Where do kauri trees grow wild?",
+  "tag": "Planted trees don't count",
+  "rule": "Any wild kind of Agathis, in its natural home.",
+  "countries": [
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Some kinds grow in the rainforests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Some kinds grow in the rainforests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Some kinds grow in the rainforests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Some kinds live only in New Caledonia, a French territory.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 4,
+      "why": "Some kinds live on Pacific islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 4,
+      "why": "Some kinds live on Pacific islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 4,
+      "why": "Some kinds live on Pacific islands.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Kew lists it with its neighbors on Borneo, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They are relatives of the monkey puzzle tree. The oldest sure fossils are from Patagonia, and are about 64 million years old.",
+  "fact": {
+    "text": "One kauri in New Zealand was measured at 22 meters around the trunk.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Agathis",
+      "url": "https://en.wikipedia.org/wiki/Agathis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Agathis australis",
+      "url": "https://en.wikipedia.org/wiki/Agathis_australis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kauri",
+    "alt": "The huge trunk of a kauri tree",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

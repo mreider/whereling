@@ -1,0 +1,102 @@
+{
+  "id": "jacaranda",
+  "specimen": "jacaranda",
+  "wing": "plants",
+  "name": "Blue jacaranda",
+  "scientific": "Jacaranda mimosifolia",
+  "question": "Where is the blue jacaranda native?",
+  "tag": "Planted trees don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "Kew lists it as native here too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BR",
+      "why": "Another source says it is native in the south, but Kew does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "Another source says it is native here, but Kew does not list it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "ZA",
+      "why": "Pretoria is called the Jacaranda City, but the trees came from South America.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It lines the streets here, but the first came in 1864.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It lines the streets of Lisbon, but comes from South America.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Cities around the world plant it for its purple flowers, but in the wild it is at risk.",
+  "fact": {
+    "text": "Students in Brisbane call it the exam tree, because it blooms just before their exams.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Jacaranda mimosifolia",
+      "url": "https://en.wikipedia.org/wiki/Jacaranda_mimosifolia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "jacaranda",
+    "alt": "A jacaranda tree covered in purple flowers",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

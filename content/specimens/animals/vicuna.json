@@ -1,0 +1,80 @@
+{
+  "id": "vicuna",
+  "specimen": "vicuna",
+  "wing": "animals",
+  "name": "Vicuña",
+  "scientific": "Lama vicugna",
+  "question": "Where do vicuñas live wild?",
+  "tag": "Farmed ones don't count",
+  "rule": "Living wild today, including places where people set them free.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "People brought a small herd to the center of the country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "In 1974 only about 6,000 were left. With protection, hundreds of thousands live in the Andes again.",
+  "fact": {
+    "text": "Vicuña wool is some of the finest and costliest. Each animal can only be shorn every three years.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Vicuña",
+      "url": "https://en.wikipedia.org/wiki/Vicu%C3%B1a",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "vicuna",
+    "alt": "A slender vicuña",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

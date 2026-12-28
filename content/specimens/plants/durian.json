@@ -1,0 +1,94 @@
+{
+  "id": "durian",
+  "specimen": "durian",
+  "wing": "plants",
+  "name": "Durian",
+  "scientific": "Durio",
+  "question": "Where do durians grow wild?",
+  "tag": "Farms elsewhere don't count",
+  "rule": "Any wild kind of durian, in its natural home.",
+  "countries": [
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Wild kinds grow in the far south.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Kew lists it with its neighbors on Borneo, where most kinds grow.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "It is farmed here, and one source lists wild ones.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "SG",
+      "why": "People love it here, but it comes from the lands around.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is thought to come from Borneo and Sumatra. Bats visit the flowers for nectar and pollen.",
+  "fact": {
+    "text": "It smells so strong that some hotels and trains in Asia do not let it in.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Durian",
+      "url": "https://en.wikipedia.org/wiki/Durian",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "durian",
+    "alt": "A spiky durian fruit",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

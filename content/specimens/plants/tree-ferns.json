@@ -1,0 +1,260 @@
+{
+  "id": "tree-ferns",
+  "specimen": "tree-ferns",
+  "wing": "plants",
+  "name": "Tree ferns",
+  "scientific": "Dicksonia",
+  "question": "Where do Dicksonia tree ferns grow wild?",
+  "tag": "Garden plants don't count",
+  "rule": "Any wild kind of Dicksonia, the most common tree ferns in gardens.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "They grow in the misty mountain forests here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "They grow in the misty mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "They grow in the misty mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "They grow in the misty mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "They grow in the misty mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "They grow in the misty mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "They grow in the misty mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "They grow in the misty mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "They grow in the misty mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "They grow this far south in the Americas.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "They grow this far south in the Americas.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "Some live only on the Juan Fernandez Islands, far out at sea.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "At least one kind grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Some live in New Caledonia, a French territory.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 4,
+      "why": "They grow on Pacific islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 4,
+      "why": "They grow on Pacific islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 4,
+      "why": "They grow on Pacific islands.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MY",
+      "why": "Kew lists these places together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "Kew lists these places together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "One kind lives on St Helena, a tiny British island.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They look much like their relatives from the time of the dinosaurs.",
+  "fact": {
+    "text": "The island of New Guinea has the most kinds, with five.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dicksonia",
+      "url": "https://en.wikipedia.org/wiki/Dicksonia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tree-ferns",
+    "alt": "A tree fern with a wide crown",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

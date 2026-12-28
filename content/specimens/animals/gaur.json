@@ -1,0 +1,132 @@
+{
+  "id": "gaur",
+  "specimen": "gaur",
+  "wing": "animals",
+  "name": "Gaur",
+  "scientific": "Bos gaurus",
+  "question": "Where do gaurs live wild?",
+  "tag": "Farm cattle don't count",
+  "rule": "Living wild today, even if only a few remain. The gaur is also called the Indian bison.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "It lives along the southern foothills.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "Few are left here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Few are left here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Few are left here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Only in Yunnan and southeastern Tibet.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BD",
+      "why": "A few are said to live in the hills of the southeast.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In one forest in Cambodia, about 500 gaurs were counted in 2010. Ten years later only 33 were met.",
+  "fact": {
+    "text": "The gaur is the largest wild cattle in the world.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gaur",
+      "url": "https://en.wikipedia.org/wiki/Gaur",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gaur",
+    "alt": "A gaur, a huge dark wild ox",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

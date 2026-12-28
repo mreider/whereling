@@ -1,0 +1,82 @@
+{
+  "id": "pygmy-hippo",
+  "specimen": "pygmy-hippo",
+  "wing": "animals",
+  "name": "Pygmy hippopotamus",
+  "scientific": "Choeropsis liberiensis",
+  "question": "Where do pygmy hippos live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, even if only a few remain.",
+  "countries": [
+    {
+      "code": "LR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "Small numbers live in the forests here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "Small numbers live in the forests here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "NG",
+      "why": "A kind that lived here is thought to be extinct.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is shy and comes out at night. In 2024 one in a zoo in Thailand, Moo Deng, became famous online.",
+  "fact": {
+    "text": "A pygmy hippo weighs less than a quarter as much as a common hippo.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pygmy hippopotamus",
+      "url": "https://en.wikipedia.org/wiki/Pygmy_hippopotamus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pygmy-hippo",
+    "alt": "A pygmy hippopotamus",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

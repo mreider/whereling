@@ -1,0 +1,103 @@
+{
+  "id": "acai",
+  "specimen": "acai",
+  "wing": "plants",
+  "name": "Açaí palm",
+  "scientific": "Euterpe oleracea",
+  "question": "Where does the açaí palm grow wild?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "It grows in swamps and wet forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "It grows in swamps and wet forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 4,
+      "why": "Kew lists it on this side of the Andes too.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "It grows wild on the island of Trinidad.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It grows in swamps and flooded forests. Brazil makes 99 percent of the world's açaí.",
+  "fact": {
+    "text": "In parts of the Amazon, açaí can be up to 42 percent of what people eat.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Açaí palm",
+      "url": "https://en.wikipedia.org/wiki/A%C3%A7a%C3%AD_palm",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "acai",
+    "alt": "Dark açaí berries on a palm",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "tomato",
+  "specimen": "tomato",
+  "wing": "plants",
+  "name": "Tomato",
+  "scientific": "Solanum lycopersicum",
+  "question": "Where do wild tomatoes come from?",
+  "tag": "Farms don't count",
+  "rule": "The home of the tomato and its closest wild relative. Countries that only farm it do not count.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "Kew lists wild ones in the dry north.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MX",
+      "why": "People here were the first to farm it, or among the first.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IT",
+      "why": "It only came to Europe in the 1500s.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The likely wild parent grows in western South America. The Aztecs in Mexico already had many kinds, and the Spanish took them to Europe.",
+  "fact": {
+    "text": "In Italy, people first grew tomatoes only because they looked pretty.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tomato",
+      "url": "https://en.wikipedia.org/wiki/Tomato",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Solanum pimpinellifolium",
+      "url": "https://en.wikipedia.org/wiki/Solanum_pimpinellifolium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tomato",
+    "alt": "Small ripe tomatoes on a vine",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "great-hornbill",
+  "specimen": "great-hornbill",
+  "wing": "animals",
+  "name": "Great hornbill",
+  "scientific": "Buceros bicornis",
+  "question": "Where do great hornbills live wild?",
+  "tag": "Other hornbills don't count",
+  "rule": "The great hornbill, living wild today in its natural range.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "Flocks of 150 to 200 have been seen here.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "It lives in the forested hills.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Only in the hills of the southeast.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "Only in the far south, by the border. Linnaeus thought all of them came from China.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SG",
+      "why": "It is seen here, but these may be escaped birds.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It eats mostly fruit. In the Indian state of Kerala it is the official state bird.",
+  "fact": {
+    "text": "Great hornbills have lived for nearly 50 years in captivity.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Buceros%20bicornis",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Great hornbill",
+      "url": "https://en.wikipedia.org/wiki/Great_hornbill",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "great-hornbill",
+    "alt": "A great hornbill with a big yellow bill",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}
