@@ -1,0 +1,259 @@
+{
+  "id": "iron",
+  "specimen": "iron",
+  "wing": "earth",
+  "name": "Iron",
+  "question": "Which countries mine the most iron ore?",
+  "tag": "Only top miners count",
+  "rule": "Named as an iron ore miner in the 2026 US Geological Survey report. Smaller miners are not named there.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "The iron comes from mines deep in the desert.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SL",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Nearly all of it becomes steel, for cars, ships and buildings.",
+  "fact": {
+    "text": "The ore is often red, because the iron in it has rusted.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Iron ore",
+      "url": "https://en.wikipedia.org/wiki/Iron_ore",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "iron",
+    "alt": "A dark, heavy, reddish rock",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

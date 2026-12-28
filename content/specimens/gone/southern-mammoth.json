@@ -1,0 +1,211 @@
+{
+  "id": "southern-mammoth",
+  "specimen": "southern-mammoth",
+  "wing": "gone",
+  "name": "Southern mammoth",
+  "scientific": "Mammuthus meridionalis",
+  "question": "Where have southern mammoth fossils been found?",
+  "tag": "Woolly mammoths don't count",
+  "rule": "Fossils of the southern mammoth, not of the woolly mammoth. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "It lived here long before the woolly mammoth.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It lived here long before the woolly mammoth.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It lived here long before the woolly mammoth.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It lived here long before the woolly mammoth.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "It lived here long before the woolly mammoth.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "It lived here long before the woolly mammoth.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It lived here long before the woolly mammoth.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "Few people think of mammoths here, but its bones were found near the Jordan River.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 4,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BG",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This mammoth liked mild weather, and probably had no thick fur.",
+  "fact": {
+    "text": "It died out in Europe about 800,000 years ago, when a newer mammoth took over.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mammuthus%20meridionalis",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mammuthus meridionalis",
+      "url": "https://en.wikipedia.org/wiki/Mammuthus_meridionalis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "southern-mammoth",
+    "alt": "A huge skeleton with curved tusks",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

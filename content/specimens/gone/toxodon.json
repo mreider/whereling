@@ -1,0 +1,118 @@
+{
+  "id": "toxodon",
+  "specimen": "toxodon",
+  "wing": "gone",
+  "name": "Toxodon",
+  "scientific": "Toxodon",
+  "question": "Where have Toxodon fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Toxodon found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "It lived on the plains here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It lived on the plains here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GT",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "Some say it lived here, and others say it was a relative.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Charles Darwin collected some of the first bones. No one had seen an animal like it.",
+  "fact": {
+    "text": "Its back teeth never stopped growing.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Toxodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Toxodon",
+      "url": "https://en.wikipedia.org/wiki/Toxodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "toxodon",
+    "alt": "A heavy skeleton like that of a hippo or rhino",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

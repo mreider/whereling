@@ -1,0 +1,114 @@
+{
+  "id": "short-faced-bear",
+  "specimen": "short-faced-bear",
+  "wing": "gone",
+  "name": "Short-faced bear",
+  "scientific": "Arctodus",
+  "question": "Where have short-faced bear fossils been found?",
+  "tag": "Its relatives don't count",
+  "rule": "Fossils of Arctodus, the short-faced bear of North America. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AR",
+      "why": "Close relatives lived in South America, but not this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "Close relatives lived in South America, but not this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "Close relatives lived in South America, but not this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "Close relatives lived in South America, but not this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "Close relatives lived in South America, but not this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It died out about 12,800 years ago, along with much of its food.",
+  "fact": {
+    "text": "Standing up, the biggest ones were about 3.4 meters tall.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Arctodus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Arctodus",
+      "url": "https://en.wikipedia.org/wiki/Arctodus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "short-faced-bear",
+    "alt": "The skeleton of a very tall bear",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

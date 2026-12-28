@@ -1,0 +1,107 @@
+{
+  "id": "mastodon",
+  "specimen": "mastodon",
+  "wing": "gone",
+  "name": "American mastodon",
+  "scientific": "Mammut americanum",
+  "question": "Where have American mastodon fossils been found?",
+  "tag": "Other mastodons don't count",
+  "rule": "Fossils of the American mastodon. Older kinds from Europe and Asia do not count. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 4,
+      "why": "It has been found this far south.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DK",
+      "why": "Old DNA from Greenland may come from a mastodon, but no bones are known.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It looked like a mammoth, but its teeth were made for twigs and leaves, not grass.",
+  "fact": {
+    "text": "Thomas Jefferson thought that some might still be alive in the north.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mammut%20americanum",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mastodon",
+      "url": "https://en.wikipedia.org/wiki/Mastodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mastodon",
+    "alt": "A big tooth with rows of bumps",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

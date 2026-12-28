@@ -1369,7 +1369,7 @@ sightings: Macropus rufogriseus
 out: AU = This is its home. {Tasmania}
 disputed: CO NL PL = A register lists it, but we could not confirm it. {data}
 story: A few were sent from Tasmania to New Zealand in 1870, and many live on the South Island now. {In 1870, several}
-fact: A mother in a zoo can delay the birth of her baby by up to 8 months, to wait for summer. {up to 8 months later}
+fact: In Tasmania, a mother can delay a birth by up to 8 months, to wait for summer. {up to 8 months later}
 alt: A brown wallaby with a reddish neck
 
 @ barbary-sheep | Barbary sheep | Ammotragus lervia | Where have Barbary sheep been brought? | North Africa doesn't count

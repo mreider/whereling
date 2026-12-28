@@ -1,0 +1,359 @@
+{
+  "id": "gomphotherium",
+  "specimen": "gomphotherium",
+  "wing": "gone",
+  "name": "Gomphotherium",
+  "scientific": "Gomphotherium",
+  "question": "Where have Gomphotherium fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Gomphotherium found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "It is on record here, on what is now an island.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 4,
+      "why": "It is on record here, on what is now an island.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "It walked to nearly every corner of the north, and to Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "It walked to nearly every corner of the north, and to Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 4,
+      "why": "It walked to nearly every corner of the north, and to Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 4,
+      "why": "It walked to nearly every corner of the north, and to Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 4,
+      "why": "It walked to nearly every corner of the north, and to Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 4,
+      "why": "It walked to nearly every corner of the north, and to Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 4,
+      "why": "It walked to nearly every corner of the north, and to Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "One of our sources names this place, but the fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "One of our sources names this place, but the fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "One of our sources names this place, but the fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This cousin of the elephant had four tusks, two above and two below.",
+  "fact": {
+    "text": "It probably used the lower tusks to cut plants held in its trunk.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gomphotherium",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gomphotherium",
+      "url": "https://en.wikipedia.org/wiki/Gomphotherium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gomphotherium",
+    "alt": "A skeleton like an elephant's with four tusks",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

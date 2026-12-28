@@ -1,0 +1,154 @@
+{
+  "id": "dire-wolf",
+  "specimen": "dire-wolf",
+  "wing": "gone",
+  "name": "Dire wolf",
+  "scientific": "Aenocyon dirus",
+  "question": "Where have dire wolf fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of dire wolfs found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It crossed into South America.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It crossed into South America.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It crossed into South America.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 4,
+      "why": "It has been found this far south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 4,
+      "why": "It has been found this far south.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The most by far come from the tar pits in Los Angeles.",
+  "fact": {
+    "text": "Its teeth were bigger than a gray wolf's, and its bite was stronger.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aenocyon%20dirus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dire wolf",
+      "url": "https://en.wikipedia.org/wiki/Dire_wolf",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dire-wolf",
+    "alt": "A dire wolf skeleton",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

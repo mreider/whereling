@@ -1,0 +1,181 @@
+{
+  "id": "hyaenodon",
+  "specimen": "hyaenodon",
+  "wing": "gone",
+  "name": "Hyaenodon",
+  "scientific": "Hyaenodon",
+  "question": "Where have Hyaenodon fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Hyaenodon found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 4,
+      "why": "It is on record here, far from most of the others.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It is on record here, far from most of the others.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "It is on record here, far from most of the others.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its name means \"hyena tooth\", but it was not a hyena. Its whole branch of hunters has died out.",
+  "fact": {
+    "text": "One of the smallest kinds weighed only about 2 kg, less than most cats.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hyaenodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hyaenodon",
+      "url": "https://en.wikipedia.org/wiki/Hyaenodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hyaenodon",
+    "alt": "A long skull with sharp teeth",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

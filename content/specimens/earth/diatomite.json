@@ -1,0 +1,207 @@
+{
+  "id": "diatomite",
+  "specimen": "diatomite",
+  "wing": "earth",
+  "name": "Diatomite",
+  "question": "Which countries mine the most diatomite?",
+  "tag": "Only top miners count",
+  "rule": "Named as a diatomite miner in the 2026 US Geological Survey report. Smaller miners are not named there.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 4,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DK",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This chalky rock is made of tiny shells, left by algae that lived in lakes and seas.",
+  "fact": {
+    "text": "Alfred Nobel mixed it with nitroglycerin to make the first dynamite.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Diatomaceous earth",
+      "url": "https://en.wikipedia.org/wiki/Diatomaceous_earth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "diatomite",
+    "alt": "A light, white, crumbly rock",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

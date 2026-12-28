@@ -1,0 +1,147 @@
+{
+  "id": "sahara",
+  "specimen": "sahara",
+  "wing": "earth",
+  "name": "The Sahara",
+  "question": "Which countries share the Sahara?",
+  "tag": "Other deserts don't count",
+  "rule": "Countries with part of the Sahara.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "Nearly all of this country is desert.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SN",
+      "why": "It touches the dry belt south of the Sahara, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "It touches the dry belt south of the Sahara, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "It touches the dry belt south of the Sahara, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "why": "It touches the dry belt south of the Sahara, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "It touches the dry belt south of the Sahara, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "why": "It touches the dry belt south of the Sahara, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It keeps changing. Every 20,000 years or so, more rain turns much of it into grassland.",
+  "fact": {
+    "text": "Only a part of it is sand. Much of it is bare rock and gravel.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sahara",
+      "url": "https://en.wikipedia.org/wiki/Sahara",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sahara",
+    "alt": "Tall, golden sand dunes",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

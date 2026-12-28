@@ -1,0 +1,106 @@
+{
+  "id": "gallium",
+  "specimen": "gallium",
+  "wing": "earth",
+  "name": "Gallium",
+  "question": "Which countries produce the most raw gallium?",
+  "tag": "Only top producers count",
+  "rule": "Named as a raw gallium producer in the 2026 US Geological Survey report. Smaller producers are not named there.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KR",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This metal is in phone chips and LED lights. It is not mined by itself, but comes from aluminum ore.",
+  "fact": {
+    "text": "It melts in your hand.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gallium",
+      "url": "https://en.wikipedia.org/wiki/Gallium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gallium",
+    "alt": "A shiny, silvery metal that is starting to melt",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,214 @@
+{
+  "id": "lepidodendron",
+  "specimen": "lepidodendron",
+  "wing": "gone",
+  "name": "Scale tree",
+  "scientific": "Lepidodendron",
+  "question": "Where have scale tree fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of scale trees found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "why": "It grew in the coal swamps here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "It is on record here, far from the famous coal lands.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "It is on record here, far from the famous coal lands.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "Old finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "Old finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "Old finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It grew in coal swamps close by, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It grew in coal swamps close by, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It grew in coal swamps close by, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its bark looks like the skin of a snake or a crocodile. The marks are where leaves once grew.",
+  "fact": {
+    "text": "Trees like this turned into much of the coal we burn.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepidodendron",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lepidodendron",
+      "url": "https://en.wikipedia.org/wiki/Lepidodendron",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lepidodendron",
+    "alt": "Fossil bark with a pattern of diamond shapes",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

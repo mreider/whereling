@@ -1,0 +1,122 @@
+{
+  "id": "bromine",
+  "specimen": "bromine",
+  "wing": "earth",
+  "name": "Bromine",
+  "question": "Which countries produce the most bromine?",
+  "tag": "Only top producers count",
+  "rule": "Named as a bromine producer in the 2026 US Geological Survey report. Smaller producers are not named there.",
+  "countries": [
+    {
+      "code": "IL",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AZ",
+      "why": "The report does not name it. Smaller producers may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "The report does not name it. Smaller producers may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "The report does not name it. Smaller producers may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "The report does not name it. Smaller producers may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A lot of it comes from very salty water, such as the Dead Sea.",
+  "fact": {
+    "text": "It is one of only two elements that are liquid at room temperature. The other is mercury.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Bromine",
+      "url": "https://en.wikipedia.org/wiki/Bromine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bromine",
+    "alt": "A dark, red-brown liquid in glass",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

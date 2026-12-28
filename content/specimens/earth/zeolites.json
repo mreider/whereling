@@ -1,0 +1,215 @@
+{
+  "id": "zeolites",
+  "specimen": "zeolites",
+  "wing": "earth",
+  "name": "Zeolites",
+  "question": "Which countries mine the most natural zeolites?",
+  "tag": "Lab-made ones don't count",
+  "rule": "Named as a natural zeolites miner in the 2026 US Geological Survey report. Smaller miners are not named there.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 4,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BG",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "The report does not name it. Smaller miners may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "These stones are full of tiny holes that trap water and smells. That is why some cat litter is made of them.",
+  "fact": {
+    "text": "Their name means \"boiling stones\", because they give off steam when heated.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Zeolite",
+      "url": "https://en.wikipedia.org/wiki/Zeolite",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "zeolites",
+    "alt": "Small white and pink crystals on rock",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

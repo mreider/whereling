@@ -1,0 +1,381 @@
+{
+  "id": "plesiosaurs",
+  "specimen": "plesiosaurs",
+  "wing": "gone",
+  "name": "Plesiosaurs",
+  "scientific": "Plesiosauria",
+  "question": "Where have plesiosaur fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of plesiosaurs found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 4,
+      "why": "The sea once covered this land, and they swam in it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 4,
+      "why": "The sea once covered this land, and they swam in it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "The sea once covered this land, and they swam in it.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "The sea once covered this land, and they swam in it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "The sea once covered this land, and they swam in it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "The sea once covered this land, and they swam in it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "The sea once covered this land, and they swam in it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 4,
+      "why": "Few people expect a sea monster here, but its fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 4,
+      "why": "Few people expect a sea monster here, but its fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 4,
+      "why": "Few people expect a sea monster here, but its fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "Few people expect a sea monster here, but its fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "Few people expect a sea monster here, but its fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "Few people expect a sea monster here, but its fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UZ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Mary Anning found a nearly whole one on the coast of England.",
+  "fact": {
+    "text": "The Loch Ness monster is often drawn like one, but no plesiosaur could hold its neck up like a swan.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plesiosauria",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Plesiosaur",
+      "url": "https://en.wikipedia.org/wiki/Plesiosaur",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "plesiosaurs",
+    "alt": "The skeleton of a sea reptile with four flippers",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

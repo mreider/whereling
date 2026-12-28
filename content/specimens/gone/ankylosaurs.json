@@ -1,0 +1,268 @@
+{
+  "id": "ankylosaurs",
+  "specimen": "ankylosaurs",
+  "wing": "gone",
+  "name": "Ankylosaurs",
+  "scientific": "Ankylosauria",
+  "question": "Where have ankylosaur fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of ankylosaurs found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w2"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "why": "A small armored dinosaur was found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "why": "A small armored dinosaur was found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "Europe had its own kinds of armored dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Europe had its own kinds of armored dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Europe had its own kinds of armored dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Europe had its own kinds of armored dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Europe had its own kinds of armored dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "Europe had its own kinds of armored dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "Europe had its own kinds of armored dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Europe had its own kinds of armored dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "Their fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 4,
+      "why": "Few finds are known here, far from the famous ones.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "Few finds are known here, far from the famous ones.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 4,
+      "why": "Few finds are known here, far from the famous ones.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "Few finds are known here, far from the famous ones.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 4,
+      "why": "Few finds are known here, far from the famous ones.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 4,
+      "why": "Few finds are known here, far from the famous ones.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "Few finds are known here, far from the famous ones.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KR",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "These were the tanks of the dinosaur world. Bony plates in the skin covered their backs.",
+  "fact": {
+    "text": "Some of them had a club of bone at the end of the tail.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ankylosauria",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Ankylosauridae",
+      "url": "https://en.wikipedia.org/wiki/Ankylosauridae",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ankylosaurs",
+    "alt": "A dinosaur skeleton with bony armor",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

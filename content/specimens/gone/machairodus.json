@@ -1,0 +1,270 @@
+{
+  "id": "machairodus",
+  "specimen": "machairodus",
+  "wing": "gone",
+  "name": "Machairodus",
+  "scientific": "Machairodus",
+  "question": "Where have Machairodus fossils been found?",
+  "tag": "Its relatives don't count",
+  "rule": "Fossils of Machairodus itself, not of later saber-toothed cats. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "Many fossils here have carried this name, though some scientists now use another.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "Many fossils here have carried this name, though some scientists now use another.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "It hunted in Africa north of the desert, which was greener then.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 4,
+      "why": "It hunted in Africa north of the desert, which was greener then.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "Few finds are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "Few finds are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "Few finds are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "Few finds are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "It was named by a German scientist, but the fossil database marks finds here as doubtful.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This early saber-toothed cat was about the size of a tiger. It lived millions of years before the famous one.",
+  "fact": {
+    "text": "Its name means \"knife tooth\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Machairodus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Machairodus",
+      "url": "https://en.wikipedia.org/wiki/Machairodus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "machairodus",
+    "alt": "A cat skull with long upper fangs",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

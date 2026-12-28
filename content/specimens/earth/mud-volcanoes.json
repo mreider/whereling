@@ -1,0 +1,311 @@
+{
+  "id": "mud-volcanoes",
+  "specimen": "mud-volcanoes",
+  "wing": "earth",
+  "name": "Mud volcanoes",
+  "question": "Where are there mud volcanoes?",
+  "tag": "Hot lava doesn't count",
+  "rule": "Places on land or just off the coast that our source names for mud volcanoes.",
+  "countries": [
+    {
+      "code": "AZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 2,
+      "why": "It has many, and some have pushed up small islands.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "They bubble up in the oil and gas lands here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "They bubble up in the oil and gas lands here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "They bubble up in the oil and gas lands here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "They bubble up in the oil and gas lands here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "They bubble up in the oil and gas lands here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "They bubble up in the oil and gas lands here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Cold mud bubbles up here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "Cold mud bubbles up here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Cold mud bubbles up here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "Cold mud bubbles up here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Cold mud bubbles up here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "Our source names some here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Our source names some here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "Our source names some here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Our source names some here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 4,
+      "why": "Few people have heard of the ones here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "Few people have heard of the ones here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "Something like it may exist here, but our source does not settle it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They spit cool mud and gas, not lava. In 2001, one near Baku shot out flames 15 meters high.",
+  "fact": {
+    "text": "The biggest are 700 meters tall, and the smallest would not reach your knee.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mud volcano",
+      "url": "https://en.wikipedia.org/wiki/Mud_volcano",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mud-volcanoes",
+    "alt": "A small gray cone with wet mud running down",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

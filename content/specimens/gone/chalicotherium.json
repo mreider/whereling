@@ -1,0 +1,185 @@
+{
+  "id": "chalicotherium",
+  "specimen": "chalicotherium",
+  "wing": "gone",
+  "name": "Chalicotherium",
+  "scientific": "Chalicotherium",
+  "question": "Where have Chalicotherium fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Chalicotherium found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Its fossils are on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 4,
+      "why": "It is on record here, far from most of the others.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 4,
+      "why": "It is on record here, far from most of the others.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "It is on record here, between Europe and China.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "It is on record here, between Europe and China.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It looked like a mix of a horse and a gorilla. It walked on its knuckles to spare its claws.",
+  "fact": {
+    "text": "It was a relative of horses and rhinos, yet it had claws, not hooves.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chalicotherium",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Chalicotherium",
+      "url": "https://en.wikipedia.org/wiki/Chalicotherium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chalicotherium",
+    "alt": "A skeleton with long, clawed front legs",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

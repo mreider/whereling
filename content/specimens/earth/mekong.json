@@ -1,0 +1,77 @@
+{
+  "id": "mekong",
+  "specimen": "mekong",
+  "wing": "earth",
+  "name": "The Mekong",
+  "question": "Which countries does the Mekong flow through?",
+  "tag": "Side rivers don't count",
+  "rule": "Countries that the main river flows through or along.",
+  "countries": [
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It starts high in Tibet. In China it is called the Lancang.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "The river forms its border with Laos.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It starts in Tibet and ends in a wide green delta in Vietnam.",
+  "fact": {
+    "text": "About 850 kinds of fish live in its fresh water.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mekong",
+      "url": "https://en.wikipedia.org/wiki/Mekong",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mekong",
+    "alt": "A map drawing of a long river that runs south to the sea",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "compsognathus",
+  "specimen": "compsognathus",
+  "wing": "gone",
+  "name": "Compsognathus",
+  "scientific": "Compsognathus",
+  "question": "Where have Compsognathus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Compsognathus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PT",
+      "why": "Small teeth found here may belong to it, but we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Only two good skeletons are known. They were found more than a hundred years apart.",
+  "fact": {
+    "text": "It was about as big as a chicken.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Compsognathus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Compsognathus",
+      "url": "https://en.wikipedia.org/wiki/Compsognathus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "compsognathus",
+    "alt": "The fossil skeleton of a very small dinosaur in a slab of stone",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -455,3 +455,816 @@ out: CN = Jade is loved here, but this kind comes mostly from Myanmar. {prized i
 story: Two different stones are called jade. The best jadeite nearly all comes from northern Myanmar, and is prized most in China. {Most gem-quality jadeite jade comes from northern Myanmar ++ different mineral that also shares the common name jade}
 fact: Over 180 jade axe heads found in Britain and Ireland came from the Italian Alps. {Over 180 axe heads made from jadeitite quarried in northern Italy}
 alt: A pale green stone with black patches
+
+@ arsenic | Arsenic |  | Which countries produce the most arsenic? | Only top producers count
+rule: Named as an arsenic producer in the 2026 US Geological Survey report. Smaller producers are not named there.
+data: mcs ARSENIC
+wiki: Arsenic
+1: CN
+2: PE MA
+3: RU = The US report names it among the top producers. {data}
+4: BE JP = The US report names it among the top producers. {data}
+disputed: CL BO IR NA = The report does not name it. It may be among the smaller producers it counts together. {Other countries}
+story: It was once called "inheritance powder", because people used it to kill rich relatives. {inheritance powder}
+fact: Early metal workers melted it with copper to make a kind of bronze. {arsenical bronze}
+alt: A gray, lumpy mineral
+
+@ asbestos | Asbestos |  | Which countries mine the most asbestos? | Only top miners count
+rule: Named as an asbestos miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs ASBESTOS
+wiki: Asbestos
+1: RU
+2: KZ CN
+3: BR = The US report names it among the top miners. {data}
+disputed: ZW IN = The report does not name it. Smaller miners may be left out. {World total}
+disputed: CA ZA IT = It was mined here in the past, but the mines are closed. {asbestos mining|mine}
+story: It is a rock made of threads that do not burn. It was used in many buildings, until people learned that the dust kills. {fire-resistant ++ illegal in many countries}
+fact: Long ago, people wove it into napkins that fire could not harm. {napkins}
+alt: A rock with pale, silky fibers
+
+@ barite | Barite |  | Which countries mine the most barite? | Only top miners count
+rule: Named as a barite miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs BARITE
+wiki: Baryte
+1: CN IN
+2: MA US MX TR IR
+3: KZ RU PK = The US report names it among the top miners. {data}
+4: LA = The US report names it among the top miners. {data}
+disputed: VN TH NG DE GB BO PE AR DZ TN = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: This stone is oddly heavy. Drillers pour it into oil wells to hold back the pressure. {drilling}
+fact: One kind from Italy was famous in the 1600s, because it glowed in the dark. {Bologna Stone}
+alt: Pale, flat crystals in a cluster
+
+@ beryllium | Beryllium |  | Which countries mine the most beryllium? | Only top miners count
+rule: Named as a beryllium miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs BERYLLIUM
+wiki: Beryllium
+1: US
+2: CN BR
+3: MZ MG = The US report names it among the top miners. {data}
+4: RW NG = The US report names it among the top miners. {data}
+disputed: UG PT KZ = The report does not name it. Smaller miners may be left out. {World total}
+story: Emeralds hold this very light metal. The mirrors of the James Webb Space Telescope are made of it. {James Webb Space Telescope}
+fact: Some of its compounds taste sweet, but they are poisonous. {sweet taste}
+alt: A long, pale green crystal
+
+@ bismuth | Bismuth |  | Which countries produce the most bismuth? | Only top producers count
+rule: Named as a bismuth producer in the 2026 US Geological Survey report. Smaller producers are not named there.
+data: mcs BISMUTH
+wiki: Bismuth
+1: CN
+2: KR JP LA
+3: BO KZ = The US report names it among the top producers. {data}
+4: BG = The US report names it among the top producers. {data}
+disputed: MX CA VN PE = The report does not name it. It may be among the smaller producers it counts together. {Other countries}
+story: It can grow into crystals like tiny stairs, with all the colors of the rainbow. {displaying a rainbow of colors}
+fact: Like ice, it takes up more room when it turns solid. {expand as it solidifies}
+alt: Metal crystals shaped like steps, in rainbow colors
+
+@ diatomite | Diatomite |  | Which countries mine the most diatomite? | Only top miners count
+rule: Named as a diatomite miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs DIATOMITE
+wiki: Diatomite
+1: US
+2: DE CN FR
+3: MX PE TR JP ES NZ AR = The US report names it among the top miners. {data}
+4: RU KR = The US report names it among the top miners. {data}
+disputed: DK KE DZ CZ AU IS ET BR CL = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: This chalky rock is made of tiny shells, left by algae that lived in lakes and seas. {fossilized remains of diatoms}
+fact: Alfred Nobel mixed it with nitroglycerin to make the first dynamite. {Nobel patented this mixture as dynamite}
+alt: A light, white, crumbly rock
+
+@ feldspar | Feldspar |  | Which countries mine the most feldspar? | Only top miners count
+rule: Named as a feldspar miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs FELDSPAR AND NEPHELINE SYENITE
+wiki: Feldspar
+1: TR IN
+2: IT CN US
+3: IR TH KR = The US report names it among the top miners. {data}
+4: SA MA RU = The US report names it among the top miners. {data}
+disputed: DE FR ES BR PL CZ MY EG CA NO MX = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: More than half of Earth's crust is made of it. Pots and glass are too, in part. {60% of the Earth.s crust ++ glass}
+fact: When it wears away, it turns into clay. {weathering products|replaced by clay}
+alt: A pale green, blocky crystal
+
+@ fluorite | Fluorite |  | Which countries mine the most fluorite? | Only top miners count
+rule: Named as a fluorite miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs FLUORSPAR
+wiki: Fluorite
+1: CN MX
+2: MN ZA VN
+2: US = {fluorspar}
+3: ES DE BR IR TH = The US report names it among the top miners. {data}
+4: TJ PK = The US report names it among the top miners. {data}
+disputed: GB MA KE AR CA AF KZ KG NA BG IT = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: It comes in almost every color, and some of it glows under dark light. The word "fluorescent" comes from its name. {gave its name to the phenomenon of fluorescence}
+fact: The ancient Romans prized cups carved from purple and white fluorite. {prized objects carved from it}
+alt: Purple crystals shaped like cubes
+
+@ gypsum | Gypsum |  | Which countries mine the most gypsum? | Only top miners count
+rule: Named as a gypsum miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs GYPSUM
+wiki: Gypsum
+1: US CN
+2: IR ES MX TH SA
+2: CA IN TR FR DE
+3: BR AU JP RU DZ = The US report names it among the top miners. {data}
+4: OM UZ = The US report names it among the top miners. {data}
+disputed: GB IT PK EG PL AR CL GR UA IQ KZ TN = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: It is all around you. Plaster, wallboard and blackboard chalk are made of it. {plaster, drywall and blackboard}
+fact: Its name comes from the Greek word for plaster. {derived from the Greek word}
+alt: A long, clear crystal
+
+@ iron | Iron |  | Which countries mine the most iron ore? | Only top miners count
+rule: Named as an iron ore miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs IRON ORE
+wiki: Iron ore
+1: AU BR
+1: CN IN
+2: RU ZA US CA SE
+2: UA IR
+3: KZ CL PE MX TR = The US report names it among the top miners. {data}
+4: MR = The iron comes from mines deep in the desert. {data}
+disputed: SL LR VE NO MY VN GN MN AT NZ DZ NA CG = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Nearly all of it becomes steel, for cars, ships and buildings. {98% of the mined iron ore}
+fact: The ore is often red, because the iron in it has rusted. {rusty red}
+alt: A dark, heavy, reddish rock
+
+@ lead | Lead |  | Which countries mine the most lead? | Only top miners count
+rule: Named as a lead miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs LEAD
+wiki: Lead
+1: CN
+2: AU US PE MX RU
+3: IN BO SE TR = The US report names it among the top miners. {data}
+4: IR TJ = The US report names it among the top miners. {data}
+disputed: KZ PL IE BG MA MK ZA AR CA NA KP ES = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: The Romans used it for water pipes. The word "plumber" comes from its Latin name. {plumbum}
+fact: Greek and Roman writers already knew that it was poisonous. {toxicity was noted by Ancient Greek and Roman}
+alt: Shiny gray crystals shaped like cubes
+
+@ molybdenum | Molybdenum |  | Which countries mine the most molybdenum? | Only top miners count
+rule: Named as a molybdenum miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs MOLYBDENUM
+wiki: Molybdenum
+1: CN CL US
+2: PE MX
+3: CA RU KZ KR MN = The US report names it among the top miners. {data}
+3: AM = It is a small country, but a big miner of this metal. {data}
+4: IR UZ AU KP = The US report names it among the top miners. {data}
+disputed: TR AR = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Most of it goes into steel, to make it strong. People often mixed up its dark ore with lead or graphite. {80%. is used in steel ++ distinguishable from graphite}
+fact: It is sometimes used as plant food for cauliflower. {such as cauliflower}
+alt: Silvery flakes of metal in white rock
+
+@ niobium | Niobium |  | Which countries mine the most niobium? | Only top miners count
+rule: Named as a niobium miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs NIOBIUM (COLUMBIUM)
+wiki: Niobium
+1: BR
+2: CA
+3: CD RW CN = The US report names it among the top miners. {data}
+4: RU = The US report names it among the top miners. {data}
+disputed: NG ET MZ BI AU = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: This rare metal goes into rocket engines and hospital scanners. {jet and rocket engines ++ MRI scanners}
+fact: It is named after Niobe, a figure in Greek myth. {Niobe, daughter of Tantalus}
+alt: A black, heavy mineral
+
+@ peat | Peat |  | Which countries dig up the most peat? | Only top miners count
+rule: Named as a peat miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs PEAT
+wiki: Peat
+1: FI SE
+2: BY RU CA DE LV EE LT PL
+3: US UA = The US report names it among the top miners. {data}
+disputed: GB NO DK AR BI RW RO HU FR ZA AU CN = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+disputed: IE = The industry closed down not long ago, and the report does not name it. {Ireland and Scotland}
+story: It is made of old, soaked plants. In Ireland and Scotland, people cut it, dried it and burned it to keep warm. {traditionally stacked to dry}
+fact: Peat covers just 3 percent of the land, but holds more carbon than all the forests on Earth. {covers just 3% of the land}
+alt: Dark brown, crumbly soil full of plant bits
+
+@ perlite | Perlite |  | Which countries mine the most perlite? | Only top miners count
+rule: Named as a perlite miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs PERLITE
+wiki: Perlite
+1: TR GR
+2: US CN
+2: IR HU
+3: MX JP PH NZ AR SK = The US report names it among the top miners. {data}
+4: AM GE ZA = The US report names it among the top miners. {data}
+disputed: IT BG RU IS AU MZ CY = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: It is volcanic glass with water inside. Heat it, and it pops up like popcorn into the white bits you see in potting soil. {volcanic glass that has a relatively high water content ++ greatly expanding when heated}
+fact: It often forms when obsidian soaks up water. {hydration of obsidian}
+alt: A gray, glassy rock
+
+@ pumice | Pumice |  | Which countries mine the most pumice? | Only top miners count
+rule: Named as a pumice miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs PUMICE AND PUMICITE
+wiki: Pumice
+1: TR
+2: GR US ES
+2: EC CL GT
+3: JO SA DZ TZ ET UG = The US report names it among the top miners. {data}
+3: FR = The report names it among the miners. It has old volcanoes at home and live ones overseas. {data}
+4: CM JM = The US report names it among the top miners. {data}
+disputed: IT IS NZ IR SY CR SV JP DM ID = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: This rock is full of gas bubbles, so it can float on water, maybe for years. {floats on water, possibly for years}
+fact: When a volcano erupts under the sea, whole rafts of it can get in the way of ships. {pumice rafts ++ hazard for ships}
+alt: A light gray rock full of tiny holes
+
+@ salt | Salt |  | Which countries produce the most salt? | Only top producers count
+rule: Named as a salt producer in the 2026 US Geological Survey report. Smaller producers are not named there.
+data: mcs SALT
+wiki: Salt
+1: CN US IN
+2: DE CA AU CL MX
+2: BR TR GB NL RU PL FR ES IT PK
+3: IR EG SA BY BG = The US report names it among the top producers. {data}
+disputed: UA RO BD AT JO IL TN KZ ID JP AR PE DZ PH SN ZA NA TH VN KR CO = The report does not name it. It may be among the smaller producers it counts together. {Other countries}
+story: People once fought wars over salt, since it was the best way to keep meat from going bad. {go to war over it ++ best-known food preservative}
+fact: The word "salary" comes from the Latin word for salt. {salary comes from the Latin word for salt}
+alt: Clear crystals shaped like cubes
+
+@ soda-ash | Soda ash |  | Which countries mine natural soda ash? | Factories don't count
+rule: Named as a producer of natural soda ash in the 2026 US Geological Survey report. Soda ash made in a factory from salt does not count.
+data: mcs SODA ASH
+wiki: Sodium carbonate
+1: US
+2: TR
+3: KE ET = The US report names it among the top producers. {data}
+4: BW = The US report names it among the top producers. {data}
+disputed: CN IN DE FR RU = Most or all of the soda ash here is made in factories. {large quantities from sodium chloride}
+disputed: TZ UG TD EG MX = It has salty soda lakes or old diggings, but the report does not name it. {lake}
+story: Glass is made with it. It can be found where salty lakes have dried up. {window glass ++ lake}
+fact: Ancient Egyptians dug up a natural form of it and used it to dry mummies. {mumm}
+alt: White, crusty crystals
+
+@ strontium | Strontium |  | Which countries mine the most strontium? | Only top miners count
+rule: Named as a strontium miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs STRONTIUM
+wiki: Strontium
+1: CN
+2: MX ES
+3: IR = The US report names it among the top miners. {data}
+4: AR = The US report names it among the top miners. {data}
+disputed: TR TJ PK MA TM = The report does not name it. Smaller miners may be left out. {World total}
+story: It burns bright red, so it is used in fireworks and flares. {fireworks|flares ++ crimson}
+fact: It is named after Strontian, a small village in Scotland. {Strontian, a village in Scotland}
+alt: Pale blue crystals
+
+@ titanium | Titanium |  | Which countries mine the most titanium ore? | Only top miners count
+rule: Named as a titanium ore miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs TITANIUM MINERAL CONCENTRATES
+wiki: Titanium
+1: AU {Australia 600 780}
+1: CN {China 3,040}
+2: ZA {South Africa11 1,260}
+2: CA NO {Canada11 360 ++ Norway 432}
+2: IN US UA {India 230 240 ++ United States2, 9 100 ++ Ukraine 286}
+3: MZ = It is one of the biggest miners of all, from the sands of its coast. {Mozambique 1,930 1,900}
+3: SN MG = The metal comes from sand near the sea. {Senegal 345 370 ++ Madagascar11 300 300}
+3: SL = It mines rutile, one of the richest ores. {Sierra Leone 80 110}
+disputed: KE = The report still lists it, but its mine closed at the end of 2024. {Kenya 41}
+disputed: VN BR KZ RU LK MY = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: This light, strong metal is in planes and new hips. But most of it ends up as the white in paint. {white pigment ++ implants|hip}
+fact: It was found in Cornwall in 1791, and named after the Titans of Greek myth. {discovered in Cornwall ++ Titans of Greek mythology}
+alt: A black, shiny, heavy mineral
+
+@ vanadium | Vanadium |  | Which countries mine the most vanadium? | Only top miners count
+rule: Named as a vanadium miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs VANADIUM
+wiki: Vanadium
+1: CN
+2: RU ZA
+3: BR = The US report names it among the top miners. {data}
+disputed: US AU KZ IN = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: A little of it makes steel much stronger. It is named after Freyja, a Norse goddess, for its lovely colors. {Vanad.s .Freyja. ++ steel}
+fact: It was first found in Mexico in 1801. {discovered in Mexico in 1801}
+alt: Bright red crystals on rock
+
+@ vermiculite | Vermiculite |  | Which countries mine the most vermiculite? | Only top miners count
+rule: Named as a vermiculite miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs VERMICULITE
+wiki: Vermiculite
+1: ZA US
+2: BR CN
+2: RU IN ZW
+3: UG MX TR BG = The US report names it among the top miners. {data}
+4: UZ = The US report names it among the top miners. {data}
+disputed: EG AU KE AR = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: When you heat it, this flat mineral puffs up into long, wormy shapes. Gardeners mix it into soil. {exfoliates when heated ++ home gardener}
+fact: Its name means "to breed worms". {to breed worms}
+alt: A golden brown mineral in thin sheets
+
+@ wollastonite | Wollastonite |  | Which countries mine the most wollastonite? | Only top miners count
+rule: Named as a wollastonite miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs WOLLASTONITE
+wiki: Wollastonite
+1: CN
+2: IN US
+2: MX
+3: CA = The US report names it among the top miners. {data}
+disputed: FI ES NA TR ZA = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: This white mineral grows in thin needles. It goes into tiles, and it can stand in for asbestos. {Ceramics ++ asbestos}
+fact: It is named after William Hyde Wollaston, an English chemist. {named after the English chemist}
+alt: A white rock made of thin needles
+
+@ zeolites | Zeolites |  | Which countries mine the most natural zeolites? | Lab-made ones don't count
+rule: Named as a natural zeolites miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs ZEOLITES (NATURAL)
+wiki: Zeolite
+1: CN
+2: KR ID US
+2: TR
+3: SK HU RU JO CL PH = The US report names it among the top miners. {data}
+4: CU GE = The US report names it among the top miners. {data}
+disputed: BG GR UA IT JP NZ ZA AU IR MX = The report does not name it. Smaller miners may be left out. {World total}
+story: These stones are full of tiny holes that trap water and smells. That is why some cat litter is made of them. {cat litter}
+fact: Their name means "boiling stones", because they give off steam when heated. {to boil}
+alt: Small white and pink crystals on rock
+
+@ zinc | Zinc |  | Which countries mine the most zinc? | Only top miners count
+rule: Named as a zinc miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs ZINC
+wiki: Zinc
+1: CN
+2: PE AU IN
+2: US MX
+3: BO KZ SE RU = The US report names it among the top miners. {data}
+disputed: CA IE PL IR TR BR ZA FI PT ES CD BF ER NA MN = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: It is mostly used to coat iron, so that it does not rust. Mixed with copper, it makes brass. {hot-dip galvanization ++ brass}
+fact: People in Zawar, in India, were making pure zinc over a thousand years ago. {Zawar, Rajasthan, as early as the 9th century}
+alt: Dark, shiny crystals on pale rock
+
+@ zircon | Zircon |  | Which countries mine the most zircon? | Only top miners count
+rule: Named as a zircon miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs ZIRCONIUM AND HAFNIUM
+wiki: Zircon
+1: AU ZA
+2: US CN
+2: ID
+3: MZ SN MG = The US report names it among the top miners. {data}
+4: SL = The US report names it among the top miners. {data}
+disputed: KE IN UA BR RU VN LK KZ = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: Tiny zircons from Australia are 4.4 billion years old, the oldest bits of Earth ever dated. {4.404 billion years}
+fact: It is not the same as cubic zirconia, a fake diamond made in a lab. {manmade stone cubic zirconia}
+alt: A small, reddish brown crystal
+
+@ mica | Mica |  | Which countries mine the most mica? | Only top miners count
+rule: Named as a mica miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs MICA (NATURAL)
+wiki: Mica
+1: IN
+2: CN US
+2: MG FI
+3: CA KR TR = The US report names it among the top miners. {data}
+4: FR ES = The US report names it among the top miners. {data}
+disputed: RU BR PK LK SD AR = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: It splits into sheets as thin as paper. Clear ones have been used as windows. {sheets ++ window sheets}
+fact: It puts the sparkle in some paint and makeup. {cosmetic|paint}
+alt: A stack of thin, shiny, see-through sheets
+
+@ silicon | Silicon |  | Which countries produce the most silicon metal and alloys? | Only top producers count
+rule: Named as a producer of silicon metal or ferrosilicon in the 2026 US Geological Survey report.
+data: mcs SILICON
+wiki: Silicon
+1: CN
+2: US NO BR RU
+2: FR IN ZA
+3: KZ MY CA ES = The US report names it among the top producers. {data}
+4: BT = It makes silicon for steel in big electric ovens. {data}
+4: IS = It makes silicon in big electric ovens. {data}
+disputed: AU DE UA LA BA PL AR MK = The report does not name it. It may be among the smaller producers it counts together. {Other countries}
+story: Computer chips are made of it. It starts out as plain quartz, melted at great heat. {semiconductor ++ silica}
+fact: More than a quarter of Earth's crust is silicon. {28% by mass}
+alt: A shiny, gray, broken lump
+
+@ talc | Talc |  | Which countries mine the most talc? | Only top miners count
+rule: Named as a talc miner in the 2026 US Geological Survey report. Smaller miners are not named there.
+data: mcs TALC AND PYROPHYLLITE
+wiki: Talc
+1: CN {China .unspecified minerals. 1,300}
+1: IN {India .steatite.8}
+2: US BR {United States .crude. ++ Brazil .crude}
+2: ZA KR
+2: FR IT CA {France .crude ++ Italy .includes ++ Canada .unspecified}
+3: FI TR JP = The US report names it among the top miners. {data}
+3: PK = It digs up soapstone, which is mostly talc. {Pakistan .steatite. 7 221}
+4: AF = The US report names it among the top miners. {data}
+disputed: AU AT NO EG RU TH MX ES = The report does not name it. It may be among the smaller miners it counts together. {Other countries}
+story: It is the softest mineral of all. You can scratch it with a fingernail. {the hardness of talc, the softest mineral}
+fact: Soapstone is made of it, and is used for stoves and sinks. {used for stoves, sinks}
+alt: A pale green, soapy-looking stone
+
+@ helium | Helium |  | Which countries produce the most helium? | Only top producers count
+rule: Named as a helium producer in the 2026 US Geological Survey report. Smaller producers are not named there.
+data: mcs HELIUM AND RARE GASES
+wiki: Helium
+1: US
+1: QA {Qatar}
+2: RU {Russia e 17 18|Russia}
+2: DZ
+3: CN CA = It produces a little, out of natural gas. {China 3 3 NA}
+4: PL = It is a small producer. {Poland 3 3 24}
+disputed: ZA = A plant has started here, but the report counts almost nothing so far. {South Africa}
+disputed: TZ AU = Our sources do not name it as a producer today. {Production Reserves}
+story: It comes out of the ground with natural gas. Once it gets into the air, it rises and leaks into space. {natural gas ++ space}
+fact: It was found on the Sun before it was found on Earth. {in sunlight during a solar eclipse in 1868}
+alt: A party balloon floating
+
+@ gallium | Gallium |  | Which countries produce the most raw gallium? | Only top producers count
+rule: Named as a raw gallium producer in the 2026 US Geological Survey report. Smaller producers are not named there.
+data: mcs GALLIUM
+wiki: Gallium
+1: CN
+2: JP RU
+disputed: KR UA DE KZ HU CA = The report does not name it. It may be among the smaller producers it counts together. {Other countries}
+story: This metal is in phone chips and LED lights. It is not mined by itself, but comes from aluminum ore. {LED|light-emitting ++ bauxite}
+fact: It melts in your hand. {will melt in a person.s hands}
+alt: A shiny, silvery metal that is starting to melt
+
+@ rhenium | Rhenium |  | Which countries produce the most rhenium? | Only top producers count
+rule: Named as a rhenium producer in the 2026 US Geological Survey report. Smaller producers are not named there.
+data: mcs RHENIUM
+wiki: Rhenium
+1: CL
+2: US PL
+3: UZ KZ CN KR = The US report names it among the top producers. {data}
+4: AM RU = The US report names it among the top producers. {data}
+disputed: PE CA DE MN IR = The report does not name it. Smaller producers may be left out. {World total}
+story: It hardly ever melts, so it goes into the hottest parts of jet engines. {highest melting ++ jet engines}
+fact: It is one of the rarest elements in Earth's crust. {one of the rarest elements}
+alt: A lump of gray metal
+
+@ sulfur | Sulfur |  | Which countries produce the most sulfur? | Only top producers count
+rule: Named as a sulfur producer in the 2026 US Geological Survey report. Smaller producers are not named there.
+data: mcs SULFUR
+wiki: Sulfur
+1: US CN SA
+2: RU CA AE QA KZ KW
+2: IN IR JP
+3: KR PL AU CL = The US report names it among the top producers. {data}
+4: TM = The report names it among the top producers. {data}
+disputed: IT ID MX VE DE FR OM IQ BR NL ZA = The report does not name it. It may be among the smaller producers it counts together. {Other countries}
+story: Most of it now comes from oil and gas, not from volcanoes. {natural gas|petroleum}
+fact: Its old name is brimstone, which means "burning stone". {brimstone, which means}
+alt: Bright yellow crystals
+
+@ bromine | Bromine |  | Which countries produce the most bromine? | Only top producers count
+rule: Named as a bromine producer in the 2026 US Geological Survey report. Smaller producers are not named there.
+data: mcs BROMINE
+wiki: Bromine
+1: IL
+2: JO CN US
+3: IN JP = The US report names it among the top producers. {data}
+4: UA = The US report names it among the top producers. {data}
+disputed: AZ TM FR DE = The report does not name it. Smaller producers may be left out. {World total}
+story: A lot of it comes from very salty water, such as the Dead Sea. {Dead Sea|brine}
+fact: It is one of only two elements that are liquid at room temperature. The other is mercury. {the only other element that is liquid is mercury|only other element}
+alt: A dark, red-brown liquid in glass
+
+@ sapphire | Sapphire |  | Where are sapphires found? | Lab-made gems don't count
+rule: Places that our sources name for natural sapphires. Stones made in a lab do not count.
+wiki: Sapphire
+1: LK TH {include .but are not limited to. the following}
+2: AU MM IN KH {include .but are not limited to. the following}
+2: MG
+2: US {United States, and Vietnam}
+3: CN VN TZ KE NG PK = Sapphires are dug up here too. {include .but are not limited to. the following countries}
+4: TJ LA AF NP MW CO = Few people link this country with sapphires. {include .but are not limited to. the following countries}
+disputed: ET RW CM BR MZ GB NA ZW RU = Our source says that its list is not complete, so this may be right. {but are not limited to}
+story: A sapphire is the same stone as a ruby. If it is red, it is called ruby, and in any other color, sapphire. {fancy. sapphires}
+fact: Clear, lab-made sapphire is used for the glass of good watches. {watch}
+alt: A deep blue gem
+
+@ topaz | Topaz |  | Where is topaz found? | Lab-made gems don't count
+rule: Places that our source names for natural topaz.
+wiki: Topaz
+1: BR
+2: RU PK LK
+2: US MX
+3: NG AF AU JP DE = It has been found here too. {Czech Republic, Germany, Norway, Pakistan ++ Flinders Island}
+4: CZ NO SE IT UA ZW = Few people link this country with gems. {Czech Republic, Germany, Norway, Pakistan ++ Nigeria, Ukraine ++ Zimbabwe}
+disputed: MM NA MG MZ CN ZM IN VN GB = It has been reported here, but our source does not name it as a place to find topaz. {topaz}
+story: Most topaz has no color at all. The blue ones in shops were made blue with rays and heat. {natural state is colorless ++ treated with heat or radiation}
+fact: The American Golden Topaz weighs 22,892 carats, about 4.6 kilograms. {22,892.5 carat}
+alt: A golden, see-through crystal
+
+@ aquamarine | Aquamarine |  | Where are aquamarines found? | Lab-made gems don't count
+rule: Places that our source names for natural aquamarines.
+wiki: Aquamarine (gem)
+1: BR
+2: PK MG NG MZ
+2: AF KE ZM NA
+3: US RU CN IN LK TZ MM = It is found here too. {Aquamarine can be found in Afghanistan}
+4: MW ZW AU = Few people think of this country for it. {Malawi, India, Zimbabwe, Australia}
+disputed: VN CO UA NO IE GB ET IT = It has been reported here, but our source does not name this country. {Aquamarine can be found in Afghanistan}
+story: It is a cousin of the emerald. Iron makes it blue, like the sea it is named after. {which it shares with emerald ++ marine}
+fact: The Romans noticed that it almost vanishes in water. {almost invisible when submerged in water}
+alt: A pale blue-green crystal
+
+@ tourmaline | Tourmaline |  | Where is tourmaline mined for gems? | Lab-made gems don't count
+rule: Places that our source names for gem tourmaline. Plain black tourmaline is found in many more places.
+wiki: Tourmaline
+1: BR
+2: NG MZ AF MG
+2: PK KE TZ NA
+3: US LK = Gems have been dug up here for a long time. {California|Sri Lanka}
+4: IN ID MW = Few people link this country with it. {Pakistan, Afghanistan, and Indonesia ++ Malawi}
+disputed: CD ZM RU MM NP CN VN AU IT CH ZW = It has been reported here, but our source does not name it as a place for gems. {tourmaline}
+story: Some crystals are pink inside and green outside. They are called watermelon tourmaline. {watermelon tourmaline}
+fact: When it gets warm, it pulls in dust and ash. {attract and then repel hot ashes}
+alt: A long crystal that is pink and green
+
+@ peridot | Peridot |  | Where is peridot found? | Lab-made gems don't count
+rule: Places that our source names for peridot of gem quality.
+wiki: Peridot
+1: US
+2: EG PK {Australia, Brazil, China, Egypt, Kenya, Mexico}
+2: CN MM {Australia, Brazil, China, Egypt, Kenya, Mexico}
+3: TZ KE ZA AU BR MX = It is found here too. {Australia, Brazil, China, Egypt, Kenya, Mexico}
+4: NO SA LK = Few people link this country with it. {Myanmar .Burma., Norway ++ Pakistan, Saudi Arabia}
+disputed: VN ET AF IT ES RU KP FR MA = The mineral is known here, but our source does not name it for gems. {olivine}
+story: This green gem comes up with lava from deep below. Some of it even falls from space inside meteorites. {volcanic basalt and pallasitic meteorites}
+fact: It was mined on an island in the Red Sea more than two thousand years ago. {Red Sea, beginning around 300 BCE}
+alt: Olive green crystals
+
+@ amethyst | Amethyst |  | Where is amethyst found? | Lab-made gems don't count
+rule: Places that our source names for natural amethyst.
+wiki: Amethyst
+1: BR UY
+2: ZM US MX RU
+2: MA
+2: IN {many localities in south India}
+3: KR AR BO CA = It is found here too. {South Korea, Mexico, Morocco ++ Thunder Bay, Ontario ++ Bolivia}
+3: LK = Fine stones come from here too. {Siberia, Sri Lanka, Brazil}
+4: AT ES ID AF = Few people link this country with it. {Lower Austria ++ Indonesia, Africa, Brazil, Spain}
+disputed: NA MG ZA DE FR IT GB AU IR NG RW CZ SK BG AM TR = It may well be found here, but our source does not name this place. {Amethyst}
+story: The name means "not drunk". Greeks drank wine from amethyst cups, and hoped that they would stay sober. {carved drinking vessels from it}
+fact: It is just quartz, made purple by iron and natural rays. {irradiation, impurities of iron}
+alt: A cluster of purple crystals
+
+@ spinel | Spinel |  | Where are gem spinels found? | Lab-made gems don't count
+rule: Places that our source names for spinel of gem quality.
+wiki: Spinel
+1: MM LK {Mogok in Myanmar}
+2: TJ AF VN
+3: TZ KE MG = It is found in the gravel and rock of East Africa and Madagascar. {Tunduru .Tanzania}
+4: CA = It has turned up far in the north, on Baffin Island. {Baffin Island .Canada}
+disputed: TH KH NP PK NG AU RU IN MZ BR = It has been reported here, but our source does not name this place. {spinel}
+story: For ages, people took red spinels for rubies. A big one in the British crown is still called the Black Prince's Ruby. {the name was also applied to spinels ++ Black Prince.s Ruby}
+fact: Its name comes from the Latin word for a thorn, after its sharp crystals. {pointed crystals}
+alt: A small red crystal
+
+@ obsidian | Obsidian |  | Where is obsidian found? | Trade goods don't count
+rule: Countries where it formed. Tools that were carried far away by traders do not count.
+wiki: Obsidian
+1: US MX IS
+2: IT GR TR JP
+2: AM NZ
+3: GE AZ PE EC CL AR KE GT SV ID PG = Its volcanoes made this black glass. {Argentina, Armenia, Azerbaijan}
+3: CA RU AU = It is found here too. {Argentina, Armenia, Azerbaijan}
+3: HU = Old volcanoes here left some of it, and Stone Age people traded it far away. {Greece, Guatemala, Hungary}
+4: GB = There is some in Scotland, from volcanoes long dead. {Scotland}
+4: ES = It is found on the Canary Islands. {Canary Islands}
+disputed: SK UA ET ER NI HN CO BO KR CN SA YE DJ TZ RW PH VU FJ CR = It may well be found here, but our source does not name this place. {volcan}
+story: It is glass, made by lava that cooled fast. Broken edges are so sharp that a doctors have tested it for surgery. {naturally occurring volcanic glass ++ surgical scalpel}
+fact: Long ago, traders carried it thousands of kilometers from where it formed. {thousands of kilometers away from the original source}
+alt: A piece of shiny, black glass
+
+@ malachite | Malachite |  | Where is malachite found? | Lab-made stones don't count
+rule: Places that our source names for natural malachite. It is found wherever there is copper near the surface.
+wiki: Malachite
+1: CD
+1: RU
+2: ZM US AU {Gabon; Zambia; Tsumeb, Namibia; Mexico; Broken Hill}
+2: NA MX {Gabon; Zambia; Tsumeb, Namibia; Mexico; Broken Hill}
+3: GB = It was dug up in Wales with stone tools 3,800 years ago. {Great Orme Mines in Britain 3,800 years ago}
+3: IL = People melted it for copper in the desert here over 3,000 years ago. {Timna Valley}
+3: FR = It has been found here too. {Lyon, France}
+4: GA = Few people link this country with it. {Gabon}
+disputed: CG CL PE MA ZA CN KZ DE IT BR AR EG IR IN ZW RO CY = It may well be found here, but our source does not name this place. {found worldwide}
+story: Miners in Russia dug up so much of it that a whole palace room is named after it, the Malachite Room. {Urals, Russia ++ Malachite Room in the Hermitage}
+fact: Copper gives it the bright green color. {gives malachite its green color}
+alt: A green stone with dark and light bands
+
+@ mud-volcanoes | Mud volcanoes |  | Where are there mud volcanoes? | Hot lava doesn't count
+rule: Places on land or just off the coast that our source names for mud volcanoes.
+wiki: Mud volcano
+1: AZ {15 km from Baku}
+2: IT ID RO {In Italy, they are located ++ Indonesian Lusi ++ Berca Mud Volcanoes}
+2: TT = It has many, and some have pushed up small islands. {Trinidad}
+3: IR PK UA RU GE TM = They bubble up in the oil and gas lands here. {Iran and Pakistan ++ Ukraine ++ Turkmenistan}
+3: CO VE MM TW MY = Cold mud bubbles up here too. {Colombia ++ Venezuela ++ Minbu ++ southern Taiwan ++ Limbang, Sarawak}
+3: IN CN NZ PH = Our source names some here. {Andaman ++ Xinjiang|China ++ New Zealand ++ Philippines}
+4: TL BN = Few people have heard of the ones here. {Oesilo ++ Brunei}
+disputed: US BO CL IS JP MX PE PG BD KZ GR TR AL BG HU = Something like it may exist here, but our source does not settle it. {mud volcano}
+story: They spit cool mud and gas, not lava. In 2001, one near Baku shot out flames 15 meters high. {ejecting flames 15 m high}
+fact: The biggest are 700 meters tall, and the smallest would not reach your knee. {less than a meter high ++ 700 meters tall}
+alt: A small gray cone with wet mud running down
+
+@ danube | The Danube |  | Which countries does the Danube touch? | Side rivers don't count
+rule: Countries that the main river flows through or along. Countries reached only by its side rivers do not count.
+wiki: Danube
+1: DE AT HU {passing through or bordering Austria}
+2: SK RS RO {passing through or bordering Austria}
+3: HR BG = The river runs along its border. {Croatia, Serbia, Romania, Bulgaria}
+4: MD = It touches the river for less than one kilometer. {Moldova}
+4: UA = Part of the delta is here, where the river meets the Black Sea. {Danube Delta in Romania and Ukraine}
+out: SI CZ CH PL BA ME IT = Only side rivers of the Danube flow here. {drainage basin extends into nine more}
+story: No river touches more countries. It starts in the Black Forest and ends in the Black Sea. {Black Forest of Germany ++ Black Sea}
+fact: It flows through four capital cities: Vienna, Bratislava, Budapest and Belgrade. {four national capitals: Vienna}
+alt: A map drawing of a long river that runs to the sea
+
+@ nile | The Nile |  | Which countries does the Nile flow through? | Lakes and streams don't count
+rule: Countries on the White Nile or the Blue Nile, from Lake Victoria and Lake Tana to the sea. Countries with only smaller streams that feed it do not count.
+wiki: Nile
+1: EG SD
+2: UG ET {flows through Uganda and South Sudan, while the Blue Nile begins near Lake Tana in Ethiopia}
+3: SS = The White Nile runs through the whole country. {Uganda and South Sudan}
+disputed: TZ KE = It shares Lake Victoria, which feeds the river. {upstream countries Ethiopia, Kenya, Tanzania}
+disputed: RW BI = The farthest streams that feed the river start around here. {Rwanda ++ Burundi}
+disputed: CD ER = Part of its land drains into the Nile. {wholly or partly in the Nile Basin}
+story: Two rivers join to make it. The White Nile is longer, but the Blue Nile brings most of the water. {contributes over twice the water volume}
+fact: It gives far less water than the Amazon or the Congo. {much smaller than other major rivers such as the Amazon or the Congo}
+alt: A map drawing of a long river that runs north to a delta
+
+@ mekong | The Mekong |  | Which countries does the Mekong flow through? | Side rivers don't count
+rule: Countries that the main river flows through or along.
+wiki: Mekong
+1: VN TH
+2: LA KH
+3: CN = It starts high in Tibet. In China it is called the Lancang. {officially called the Lancang River}
+4: MM = The river forms its border with Laos. {Myanmar, Laos, Thailand, Cambodia}
+story: It starts in Tibet and ends in a wide green delta in Vietnam. {Tibetan Plateau ++ southern Vietnam}
+fact: About 850 kinds of fish live in its fresh water. {850 freshwater fish species}
+alt: A map drawing of a long river that runs south to the sea
+
+@ rhine | The Rhine |  | Which countries does the Rhine touch? | Side rivers don't count
+rule: Countries that the river flows through or along, with its two main source streams. Countries reached only by smaller side rivers do not count.
+wiki: Rhine
+1: DE
+1: NL CH
+2: FR
+3: AT = The river forms its border with Switzerland, down to Lake Constance. {part of the Swiss.Austrian border}
+4: LI = The river is its whole border with Switzerland. {Swiss.Liechtenstein border}
+disputed: IT = One small valley sends a stream to the river. {Lombardy, Italy}
+out: BE LU = Only side rivers of the Rhine flow here. {tributar}
+story: It runs from the snow of the Alps to the North Sea, and is one of Europe's busiest rivers. {emptying into the North Sea}
+fact: It has the most powerful waterfall in Europe, the Rhine Falls. {most powerful waterfall in Europe, the Rhine Falls}
+alt: A map drawing of a river that runs from the mountains to the sea
+
+@ niger-river | The Niger River |  | Which countries does the Niger River touch? | Side rivers don't count
+rule: Countries that the main river flows through or along.
+wiki: Niger River
+1: NG NE
+2: ML
+3: GN = It starts in the hills here, only 240 km from the sea, but flows the other way. {source is in the Guinea Highlands ++ 240 km}
+4: BJ = The river forms its border with the country of Niger. {on the border with Benin}
+out: CM BF CI DZ TD = Only side rivers or dry valleys that belong to the Niger are here. {tributar}
+story: It heads inland to the edge of the Sahara, then turns back to the sea. From above, it looks like a boomerang. {crescent shape}
+fact: Its name is not from the Latin for "black". It may come from Berber words for "river of rivers". {river of rivers}
+alt: A map drawing of a river with a big bend
+
+@ zambezi | The Zambezi |  | Which countries does the Zambezi touch? | Side rivers don't count
+rule: Countries that the main river flows through or along.
+wiki: Zambezi
+1: ZM ZW {border between Zambia and Zimbabwe}
+2: MZ
+3: AO NA = The river cuts across or along one corner of this country. {eastern Angola, along the north-eastern border of Namibia}
+4: BW = It touches the river for only a very short way. {northern border of Botswana}
+out: MW TZ CD ZA = Only side rivers reach this country, or none at all. {Lake Malawi|Malawi|basin}
+story: On its way it drops over Victoria Falls, one of the biggest waterfalls on Earth. {most noted feature is Victoria Falls}
+fact: It flows into the Indian Ocean. It is 2,574 km long. {2,574 km ++ empty into the Indian Ocean}
+alt: A map drawing of a river that runs east to the sea
+
+@ amazon-rainforest | Amazon rainforest |  | Which countries share the Amazon rainforest? | Other rainforests don't count
+rule: Countries with part of the Amazon rainforest. French Guiana counts for France.
+wiki: Amazon rainforest
+1: BR
+1: PE CO {Peru with 13%, Colombia with 10%}
+2: EC BO VE {Bolivia, Ecuador, French Guiana, Guyana, Suriname, and Venezuela}
+3: GY SR = Most of this country is covered by it. {French Guiana, Guyana, Suriname}
+4: FR = French Guiana is part of France, and nearly all of it is forest. {French Guiana, Guyana, Suriname}
+story: Over half of the rainforest left on Earth is here. Six tenths of it is in Brazil. {over half of the total area of remaining rainforests ++ 60%, is in Brazil}
+fact: Dust from the Sahara blows across the ocean and feeds its trees. {dust fertilizing the Amazon rainforest}
+alt: A thick, green forest
+
+@ andes | The Andes |  | Which countries do the Andes run through? | Other mountains don't count
+rule: Countries with part of the Andes.
+wiki: Andes
+1: PE CL
+1: AR BO
+2: EC CO
+3: VE = The range ends here in the north, near the Caribbean. {Ecuador, Colombia, and Venezuela}
+out: PA PY BR UY GY = The Andes do not reach this country. {seven South American countries}
+disputed: TT = Its hills are sometimes seen as a last piece of the range. {Andes}
+story: No other mountain range on land is as long. It runs down the whole west side of South America. {longest continental mountain range}
+fact: Its highest peak, Aconcagua, is the highest outside Asia, at about 6,961 meters. {Aconcagua ++ highest mountain range outside of Asia}
+alt: Snowy mountain peaks
+
+@ himalaya | The Himalaya |  | Which countries share the Himalaya? | The Karakoram doesn't count
+rule: Countries with part of the Himalaya itself. Other ranges close by, such as the Karakoram and the Hindu Kush, do not count.
+wiki: Himalayas
+1: NP IN {Nepal, India, China, Bhutan, and Pakistan}
+2: BT CN {Nepal, India, China, Bhutan, and Pakistan}
+3: PK = The range ends here in the west, at the huge peak Nanga Parbat. {Nepal, India, China, Bhutan, and Pakistan ++ Nanga Parbat}
+disputed: MM AF = Some count the hills at the far ends of the range, but our source does not. {Himalayas span five countries}
+out: BD TJ = The mountains do not reach this country. {Himalayas span five countries}
+story: India was once far away. It pushed into Asia, and the crash raised these mountains. {Indian.{0,40}plate}
+fact: Its name means "home of snow". {abode of snow}
+alt: Very high, snowy mountain peaks
+
+@ alps | The Alps |  | Which countries share the Alps? | Other mountains don't count
+rule: Countries in Europe with part of the Alps.
+wiki: Alps
+1: CH AT FR IT
+2: DE
+2: SI
+3: LI = The whole of this tiny country lies in the Alps. {Liechtenstein}
+4: MC = The far end of the Alps drops into the sea here. {Monaco, France, Switzerland}
+4: HU = Two small corners by the Austrian border count as the last hills of the Alps. {northwestern Hungary}
+out: HR SK CZ BA = It has mountains, but they are not part of the Alps. {several Alpine countries}
+out: NZ JP AU = It has mountains called Alps, but not these. {several Alpine countries}
+story: They rose when Africa pushed into Europe, over tens of millions of years. {African and Eurasian tectonic plates collided}
+fact: In 1991, hikers found a frozen man here who had died 5,000 years ago. {5,000 years old, was discovered on a glacier}
+alt: Snowy peaks above green valleys
+
+@ sahara | The Sahara |  | Which countries share the Sahara? | Other deserts don't count
+rule: Countries with part of the Sahara.
+wiki: Sahara
+1: EG DZ LY {covers large parts of Algeria}
+2: MA ML NE TN
+2: TD SD
+3: MR = Nearly all of this country is desert. {Mauritania}
+disputed: SN BF NG ER ET DJ = It touches the dry belt south of the Sahara, but our source does not count it. {Sahel}
+story: It keeps changing. Every 20,000 years or so, more rain turns much of it into grassland. {20,000-year cycle}
+fact: Only a part of it is sand. Much of it is bare rock and gravel. {rocky plateaus ++ gravel plains}
+alt: Tall, golden sand dunes
+
+@ caspian-sea | The Caspian Sea |  | Which countries are on the Caspian Sea? | Rivers don't count
+rule: Countries with a shore on the Caspian Sea.
+wiki: Caspian Sea
+1: RU IR {bounded by Kazakhstan}
+2: AZ KZ {bounded by Kazakhstan}
+3: TM = It lies along the east side of the sea. {Turkmenistan to the southeast}
+out: UZ GE AM TR = It is close, but has no shore on this sea. {bounded by Kazakhstan}
+story: It is the biggest lake in the world, and it is salty. {world.s largest inland body of water ++ salt}
+fact: Its surface lies about 27 meters lower than the ocean. {27 m below sea level}
+alt: A map drawing of a long, curved lake
+
+@ carpathians | The Carpathians |  | Which countries share the Carpathians? | Other mountains don't count
+rule: Countries with part of the Carpathian Mountains.
+wiki: Carpathian Mountains
+1: RO
+1: SK
+2: PL UA
+2: HU CZ
+4: AT = The range starts here with a few low hills, close to Vienna. {Western Carpathians in Austria}
+4: RS = The southern tip of the range is here, across the Danube. {Romania and Serbia}
+disputed: BG MD = It lies next to the range, but our source does not count it. {Carpathian}
+story: They bend like a hook around the middle of Europe. Few places in Europe are as wild. {arc}
+fact: More brown bears and wolves live here than anywhere else in Europe. {largest European populations of brown bears, wolves}
+alt: Green, wooded mountains
+
+@ kalahari | The Kalahari |  | Which countries share the Kalahari? | Other deserts don't count
+rule: Countries with part of the Kalahari Desert, or with land where its sands reach.
+wiki: Kalahari Desert
+1: BW
+1: NA ZA
+3: AO ZM ZW = Its edge reaches a corner of this country. {encroaching into parts of Angola, Zambia and Zimbabwe}
+disputed: CD LS MZ = Old sands of the same kind may lie here, but our source does not count it. {Kalahari}
+story: It looks green after rain, and more animals and plants live here than in a true desert. {more animals and plants than a true desert}
+fact: Huge lakes once covered part of it. Today, their beds are salt pans. {large paleolakes}
+alt: Red sand with dry grass and a few trees
+
+@ equator | The equator |  | Which countries does the equator cross on land? | Sea borders don't count
+rule: Countries where the equator crosses dry land.
+wiki: Equator
+1: EC BR {Catequilla ++ Macap}
+1: KE ID {Mount Kenya ++ Pontianak}
+2: CO UG CD {24 km north of central Quito ++ central Kampala ++ central Butembo}
+3: GA CG = It cuts right across this country. {10.6 km north of Mayene ++ town of Makoua}
+4: SO = It crosses the far south, close to the coast. {south of Jamame}
+4: ST = It crosses one tiny island, with a hotel on it. {Ilh.u das Rolas}
+disputed: MV KI = It crosses the sea of this country, but none of its islands. {territorial seas of three countries: Maldives}
+disputed: US = It crosses the sea around Baker Island, but no land. {territorial seas of three countries: Maldives}
+out: GQ = In spite of its name, the line misses it. {no part of Equatorial Guinea lies on the equator}
+out: PE = It misses this country by only about four kilometers. {4.3 kilometers south of the equator}
+out: NR = It lies just south of the line. {Nauru lies in its entirety}
+story: Day and night here are about the same length all year long. {almost constant throughout the year}
+fact: Only a fifth of the equator is on land. The rest is on the sea. {21.7%. and 31,361 km of sea}
+alt: A globe with a line around the middle
+
+@ baltic-sea | The Baltic Sea |  | Which countries are on the Baltic Sea? | Rivers don't count
+rule: Countries with a shore on the Baltic Sea.
+wiki: Baltic Sea
+1: SE FI {Denmark, Estonia, Finland, Germany, Latvia, Lithuania, Poland, Russia, and Sweden}
+1: PL {Denmark, Estonia, Finland, Germany, Latvia, Lithuania, Poland, Russia, and Sweden}
+2: DE DK EE {Denmark, Estonia, Finland, Germany, Latvia, Lithuania, Poland, Russia, and Sweden}
+2: LV LT {Denmark, Estonia, Finland, Germany, Latvia, Lithuania, Poland, Russia, and Sweden}
+3: RU = It has two short coasts, by St. Petersburg and around Kaliningrad. {Denmark, Estonia, Finland, Germany, Latvia, Lithuania, Poland, Russia, and Sweden}
+out: NO BY = It is close, but has no shore on this sea. {enclosed by the countries of Denmark}
+story: Its water is only a little salty, a mix of river and sea. It is the biggest sea of this kind. {largest brackish water basin}
+fact: Storms wash amber onto its southern beaches. {sea also provides amber}
+alt: A map drawing of a sea with many arms

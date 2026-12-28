@@ -1,0 +1,256 @@
+{
+  "id": "calamites",
+  "specimen": "calamites",
+  "wing": "gone",
+  "name": "Calamites",
+  "scientific": "Calamites",
+  "question": "Where have Calamites fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Calamites found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "It grew in the coal swamps here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It grew in the coal swamps here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It grew in the coal swamps here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It grew in the coal swamps here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It grew in the coal swamps here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It grew in the coal swamps here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It grew in the coal swamps here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It is on record here, in a land few would link to swamps.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "It is on record here, in a land few would link to swamps.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "It is on record here, in a land few would link to swamps.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 4,
+      "why": "It is on record here, in a land few would link to swamps.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "It is on record here, in a land few would link to swamps.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PL",
+      "why": "It grew in coal swamps close by, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It grew in coal swamps close by, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It grew in coal swamps close by, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It looks like bamboo, but is a giant cousin of the little horsetails that grow in wet ditches today.",
+  "fact": {
+    "text": "These horsetails grew as tall as a ten-story building.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Calamites",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Calamites",
+      "url": "https://en.wikipedia.org/wiki/Calamites",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "calamites",
+    "alt": "A fossil stem with long ridges and joints",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

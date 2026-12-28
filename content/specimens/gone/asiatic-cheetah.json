@@ -1,0 +1,224 @@
+{
+  "id": "asiatic-cheetah",
+  "specimen": "asiatic-cheetah",
+  "wing": "gone",
+  "name": "Asiatic cheetah",
+  "scientific": "Acinonyx jubatus venaticus",
+  "question": "Which countries have lost their wild Asiatic cheetahs?",
+  "tag": "Zoos don't count",
+  "rule": "Countries in Asia where wild cheetahs lived in the past and are now gone. Cheetahs brought in from Africa do not count.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It lived in the dry lands here within the last hundred years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It lived in the dry lands here within the last hundred years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "It lived in the dry lands here within the last hundred years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "It was still seen here in the 1960s or 1970s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "It was still seen here in the 1960s or 1970s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 4,
+      "why": "It was still seen here in the 1960s or 1970s.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AM",
+      "why": "Only very old bones are known from here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Only very old bones are known from here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "It lived in this part of the world, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IR",
+      "why": "It still lives here, in small numbers. This is its last home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Princes in India once kept cheetahs to hunt with. Now the last wild ones in Asia live in Iran.",
+  "fact": {
+    "text": "Asian and African cheetahs split more than 30,000 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Asiatic cheetah",
+      "url": "https://en.wikipedia.org/wiki/Asiatic_cheetah",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "asiatic-cheetah",
+    "alt": "A cheetah",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

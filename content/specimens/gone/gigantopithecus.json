@@ -1,0 +1,107 @@
+{
+  "id": "gigantopithecus",
+  "specimen": "gigantopithecus",
+  "wing": "gone",
+  "name": "Gigantopithecus",
+  "scientific": "Gigantopithecus",
+  "question": "Where have Gigantopithecus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Gigantopithecus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "A few teeth have come from caves here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TH",
+      "why": "A few teeth from here may belong to it, or to an old kind of orangutan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "Teeth were found here, but they may have been brought from China to sell.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "An older ape from here was once put in this group.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The first teeth were found in a drugstore in Hong Kong, for sale as \"dragon bones\".",
+  "fact": {
+    "text": "Only teeth and four jaws have ever been found of this giant ape.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gigantopithecus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gigantopithecus",
+      "url": "https://en.wikipedia.org/wiki/Gigantopithecus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gigantopithecus",
+    "alt": "A huge ape jaw with big teeth",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

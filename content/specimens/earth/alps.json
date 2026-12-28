@@ -1,0 +1,149 @@
+{
+  "id": "alps",
+  "specimen": "alps",
+  "wing": "earth",
+  "name": "The Alps",
+  "question": "Which countries share the Alps?",
+  "tag": "Other mountains don't count",
+  "rule": "Countries in Europe with part of the Alps.",
+  "countries": [
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 3,
+      "why": "The whole of this tiny country lies in the Alps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 4,
+      "why": "The far end of the Alps drops into the sea here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 4,
+      "why": "Two small corners by the Austrian border count as the last hills of the Alps.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "HR",
+      "why": "It has mountains, but they are not part of the Alps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It has mountains, but they are not part of the Alps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It has mountains, but they are not part of the Alps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "It has mountains, but they are not part of the Alps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "It has mountains called Alps, but not these.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It has mountains called Alps, but not these.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It has mountains called Alps, but not these.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "They rose when Africa pushed into Europe, over tens of millions of years.",
+  "fact": {
+    "text": "In 1991, hikers found a frozen man here who had died 5,000 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Alps",
+      "url": "https://en.wikipedia.org/wiki/Alps",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "alps",
+    "alt": "Snowy peaks above green valleys",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

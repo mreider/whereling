@@ -1,0 +1,137 @@
+{
+  "id": "arabian-ostrich",
+  "specimen": "arabian-ostrich",
+  "wing": "gone",
+  "name": "Arabian ostrich",
+  "scientific": "Struthio camelus syriacus",
+  "question": "Where did the Arabian ostrich live?",
+  "tag": "Farms don't count",
+  "rule": "Countries where it lived wild. Birds brought in later do not count.",
+  "countries": [
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 3,
+      "why": "It lived in the deserts here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "It lived in the deserts here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "It lived in the deserts here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "It lived in the Negev desert until the 1920s.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AE",
+      "why": "It lived here in ancient times, and we are not sure for how long.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "why": "Only old eggshells were found, and they may have been traded.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "It lived close by, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "It lived close by, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It lived close by, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "It lived close by, but our source does not settle this place.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It ran wild in Arabia until the middle of the last century. Guns and cars finished it off.",
+  "fact": {
+    "text": "People made cups from its eggs thousands of years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Arabian ostrich",
+      "url": "https://en.wikipedia.org/wiki/Arabian_ostrich",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "arabian-ostrich",
+    "alt": "A tall ostrich",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

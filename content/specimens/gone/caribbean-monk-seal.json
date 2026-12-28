@@ -1,0 +1,221 @@
+{
+  "id": "caribbean-monk-seal",
+  "specimen": "caribbean-monk-seal",
+  "wing": "gone",
+  "name": "Caribbean monk seal",
+  "scientific": "Neomonachus tropicalis",
+  "question": "Where did Caribbean monk seals live?",
+  "tag": "Zoos don't count",
+  "rule": "Countries whose shores or islands had wild ones. Territories count for the country they belong to.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "why": "They came ashore in Florida and Texas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "Sailors with Columbus killed eight on a small island south of here in 1494.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "The last one was seen in 1952 at a reef that belongs to this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "They were hunted at Guadeloupe, which is part of France.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BZ",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DM",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It is said to have lived all over the Caribbean, but our sources do not confirm this place.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In 1494, sailors with Columbus killed eight of them. People kept hunting them for oil until none were left.",
+  "fact": {
+    "text": "It was the only seal at home in the warm Caribbean.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Caribbean monk seal",
+      "url": "https://en.wikipedia.org/wiki/Caribbean_monk_seal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "caribbean-monk-seal",
+    "alt": "Seals lying on a rocky shore",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

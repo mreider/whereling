@@ -1122,7 +1122,7 @@ wiki: Harpy eagle
 3: AR = Only in the forests of the far northeast. {province of Misiones}
 3: SR = It lives in its untouched rainforest. {data}
 3: FR = French Guiana is part of France. {data}
-3: BZ = It was thought to be gone from here, but it has been seen again. {Belize|data}
+3: BZ = Birds raised by people have been set free here. {birds in Panama and Belize}
 3: CR = It is almost gone from here. {almost so from Costa Rica}
 3: MX = Only in the far south. {southern Mexico}
 out: SV = It has disappeared from here. {disappeared from El Salvador}

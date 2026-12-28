@@ -1,0 +1,106 @@
+{
+  "id": "carpathians",
+  "specimen": "carpathians",
+  "wing": "earth",
+  "name": "The Carpathians",
+  "question": "Which countries share the Carpathians?",
+  "tag": "Other mountains don't count",
+  "rule": "Countries with part of the Carpathian Mountains.",
+  "countries": [
+    {
+      "code": "RO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 4,
+      "why": "The range starts here with a few low hills, close to Vienna.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "The southern tip of the range is here, across the Danube.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BG",
+      "why": "It lies next to the range, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "It lies next to the range, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They bend like a hook around the middle of Europe. Few places in Europe are as wild.",
+  "fact": {
+    "text": "More brown bears and wolves live here than anywhere else in Europe.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Carpathian Mountains",
+      "url": "https://en.wikipedia.org/wiki/Carpathian_Mountains",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "carpathians",
+    "alt": "Green, wooded mountains",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

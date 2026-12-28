@@ -1,0 +1,133 @@
+{
+  "id": "eurypterus",
+  "specimen": "eurypterus",
+  "wing": "gone",
+  "name": "Eurypterus",
+  "scientific": "Eurypterus",
+  "question": "Where have Eurypterus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Eurypterus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "Warm, shallow seas covered this land in its time.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "Warm, shallow seas covered this land in its time.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "Warm, shallow seas covered this land in its time.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Warm, shallow seas covered this land in its time.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It has been found here, far from the others.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its group is called the sea scorpions. This one had paddles for legs, and most were small enough to hold.",
+  "fact": {
+    "text": "It is the state fossil of New York.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eurypterus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Eurypterus",
+      "url": "https://en.wikipedia.org/wiki/Eurypterus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "eurypterus",
+    "alt": "A flat sea creature with a long tail and paddles, in rock",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

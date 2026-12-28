@@ -1,0 +1,117 @@
+{
+  "id": "helium",
+  "specimen": "helium",
+  "wing": "earth",
+  "name": "Helium",
+  "question": "Which countries produce the most helium?",
+  "tag": "Only top producers count",
+  "rule": "Named as a helium producer in the 2026 US Geological Survey report. Smaller producers are not named there.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It produces a little, out of natural gas.",
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "It produces a little, out of natural gas.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "It is a small producer.",
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ZA",
+      "why": "A plant has started here, but the report counts almost nothing so far.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Our sources do not name it as a producer today.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "Our sources do not name it as a producer today.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It comes out of the ground with natural gas. Once it gets into the air, it rises and leaks into space.",
+  "fact": {
+    "text": "It was found on the Sun before it was found on Earth.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Helium",
+      "url": "https://en.wikipedia.org/wiki/Helium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "helium",
+    "alt": "A party balloon floating",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

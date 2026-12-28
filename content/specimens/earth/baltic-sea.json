@@ -1,0 +1,112 @@
+{
+  "id": "baltic-sea",
+  "specimen": "baltic-sea",
+  "wing": "earth",
+  "name": "The Baltic Sea",
+  "question": "Which countries are on the Baltic Sea?",
+  "tag": "Rivers don't count",
+  "rule": "Countries with a shore on the Baltic Sea.",
+  "countries": [
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It has two short coasts, by St. Petersburg and around Kaliningrad.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "NO",
+      "why": "It is close, but has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "why": "It is close, but has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Its water is only a little salty, a mix of river and sea. It is the biggest sea of this kind.",
+  "fact": {
+    "text": "Storms wash amber onto its southern beaches.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Baltic Sea",
+      "url": "https://en.wikipedia.org/wiki/Baltic_Sea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "baltic-sea",
+    "alt": "A map drawing of a sea with many arms",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}

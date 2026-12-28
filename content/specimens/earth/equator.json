@@ -1,0 +1,158 @@
+{
+  "id": "equator",
+  "specimen": "equator",
+  "wing": "earth",
+  "name": "The equator",
+  "question": "Which countries does the equator cross on land?",
+  "tag": "Sea borders don't count",
+  "rule": "Countries where the equator crosses dry land.",
+  "countries": [
+    {
+      "code": "EC",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 3,
+      "why": "It cuts right across this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "It cuts right across this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 4,
+      "why": "It crosses the far south, close to the coast.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ST",
+      "level": 4,
+      "why": "It crosses one tiny island, with a hotel on it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MV",
+      "why": "It crosses the sea of this country, but none of its islands.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "why": "It crosses the sea of this country, but none of its islands.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It crosses the sea around Baker Island, but no land.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GQ",
+      "why": "In spite of its name, the line misses it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "It misses this country by only about four kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "why": "It lies just south of the line.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Day and night here are about the same length all year long.",
+  "fact": {
+    "text": "Only a fifth of the equator is on land. The rest is on the sea.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Equator",
+      "url": "https://en.wikipedia.org/wiki/Equator",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "equator",
+    "alt": "A globe with a line around the middle",
+    "credit": "Original",
+    "license": "Original"
+  },
+  "review": "draft"
+}
