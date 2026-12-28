@@ -1,0 +1,473 @@
+@ water-hyacinth | Water hyacinth | Pontederia crassipes | Where has water hyacinth spread? | Pretty but choking
+rule: Places outside its South American home where it grows wild and does harm.
+data: griis Eichhornia crassipes, Pontederia crassipes
+all: yes
+wiki: Pontederia crassipes
+1: US IN
+2: KE UG TZ KH BD
+2: *
+3: ES PT IL = It likes warm water, but it does well here too. {data}
+4: GB SE CZ SK PL NL CA = It is a warm water plant, yet a register lists it here, far to the north. {data}
+3: AU NZ = It has been brought to both of these countries. {Australia, Africa, and New Zealand}
+out: BR CO VE = South America is its home. {native to South America}
+disputed: AR PY BO EC PE GY SR = South America is its home, though it may have spread to new parts. {native to South America}
+story: It has pretty flowers, but it can cover a whole river. In Louisiana it blocked the way for boats more than 100 years ago. {choke waterways for boating}
+fact: A mat of it can double in size in one or two weeks. {double in size in one to two weeks}
+alt: A floating plant with pale purple flowers
+
+@ european-rabbit | European rabbit | Oryctolagus cuniculus | Where have people brought wild rabbits? | From Spain, mostly
+rule: Places outside its home in Spain, Portugal and southern France where it now lives wild.
+data: griis Oryctolagus cuniculus
+all: yes
+wiki: European rabbit, Rabbits in Australia
+1: AU
+2: GB NZ
+3: CL AR = People brought them here, and they spread into the wild. {data}
+3: US = Some islands here have wild European rabbits. {data}
+3: IT = They were brought to Sardinia and Sicily. {Corsica, Sardinia, and Sicily}
+3: *
+4: MU SC CV = They were left on islands here. {data}
+out: ES PT = This is their home. {native to the Iberian Peninsula}
+disputed: FR = The south is their home, but they were brought to other parts. {southwestern France}
+story: In 1859 a man in Australia let 13 rabbits go so he could hunt them. Within ten years, two million a year could be killed without making a dent. {at least 13 wild rabbits by Thomas Austin ++ two million could be shot or trapped annually}
+fact: People have put them on at least 800 islands. {at least 800 islands}
+alt: A gray-brown wild rabbit
+
+@ starling | Common starling | Sturnus vulgaris | Where have people brought starlings? | A noisy settler
+rule: Places outside its home in Europe and Asia where it now lives wild.
+data: griis Sturnus vulgaris
+all: yes
+wiki: Common starling
+1: US AU
+2: CA NZ
+2: ZA
+3: MX = They spread south from the United States. {Canada, the United States, Mexico, Argentina}
+4: AR = They have settled around Buenos Aires and are spreading. {expanding its breeding range at an average rate of 7.5 km per year}
+4: FJ = They were brought to these Pacific islands. {South Africa and Fiji}
+3: *
+out: GB DE FR = Europe is its home. {native range in temperate Europe}
+story: Farmers in Australia and New Zealand wanted starlings to eat insects. They put up nest boxes for them. Now the birds are pests there. {consume insect pests of farm crops ++ Nest-boxes for the newly released birds}
+fact: It copies other birds. Some wild starlings have copied a sound after hearing it once. {mimic a sound it has heard only once}
+alt: A shiny black bird with pale spots
+
+@ house-sparrow | House sparrow | Passer domesticus | Where have people brought house sparrows? | It follows people
+rule: Places outside its home in Europe, Asia and North Africa where it now lives wild.
+data: griis Passer domesticus
+all: yes
+wiki: House sparrow
+1: US AU
+2: CA NZ {across North America|New Zealand}
+2: AR BR MX ZA
+3: *
+4: KE MG SC = It came by ship or was let go here. {deliberate introductions, but also through natural and shipborne dispersal}
+disputed: BS CV = It was brought here, but may not have done well. {such as those to Greenland, the Bahamas, and Cape Verde}
+out: GB IN DE EG = This is part of its home range. {Europe}
+story: In 1852 people let some go in New York to eat moths. They spread across most of the continent. {released in New York City, in 1852 ++ encompasses most of North America}
+fact: It is the most widespread wild bird in the world. {most widely distributed wild bird}
+alt: A small brown bird with a gray cap
+
+@ raccoon | Raccoon | Procyon lotor | Where have raccoons spread? | Let loose abroad
+rule: Places outside its home in North and Central America where it now lives wild.
+data: griis Procyon lotor
+wiki: Raccoon
+1: DE
+2: JP FR
+3: RU BY AZ = They were let go here in Soviet times, to be hunted for fur. {former Soviet Union between 1936 and 1958}
+3: AT BE LU CH = They have been seen in every country that borders Germany. {all the countries bordering Germany}
+3: DK NL PL = They have been seen here. Germany, next door, has the most outside America. {all the countries bordering Germany}
+3: IT HU SE = It is listed as an invader here. {data}
+4: BS = They were brought to these islands. {Bahamas}
+out: US CA MX BZ CR PA = This is their home. {from Canada to Panama}
+story: A cartoon about a raccoon was a big hit in Japan in 1977. Up to 1,500 a year were brought in as pets, and many got away. {Rascal the Raccoon .1977.}
+fact: Touch is a raccoon's most important sense. {most important sense for the raccoon is its sense of touch}
+alt: A raccoon with a black mask
+
+@ raccoon-dog | Raccoon dog | Nyctereutes procyonoides | Where have raccoon dogs spread? | Not a raccoon
+rule: Places outside its home in East Asia where it now lives wild.
+data: griis Nyctereutes procyonoides
+all: yes
+wiki: Common raccoon dog
+1: FI
+2: RU EE LV LT {Finland, Estonia, Latvia, and Lithuania|Soviet Union}
+2: PL DE BY UA
+3: SE NO DK = It has been moving in from its neighbors. {Denmark, Norway, and Sweden}
+3: RO HU CZ BG RS MD = It has been seen here, far from East Asia. {Czech Republic, Hungary, Romania, Bulgaria, Serbia, and Moldova}
+3: NL BE LU FR CH = It has now been seen this far west. {Netherlands, Belgium, Luxembourg, France, Switzerland}
+out: JP CN KR KP VN = East Asia is its home. {native to East Asia}
+story: The Soviet Union let 10,000 of them go for their fur. They have since spread across much of Europe. {10,000 raccoon dogs}
+fact: It is the only member of the dog family that sleeps through the winter. {only canids known to hibernate}
+alt: A furry animal with a dark mask and short legs
+
+@ nutria | Nutria (coypu) | Myocastor coypus | Where has the nutria spread? | A big river rat
+rule: Places outside its South American home where it now lives wild.
+data: griis Myocastor coypus
+all: yes
+wiki: Nutria
+1: US
+2: FR IT DE
+3: JP KR CN = Fur farms brought it to East Asia too. {introduced to North America, Europe and Asia}
+3: *
+disputed: GB = It once lived wild in the east, but every one was removed in the 1980s. {eradicated through wide-ranging trapping efforts}
+disputed: CO EC = It may have been brought here, but we could not confirm it. {data}
+out: AR UY PY CL BR BO = This is its home. {Argentina, Bolivia, Paraguay, Uruguay, southern Brazil}
+story: People farmed them for fur. When the farms failed, many were let go or got away, and now they dig up river banks. {released or escape as operations become unprofitable ++ burrowing}
+fact: Its big front teeth are bright orange. {bright orange-yellow incisors}
+alt: A large brown rodent with orange teeth
+
+@ american-mink | American mink | Neogale vison | Where has the American mink spread? | Fur farm escapee
+rule: Places outside its home in North America where it now lives wild.
+data: griis Neovison vison, Mustela vison
+all: yes
+wiki: American mink
+1: GB
+2: NO IE SE FI DK RU
+3: CL AR = Fur farms brought it to the far south in the 1930s. {Patagonia in 1930 ++ introduced to Magallanes Region in the 1930s}
+3: JP = It is listed as an invader here. {data}
+3: *
+4: KZ = It is listed as an invader here, far from any sea. {data}
+out: US CA = This is its home. {native to North America}
+story: They were brought to Europe in the 1920s for fur farms. Many escaped, and they now hunt water voles and birds. {imported to Europe in 1920 for fur-farming ++ water vole populations}
+fact: In Argentina, it is one of the main threats to a rare water bird, the hooded grebe. {Hooded grebe, which risks becoming extinct}
+alt: A slim, dark brown animal by the water
+
+@ muskrat | Muskrat | Ondatra zibethicus | Where has the muskrat spread? | It digs up dikes
+rule: Places outside its home in North America where it now lives wild.
+data: griis Ondatra zibethicus
+all: yes
+wiki: Muskrat
+1: NL
+2: BE FR {Belgium, France, and the Netherlands}
+2: DE CZ RU
+3: JP CN = It is listed as an invader here. {data}
+3: *
+4: AR = It was brought to South America too. {parts of Eurasia and South America}
+out: US CA MX = North America is its home. {native to North America}
+story: In 1905, five of them were let go in a park near Prague. Muskrats now live across Europe. {In 1905 five muskrats}
+fact: In low countries like the Netherlands, its tunnels can damage the banks that hold back floods. {damages the dikes and levees}
+alt: A round brown rodent in the water
+
+@ lionfish | Red lionfish | Pterois volitans | Where have lionfish invaded? | Spines and stripes
+rule: Places outside its home in the Indian and Pacific Oceans, along the Atlantic and the Caribbean.
+data: griis Pterois volitans
+all: yes
+wiki: Red lionfish
+1: US BS
+2: CU MX JM DO
+3: BZ HN CR = It has spread to the Caribbean coast here. {data}
+3: *
+4: BR = It has been seen around islands off the coast. {Fernando de Noronha}
+disputed: HT TT CO PA VE = It has probably spread here too, but our sources do not all agree. {Caribbean}
+out: ID JP AU PH = This is part of its home range. {native to the Indo-Pacific}
+story: Someone probably let pet fish go in Florida in the 1980s. Now it eats its way along the reefs of the Caribbean. {first introduced off the Florida coast in the early to mid-1980s, almost certainly from the aquarium trade}
+fact: Its back spines carry venom, so few hunters dare to eat it. {dorsal spines deter most potential predators}
+alt: A red and white striped fish with long fins
+
+@ zebra-mussel | Zebra mussel | Dreissena polymorpha | Where has the zebra mussel spread? | Tiny, stripy, costly
+rule: Places outside its home around the Black and Caspian Seas where it now lives wild.
+data: griis Dreissena polymorpha
+all: yes
+wiki: Zebra mussel
+1: US CA
+2: GB DE NL FR
+3: IE = It was first seen here in 1997 and wiped out other mussels in some places. {first reported in Ireland in 1997}
+3: ES IT SE = It is listed as an invader here. {Italy, Spain, and Sweden}
+3: *
+disputed: RU UA BG RO TR = It is at home in parts of this region, and has spread from there. {southwestern Russia and southeastern Europe}
+disputed: ID IQ JM MX = A register lists it, but we could not confirm it. {data}
+story: It arrived in the Great Lakes in the 1980s. It eats so much floating food that the water in Lake Erie turned clearer. {Since the 1980s, the species has invaded the Great Lakes ++ water clarity has increased}
+fact: It clogs water pipes. One British water company spends about 500,000 pounds a year to clear them. {costs £500,000 per year}
+alt: Small striped shells in a cluster
+
+@ giant-african-snail | Giant African snail | Lissachatina fulica | Where has the giant African snail spread? | As big as a hand
+rule: Places outside its home in East Africa where it now lives wild.
+data: griis Lissachatina fulica
+all: yes
+wiki: Lissachatina fulica
+1: IN BR
+2: US LK {In 1847, they were introduced to India and in 1900 in Sri Lanka|contiguous United States}
+2: CN TH VN MY ID
+3: BT = It turned up in this mountain country in 2006. {observed in Bhutan}
+3: CI GH MA = It has crossed Africa to here as well. {Morocco, Ghana, and the Ivory Coast}
+3: *
+4: JP = It is listed as an invader here. {data}
+out: KE TZ MZ SO = East Africa is its home. {native to East Africa}
+disputed: ET ZA MG = It lives here, but may be native in part of it. {eastern coast of South Africa}
+story: People carried it around the world for food and as a pet. It eats a lot, and Florida once needed almost ten years to get rid of it. {through the pet trade, as a food resource ++ requiring nearly a decade to eradicate}
+fact: Among invading snails, it is the one that turns up most often. {most frequently occurring invasive species of snail}
+alt: A very large brown snail
+
+@ red-eared-slider | Red-eared slider | Trachemys scripta elegans | Where have red-eared sliders spread? | Pets set free
+rule: Places outside its home in the United States and Mexico where it now lives wild.
+data: griis Trachemys scripta
+all: yes
+wiki: Red-eared slider
+1: JP GB
+2: FR ES IT DE AU CA
+3: ZA IL RU BH = Pets were let go here and now live wild. {Israel, Bahrain, the Mariana Islands, Guam, Russia ++ South Africa}
+3: *
+4: LV = It is listed as an invader here, far to the north. {data}
+out: US MX = This is its home, though it has also spread within it. {native to the central and southern United States and northern Mexico}
+story: They are sold as pets all over the world. Many got away or were let go. {released or escaped into the wild in many parts of the world}
+fact: It is the most traded turtle in the world. {most commonly traded chelonian}
+alt: A green turtle with a red stripe behind the eye
+
+@ bullfrog | American bullfrog | Lithobates catesbeianus | Where has the American bullfrog spread? | Eats all that fits
+rule: Places outside its home in eastern North America where it now lives wild.
+data: griis Lithobates catesbeianus
+wiki: American bullfrog
+1: CN JP
+2: BR MX KR IT CU {Italy, Spain, Greece, China, Japan, South Korea|Mexico|Brazil|Cuba}
+3: BE GR ES MY = It was brought here, mostly to be farmed for food. {Belgium, Italy, Spain, Greece, China, Japan, South Korea, Malaysia}
+3: DO JM HT = It was brought to this island. {Dominican Republic, Haiti, Italy, Jamaica}
+3: *
+out: CA US = The east is its home. It is an invader in the west. {native to eastern North America}
+disputed: NL = It was brought here, but may be gone again. {the Netherlands}
+story: People took it to more than 40 countries for food. It has a huge appetite, and lays a huge number of eggs. {more than 40 countries ++ voracious appetite and the large number of eggs}
+fact: In Utah, officials gave out tips on how to catch and cook them. {how to catch and cook bullfrogs}
+alt: A big green frog
+
+@ ring-necked-parakeet | Ring-necked parakeet | Psittacula krameri | Where have ring-necked parakeets spread? | City parrots
+rule: Places outside its home in Africa and South Asia where it now lives wild.
+data: griis Psittacula krameri
+all: yes
+wiki: Rose-ringed parakeet
+1: GB
+2: NL BE DE FR ES IT
+3: TR = Flocks live in Istanbul, Ankara and other cities. {Ankara, .zmir, Istanbul}
+3: IL JO IR LB PS = Escaped birds have settled here too. {Lebanon, Palestine, Iran, Jordan}
+3: AE BH QA OM = Escaped birds have done well in the Gulf. {United Arab Emirates, Bahrain, Qatar, and Oman}
+3: US JP ZA = Escaped birds have settled in some cities. {the U.S., South Africa, the Middle East, and Japan}
+3: PT = It has settled here as well. {Portugal}
+3: *
+4: TN = Flocks live in Tunis. {Tunis}
+out: IN PK LK SN SD UG BD NP SO ET = This is part of its home range. {tropical northern Africa and the Indian subcontinent}
+disputed: EG BT KE = Our sources disagree on whether it is at home here. {north to Egypt}
+story: Pet birds that got away now fly in big noisy flocks over London and other cities. {feral parakeets in Great Britain which is centred on suburban London}
+fact: It can stand cold European winters because some of its kind come from the foothills of the Himalayas. {cold winters in the Himalayan foothills}
+alt: A bright green parrot with a red beak
+
+@ common-myna | Common myna | Acridotheres tristis | Where has the common myna spread? | Bold and loud
+rule: Places outside its home in southern Asia where it now lives wild.
+data: griis Acridotheres tristis
+all: yes
+wiki: Common myna
+1: AU
+2: NZ ZA
+2: US {South Florida and Hawaii}
+3: IL TR = It was brought here and has spread. {Turkey, Israel}
+3: KZ KG = It was brought here, north of its home. {South Africa, Kazakhstan, Kyrgyzstan}
+3: FJ MU SC MV MG = It was brought to these islands. {Fiji ++ Islands in the Indian Ocean}
+3: *
+4: DE = It has been found living wild here. {Germany}
+disputed: SG = Our sources disagree on whether it is at home here. {Malaysia, Singapore}
+disputed: CA = It was brought here long ago, but may be gone. {such as Canada}
+out: IN PK BD LK NP AF BT IR TJ UZ TM MM = This is part of its home range. {Iran, Pakistan, India, Nepal}
+story: 110 of them were let go in Canberra around 1970. Twenty years later there were about 15 on every square kilometer. {110 common mynas were released between 1968 and 1971 ++ averaged 15 birds per square kilometer}
+fact: It is one of only three birds on a list of the 100 worst invaders. {one of only three birds}
+alt: A brown bird with a yellow patch around its eye
+
+@ argentine-ant | Argentine ant | Linepithema humile | Where has the Argentine ant spread? | One giant family
+rule: Places outside its home in South America where it now lives wild.
+data: griis Linepithema humile
+wiki: Argentine ant
+1: US
+2: ES FR IT PT {Europe}
+2: AU ZA NZ
+3: JP = It is part of the same giant family as in Europe and California. {Japan in 2009}
+3: CL = It lives on Easter Island, among other places. {Easter Island}
+3: *
+disputed: MX PE EC CO GR MA = A register lists it near here, but we could not confirm it. {data}
+out: AR UY PY BO BR = This is its home. {northern Argentina, Uruguay, Paraguay, Bolivia and southern Brazil}
+story: Most ants fight their neighbors. Abroad, these ones do not, and their nests join into one huge colony. {seldom attack or compete with each other}
+fact: Its colonies on different continents all belong to the same giant family. {single global supercolony}
+alt: A small brown ant
+
+@ fire-ant | Red fire ant | Solenopsis invicta | Where has the red fire ant spread? | It stings
+rule: Places outside its home in South America where it now lives wild.
+data: griis Solenopsis invicta
+wiki: Red imported fire ant
+1: US
+2: CN AU {mainland China in 2004|Australia}
+3: TW = It has been found here, as it has in southern China. {Macau and Taiwan}
+3: MX = It has crossed the border from the United States. {data}
+3: *
+disputed: IT ES FR = Colonies were found in Europe in 2023, but our sources do not name the country. {in 2023, ant colonies have been found in Europe}
+disputed: NZ = It has been brought here by accident, but may not have settled. {New Zealand}
+disputed: PH MY SG IN NL = It has been reported here, but we could not confirm that it stayed. {several Asian}
+out: BR AR PY BO UY PE = This is its home. {native to South America}
+story: It came to Mobile, Alabama, on a cargo ship between 1933 and 1945, and spread across the South. {Mobile, Alabama, by cargo ship}
+fact: In a flood, the ants hold on to each other and make a living raft. {link together and form a ball or raft that floats}
+alt: A small red ant
+
+@ harlequin-ladybird | Harlequin ladybird | Harmonia axyridis | Where has the harlequin ladybird spread? | Helper turned pest
+rule: Places outside its home in East Asia where it now lives wild.
+data: griis Harmonia axyridis
+all: yes
+wiki: Harmonia axyridis
+1: US GB
+2: FR DE BE NL IT ES CA {data|Europe .Italy, Spain|Canada}
+3: BR AR CL PE CO EC VE = It has spread widely across South America. {Brazil, Venezuela, Colombia, Ecuador, Peru, Argentina, Chile}
+3: MX GT HN CR PA = It has spread down through Central America. {Mexico.{0,30}Guatemala, Honduras, Costa Rica, Panama}
+3: ZA = It is now settled in Africa as well. {and South Africa}
+3: NZ IL = It is listed as settled here. {Israel, New Zealand, and South Africa}
+3: *
+out: JP CN KR MN = East Asia is its home. {native to eastern Asia}
+story: Farmers bought it to eat plant pests. It then ate other ladybirds and their eggs as well. {control aphids ++ eating their eggs}
+fact: If enough of them get in with the grapes, they spoil the taste of the wine. {alter the taste of wine}
+alt: An orange ladybird with many black spots
+
+@ colorado-beetle | Colorado beetle | Leptinotarsa decemlineata | Where has the Colorado beetle spread? | Potato enemy
+rule: Places outside its home in the United States and Mexico where it now lives wild.
+data: griis Leptinotarsa decemlineata
+all: yes
+wiki: Colorado potato beetle
+1: FR
+2: DE {Soviet occupation zone of Germany}
+2: PL RU UA ES BE NL {data|Belgium, the Netherlands and Spain|Russia}
+3: CN = A register lists it here, on the far side of Asia. {data}
+3: TJ TM = It has spread deep into Central Asia. {data}
+3: *
+disputed: GB = It keeps arriving, but has been wiped out here at least 163 times. {eradicated in the UK at least 163 times}
+disputed: SE FI IE DK = It shows up now and then, but has not settled. {occasional infestations}
+out: US MX = This is its home, though it spread east from the Rocky Mountains. {native to the area between Colorado and northern Mexico}
+story: It lived quietly in the Rocky Mountains until farmers planted potatoes there. Then it ate its way east and crossed the ocean. {destroying potato crops ++ soon reached Europe}
+fact: In East Germany, the government blamed it on American planes. {Yankee beetles}
+alt: A round yellow beetle with black stripes
+
+@ japanese-knotweed | Japanese knotweed | Reynoutria japonica | Where has Japanese knotweed spread? | It breaks walls
+rule: Places outside its home in East Asia where it now grows wild.
+data: griis Reynoutria japonica, Fallopia japonica
+all: yes
+wiki: Reynoutria japonica
+1: GB
+2: US CA IE FR DE NL BE
+3: NZ = It is an unwanted plant here, but grows in some parts. {unwanted organism in New Zealand}
+3: *
+4: CL = A register lists it here, far from its other new homes. {data}
+out: JP CN KR = East Asia is its home. {native to East Asia}
+story: A plant hunter took it from a Japanese volcano to the Netherlands. Every garden wanted one, until it would not go away. {from a Japanese volcano to Leiden}
+fact: Clearing it from part of the London 2012 Olympic site cost 70 million pounds. {£70 million}
+alt: A tall plant with heart-shaped leaves and white flowers
+
+@ giant-hogweed | Giant hogweed | Heracleum mantegazzianum | Where has giant hogweed spread? | Do not touch
+rule: Places outside its home in the Caucasus where it now grows wild.
+data: griis Heracleum mantegazzianum
+all: yes
+wiki: Heracleum mantegazzianum
+1: GB
+2: US CA IE FR DE NL SE DK
+3: NZ = It has reached the other side of the world. {In New Zealand}
+3: *
+4: IS = It is listed as growing wild even here. {data}
+disputed: IR AU HR ES IT UA = A register lists it, but we could not confirm it. {data}
+out: GE RU = The western Caucasus is its home. {native to the western Caucasus}
+story: Gardeners in the 1800s loved its size, and planted it. It got out, and now crowds out other plants. {ornamental plant in the 19th century ++ overtakes the local native species}
+fact: Its sap makes skin burn in sunlight and leaves blisters. {phototoxic and causes phytophotodermatitis}
+alt: A giant plant with a wide white flower head
+
+@ lantana | Lantana | Lantana camara | Where has lantana spread? | From garden to weed
+rule: Places outside its home in the tropical Americas where it grows wild and does harm.
+data: griis Lantana camara
+all: yes
+wiki: Lantana camara
+1: IN AU
+2: ZA LK KE PH {Philippines|Sri Lanka|data}
+2: *
+3: US = It is a weed in Florida and Hawaii. {Florida and Hawaii}
+3: JP NZ = A register lists it here, well outside the tropics. {data}
+3: PT ES = A register lists it here, well outside the tropics. {data}
+3: CY IL = A register lists it here, on the Mediterranean. {data}
+out: MX BR CO = The tropical Americas are its home. {native to the tropics of the Americas}
+disputed: CU DO GT HN PE = It may be at home here. {native to the tropics of the Americas}
+story: It was a garden flower that people carried around the world. In Sri Lanka it got out of the royal gardens in 1926. {escaping from the Royal Botanical Gardens in 1926}
+fact: In places where it is a pest, people use its stalks to make chairs and tables. {construction of furniture, such as chairs and tables}
+alt: A round head of small pink and yellow flowers
+
+@ asian-hornet | Yellow-legged hornet | Vespa velutina | Where has the yellow-legged hornet spread? | It hunts bees
+rule: Places outside its home in South and Southeast Asia where it now lives wild.
+data: griis Vespa velutina
+wiki: Asian hornet
+1: FR
+2: ES PT
+2: IT BE DE NL {much of Europe}
+3: KR JP = It has reached here from mainland Asia. {Spain, Portugal, South Korea, and Japan}
+3: US = It has been found in the southeast. {Southeast United States}
+3: CH = It has crossed the border from France. {Switzerland}
+disputed: GB = Nests are found and destroyed here, so it may not have settled. {first sighting on the UK mainland}
+disputed: IE DK NZ DZ SE MD CZ HU AT SK LU GE = It has been seen here, but may not have settled. {continued to spread}
+out: CN IN VN TH = This is part of its home range. {China, Taiwan, Burma, Thailand}
+story: It probably came to France in 2004, in boxes of pots from China. By 2015 it was in most of the country. {boxes of pottery from China in 2004}
+fact: Asian honeybees know how to dodge it. European honeybees do not. {evolved a strategy of avoiding hovering hornets}
+alt: A dark hornet with yellow legs
+
+@ small-indian-mongoose | Small Indian mongoose | Urva auropunctata | Where has the small Indian mongoose been brought? | A bad idea
+rule: Places outside its home in southern Asia where it now lives wild.
+data: griis Herpestes javanicus, Herpestes auropunctatus
+wiki: Small Indian mongoose
+1: JM
+2: CU FJ
+2: US {Hawaii}
+3: DO HT = It was brought to every big island in the Caribbean. {all of the Greater Antilles}
+3: JP = It was let go on Okinawa in 1910 to hunt snakes. {introduced to Okinawa Island in 1910}
+3: HR BA = It lives on the Adriatic coast and islands. {data}
+3: *
+disputed: TT = It was tried here in 1870 and failed, but may have come back. {Trinidad in 1870}
+out: IN PK BD NP IQ = This is part of its home range. {Iraq through southeastern Iran, Afghanistan, Pakistan, India}
+story: In 1872 nine of them were sent to Jamaica to kill rats in the sugar fields. They ate the lizards and snakes as well. {nine small Indian mongooses were introduced to Jamaica ++ negative impact on the native fauna}
+fact: In 2024 Japan said that every one of them was gone from the island of Amami Oshima. {eradicated from Amami}
+alt: A small, slim brown mongoose
+
+@ tiger-mosquito | Tiger mosquito | Aedes albopictus | Where has the tiger mosquito spread? | It rides in tires
+rule: Places outside its home in South and East Asia where it now lives wild.
+data: griis Aedes albopictus
+all: yes
+wiki: Aedes albopictus
+1: IT US
+2: FR ES GR BR HR {data}
+2: MX AR
+3: AL = This was the first place in Europe where it was found, in 1979. {first emerged in Albania in 1979}
+3: CM GA GQ NG = It has spread to this part of Africa since about 1990. {Cameroon in 1999/2000 ++ Gabon in 2006}
+3: CH DE = It has moved north to here. {Switzerland}
+3: LB SY IL = It has reached the eastern Mediterranean. {data|Lebanon}
+3: *
+disputed: GB AU NZ IS = It has been found here, but may not have settled. {spread to Europe|yet to establish}
+disputed: ID JP MY RU = Part of this country may be its home. {data|Asia}
+out: CN IN TH VN = This is part of its home range. {tropical and subtropical}
+story: It lays its eggs in standing water, and old tires hold a lot of it. The trade in used tires took it across the oceans. {used tires ++ stagnant water}
+fact: Its bite is so quick that it usually gets away before you can swat it. {rapid bite and an agility}
+alt: A black mosquito with white stripes
+
+@ ragweed | Common ragweed | Ambrosia artemisiifolia | Where has common ragweed spread? | It makes you sneeze
+rule: Places outside its home in the Americas where it now grows wild.
+data: griis Ambrosia artemisiifolia
+all: yes
+wiki: Ambrosia artemisiifolia
+1: HU FR
+2: IT HR RS UA AT DE
+2: RU RO
+3: CN = It has settled here. A beetle was brought in to eat it. {introduced to Russia, and then China, for ragweed control}
+3: AU NZ = It has settled here. {data|Australia}
+3: *
+out: US CA = This is its home. {North America across Canada, the eastern and central United States}
+disputed: CU JM AR BO BR CL PY PE UY MX GT = It may be at home here. {native to regions of the Americas}
+story: It came to Europe in the late 1800s. Now its pollen makes many people sneeze. {introduced to Europe in the late 19th century ++ strong allergen to people with hay fever}
+fact: Its pollen travels on the wind and is very bad for hay fever. {wind-blown pollen is highly allergenic}
+alt: A plant with feathery leaves and green flower spikes
+
+@ kudzu | Kudzu | Pueraria montana | Where has kudzu spread? | It buries houses
+rule: Places outside its home in Asia where it now grows wild.
+data: griis Pueraria montana, Pueraria lobata
+wiki: Kudzu
+1: US
+3: CA = A patch was found in Ontario in 2009, in one of the warmest parts of the country. {2009 in Leamington, Ontario}
+3: IT = It grows wild near the lakes in the north. {certain regions of Italy and Switzerland}
+4: CH = It grows wild around Lake Lugano, in the warm south. {concentrated around Lake Lugano}
+3: FJ VU = American soldiers planted it in World War II to hide equipment. {introduced to Vanuatu and Fiji}
+3: BR ZA NZ BO = It is listed as growing wild here. {data}
+3: AU = It is listed as growing wild here. {data}
+3: WS TO KI = It is listed as growing wild on these islands. {data}
+disputed: BA IN ID TL FM PH KR TH PG = A register lists it, but it may be at home here, or we could not confirm it. {data|Southeast Asia}
+out: JP CN = East Asia is its home. {native to much of East Asia}
+story: Japan showed it at a fair in Philadelphia in 1876. Americans planted it in their gardens and fields, and it got away. {1876 Centennial Exposition in Philadelphia}
+fact: People call it "mile-a-minute", but it is less of a threat than some other invaders. {mile-a-minute invader ++ greater threats}
+alt: A climbing vine with big leaves and purple flowers
