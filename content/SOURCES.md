@@ -16,13 +16,14 @@ Checked 28 December 2026.
 | Museum photos through GBIF, and figures on [Zenodo](https://zenodo.org) | Pictures | Per file | CC0 or CC BY only, from the license on the file itself |
 | Wikipedia | Ranges, facts | CC BY-SA 4.0 | Facts only, rewritten. No text copied |
 | Wikimedia Commons | Pictures | Per file | Public domain, CC0 or CC BY only. Credit is in each record |
-| [Natural Earth](https://www.naturalearthdata.com), through world-atlas | Map | Public domain | |
+| [Natural Earth](https://www.naturalearthdata.com) | The map (through world-atlas), and the river, sea and globe pictures | Public domain | |
+| Our own drawings | Pictures | Original | Made by `tools/research/draw.py` where no free photo was good enough |
 
 **Not used:** IUCN Red List and Mindat. Both restrict commercial use. Link to them, but never copy their data.
 
 **Weak spot:** many countries rest on one source. `npm run validate` counts them for each record.
 
-**How the 140 newer records were made:** `tools/research/records` holds one short text per question. Every claim
+**How the 440 newer records were made:** `tools/research/records` holds one short text per question. Every claim
 carries the words that prove it, and `tools/research/build.py` refuses to build a record if those words are not in
 the downloaded source. `content/pictures.json` holds the picture credits. Change those files, not the built JSON.
 
