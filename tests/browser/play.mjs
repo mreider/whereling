@@ -26,6 +26,8 @@ async function play(browser, viewport, calm) {
     }
   };
 
+  const focused = (part) => page.waitForFunction((x) => document.activeElement.matches(x), part, { timeout: 4000 }).catch(() => { throw new Error(`${part} does not take the focus at ${where}`); });
+
   let expected = 0;
   for (let i = 0; i < 5; i++) {
     await page.waitForSelector("#country");
@@ -34,13 +36,12 @@ async function play(browser, viewport, calm) {
     assert.ok(s, `no record asks "${title}"`);
     if (viewport.height > 430) await onScreen(".hud"); // a phone on its side has no room for it
     await onScreen(".bubble", ".tag", ".plate", ".slots", "#country");
-    const say = async (code) => {
+    const picked = (n) => page.waitForFunction((n) => document.querySelectorAll(".slots .picked").length === n, n, { timeout: 8000 });
+    const say = async (code, n) => {
       await page.focus("#country");
       await page.keyboard.type(names[code]);
       await page.keyboard.press("Enter");
-      await page.waitForFunction((n) => [...document.querySelectorAll(".slots li")].some((c) => c.textContent.startsWith(n)), names[code], { timeout: 8000 }).catch(() => {
-        throw new Error(`${s.id}: ${names[code]} was not accepted at ${where}`);
-      });
+      await picked(n).catch(() => { throw new Error(`${s.id}: ${names[code]} was not accepted at ${where}`); });
     };
     if (i === 0) {
       await page.waitForTimeout(800); // the camera settles
@@ -48,18 +49,48 @@ async function play(browser, viewport, calm) {
       await page.focus("#country");
       await page.keyboard.type("a");
       await page.keyboard.press("Enter");
-      assert.equal(await page.locator(".slots li:not(.free)").count(), 0, "one letter must not name a country");
+      assert.equal(await page.locator(".slots .picked").count(), 0, "one letter must not name a country");
       await page.keyboard.press("Escape");
     }
-    // Right countries first, then wrong ones until the tries run out.
-    const right = s.countries.slice(0, i + 1);
-    for (const c of right) await say(c.code);
+    // Right countries first, then wrong ones. Later rounds have more right ones.
+    const right = s.countries.slice(0, Math.min(i + 1, 3));
     const wrong = Object.keys(names).filter((c) => ![...s.countries, ...s.disputed].some((x) => x.code === c));
-    if (right.length < s.countries.length) for (const c of wrong.slice(0, 5 - right.length)) await say(c);
-    expected += right.reduce((t, c) => t + [0, 5, 15, 40, 100][c.level], 0) + (right.length === s.countries.length ? 25 : 0);
+    const codes = [...right.map((c) => c.code), ...wrong].slice(0, 3);
+    if (i === 1) {
+      // Fill up with a mistake, then change it.
+      for (const [n, c] of [wrong[5], codes[1], codes[2]].entries()) await say(c, n + 1);
+      await page.waitForSelector(".submit");
+      await page.focus(".slots .picked button");
+      await page.keyboard.press("Enter");
+      await picked(2);
+      assert.equal(await page.locator(".submit").count(), 0, "no submitting with an empty place");
+      await say(codes[1], 2).catch(() => {}); // a repeat adds nothing
+      assert.equal(await page.locator(".slots .picked").count(), 2);
+      await say(codes[0], 3);
+    } else for (const [n, c] of codes.entries()) {
+      await say(c, n + 1);
+      if (i === 0 && n === 1) {
+        await page.reload(); // picks survive
+        await picked(2);
+      }
+    }
+    assert.equal(await page.locator(".cards, .fact").count(), 0, "nothing is given away before submitting");
+    await onScreen(".submit", ".slots");
+    await focused(".submit"); // Enter submits
+    await page.keyboard.press("Enter");
+    const round = right.reduce((t, c) => t + [0, 5, 15, 40, 100][c.level], 0) + (right.length === s.countries.length ? 25 : 0);
+    await page.waitForFunction(() => document.querySelector(".onto")?.textContent === "See the map", null, { timeout: 12000 });
+    await page.waitForTimeout(600); // the total runs up
+    await onScreen(".bank", ".hero img", ".hero .score", ".cards", ".show .key", ".onto");
+    assert.equal(Number(await page.textContent(".hero .score b")), round, `${s.id} points at ${where}`);
+    expected += round;
+    assert.equal(Number(await page.textContent(".bank b")), expected);
+    await focused(".onto"); // Enter goes to the map
+    await page.keyboard.press("Enter");
     await page.waitForSelector(".fact");
+    await onScreen(".slots", ".showing .key");
     await onScreen(".plate", ".fact", ".info", ".next");
-    assert.ok(await page.evaluate(() => document.activeElement.matches(".next")), "Enter moves on");
+    await focused(".next"); // Enter moves on
     if (i === 0) {
       await page.focus(".info");
       await page.keyboard.press("Enter");

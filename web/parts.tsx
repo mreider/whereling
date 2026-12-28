@@ -1,0 +1,22 @@
+import type { Guess } from "../shared/engine";
+import type { Wing } from "../shared/schema";
+import type { Mark } from "./WorldMap";
+
+/** One shape and color for each kind of answer, on chips, the map and the score card. */
+const SHAPE: Record<string, string> = {
+  level1: "M3 3h10v10H3z",
+  level2: "M8 0l8 8-8 8-8-8z",
+  level3: "M6 0h4v6h6v4h-6v6H6v-6H0V6h6z",
+  level4: "M8 0l2 5 5-3-3 5 4 1-4 1 3 5-5-3-2 5-2-5-5 3 3-5-4-1 4-1-3-5 5 3z",
+  disputed: "M2 4h12v3H2zM2 9h12v3H2z",
+  miss: "M3 0l5 5 5-5 3 3-5 5 5 5-3 3-5-5-5 5-3-3 5-5-5-5z",
+};
+export const Shape = ({ look }: { look: string }) => <svg class={`shape ${look}`} width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d={SHAPE[look]} /></svg>;
+export const lookOf = (g: Guess): Mark["look"] => (g.kind === "found" ? (`level${g.level}` as Mark["look"]) : g.kind);
+
+export type Mood = "waiting" | "playing" | "done" | "sad";
+export function Whereling({ wing, mood, score = 0 }: { wing: Wing; mood: Mood; score?: number }) {
+  const file = mood === "waiting" ? `${wing}-waiting` : mood === "sad" ? `${wing}-lost` : wing;
+  const shine = mood === "done" ? (score >= 100 ? "gold" : score >= 40 ? "bright" : "") : "";
+  return <img class={`whereling ${mood} ${shine}`} src={`${import.meta.env.BASE_URL}pets/${file}.png`} alt="" width="18" height="18" />;
+}

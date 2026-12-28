@@ -6,7 +6,7 @@ import type { Wing } from "../shared/schema";
 
 export interface Mark {
   code: string;
-  look: "level1" | "level2" | "level3" | "level4" | "disputed" | "miss";
+  look: "level1" | "level2" | "level3" | "level4" | "disputed" | "miss" | "pick";
   /** Named by the player, so it shines. */
   mine?: boolean;
 }
@@ -58,7 +58,7 @@ function paintLand(c: CanvasRenderingContext2D, wing: Wing) {
 /** [bright, dark] for each kind of answer. The pattern differs too, so color is never the only sign. */
 const INK: Record<Mark["look"], [string, string]> = {
   level1: ["#5fe3ff", "#5fe3ff"], level2: ["#7df58b", "#2c8a4d"], level3: ["#ff86d4", "#96347f"],
-  level4: ["#ffd23f", "#b87a10"], disputed: ["#c3cbe6", "#59648c"], miss: ["#ff5c6c", "#5a1a34"],
+  level4: ["#ffd23f", "#b87a10"], disputed: ["#c3cbe6", "#59648c"], miss: ["#ff5c6c", "#5a1a34"], pick: ["#ffffff", "#c9c6ea"],
 };
 const BRIGHT: Record<Mark["look"], (x: number, y: number) => boolean> = {
   level1: () => true,
@@ -67,6 +67,8 @@ const BRIGHT: Record<Mark["look"], (x: number, y: number) => boolean> = {
   level4: (_, y) => y % 3 > 0,
   disputed: (x, y) => x % 3 === 0 && y % 2 === 0,
   miss: (x, y) => (x + y) % 4 === 0 || (x - y + 400) % 4 === 0,
+  /** Not scored yet. */
+  pick: () => true,
 };
 function paintMark(c: CanvasRenderingContext2D, m: Mark) {
   const id = map.codes.indexOf(m.code), list = blocks.get(id) ?? [];
@@ -110,7 +112,7 @@ function camera(codes: string[], stage: { w: number; h: number }, view: Box, wid
   }
   return { zoom: whole, left: area.x + (area.w - map.width * whole) / 2, top: view.y + (high - map.height * whole) / 2 };
 }
-const say = (m: Mark) => `${countryName(m.code)}: ${m.look === "miss" ? "wrong" : m.look === "disputed" ? "disputed" : LEVELS[Number(m.look.at(-1))]}`;
+const say = (m: Mark) => `${countryName(m.code)}: ${m.look === "pick" ? "your pick" : m.look === "miss" ? "wrong" : m.look === "disputed" ? "disputed" : LEVELS[Number(m.look.at(-1))]}`;
 
 export function WorldMap({ wing, marks, stage, view, wide }: { wing: Wing; marks: Mark[]; stage: { w: number; h: number }; view: Box; wide: boolean }) {
   const codes = marks.map((m) => m.code).join();

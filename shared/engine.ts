@@ -3,45 +3,48 @@ import type { Specimen } from "./schema";
 /** Check changes with tools/simulate.ts. */
 export const RULES = {
   points: { 1: 5, 2: 15, 3: 40, 4: 100 } as Record<number, number>,
-  /** Right and wrong countries each use one. */
-  tries: 5,
+  /** Countries a player picks before submitting. */
+  picks: 3,
+  /** Sources disagree on these, so they earn the least a right answer can. */
+  disputed: 5,
   completeBonus: 25,
 };
 export const LEVELS = ["", "Familiar", "Lesser known", "Surprising", "Astonishing"];
 
-export type GuessKind = "found" | "miss" | "disputed" | "repeat";
 export interface Guess {
   code: string;
-  kind: Exclude<GuessKind, "repeat">;
+  kind: "found" | "miss" | "disputed";
   level?: number;
   points?: number;
 }
 export interface Round {
+  /** Empty until the player submits. */
   guesses: Guess[];
-  /** Rounds saved before tries existed say "banked" or "lost". Anything but "open" is over. */
+  /** The first rounds ever saved say "banked" or "lost". Anything but "open" is over. */
   status: "open" | "done";
   score: number;
 }
 export const newRound = (): Round => ({ guesses: [], status: "open", score: 0 });
+/** Rounds left half played under the old rules, one guess at a time, start again. */
+export const resume = (r: Round | undefined): Round => (r && r.status !== "open" ? r : newRound());
 
 export const found = (r: Round) => r.guesses.filter((g) => g.kind === "found");
-/** The guesses that used a try. */
-export const spent = (r: Round) => r.guesses.filter((g) => g.kind !== "disputed");
+/** Points for naming every country there is, on top of what each one earned. */
+export const bonus = (r: Round) => r.score - r.guesses.reduce((t, g) => t + (g.points ?? 0), 0);
 
 export class RoundClosed extends Error {}
 
-/** Name a country. The round ends when the tries run out or every country is named. */
-export function guess(s: Specimen, r: Round, code: string): { round: Round; kind: GuessKind } {
+/** Score all of a player's picks at once. This ends the round. */
+export function submit(s: Specimen, r: Round, codes: string[]): Round {
   if (r.status !== "open") throw new RoundClosed();
-  if (r.guesses.some((g) => g.code === code)) return { round: r, kind: "repeat" };
-  const hit = s.countries.find((c) => c.code === code);
-  const kind = hit ? "found" : s.disputed.some((c) => c.code === code) ? "disputed" : "miss";
-  const g: Guess = hit ? { code, kind: "found", level: hit.level, points: RULES.points[hit.level]! } : { code, kind };
-  const next: Round = { ...r, guesses: [...r.guesses, g] };
-  const all = found(next).length === s.countries.length;
-  next.score = found(next).reduce((t, x) => t + x.points!, 0) + (all ? RULES.completeBonus : 0);
-  if (all || spent(next).length >= RULES.tries) next.status = "done";
-  return { round: next, kind };
+  if (codes.length !== RULES.picks || new Set(codes).size !== codes.length) throw new Error(`pick ${RULES.picks} different countries`);
+  const guesses = codes.map((code): Guess => {
+    const hit = s.countries.find((c) => c.code === code);
+    if (hit) return { code, kind: "found", level: hit.level, points: RULES.points[hit.level]! };
+    return s.disputed.some((c) => c.code === code) ? { code, kind: "disputed", points: RULES.disputed } : { code, kind: "miss", points: 0 };
+  });
+  const all = guesses.filter((g) => g.kind === "found").length === s.countries.length;
+  return { guesses, status: "done", score: guesses.reduce((t, g) => t + g.points!, 0) + (all ? RULES.completeBonus : 0) };
 }
 
 /** What a player may see before the round ends. Never includes answers or how many there are. */

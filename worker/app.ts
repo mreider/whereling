@@ -1,6 +1,6 @@
 import { isCountry } from "../shared/countries";
 import { dayOf, pickDay } from "../shared/daily";
-import { guess, newRound, view, type GuessKind, type Round } from "../shared/engine";
+import { resume, RULES, submit, view, type Round } from "../shared/engine";
 import type { Specimen } from "../shared/schema";
 
 export interface Env {
@@ -46,7 +46,7 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
     return row?.id ?? null;
   }
 
-  /** Players are saved on their first guess, so visits and bots write nothing. */
+  /** Players are saved when they first submit, so visits and bots write nothing. */
   async function join(db: D1Database): Promise<{ id: string; setCookie: string }> {
     const fresh = hex(crypto.getRandomValues(new Uint8Array(32)));
     const id = crypto.randomUUID();
@@ -80,15 +80,20 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
     finished: rounds.every((r) => r.status !== "open"),
   });
 
+  const roundsOf = (run: RunRow | null | "", set: Specimen[]) => {
+    const saved: Round[] = run ? JSON.parse(run.rounds) : [];
+    return set.map((_, i) => resume(saved[i]));
+  };
+
   async function today(env: Env, playerId: string | null) {
     const day = dayOf(now());
     const set = await setFor(day, env);
     const run = playerId && (await loadRun(env.DB, playerId, day));
-    return dayView(day, set, run ? JSON.parse(run.rounds) : set.map(newRound));
+    return dayView(day, set, roundsOf(run, set));
   }
 
-  /** Applies one move. The version check makes a double tap or a second tab harmless. */
-  async function move(env: Env, playerId: string, body: { day?: unknown; id?: unknown }, act: (s: Specimen, r: Round) => { round: Round; kind?: GuessKind }) {
+  /** Scores one round. The version check makes a double tap or a second tab harmless. */
+  async function play(env: Env, playerId: string, body: { day?: unknown; id?: unknown }, codes: string[]) {
     const { day, id } = body;
     if (typeof day !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(day) || typeof id !== "string") throw new HttpError(400, "bad request");
     for (let attempt = 0; attempt < 4; attempt++) {
@@ -98,11 +103,9 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
       const set = await setFor(day, env);
       const i = set.findIndex((s) => s.id === id);
       if (i < 0) throw new HttpError(404, "That specimen is not in this set.");
-      const rounds: Round[] = run ? JSON.parse(run.rounds) : set.map(newRound);
-      if (rounds[i]!.status !== "open") return { kind: undefined, ...dayView(day, set, rounds) };
-      const { round, kind } = act(set[i]!, rounds[i]!);
-      if (round === rounds[i]) return { kind, ...dayView(day, set, rounds) };
-      rounds[i] = round;
+      const rounds = roundsOf(run, set);
+      if (rounds[i]!.status !== "open") return dayView(day, set, rounds);
+      rounds[i] = submit(set[i]!, rounds[i]!, codes);
       const next = dayView(day, set, rounds);
       const saved = run
         ? await env.DB.prepare("UPDATE runs SET rounds = ?, score = ?, finished = ?, version = version + 1 WHERE player_id = ? AND day = ? AND version = ?")
@@ -111,7 +114,7 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
         : await env.DB.prepare("INSERT OR IGNORE INTO runs (player_id, day, rounds, score, finished) VALUES (?, ?, ?, ?, ?)")
             .bind(playerId, day, JSON.stringify(rounds), next.score, Number(next.finished))
             .run();
-      if (saved.meta.changes) return { kind, ...next };
+      if (saved.meta.changes) return next;
     }
     throw new HttpError(409, "Please try again.");
   }
@@ -119,21 +122,22 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
   async function route(req: Request, env: Env): Promise<Response> {
     const path = new URL(req.url).pathname;
     if (req.method === "GET" && path === "/api/today") return json(await today(env, await known(req, env.DB)));
-    if (req.method === "POST" && path === "/api/guess") {
+    if (req.method === "POST" && path === "/api/submit") {
       if (!req.headers.get("content-type")?.startsWith("application/json")) throw new HttpError(415, "send JSON");
       const body = (await req.json().catch(() => null)) as Record<string, unknown> | null;
       if (!body || typeof body !== "object") throw new HttpError(400, "bad request");
       const playerId = await known(req, env.DB);
-      const code = body.code;
-      if (!isCountry(code)) throw new HttpError(400, "unknown country");
-      const act = (s: Specimen, r: Round) => guess(s, r, code);
-      if (playerId) return json(await move(env, playerId, body, act));
+      const codes = body.codes;
+      if (!Array.isArray(codes) || codes.length !== RULES.picks || new Set(codes).size !== codes.length || !codes.every(isCountry)) throw new HttpError(400, `Pick ${RULES.picks} different countries.`);
+      if (playerId) return json(await play(env, playerId, body, codes));
       if (typeof body.day !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(body.day)) throw new HttpError(400, "bad request");
       if (body.day !== dayOf(now())) throw new HttpError(409, "That day is over.");
       if (!(await setFor(body.day, env)).some((s) => s.id === body.id)) throw new HttpError(404, "That specimen is not in this set.");
       const fresh = await join(env.DB);
-      return json(await move(env, fresh.id, body, act), 200, { "set-cookie": fresh.setCookie });
+      return json(await play(env, fresh.id, body, codes), 200, { "set-cookie": fresh.setCookie });
     }
+    // Pages left open since the old rules still ask for this.
+    if (path === "/api/guess") throw new HttpError(410, "The game has changed. Please reload the page.");
     throw new HttpError(404, "not found");
   }
 

@@ -4,12 +4,13 @@ A daily browser game about where things on Earth are found. Read this first, the
 
 ## The game in a minute
 - Five rounds a day, the same for everyone, one per **wing**: animals, plants, earth, gone, invaders. A new set starts at 00:00 UTC.
-- A round shows a picture and a question ("Where do Atlantic puffins nest?"). The player types countries.
-- There are five **tries** a round. A right country scores by how surprising it is: Familiar 5, Lesser known 15, Surprising 40, Astonishing 100.
-- A wrong country uses a try but never takes points away. A disputed or repeated one uses no try.
-- The round ends after five tries, or when every country is named, which earns 25 extra.
-- The game never says how many countries are left. That uncertainty is the game.
-- The picture sharpens with each right country: 40, 60, then 96 pixels wide, always recognizable, and full detail when the round ends.
+- A round shows a picture and a question ("Where do Atlantic puffins nest?"). The player types three countries.
+- Until they submit, any **pick** can be changed, and nothing says whether it is right. Submitting scores all three and ends the round.
+- A right country scores by how surprising it is: Familiar 5, Lesser known 15, Surprising 40, Astonishing 100. A disputed one earns 5. A wrong one earns nothing and takes nothing away. Naming every country there is earns 25 extra.
+- Then comes the **showcase**: each card opens with its level and points, the points fly into the character, and then up into the day's total. After it, the map shows every answer, with a key to the colors, and the character tells a fact.
+- The game never says how many countries there are.
+- One spot at the bottom always holds the next step: type box, Submit, See the map, Next.
+- The picture sharpens with each pick, whether right or wrong: 40, 60, then 96 pixels wide, always recognizable, and full detail on the map screen.
 - Five small characters, the **wherelings**, show progress along the top. The current one asks the question in a speech bubble, then tells the fact.
 
 ## Where things are
@@ -19,9 +20,9 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `shared/schema.ts` | The shape of a record, and most content rules |
 | `shared/daily.ts` | Picks each day's set |
 | `shared/countries.ts` | Country names, aliases, territories, search |
-| `worker/app.ts` | The API: `GET /api/today`, `POST /api/guess` |
+| `worker/app.ts` | The API: `GET /api/today`, `POST /api/submit` |
 | `migrations/` | D1 tables. Add new files, never edit an applied one |
-| `web/App.tsx` | All screens. `Picture`, `WorldMap` and `CountryInput` sit beside it |
+| `web/App.tsx` | All screens. `Showcase`, `Picture`, `WorldMap` and `CountryInput` sit beside it, and `parts.tsx` holds the shapes and characters |
 | `web/style.css` | All styling. The colors and fonts are variables at the top |
 | `web/solo.ts` | Runs the whole game in the browser for playtests |
 | `content/specimens/<wing>/<id>.json` | The questions and answers |
@@ -35,7 +36,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 2. **`DAILY_SEED` is secret.** The repo is public, so the seed is the only thing hiding which question comes next. It is set in Cloudflare and nobody has a copy. Changing it only reorders future days.
 3. **Nothing that forbids commercial use.** No non-commercial data or pictures. IUCN and Mindat may be linked, never copied.
 4. **Every country needs a source.** Surprising and Astonishing ones also need a `why`. Where sources disagree, mark it `disputed`.
-5. **Looking costs no database write.** A player is saved on their first guess. The free daily allowance is shared with other sites on the account.
+5. **Looking costs no database write.** A player is saved when they first submit, and each round is one write. The free daily allowance is shared with other sites on the account.
 6. **Little text on screen.** One question, one short tag, one fact. Everything else goes behind the "i" button. It should be playable without instructions. The tag says what counts, in plain words that end in "count": "Zoos don't count", never "Not in zoos" or a fun fact.
 7. **Our own words and look.** Do not borrow terms, layout or code from other geography games.
 8. **Works for everyone.** Keyboard only, screen readers, reduced motion, and never color alone: each level also has a shape and a map pattern.

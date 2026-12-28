@@ -2,7 +2,8 @@
 
 ## Why it works this way
 - **Points measure surprise, not rarity.** France is an ordinary country, but a surprising place for puffins. The aim is for people to say "really, there?"
-- **Five tries, and points are never lost.** The first version let players bank their points or risk them on another country. In play the bank button seemed to do nothing, so it went. The choice is now where to spend a try: a safe country or a surprising one. `npm run simulate` plays the rules at different skill levels: run it before changing points.
+- **Three picks, then submit.** The first version let players bank points or risk them. The second gave five tries, each scored at once. The owner asked for three picks that can be changed until they are submitted. The choice is now which three to send: safe countries or surprising ones. `npm run simulate` plays the rules at different skill levels: run it before changing points.
+- **The points explain themselves.** Players could not tell what the colors meant, so the showcase opens each card with its level name and points, beside a key of all four. The key stays under the map.
 - **Naming, not picking.** Players type a country and the map lights up. A list or a clickable map would give answers away.
 - **Wrong answers teach.** After a round the map shows every country that counts, with one fact. The "i" panel explains why a wrong guess was wrong and lists the sources.
 - **For curious adults, safe for kids.** No accounts, email, ads or free text. A random cookie remembers the player.
@@ -14,10 +15,12 @@ A bright pixel world at night. Each wing has its own colors, in flat bands of sk
 | Moment | What happens |
 |---|---|
 | Waiting | The character bobs above its question |
-| Right | The picture pops and sharpens, blocks fly out with the points, and the country lights up |
-| Surprising or Astonishing | A bigger pop with more blocks |
-| Wrong | The picture shakes, a cross appears, and a try is crossed out |
-| Round over | The picture is sharp, the character tells a fact, and the other countries light up from west to east |
+| Picking | The country turns white on the map, and the picture sharpens a little |
+| Submitted | Cards open from least to most. Each one's points fly into the character, who grows |
+| Surprising or Astonishing | The card glows, more pixels fly, and it stays a little longer |
+| Wrong | A red cross and a 0, and the character shakes its head |
+| All counted | The points fly up from the character into the day's total. A tap skips to here |
+| Map | The picture is sharp, the character tells a fact, and the other countries light up from west to east |
 
 ## Now: pilot
 150 draft records, 30 per wing. A question returns about once a month, in a different set each time. Many countries rest on one source.
