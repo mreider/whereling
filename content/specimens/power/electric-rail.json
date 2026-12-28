@@ -1,0 +1,201 @@
+{
+  "id": "electric-rail",
+  "specimen": "electric-rail",
+  "wing": "power",
+  "name": "Electric railways",
+  "question": "Where are at least three quarters of the railways electric?",
+  "tag": "Only 75 percent or more counts",
+  "rule": "Countries where at least 75 percent of railway track is electric, among those with a railway.",
+  "countries": [
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "About 100 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "About 100 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 3,
+      "why": "About 100 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 3,
+      "why": "About 100 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "About 100 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "About 92 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "About 78 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "About 100 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "About 100 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "About 98 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 4,
+      "why": "About 90 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 4,
+      "why": "About 87 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "About 82 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "About 81 percent of its track is electric.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Switzerland had little coal and many waterfalls, so its trains went electric early.",
+  "fact": {
+    "text": "Werner von Siemens showed the first electric passenger train in Berlin in 1879.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by rail transport network size",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rail_transport_network_size",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Electric locomotive",
+      "url": "https://en.wikipedia.org/wiki/Electric_locomotive",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "electric-rail",
+    "alt": "A train under electric wires",
+    "credit": "Rafael, de Frronet+Xtrapotrenes, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/frrolove_plus/4572469811"
+  },
+  "review": "draft"
+}

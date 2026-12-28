@@ -1,0 +1,123 @@
+{
+  "id": "most-lakewater",
+  "specimen": "most-lakewater",
+  "wing": "extremes",
+  "name": "Covered in water",
+  "question": "Where do lakes and rivers cover the most of the country?",
+  "tag": "Only the top 12 count",
+  "rule": "Countries where lakes, rivers and inland water cover the largest share of the area.",
+  "countries": [
+    {
+      "code": "BS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Water covers 21 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "Water covers 22 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 4,
+      "why": "Water covers 14 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 4,
+      "why": "Water covers 14 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 4,
+      "why": "Water covers 10 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A fifth of Malawi is lake. Fishing boats go out at night with lamps.",
+  "fact": {
+    "text": "Finland counts about 188,000 lakes.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by area",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_area",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: List of lakes of Finland",
+      "url": "https://en.wikipedia.org/wiki/List_of_lakes_of_Finland",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-lakewater",
+    "alt": "A wooden house by a still lake",
+    "credit": "Tristan Ferne, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/tristanf/3958857419"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,134 @@
+{
+  "id": "most-gas-power",
+  "specimen": "most-gas-power",
+  "wing": "power",
+  "name": "Most gas power",
+  "question": "Who makes the most electricity from natural gas?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that made the most power from gas in 2023.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Its gas plants made 179 terawatt hours in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Its gas plants made 129 terawatt hours in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The United States makes three times as much power from gas as Russia, in second place.",
+  "fact": {
+    "text": "A combined cycle plant uses its fuel twice: first in a gas turbine, then the hot exhaust makes steam for another.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Combined-cycle power plant",
+      "url": "https://en.wikipedia.org/wiki/Combined-cycle_power_plant",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-gas-power",
+    "alt": "A ring of blue flames on a gas burner",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

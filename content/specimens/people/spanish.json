@@ -1,0 +1,198 @@
+{
+  "id": "spanish",
+  "specimen": "spanish",
+  "wing": "people",
+  "name": "Spanish",
+  "question": "Where is Spanish an official language?",
+  "tag": "Only official status counts",
+  "rule": "Countries where Spanish is an official or main language, in the source's latest list.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Spanish is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "Spanish is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "Spanish is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "Spanish is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "Spanish is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "Spanish is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "Spanish is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "Spanish is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "Spanish is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "It was a Spanish colony in Africa until 1968.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PH",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Mexico has more Spanish speakers than Spain and Argentina together.",
+  "fact": {
+    "text": "Equatorial Guinea is the only country in Africa with Spanish as an official language.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of official languages by country and territory",
+      "url": "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Equatorial Guinea",
+      "url": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "spanish",
+    "alt": "A speech bubble that says Hola",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

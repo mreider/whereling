@@ -1,0 +1,115 @@
+{
+  "id": "silk",
+  "specimen": "silk",
+  "wing": "made",
+  "name": "Silk",
+  "question": "Who makes the most silk?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that make the most silk cocoons, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "It is one of the 10 biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It is one of the 10 biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It is one of the 10 biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 4,
+      "why": "It is one of the 10 biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "It is one of the 10 biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China kept the secret of silk for over two thousand years. Telling it could mean death.",
+  "fact": {
+    "text": "Two monks are said to have smuggled silkworm eggs out of China in hollow canes, around the year 552.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Silk",
+      "url": "https://en.wikipedia.org/wiki/Silk",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Smuggling of silkworm eggs into the Byzantine Empire",
+      "url": "https://en.wikipedia.org/wiki/Smuggling_of_silkworm_eggs_into_the_Byzantine_Empire",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "silk",
+    "alt": "A white silk moth",
+    "credit": "Nikita, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/malfet/14212005759"
+  },
+  "review": "draft"
+}

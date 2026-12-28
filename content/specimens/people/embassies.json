@@ -1,0 +1,159 @@
+{
+  "id": "embassies",
+  "specimen": "embassies",
+  "wing": "people",
+  "name": "Embassies",
+  "question": "Who has the most embassies and consulates abroad?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most embassies and consulates abroad, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It has 218 around the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It has 208 around the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It has 206 around the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 4,
+      "why": "It has 252 around the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 4,
+      "why": "It has 187 around the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "It has 161 around the world.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Turkey has opened dozens in Africa in 20 years, and is now third.",
+  "fact": {
+    "text": "The American embassy in London stands behind a curved pond that one newspaper called a moat.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by number of diplomatic missions",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_diplomatic_missions",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Embassy of the United States, London",
+      "url": "https://en.wikipedia.org/wiki/Embassy_of_the_United_States,_London",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "embassies",
+    "alt": "Many flags in a row",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

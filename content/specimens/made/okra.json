@@ -1,0 +1,72 @@
+{
+  "id": "okra",
+  "specimen": "okra",
+  "wing": "made",
+  "name": "Okra",
+  "question": "Who grows the most okra?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most okra, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The slime inside thickens a stew. The word gumbo comes from an African name for okra.",
+  "fact": {
+    "text": "Okra is one of the things that make a Louisiana gumbo thick.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Okra",
+      "url": "https://en.wikipedia.org/wiki/Okra",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "okra",
+    "alt": "Green okra pods",
+    "credit": "NatalieMaynor, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/nataliemaynor/7163983339"
+  },
+  "review": "draft"
+}

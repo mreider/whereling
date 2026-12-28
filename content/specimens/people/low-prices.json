@@ -1,0 +1,160 @@
+{
+  "id": "low-prices",
+  "specimen": "low-prices",
+  "wing": "people",
+  "name": "Lowest prices",
+  "question": "Where does the same shopping cost the least?",
+  "tag": "Only the bottom 14 count",
+  "rule": "The 14 countries with the lowest prices, in the source's latest table of World Bank data.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "Prices there are 36 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "Prices there are 37 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Prices there are 42 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 4,
+      "why": "Prices there are 42 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "Prices there are 42 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "Prices there are 42 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "Prices there are 43 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BY",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Low prices often go with low pay. A haircut costs little where barbers earn little.",
+  "fact": {
+    "text": "Large stones were once used as money on the island of Yap.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by price level",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_price_level",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Rai stones",
+      "url": "https://en.wikipedia.org/wiki/Rai_stones",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "low-prices",
+    "alt": "Vegetable stalls at a market",
+    "credit": "Aleksi Pihkanen, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/aleksipihkanen/4703962956"
+  },
+  "review": "draft"
+}

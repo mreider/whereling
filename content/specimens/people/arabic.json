@@ -1,0 +1,212 @@
+{
+  "id": "arabic",
+  "specimen": "arabic",
+  "wing": "people",
+  "name": "Arabic",
+  "question": "Where is Arabic an official language?",
+  "tag": "Only official status counts",
+  "rule": "Countries where Arabic is an official language, in the source's latest list.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 3,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 4,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 4,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 4,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 4,
+      "why": "Arabic is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Israel gives Arabic a special status, but not an official one since 2018.",
+  "fact": {
+    "text": "The word algebra comes from Arabic, from the title of a book written around the year 820.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of official languages by country and territory",
+      "url": "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Algebra",
+      "url": "https://en.wikipedia.org/wiki/Algebra",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "arabic",
+    "alt": "A speech bubble with an Arabic greeting",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

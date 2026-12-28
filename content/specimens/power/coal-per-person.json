@@ -1,0 +1,138 @@
+{
+  "id": "coal-per-person",
+  "specimen": "coal-per-person",
+  "wing": "power",
+  "name": "Coal power per person",
+  "question": "Who makes the most coal power for each person?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that made the most coal power per person in 2023.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "Coal plants made 5215 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Coal plants made 3210 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Coal plants made 2770 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "Coal plants made 3475 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "Coal plants made 3045 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 4,
+      "why": "Coal plants made 2589 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The Balkans burn lignite, a soft brown coal that is mostly used close to where it is dug.",
+  "fact": {
+    "text": "A fire in a coal seam under Centralia, Pennsylvania, has been burning since 1962.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Centralia mine fire",
+      "url": "https://en.wikipedia.org/wiki/Centralia_mine_fire",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "coal-per-person",
+    "alt": "A railway wagon full of coal",
+    "credit": "Stilgherrian, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/stilgherrian/16519592246"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,151 @@
+{
+  "id": "big-telescopes",
+  "specimen": "big-telescopes",
+  "wing": "extremes",
+  "name": "Giant telescopes",
+  "question": "Where are the largest telescopes for starlight?",
+  "tag": "Only the largest ones count",
+  "rule": "Countries named for a telescope on Wikipedia's list of the largest that gather visible light.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It has built or hosts one of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 4,
+      "why": "It has built or hosts one of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 4,
+      "why": "It has built or hosts one of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "It has built or hosts one of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "It has built or hosts one of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It has built or hosts one of them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Chile's desert has over 300 clear nights a year. Much of the world's telescope glass points up from there.",
+  "fact": {
+    "text": "The Extremely Large Telescope being built in Chile will have a mirror 39 meters wide.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of largest optical reflecting telescopes",
+      "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_reflecting_telescopes",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Extremely Large Telescope",
+      "url": "https://en.wikipedia.org/wiki/Extremely_Large_Telescope",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "big-telescopes",
+    "alt": "The tower and dome of a telescope",
+    "credit": "South African Tourism, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/south-african-tourism/20549848471"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,145 @@
+{
+  "id": "movies",
+  "specimen": "movies",
+  "wing": "made",
+  "name": "Movies",
+  "question": "Who makes the most movies?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries listed as making the most films in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It makes more films than most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It makes more films than most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It makes more films than most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It makes more films than most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It makes more films than most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "It makes more films than most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 4,
+      "why": "It makes more films than most.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "India makes films in more than 20 languages.",
+  "fact": {
+    "text": "A film from Australia in 1906, The Story of the Kelly Gang, was the first to run for over an hour.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Film industry",
+      "url": "https://en.wikipedia.org/wiki/Film_industry",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: The Story of the Kelly Gang",
+      "url": "https://en.wikipedia.org/wiki/The_Story_of_the_Kelly_Gang",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "movies",
+    "alt": "A film projector",
+    "credit": "EricRobson214, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/126080172@N03/14714912637"
+  },
+  "review": "draft"
+}

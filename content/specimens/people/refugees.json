@@ -1,0 +1,144 @@
+{
+  "id": "refugees",
+  "specimen": "refugees",
+  "wing": "people",
+  "name": "Safe harbor",
+  "question": "Who has taken in the most refugees?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that host the most refugees, in the source's latest table.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "About 3489257000 refugees live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "About 1759492000 refugees live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "About 604257000 refugees live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 4,
+      "why": "About 1278866000 refugees live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "About 1008826000 refugees live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 4,
+      "why": "About 793395000 refugees live there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Most people who flee go only as far as the country next door. Uganda gives them land to farm.",
+  "fact": {
+    "text": "The refugee team at the Olympics began in Rio de Janeiro in 2016, with ten athletes.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of sovereign states by refugee population",
+      "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_by_refugee_population",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Refugee Olympic Team at the 2016 Summer Olympics",
+      "url": "https://en.wikipedia.org/wiki/Refugee_Olympic_Team_at_the_2016_Summer_Olympics",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "refugees",
+    "alt": "A white tent",
+    "credit": "Stephanie Chapman, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/imcountingufoz/5898063769"
+  },
+  "review": "draft"
+}

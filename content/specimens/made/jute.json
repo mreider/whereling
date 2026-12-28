@@ -1,0 +1,111 @@
+{
+  "id": "jute",
+  "specimen": "jute",
+  "wing": "made",
+  "name": "Jute",
+  "question": "Who grows the most jute?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that grow the most jute, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Coffee sacks, ropes and carpets are made from it.",
+  "fact": {
+    "text": "Jute is called the golden fiber, for its color and its worth.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Jute",
+      "url": "https://en.wikipedia.org/wiki/Jute",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "jute",
+    "alt": "Rough brown fiber, woven",
+    "credit": "sophie, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sophiea/3581179479"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,329 @@
+{
+  "id": "capital-surprise",
+  "specimen": "capital-surprise",
+  "wing": "people",
+  "name": "Not the biggest city",
+  "question": "Where is the capital not the largest city?",
+  "tag": "Only a smaller capital counts",
+  "rule": "Countries where another city has more people than the capital, in the source's latest list.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "Another city there is larger than the capital.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IL",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Many people guess Istanbul, Sydney or Toronto. None of them is a capital.",
+  "fact": {
+    "text": "The capital of Palau, Ngerulmud, has a grand capitol building and almost nobody living there.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries whose capital is not their largest city",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_whose_capital_is_not_their_largest_city",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Ngerulmud",
+      "url": "https://en.wikipedia.org/wiki/Ngerulmud",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "capital-surprise",
+    "alt": "A white building with tall columns",
+    "credit": "Richard Hurd, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/rahimageworks/7095414807"
+  },
+  "review": "draft"
+}

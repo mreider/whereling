@@ -1,0 +1,161 @@
+{
+  "id": "fish-eaters",
+  "specimen": "fish-eaters",
+  "wing": "people",
+  "name": "Fish eaters",
+  "question": "Who eats the most fish per person?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most fish and seafood per person, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 3,
+      "why": "There is 69 kilograms for each person a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "There is 53 kilograms for each person a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 3,
+      "why": "There is 53 kilograms for each person a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 4,
+      "why": "There is 57 kilograms for each person a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "There is 49 kilograms for each person a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 4,
+      "why": "There is 47 kilograms for each person a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "There is 46 kilograms for each person a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 4,
+      "why": "There is 45 kilograms for each person a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Portugal loves dried cod most of all, a fish that does not live in its own waters.",
+  "fact": {
+    "text": "The Portuguese are said to have a cod recipe for every day of the year, and more.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by seafood consumption",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_seafood_consumption",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Bacalhau",
+      "url": "https://en.wikipedia.org/wiki/Bacalhau",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fish-eaters",
+    "alt": "Fresh fish on ice",
+    "credit": "Gideon, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/malias/375664720"
+  },
+  "review": "draft"
+}

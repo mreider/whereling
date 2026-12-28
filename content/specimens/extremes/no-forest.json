@@ -1,0 +1,150 @@
+{
+  "id": "no-forest",
+  "specimen": "no-forest",
+  "wing": "extremes",
+  "name": "Almost no trees",
+  "question": "Where does forest cover less than one percent of the land?",
+  "tag": "Only under 1 percent counts",
+  "rule": "Countries where forest covers less than one percent of the land.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 3,
+      "why": "Forest covers under one percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 4,
+      "why": "Forest covers under one percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 4,
+      "why": "Forest covers under one percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 4,
+      "why": "Forest covers under one percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 4,
+      "why": "Forest covers under one percent of it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Iceland was once a quarter woodland. Settlers cut it for farms and fuel, and sheep ate the new shoots.",
+  "fact": {
+    "text": "The Tree of Ténéré in Niger was once the loneliest tree on Earth, until a truck driver hit it in 1973.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by forest area",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_forest_area",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Tree of Ténéré",
+      "url": "https://en.wikipedia.org/wiki/Tree_of_T%C3%A9n%C3%A9r%C3%A9",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "no-forest",
+    "alt": "A camel on a sand dune",
+    "credit": "Serge Bystro, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sergebystro/7628189040"
+  },
+  "review": "draft"
+}

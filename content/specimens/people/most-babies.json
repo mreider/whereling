@@ -1,0 +1,152 @@
+{
+  "id": "most-babies",
+  "specimen": "most-babies",
+  "wing": "people",
+  "name": "Most babies",
+  "question": "Where are the most babies born each year?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most births in a year, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "About 4.6 million babies are born there in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "About 4.2 million babies are born there in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "About 3.4 million babies are born there in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "About 1.9 million babies are born there in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 4,
+      "why": "About 2.5 million babies are born there in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "About 2.5 million babies are born there in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UG",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Nigeria now has almost as many babies a year as China, with a sixth of the people.",
+  "fact": {
+    "text": "About four babies are born in the world every second.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by number of births",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_births",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Birth rate",
+      "url": "https://en.wikipedia.org/wiki/Birth_rate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-babies",
+    "alt": "The feet of a baby",
+    "credit": "Juls Knapp Photography, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/julskphoto/2528018132"
+  },
+  "review": "draft"
+}

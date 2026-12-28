@@ -1,0 +1,84 @@
+{
+  "id": "sesame",
+  "specimen": "sesame",
+  "wing": "made",
+  "name": "Sesame",
+  "question": "Who grows the most sesame?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most sesame, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The pods burst open when they are ripe, so farmers cut the plants just before.",
+  "fact": {
+    "text": "The words \"Open sesame\" come from the tale of Ali Baba.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sesame",
+      "url": "https://en.wikipedia.org/wiki/Sesame",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Open sesame",
+      "url": "https://en.wikipedia.org/wiki/Open_sesame",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sesame",
+    "alt": "Bagels with sesame seeds",
+    "credit": "F_A, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/seelensturm/4256743631"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,244 @@
+{
+  "id": "eurovision",
+  "specimen": "eurovision",
+  "wing": "people",
+  "name": "Eurovision winners",
+  "question": "Which countries have won the Eurovision Song Contest?",
+  "tag": "Only winners count",
+  "rule": "Countries that have won the Eurovision Song Contest, in the source's latest list. Yugoslavia also won once.",
+  "countries": [
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 4,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 4,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 4,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 4,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 4,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 4,
+      "why": "It has won at least once.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Australia takes part, but has never won.",
+  "fact": {
+    "text": "In 1969 four countries won Eurovision together, because nobody had made a rule for ties.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of Eurovision Song Contest winners",
+      "url": "https://en.wikipedia.org/wiki/List_of_Eurovision_Song_Contest_winners",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Eurovision Song Contest 1969",
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1969",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "eurovision",
+    "alt": "A microphone",
+    "credit": "Grant, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/visual_dichotomy/3623619145"
+  },
+  "review": "draft"
+}

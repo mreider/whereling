@@ -1,0 +1,144 @@
+{
+  "id": "wettest",
+  "specimen": "wettest",
+  "wing": "extremes",
+  "name": "Wettest countries",
+  "question": "Where does the most rain and snow fall in a year?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the most rain and snow in an average year.",
+  "countries": [
+    {
+      "code": "CO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 3,
+      "why": "About 3,028 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "About 2,700 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ST",
+      "level": 4,
+      "why": "About 3,200 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 4,
+      "why": "About 3,200 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 4,
+      "why": "About 2,880 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BD",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Warm seas and mountains make rain. Colombia has both, on two coasts.",
+  "fact": {
+    "text": "Mawsynram in India gets nearly 12 meters of rain a year.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by average annual precipitation",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_average_annual_precipitation",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Mawsynram",
+      "url": "https://en.wikipedia.org/wiki/Mawsynram",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wettest",
+    "alt": "Raindrops on a window",
+    "credit": "Rosana Prada, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/zanastardust/147318284"
+  },
+  "review": "draft"
+}

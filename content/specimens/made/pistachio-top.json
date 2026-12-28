@@ -1,0 +1,71 @@
+{
+  "id": "pistachio-top",
+  "specimen": "pistachio",
+  "wing": "made",
+  "name": "Pistachios",
+  "question": "Who grows the most pistachios?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most pistachios, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The United States grew almost none until the 1970s. Now it is first.",
+  "fact": {
+    "text": "A heap of pistachios can heat up and catch fire by itself.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pistachio",
+      "url": "https://en.wikipedia.org/wiki/Pistachio",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pistachio-top",
+    "alt": "Pistachios in split shells",
+    "credit": "Lindsey Turner, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/theogeo/532034075"
+  },
+  "review": "draft"
+}

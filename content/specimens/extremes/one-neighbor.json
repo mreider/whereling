@@ -1,0 +1,166 @@
+{
+  "id": "one-neighbor",
+  "specimen": "one-neighbor",
+  "wing": "extremes",
+  "name": "One neighbor",
+  "question": "Which countries touch only one other by land?",
+  "tag": "Only one land neighbor counts",
+  "rule": "Countries with a land border with exactly one other country.",
+  "countries": [
+    {
+      "code": "PT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 3,
+      "why": "It touches just one other country by land.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "It touches just one other country by land.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "It touches just one other country by land.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 4,
+      "why": "It touches just one other country by land.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It touches just one other country by land.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 4,
+      "why": "It touches just one other country by land.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "It touched only the United States until 2022, when it split tiny Hans Island with Denmark.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It touched only Germany until 2022, when it split tiny Hans Island with Canada.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The Gambia is a thin strip along a river, inside Senegal on every side but the sea.",
+  "fact": {
+    "text": "Portugal and Spain have one of the oldest borders in Europe, mostly unchanged since 1297.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries that border only one other country",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_that_border_only_one_other_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Portugal–Spain border",
+      "url": "https://en.wikipedia.org/wiki/Portugal%E2%80%93Spain_border",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "one-neighbor",
+    "alt": "A river winding to the sea",
+    "credit": "Institute for the Study of the Ancient World, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/isawnyu/5532410535"
+  },
+  "review": "draft"
+}

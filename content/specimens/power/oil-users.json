@@ -1,0 +1,134 @@
+{
+  "id": "oil-users",
+  "specimen": "oil-users",
+  "wing": "power",
+  "name": "Oil users",
+  "question": "Who uses the most oil?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that use the most oil.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It uses about 2.5 million barrels a day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It uses about 2.4 million barrels a day.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Planes, trucks and plastics all start as oil. Saudi Arabia even burns it to make power for cooling.",
+  "fact": {
+    "text": "Most plastics are made from oil and gas.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by oil consumption",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_oil_consumption",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Plastic",
+      "url": "https://en.wikipedia.org/wiki/Plastic",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oil-users",
+    "alt": "Cars in a long traffic jam",
+    "credit": "davidhc, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/davidhc/1651492278"
+  },
+  "review": "draft"
+}

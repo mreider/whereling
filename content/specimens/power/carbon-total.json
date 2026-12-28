@@ -1,0 +1,135 @@
+{
+  "id": "carbon-total",
+  "specimen": "carbon-total",
+  "wing": "power",
+  "name": "Most carbon in total",
+  "question": "Who gives off the most carbon dioxide?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that give off the most carbon dioxide in total.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It gives off about 779 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It gives off about 574 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It gives off about 487 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "China gives off nearly three times as much as the United States, but has four times as many people.",
+  "fact": {
+    "text": "The carbon dioxide in the air has been measured on Mauna Loa in Hawaii since 1958.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by carbon dioxide emissions",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_carbon_dioxide_emissions",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Keeling Curve",
+      "url": "https://en.wikipedia.org/wiki/Keeling_Curve",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "carbon-total",
+    "alt": "The dome of an observatory",
+    "credit": "Jeremy Keith, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/adactio/14510586772"
+  },
+  "review": "draft"
+}

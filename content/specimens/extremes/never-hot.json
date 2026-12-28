@@ -1,0 +1,146 @@
+{
+  "id": "never-hot",
+  "specimen": "never-hot",
+  "wing": "extremes",
+  "name": "Never very hot",
+  "question": "Where has the air never passed 36 degrees Celsius?",
+  "tag": "Only 36 or less counts",
+  "rule": "Countries whose hottest official temperature is 36 degrees Celsius or less.",
+  "countries": [
+    {
+      "code": "IS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 3,
+      "why": "Its record is only 34.6 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 3,
+      "why": "Its record is only 35.6 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "Its record is only 35.6 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 4,
+      "why": "Its record is only 34.9 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 4,
+      "why": "Its record is only 35.1 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 4,
+      "why": "Its record is only 35.4 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 4,
+      "why": "Its record is only 35.6 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 4,
+      "why": "Its record is only 35.8 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Islands near the equator are warm every day, but the sea never lets them get really hot.",
+  "fact": {
+    "text": "Ireland's record, 33.3 degrees, was set at Kilkenny Castle in 1887.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of weather records",
+      "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Climate of Ireland",
+      "url": "https://en.wikipedia.org/wiki/Climate_of_Ireland",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "never-hot",
+    "alt": "A lake between brown hills",
+    "credit": "Håvard, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/havardf/8170501767"
+  },
+  "review": "draft"
+}

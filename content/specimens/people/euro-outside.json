@@ -1,0 +1,84 @@
+{
+  "id": "euro-outside",
+  "specimen": "euro-outside",
+  "wing": "people",
+  "name": "The euro",
+  "question": "Who uses the euro without being in the European Union?",
+  "tag": "Only non-members count",
+  "rule": "Countries that use the euro and are not members of the European Union.",
+  "countries": [
+    {
+      "code": "MC",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "It uses the euro but is not in the European Union.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "XK",
+      "level": 3,
+      "why": "It uses the euro but is not in the European Union.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Kosovo and Montenegro simply began to use it. The tiny states signed a deal first.",
+  "fact": {
+    "text": "Vatican euro coins show the pope or his coat of arms, and collectors pay a lot for them.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Eurozone",
+      "url": "https://en.wikipedia.org/wiki/Eurozone",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Vatican euro coins",
+      "url": "https://en.wikipedia.org/wiki/Vatican_euro_coins",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "euro-outside",
+    "alt": "A gold coin with a euro sign",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

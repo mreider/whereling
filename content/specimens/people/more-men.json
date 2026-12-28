@@ -1,0 +1,162 @@
+{
+  "id": "more-men",
+  "specimen": "more-men",
+  "wing": "people",
+  "name": "More men",
+  "question": "Where do men outnumber women the most?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most men for each woman, in the source's latest table.",
+  "countries": [
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "It has about 1.16 men for every woman.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "It has about 1.06 men for every woman.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It has about 1.06 men for every woman.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "It has about 1.16 men for every woman.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 4,
+      "why": "It has about 1.10 men for every woman.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It has about 1.10 men for every woman.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "It has about 1.08 men for every woman.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "It has about 1.07 men for every woman.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 4,
+      "why": "It has about 1.07 men for every woman.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "XK",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Gulf countries are full of men who came to build and drive, and left their families at home.",
+  "fact": {
+    "text": "About three of every four people living in Qatar came from another country.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by sex ratio",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_sex_ratio",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Demographics of Qatar",
+      "url": "https://en.wikipedia.org/wiki/Demographics_of_Qatar",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "more-men",
+    "alt": "A white hard hat",
+    "credit": "Adam Foster, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/twosevenoneonenineeightthreesevenatenzerosix/8187731516"
+  },
+  "review": "draft"
+}

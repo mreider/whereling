@@ -1,0 +1,137 @@
+{
+  "id": "driest",
+  "specimen": "driest",
+  "wing": "extremes",
+  "name": "Driest countries",
+  "question": "Where does the least rain fall in a year?",
+  "tag": "Only the bottom 12 count",
+  "rule": "The 12 countries with the least rain in an average year.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "Only about 83 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "Only about 92 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "Only about 111 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "Only about 151 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "Only about 161 millimeters fall in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "YE",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Air sinks over the great deserts. As it sinks it warms, and clouds cannot form.",
+  "fact": {
+    "text": "Parts of the Atacama Desert in Chile may go years without any rain.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by average annual precipitation",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_average_annual_precipitation",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Atacama Desert",
+      "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "driest",
+    "alt": "Cracked dry mud",
+    "credit": "Nicky Fernandes, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/nickyfern/422945186"
+  },
+  "review": "draft"
+}

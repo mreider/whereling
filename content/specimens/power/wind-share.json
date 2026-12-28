@@ -1,0 +1,153 @@
+{
+  "id": "wind-share",
+  "specimen": "wind",
+  "wing": "power",
+  "name": "Wind-powered grids",
+  "question": "Who gets the biggest share of its electricity from the wind?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the largest share of wind power in 2023.",
+  "countries": [
+    {
+      "code": "DK",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "Wind made 48 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Wind made 23 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "Wind made 21 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Wind made 19 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "Wind made 37 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 4,
+      "why": "Wind made 35 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 4,
+      "why": "Wind made 35 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FI",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Windy coasts help, but plans help more. Uruguay went from almost no wind power to a third in about ten years.",
+  "fact": {
+    "text": "Some of the first windmills turned in Persia over a thousand years ago.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Windmill",
+      "url": "https://en.wikipedia.org/wiki/Windmill",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wind-share",
+    "alt": "White wind turbines on a green hill",
+    "credit": "Dan Miles, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/kilometres/4621667900"
+  },
+  "review": "draft"
+}

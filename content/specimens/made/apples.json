@@ -1,0 +1,150 @@
+{
+  "id": "apples",
+  "specimen": "apples",
+  "wing": "made",
+  "name": "Apples",
+  "question": "Who grows the most apples?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most apples, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It grew 2.0 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It grew 1.5 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It grew 1.1 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It grew 1.3 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Every apple you eat came from a cutting. An apple grown from seed tastes nothing like its parent.",
+  "fact": {
+    "text": "Farm apples go back to a wild tree that still grows in the mountains of Kazakhstan.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by apple production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_apple_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Malus sieversii",
+      "url": "https://en.wikipedia.org/wiki/Malus_sieversii",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "apples",
+    "alt": "Red apples",
+    "credit": "Hans Westbeek, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/hans-westbeek/8089742367"
+  },
+  "review": "draft"
+}

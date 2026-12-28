@@ -1,0 +1,137 @@
+{
+  "id": "hydro-per-person",
+  "specimen": "hydro-per-person",
+  "wing": "power",
+  "name": "Dam power per person",
+  "question": "Who makes the most dam power for each person?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that made the most hydropower per person in 2023.",
+  "countries": [
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "Its dams made 14192 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "Its dams made 7715 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "Its dams made 5219 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 4,
+      "why": "Its dams made 3504 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 4,
+      "why": "Its dams made 3098 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GE",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Mountains, rain and few people make a winning mix.",
+  "fact": {
+    "text": "Bhutan sells most of the power from its rivers to India.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Energy in Bhutan",
+      "url": "https://en.wikipedia.org/wiki/Energy_in_Bhutan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hydro-per-person",
+    "alt": "Big pipes running down a hillside",
+    "credit": "Olga Berrios, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ofernandezberrios/3279665422"
+  },
+  "review": "draft"
+}

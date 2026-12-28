@@ -1,0 +1,84 @@
+{
+  "id": "sunflower-oil",
+  "specimen": "sunflower",
+  "wing": "made",
+  "name": "Sunflower oil",
+  "question": "Who makes the most sunflower oil?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that make the most sunflower oil, in the source's latest table.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It is one of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 4,
+      "why": "It is one of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Sunflowers come from North America, but Russia turned them into an oil crop.",
+  "fact": {
+    "text": "A sunflower head is not one flower. It is made of hundreds of tiny ones.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sunflower oil",
+      "url": "https://en.wikipedia.org/wiki/Sunflower_oil",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Common sunflower",
+      "url": "https://en.wikipedia.org/wiki/Common_sunflower",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sunflower-oil",
+    "alt": "Sunflowers in a field",
+    "credit": "Rory, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/rorymartin/6160420910"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,151 @@
+{
+  "id": "apricots",
+  "specimen": "apricots",
+  "wing": "made",
+  "name": "Apricots",
+  "question": "Who grows the most apricots?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most apricots, in the source's latest table.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It grew 203916000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It grew 174546000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "It grew 113572000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "It grew 71979000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "It grew 96600000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MA",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Most dried apricots in the world come from one part of Turkey, around the city of Malatya.",
+  "fact": {
+    "text": "The scientific name of the apricot means \"Armenian plum\".",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by apricot production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_apricot_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Apricot",
+      "url": "https://en.wikipedia.org/wiki/Apricot",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "apricots",
+    "alt": "Ripe apricots",
+    "credit": "Nadine Schaeffer, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/cloudforest/9111828260"
+  },
+  "review": "draft"
+}

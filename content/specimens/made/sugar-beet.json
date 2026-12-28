@@ -1,0 +1,78 @@
+{
+  "id": "sugar-beet",
+  "specimen": "sugar-beet",
+  "wing": "made",
+  "name": "Sugar beet",
+  "question": "Who grows the most sugar beet?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most sugar beet, in the source's latest table.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "A white root gives the same sugar as cane, and it grows where winters are cold.",
+  "fact": {
+    "text": "Napoleon pushed farmers to grow sugar beet when Britain's navy blocked cane sugar.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sugar beet",
+      "url": "https://en.wikipedia.org/wiki/Sugar_beet",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sugar-beet",
+    "alt": "A white sugar beet with leaves",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

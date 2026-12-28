@@ -1,0 +1,250 @@
+{
+  "id": "tower-300",
+  "specimen": "tower-300",
+  "wing": "extremes",
+  "name": "Three hundred meters",
+  "question": "Which countries have a building over 300 meters tall?",
+  "tag": "Only over 300 meters counts",
+  "rule": "Countries whose tallest building is 300 meters or more, in the source's latest list.",
+  "countries": [
+    {
+      "code": "AE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Its tallest building is 461 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 3,
+      "why": "Its tallest building is 413 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Its tallest building is 394 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Its tallest building is 383 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Its tallest building is 352 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Its tallest building is 318 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Its tallest building is 315 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "Its tallest building is 301 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 4,
+      "why": "Its tallest building is 421 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 4,
+      "why": "Its tallest building is 330 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "Its tallest building is 311 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "Its tallest building is 310 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "Its tallest building is 308 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 4,
+      "why": "Its tallest building is 300 meters.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "North Korea's tallest is a pyramid-shaped hotel begun in 1987 that has never had a guest.",
+  "fact": {
+    "text": "The Burj Khalifa in Dubai is 828 meters tall. Its shape, a Y seen from above, breaks up the wind.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of tallest buildings by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Burj Khalifa",
+      "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tower-300",
+    "alt": "A tall round tower",
+    "credit": "Jared, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jared422/8772476293"
+  },
+  "review": "draft"
+}

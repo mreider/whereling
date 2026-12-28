@@ -1,0 +1,192 @@
+{
+  "id": "flag-sun",
+  "specimen": "flag-sun",
+  "wing": "people",
+  "name": "Sun on the flag",
+  "question": "Whose flag shows the sun?",
+  "tag": "Only a sun counts",
+  "rule": "Countries whose national flag shows the sun, or a disk that stands for it.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "The red disk is the sun rising over Bengal.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "Its flag shows a sun.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "Its flag shows a sun.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "Its flag shows a sun.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "Its flag shows a sun.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Its flag shows a sun.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 3,
+      "why": "Its flag shows a sun.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 4,
+      "why": "Its flag shows a sun.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "A sun sits in the old symbol at the side.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 4,
+      "why": "The orange disk stands for the sun.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 4,
+      "why": "A small sun sits in the arms at its center.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LA",
+      "why": "Its white disk is the full moon over the Mekong.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "A small sun is in the arms, which only some of its flags show.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Argentina and Uruguay share the same sun with a face. It marks the revolt against Spain in May 1810.",
+  "fact": {
+    "text": "The sun on the flag of Argentina is called the Sun of May, and it has a face.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of national flags of sovereign states",
+      "url": "https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Sun of May",
+      "url": "https://en.wikipedia.org/wiki/Sun_of_May",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "flag-sun",
+    "alt": "A flag with a sun",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

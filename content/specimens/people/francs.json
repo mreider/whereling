@@ -1,0 +1,210 @@
+{
+  "id": "francs",
+  "specimen": "francs",
+  "wing": "people",
+  "name": "Francs",
+  "question": "Whose money is still called the franc?",
+  "tag": "Only money called franc counts",
+  "rule": "Countries where the money is called the franc, in the source's latest list.",
+  "countries": [
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 4,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 4,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "People pay with francs there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "France gave up the franc in 2002. Much of Africa still uses it.",
+  "fact": {
+    "text": "Fourteen African countries share two kinds of CFA franc.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of circulating currencies",
+      "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: CFA franc",
+      "url": "https://en.wikipedia.org/wiki/CFA_franc",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "francs",
+    "alt": "A gold coin with a franc sign",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

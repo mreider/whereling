@@ -1,0 +1,85 @@
+{
+  "id": "rye",
+  "specimen": "rye",
+  "wing": "made",
+  "name": "Rye",
+  "question": "Who grows the most rye?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most rye, in the source's latest table.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Rye grows in poor, cold, sandy soil. That is why dark bread belongs to the north.",
+  "fact": {
+    "text": "German pumpernickel bread is baked slowly for up to 24 hours.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rye",
+      "url": "https://en.wikipedia.org/wiki/Rye",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Pumpernickel",
+      "url": "https://en.wikipedia.org/wiki/Pumpernickel",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rye",
+    "alt": "Dark rye bread",
+    "credit": "Jarkko Laine, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jarkkolaine/7189273358"
+  },
+  "review": "draft"
+}

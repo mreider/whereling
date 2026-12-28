@@ -10,6 +10,10 @@ export const WING: Record<Wing, { name: string; emoji: string }> = {
   earth: { name: "Earth", emoji: "💎" },
   gone: { name: "Gone", emoji: "🐚" },
   invaders: { name: "Invader", emoji: "🦠" },
+  extremes: { name: "Extremes", emoji: "🏔️" },
+  made: { name: "Made here", emoji: "📦" },
+  power: { name: "Power", emoji: "💡" },
+  people: { name: "People", emoji: "🏠" },
 };
 
 /** One shape and color for each kind of answer, on chips, the map and the score card. */

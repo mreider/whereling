@@ -1,0 +1,56 @@
+{
+  "id": "cardamom",
+  "specimen": "cardamom",
+  "wing": "made",
+  "name": "Cardamom",
+  "question": "Who grows the most cardamom?",
+  "tag": "Only the top 3 count",
+  "rule": "The 3 countries that grow the most cardamom, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 4,
+      "why": "A German farmer brought it there, and now it sells more than anyone.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It is one of the dearest spices, after saffron and vanilla.",
+  "fact": {
+    "text": "Nordic bakers put cardamom in sweet buns, thousands of kilometers from where it grows.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cardamom",
+      "url": "https://en.wikipedia.org/wiki/Cardamom",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cardamom",
+    "alt": "Green cardamom pods",
+    "credit": "MAURO CATEB, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mauroescritor/13096150384"
+  },
+  "review": "draft"
+}

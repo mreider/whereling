@@ -1,0 +1,159 @@
+{
+  "id": "electric-cars",
+  "specimen": "electric-cars",
+  "wing": "power",
+  "name": "Electric cars",
+  "question": "Where are most new cars sold electric or plug-in?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries where plug-in cars were the largest share of new car sales in 2025.",
+  "countries": [
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "Plug-in cars were 45 percent of new sales in 2025.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Plug-in cars were 38 percent of new sales in 2025.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Plug-in cars were 37 percent of new sales in 2025.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "Plug-in cars were 73 percent of new sales in 2025.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "Plug-in cars were 60 percent of new sales in 2025.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 4,
+      "why": "Plug-in cars were 46 percent of new sales in 2025.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Ethiopia banned the import of petrol cars. Nepal has cheap dam power and dear fuel.",
+  "fact": {
+    "text": "In 1900, 28 percent of the cars on American roads were electric.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Electric car use by country",
+      "url": "https://en.wikipedia.org/wiki/Electric_car_use_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: History of the electric vehicle",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_electric_vehicle",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "electric-cars",
+    "alt": "A white electric car",
+    "credit": "M 93: „Dein Nordrhein-Westfalen“, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/55391407@N03/6985160894"
+  },
+  "review": "draft"
+}

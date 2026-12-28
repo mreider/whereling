@@ -1,0 +1,213 @@
+{
+  "id": "giant-malls",
+  "specimen": "giant-malls",
+  "wing": "extremes",
+  "name": "Giant shopping malls",
+  "question": "Where are the largest shopping malls in the world?",
+  "tag": "Only the largest malls count",
+  "rule": "Countries with a mall on Wikipedia's list of the largest.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 4,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 4,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 4,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "It has one of the largest malls.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The Philippines has more of them than the United States. The malls are cool, and the streets are hot.",
+  "fact": {
+    "text": "The New South China Mall opened in 2005 and stood almost empty for more than ten years.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of largest shopping malls",
+      "url": "https://en.wikipedia.org/wiki/List_of_largest_shopping_malls",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: New South China Mall",
+      "url": "https://en.wikipedia.org/wiki/New_South_China_Mall",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "giant-malls",
+    "alt": "Many floors inside a shopping mall",
+    "credit": "Azchael, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/azchael/15560391940"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "coal-share",
+  "specimen": "coal",
+  "wing": "power",
+  "name": "Coal-powered grids",
+  "question": "Who gets the biggest share of its electricity from coal?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the largest share of coal power in 2023.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "Coal made 85 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Coal made 63 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "Coal made 60 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 3,
+      "why": "Coal made 56 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Coal made 47 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 4,
+      "why": "Coal made 99 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "Coal made 64 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 4,
+      "why": "Coal made 58 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AU",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Coal is heavy to move, so many of these countries burn what they dig up at home.",
+  "fact": {
+    "text": "Much of the world's coal began as swamp forests over 300 million years ago.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Carboniferous",
+      "url": "https://en.wikipedia.org/wiki/Carboniferous",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "coal-share",
+    "alt": "Coal glowing red in a fire",
+    "credit": "Михал Орела, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mihalorel/4044172388"
+  },
+  "review": "draft"
+}

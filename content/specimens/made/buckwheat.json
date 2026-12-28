@@ -1,0 +1,85 @@
+{
+  "id": "buckwheat",
+  "specimen": "buckwheat",
+  "wing": "made",
+  "name": "Buckwheat",
+  "question": "Who grows the most buckwheat?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most buckwheat, in the source's latest table.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It is not a wheat at all. It is closer to rhubarb.",
+  "fact": {
+    "text": "Japanese soba noodles are made from buckwheat.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Buckwheat",
+      "url": "https://en.wikipedia.org/wiki/Buckwheat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Soba",
+      "url": "https://en.wikipedia.org/wiki/Soba",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "buckwheat",
+    "alt": "Buckwheat noodles in a bowl",
+    "credit": "rusvaplauke, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/rusvaplauke/1082422136"
+  },
+  "review": "draft"
+}

@@ -1,7 +1,10 @@
 import { z } from "zod";
 import { isCountry } from "./countries";
 
-export const WINGS = ["animals", "plants", "earth", "gone", "invaders"] as const;
+/** Nature comes up three times a day, people and places twice. See shared/daily.ts. */
+export const NATURE = ["animals", "plants", "earth", "gone", "invaders"] as const;
+export const WORLD = ["extremes", "made", "power", "people"] as const;
+export const WINGS = [...NATURE, ...WORLD] as const;
 export type Wing = (typeof WINGS)[number];
 
 /** Licenses that allow commercial use without share-alike terms on the whole game. */

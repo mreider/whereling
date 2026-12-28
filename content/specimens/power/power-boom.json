@@ -1,0 +1,201 @@
+{
+  "id": "power-boom",
+  "specimen": "power-boom",
+  "wing": "power",
+  "name": "Power boom",
+  "question": "Where is over 3.5 times as much electricity made as in 2000?",
+  "tag": "Only 3.5 times or more counts",
+  "rule": "Countries that made at least 3.5 times as much electricity in 2023 as in 2000. The very smallest grids are left out.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "It makes 6 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "It makes 6 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "It makes 6 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "It makes 5 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "It makes 5 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It makes 4 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It makes 4 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It makes 4 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "It makes 4 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "It makes 14 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "It makes 11 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "It makes 6 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 4,
+      "why": "It makes 6 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 4,
+      "why": "It makes 5 times as much as in 2000.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Laos dammed its rivers. Vietnam filled up with factories.",
+  "fact": {
+    "text": "Ethiopia's Grand Renaissance Dam is the largest hydroelectric dam in Africa.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Grand Ethiopian Renaissance Dam",
+      "url": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "power-boom",
+    "alt": "A power pole with many wires",
+    "credit": "William Mewes, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/theghostofgraingertown/7973781312"
+  },
+  "review": "draft"
+}

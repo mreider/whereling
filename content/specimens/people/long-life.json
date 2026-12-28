@@ -1,0 +1,159 @@
+{
+  "id": "long-life",
+  "specimen": "long-life",
+  "wing": "people",
+  "name": "Long lives",
+  "question": "Where do people live the longest?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the longest life expectancy, in the source's table of World Health Organization data.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 3,
+      "why": "A baby born there can expect to live 84 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "A baby born there can expect to live 83 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "A baby born there can expect to live 83 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 4,
+      "why": "A baby born there can expect to live 85 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 4,
+      "why": "A baby born there can expect to live 83 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 4,
+      "why": "A baby born there can expect to live 83 years.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IE",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Good hospitals help, and so does food. Japan and Spain both eat a lot of fish and vegetables.",
+  "fact": {
+    "text": "Jeanne Calment of France lived to 122, longer than anyone else on record. She was born in 1875.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by life expectancy",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Jeanne Calment",
+      "url": "https://en.wikipedia.org/wiki/Jeanne_Calment",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "long-life",
+    "alt": "A birthday cake with many candles",
+    "credit": "Purple Slog, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/purpleslog/3921389241"
+  },
+  "review": "draft"
+}

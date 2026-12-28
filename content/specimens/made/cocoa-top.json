@@ -1,0 +1,85 @@
+{
+  "id": "cocoa-top",
+  "specimen": "cacao",
+  "wing": "made",
+  "name": "Cocoa",
+  "question": "Who grows the most cocoa?",
+  "tag": "Only the top 7 count",
+  "rule": "The 7 countries that grow the most cocoa, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CI",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Many of the farmers who grow it rarely taste chocolate. It melts in the heat.",
+  "fact": {
+    "text": "The Aztecs used cocoa beans as money.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cocoa bean",
+      "url": "https://en.wikipedia.org/wiki/Cocoa_bean",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cocoa-top",
+    "alt": "Dried cocoa beans",
+    "credit": "Daniel Brock, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/brockamer/8201937513"
+  },
+  "review": "draft"
+}

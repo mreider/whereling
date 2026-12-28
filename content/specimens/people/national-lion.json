@@ -1,0 +1,160 @@
+{
+  "id": "national-lion",
+  "specimen": "lion",
+  "wing": "people",
+  "name": "Lions far from home",
+  "question": "Which countries have a lion as a national animal?",
+  "tag": "Only listed lions count",
+  "rule": "Countries with the lion as a national or royal animal, in the source's latest list.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "The lion is one of its national animals.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "The lion is one of its national animals.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "The lion is one of its national animals.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "The lion is one of its national animals.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 4,
+      "why": "The lion is one of its national animals.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 4,
+      "why": "The lion is one of its national animals.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "The Lion of Judah is an old sign of Jerusalem.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LK",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "No lion ever lived wild in Singapore, though its name means Lion City.",
+  "fact": {
+    "text": "Singapore means Lion City. A prince is said to have seen one, but it was probably a tiger.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of national animals",
+      "url": "https://en.wikipedia.org/wiki/List_of_national_animals",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Singapore",
+      "url": "https://en.wikipedia.org/wiki/Singapore",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "national-lion",
+    "alt": "The head of a lion",
+    "credit": "Edge Earth, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/downearth/14975099621"
+  },
+  "review": "draft"
+}

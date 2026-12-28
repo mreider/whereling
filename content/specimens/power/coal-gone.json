@@ -1,0 +1,76 @@
+{
+  "id": "coal-gone",
+  "specimen": "coal-gone",
+  "wing": "power",
+  "name": "Quit coal power",
+  "question": "Who made power from coal in 2000 and had stopped by 2023?",
+  "tag": "Only a full stop counts",
+  "rule": "Countries that made power from coal in 2000 and made none in 2023, or almost none.",
+  "countries": [
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 4,
+      "why": "It made 0.1 terawatt hours from coal in 2000, and none in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Belgium was first in Europe, in 2016. Britain and Ireland followed soon after the date used here.",
+  "fact": {
+    "text": "Coal gas was once made in almost every town. The gas holders left behind became flats in Vienna.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Gasometer, Vienna",
+      "url": "https://en.wikipedia.org/wiki/Gasometer,_Vienna",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "coal-gone",
+    "alt": "An old gas holder behind trees",
+    "credit": "Maxwell Hamilton, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mualphachi/3801958970"
+  },
+  "review": "draft"
+}

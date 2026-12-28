@@ -1,0 +1,145 @@
+{
+  "id": "flag-weapons",
+  "specimen": "flag-weapons",
+  "wing": "people",
+  "name": "Weapons on flags",
+  "question": "Whose flag shows a weapon?",
+  "tag": "Only weapons count",
+  "rule": "Countries whose national flag shows a sword, spear, rifle or other weapon, arms included.",
+  "countries": [
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "A machete crosses half a gear wheel.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "Two swords cross behind a curved dagger.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "The black shape is the head of a broken trident.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "Two spears and a fighting stick lie by a shield.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 4,
+      "why": "Two rifles and two swords cross behind a bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 4,
+      "why": "Cannons and rifles stand around a palm tree.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SV",
+      "why": "Its flag poles look like spears.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "why": "Spears hold the flags behind its Bible.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "An axe in a bundle of rods is part of its arms.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "Rifles are in the arms, which only some of its flags show.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Mozambique has the only national flag with a modern rifle in its main design.",
+  "fact": {
+    "text": "The rifle on Mozambique's flag is an AK-47. It crosses a hoe, over an open book.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of national flags of sovereign states",
+      "url": "https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Flag of Mozambique",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "flag-weapons",
+    "alt": "A flag with two crossed axes",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

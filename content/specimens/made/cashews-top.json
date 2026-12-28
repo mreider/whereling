@@ -1,0 +1,71 @@
+{
+  "id": "cashews-top",
+  "specimen": "cashew",
+  "wing": "made",
+  "name": "Cashews",
+  "question": "Who grows the most cashews?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most cashews, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Many are grown in Africa, shelled in Vietnam and eaten in America.",
+  "fact": {
+    "text": "The shell of a cashew holds an oil that burns the skin, so cashews are never sold in the shell.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cashew",
+      "url": "https://en.wikipedia.org/wiki/Cashew",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cashews-top",
+    "alt": "Yellow cashew fruits, each with a nut below",
+    "credit": "Paul Arps, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/slapers/6659926533"
+  },
+  "review": "draft"
+}

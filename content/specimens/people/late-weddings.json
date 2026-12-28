@@ -1,0 +1,159 @@
+{
+  "id": "late-weddings",
+  "specimen": "late-weddings",
+  "wing": "people",
+  "name": "Late weddings",
+  "question": "Where are brides oldest, on average?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries where women marry latest, in the source's latest table.",
+  "countries": [
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "Women there marry for the first time at 38, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "Women there marry for the first time at 37, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 4,
+      "why": "Women there marry for the first time at 35, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "Women there marry for the first time at 35, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 4,
+      "why": "Women there marry for the first time at 34, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 4,
+      "why": "Women there marry for the first time at 33, on average.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Many couples in these places live together for years first, or never marry.",
+  "fact": {
+    "text": "In China, brides traditionally wore red, not white.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by age at first marriage",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_age_at_first_marriage",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Wedding dress",
+      "url": "https://en.wikipedia.org/wiki/Wedding_dress",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "late-weddings",
+    "alt": "A wedding cake",
+    "credit": "Shelley Panzarella, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/shelleyp/833463719"
+  },
+  "review": "draft"
+}

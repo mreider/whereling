@@ -1,0 +1,621 @@
+# wettest | Wettest countries | Where does the most rain and snow fall in a year? | Only the top 12 count
+= T("~average annual precipitation",0,2,12)
+L 1=CO MY 2=PG CR PA ID BN 4=ST TV WS
+w About {v:,.0f} millimeters fall in a year.
+r The 12 countries with the most rain and snow in an average year.
+s Warm seas and mountains make rain. Colombia has both, on two coasts.
+f Mawsynram in India gets nearly 12 meters of rain a year. | Mawsynram | 11,?\d\d\d
+p Rain;Cloud forest | Heavy rain on green leaves
+# driest | Driest countries | Where does the least rain fall in a year? | Only the bottom 12 count
+= T("~average annual precipitation",0,2,12,rev=True)
+L 1=EG SA 2=AE QA KW DZ OM 3=JO MR 4=TM
+w Only about {v:.0f} millimeters fall in a year.
+r The 12 countries with the least rain in an average year.
+s Air sinks over the great deserts. As it sinks it warms, and clouds cannot form.
+f Parts of the Atacama Desert in Chile may go years without any rain. | Atacama Desert | rain
+p Drought;Mudcrack | Cracked dry mud
+# hottest-average | Hottest all year | Where is it hottest, averaged over the whole year? | Only the top 12 count
+= T("~average yearly temperature",0,3,12)
+L 1=ML NE 2=AE SN DJ MV 3=BF 4=TV
+w The average for the year is {v:.0f} degrees Celsius.
+r The 12 countries with the highest average temperature over a year.
+s Deserts have hotter days but cold nights. Places that stay warm all night win this one.
+f Dallol in Ethiopia may be the hottest lived-in place ever recorded, at about 34 degrees on average. | Dallol, Ethiopia | 34
+p Dallol, Ethiopia;Sahel | Yellow and orange salt pools in the heat
+# coldest-average | Coldest all year | Where is it coldest, averaged over the whole year? | Only the bottom 12 count
+= T("~average yearly temperature",0,3,12,rev=True)
+L 1=RU CA 2=IS NO FI SE MN CH 4=TJ LV
+w The average for the year is {v:.0f} degrees Celsius.
+r The 12 countries with the lowest average temperature over a year.
+s Height counts as much as latitude. Kyrgyzstan and Tajikistan are cold because they are high.
+f In Oymyakon, Russia, people leave cars running outdoors in winter so that they do not freeze. | Oymyakon | cold
+p Oymyakon;Hoarfrost | Trees covered in frost
+# highest-average | Highest on average | Which countries are highest above the sea, on average? | Only the top 14 count
+= T("~average elevation",0,1,14)
+L 1=NP BT 2=CL PE CN AF TJ KG 3=LS AD AM 4=RW MN x=DK
+w Its land is {v:,.0f} meters above the sea on average.
+r The countries with the highest land, averaged over the whole country.
+s In Lesotho, herders wear thick wool blankets, because the mountains get snow.
+f Lesotho is the only country that lies wholly above 1,000 meters. | Lesotho | 1,000 (m|met)
+p Lesotho;Ama Dablam | A village high in the mountains
+# lowest-average | Lowest on average | Which countries are lowest, averaged over all their land? | Only the bottom 14 count
+= T("~average elevation",0,1,14,rev=True)
+L 1=MV NL 2=TV BD SG QA KI MH 4=GM EE SN GW
+w Its land is only {v:.0f} meters above the sea on average.
+r The countries with the lowest land, averaged over the whole country.
+s Coral islands are only as high as the waves can pile up sand.
+f No natural ground in the Maldives is higher than about 2.4 meters. | Maldives | 2\.\d+ (m|met)
+p Maldives;Atoll | A flat coral island seen from the air
+# peaks-6000 | Very high mountains | Which countries have a mountain over 6,000 meters? | Only over 6,000 meters counts
+= T("^elevation extremes by country",0,2,lo=6000)
+L 1=NP CN IN PK 2=AR PE CL US BT 4=TJ KZ KG EC
+w Its highest point is {v:,.0f} meters.
+r Countries whose highest point is more than 6,000 meters above the sea.
+s All of them are in Asia or the Americas. Africa's highest mountain, Kilimanjaro, just misses at 5,895 meters.
+f The top of Chimborazo in Ecuador is the point farthest from the center of the Earth. | Chimborazo | farthest
+p Chimborazo;Denali | A snowy volcano
+# flattest-top | No high ground | Where is the highest point under 300 meters? | Only under 300 meters counts
+= T("^elevation extremes by country",0,2,hi=300,rev=True)
+L 1=MV 2=QA BH SG KW MC MT BS TV 3=LT KI MH 4=GM GW VA PW
+w Its highest point is only {v:.0f} meters.
+r Countries where the highest natural point is below 300 meters.
+s Lithuania's three highest hills are within about a meter of each other. For years nobody knew which was tallest.
+f Lithuania's highest hill, Aukštojas, was only confirmed as the tallest in 2004. | Aukštojas Hill | 2004
+p Aukštojas Hill;Plain | Flat green fields to the horizon
+# below-sea | Below the sea | Where is there dry land more than 20 meters below sea level? | Only 20 meters or more counts
+= T("^elevation extremes by country",0,4,hi=-20,rev=True)
+L 1=IL JO 2=US EG PS DJ ET MA 3=CN AR 4=PE DO ER KZ TM
+w Its lowest point is {p:.0f} meters below the sea.
+r Countries whose lowest natural point is more than 20 meters below sea level.
+s The Netherlands is famous for low land, but its lowest spot is only about 7 meters down.
+f Lake Assal in Djibouti, 155 meters below the sea, is the lowest point in Africa. | Lake Assal (Djibouti) | lowest point ++ 155
+p Lake Assal (Djibouti);Dead Sea | White salt on the shore of a blue lake
+# longest-coast | Longest coasts | Which countries have the longest coastlines? | Only the top 14 count
+= T("~length of coastline",0,1,14)
+L 1=CA AU 2=ID NO RU CL PH US 3=FI SE
+w It has about {v:,.0f} kilometers of coast.
+r The 14 countries with the longest coastlines, measured in detail around islands and bays.
+s Measure a coast with a shorter ruler and it gets longer. So lists never quite agree.
+f The puzzle that coasts have no exact length is called the coastline paradox. | Coastline paradox | paradox
+p Coast;Cliff | Waves on a rocky coast
+# short-coast | Tiny coasts | Which countries touch the sea, but only just? | Only under 100 km counts
+= pick({k:v for k,v in dict(T("~length of coastline",0,1,400)[0]).items() if v>0},hi=99,rev=True)
+L 1=BE 2=JO SI BA 4=TG BB
+w Its coast is only about {v:.0f} kilometers long.
+r Countries with some coast, but less than 100 kilometers of it.
+s Bosnia has one seaside town, Neum. It cuts Croatia in two.
+f Neum is Bosnia's only town on the sea. | Neum | only
+p Neum;Aqaba | A small seaside town between mountains
+# most-islands | Most islands | Which countries have the most islands? | Only the top 12 count
+= T("~number of islands",0,1,12)
+L 1=ID PH 2=NO CA JP US AU SE 3=FI CL
+w It counts about {v:,.0f} islands.
+r The 12 countries with the most islands, by each country's own count.
+s Sweden counts every rock above a certain size, so it wins with over 200,000. Greece counts far fewer.
+f Sweden has more islands than any other country, but people live on fewer than 1,000 of them. | Islands of Sweden | inhabited
+p Stockholm archipelago;Archipelago | Many small islands with trees
+# largest-countries | Largest countries | Which countries have the most land? | Only the top 12 count
+= T("~area",0,2,12)
+L 1=RU CA CN 2=KZ AR DZ 3=CD
+w It is one of the 12 largest countries.
+r The 12 largest countries by total area.
+s Algeria became the largest in Africa when Sudan split in 2011.
+f Kazakhstan is the largest country with no coast on the ocean. | Kazakhstan | largest landlocked
+p Kazakhstan;Steppe | Endless grassland
+# smallest-countries | Smallest countries | Which countries have the least land? | Only the bottom 14 count
+= T("~area",0,2,14,rev=True)
+L 1=VA MC 2=SM LI MT MV NR 4=TV KN MH VC
+w It covers only {v:.0f} square kilometers.
+r The 14 smallest countries by area.
+s You could walk around Monaco in an afternoon.
+f Nauru, 21 square kilometers, is the third smallest country in the world. | Nauru | third-smallest
+p Nauru;Monaco | A whole small island seen from the air
+# most-forest | Covered in trees | Where does forest cover the most of the land? | Only the top 14 count
+= T("~forest area",0,5,14)
+L 1=GA FI 2=PG SR GY 3=GQ BN 4=FM PW SC LR SB x=US FR
+w Forest covers {v:.0f} percent of it.
+r The countries where forest covers the largest share of the land.
+s These are mostly wet, warm places with few people. Finland is the odd one out.
+f Rainforest covers over 90 percent of Suriname. | Suriname | 9\d% of its territory
+p Rainforest;Taiga | Rainforest seen from above
+# no-forest | Almost no trees | Where does forest cover less than one percent of the land? | Only under 1 percent counts
+= T("~forest area",0,5,hi=.99,rev=True)
+L 1=EG LY SA 2=QA KW OM DZ BH NE MR 4=IS NR VA DJ
+w Forest covers under one percent of it.
+r Countries where forest covers less than one percent of the land.
+s Iceland was once a quarter woodland. Settlers cut it for farms and fuel, and sheep ate the new shoots.
+f The Tree of Ténéré in Niger was once the loneliest tree on Earth, until a truck driver hit it in 1973. | Tree of Ténéré | 1973
+p Desert;Sand dune | Sand dunes with no trees
+# most-farmland | Plowed land | Where does plowed land cover the most of the country? | Only the top 14 count
+= T("~arable land density",0,5,14)
+L 1=UA BD 2=DK IN HU 3=MD 4=TG GM BI MW
+w Plowed fields cover {v:.0f} percent of it.
+r The 14 countries where fields for crops cover the largest share of the land.
+s Dark, deep soil covers much of Ukraine and Moldova. It is some of the richest in the world.
+f Moldova and Ukraine sit on chernozem, a black soil whose name means "black ground" in Russian. | Chernozem | black (ground|soil|earth)
+p Chernozem;Wheat field | Plowed black soil
+# most-watered | Watered fields | Who waters the most farmland? | Only the top 12 count
+= T("~irrigated land area",0,1,12)
+L 1=IN CN 2=PK US ID TH VN 3=TR IR 
+w It waters about {v:,.0f} square kilometers of fields.
+r The 12 countries with the most irrigated farmland.
+s Pakistan runs one of the largest canal networks in the world, all fed by one river, the Indus.
+f The Chand Baori stepwell in India goes 13 floors down to reach water. | Chand Baori | 13
+p Chand Baori;Irrigation | A deep well with rows of steps
+# river-roads | River roads | Where can boats travel the farthest on rivers and canals? | Only the top 14 count
+= T("~waterways length",0,2,14)
+L 1=BR RU 2=CD ID CO 3=VN AR 4=BO PG
+w It has about {v:,.0f} kilometers of river and canal for boats.
+r The 14 countries with the longest rivers, canals and lakes that boats can use.
+s In parts of DR Congo and the Amazon, the river is the only road there is.
+f Bull sharks have swum over 3,000 miles up the Amazon, as far as Iquitos in Peru. | Iquitos | bull sharks
+p Canal;Barge | A boat on a wide brown river
+# disaster-risk | Risky ground | Where is the danger from quakes, storms and floods highest? | Only the top 12 count
+= T("~natural disaster risk",0,2,12)
+L 1=PH ID 2=BD MM MX PK 3=CO VN IN 4=MZ
+w It scores {v:.0f} on a scale where most countries score far less.
+r The 12 countries with the highest score on the World Risk Index.
+s The score counts how often disaster strikes and how ready people are for it.
+f The Philippines has more than 20 volcanoes that are counted as active. | List of active volcanoes in the Philippines | active
+p Typhoon;Tropical cyclone | The spiral of a huge storm from space
+# cleanest-air | Cleanest air | Where is the air cleanest? | Only the top 14 count
+= T("~air pollution",0,2,14,rev=True)
+L 1=WS 2=TO BB LC AG MH KI 3=FM GD DM 4=CV
+w Its air holds almost no fine dust.
+r The 14 countries with the least fine dust in the air.
+s Sea wind blows dust away, and there are few factories upwind.
+f The highest wind speed not in a tornado, 408 kilometers an hour, blew over Barrow Island in Australia in 1996. | Cyclone Olivia | 408 ++ 1996
+p Cape Grim;Kennaook / Cape Grim | A clear blue sky over the sea
+# dirtiest-air | Dirtiest air | Where does the air hold the most fine dust? | Only the top 12 count
+= T("~air pollution",0,2,12)
+L 1=IN BD 2=PK NP IQ 3=QA CD 4=GQ RW BI
+w Its air holds {v:.0f} micrograms of fine dust per cubic meter. The safe limit is 5.
+r The 12 countries with the most fine dust in the air, including desert dust.
+s Not all of it is smoke. Desert dust pushes Qatar and Iraq up the list.
+f London's Great Smog of 1952 was so thick that it got into buildings and people could not see across a room. | Great Smog of London | indoors|inside
+p Smog;Great Smog of London | A city in thick smog
+# most-crowded | Most crowded | Where do the most people share each square kilometer? | Only the top 12 count
+= T("^countries and dependencies by population density",0,1,12)
+L 1=SG MC 2=BD MT BH MV VA 3=TW 4=BB PS MU
+w About {v:,.0f} people share each square kilometer.
+r The 12 countries with the most people for each square kilometer.
+s Bangladesh is the only large country here. It fits more people than Russia into the area of a small US state.
+f Manila in the Philippines is one of the most crowded cities on Earth. | Manila | densely populated
+p Manila;Shibuya Crossing | A crowd crossing a street
+# least-crowded | Emptiest countries | Where do the fewest people share each square kilometer? | Only the bottom 12 count
+= T("^countries and dependencies by population density",0,1,12,rev=True)
+L 1=MN AU 2=CA IS NA LY RU 3=KZ BW MR 4=SR GY
+w Only about {v:.0f} people share each square kilometer.
+r The 12 countries with the fewest people for each square kilometer.
+s If everyone in Mongolia spread out evenly, each person would have over 60 soccer fields.
+f About 30 percent of the people of Mongolia are nomads or partly nomads. | Mongolia | 30% of the population is nomadic
+p Yurt;Gobi Desert | One white tent on an empty plain
+# over-50 | Fifty degree days | Where has the air ever reached 50 degrees Celsius? | Only 50 or hotter counts
+= T("^weather records",0,1,lo=50)
+L 1=SA KW IQ 2=IR AU PK AE DZ OM EG US IN 4=TR TN CN TM PS
+w Its record is {v:.1f} degrees Celsius.
+r Countries with an official air temperature record of 50 degrees Celsius or more. That is 122 degrees Fahrenheit.
+s No country wholly in Europe is on the list. The record there is 48.8 degrees, set in Sicily in 2021.
+f The hottest air ever officially recorded was 56.7 degrees, in Death Valley in 1913. | Highest temperature recorded on Earth | 56\.7
+p Death Valley;Thermometer | Heat haze over a desert road
+# minus-40 | Forty below | Where has the air ever dropped to minus 40 degrees? | Only 40 below or colder counts
+= T("^weather records",2,1,hi=-40,rev=True)
+L 1=RU CA 2=FI SE NO MN CH KZ +=US DK 4=DK
+! US=Alaska reached minus 62 degrees in 1971.
+! DK=Greenland, part of the kingdom, once reached minus 69.6 degrees.
+w Its record is {v:.0f} degrees Celsius.
+r Countries with an official record of minus 40 degrees or colder. It is the one point where Celsius and Fahrenheit agree.
+s Italy's record comes from a hollow high in the Alps, where cold air pools like water.
+f At Vostok Station in Antarctica the air fell to minus 89.2 degrees in 1983. | Lowest temperature recorded on Earth | 89\.2
+p Vostok Station, Antarctica;Icicle | Long icicles on a roof
+# never-hot | Never very hot | Where has the air never passed 36 degrees Celsius? | Only 36 or less counts
+= T("^weather records",0,1,hi=36,rev=True)
+L 1=IS IE 2=NO TO WS EE 4=RW MV BB MC AG
+w Its record is only {v:.1f} degrees Celsius.
+r Countries whose hottest official temperature is 36 degrees Celsius or less.
+s Islands near the equator are warm every day, but the sea never lets them get really hot.
+f Ireland's record, 33.3 degrees, was set at Kilkenny Castle in 1887. | Climate of Ireland | 1887
+p Reykjavík;Kilkenny Castle | A cool green coast under clouds
+# highest-towns | Highest towns | Where do people live in a town above 4,000 meters? | Only above 4,000 meters counts
+= T("^highest towns by country",0,4,lo=4000)
+L 1=PE BO CN 2=NP IN CL AR 4=AF KG
+w Its highest town is at {v:,.0f} meters.
+r Countries with a town or village lived in all year above 4,000 meters.
+s The air up there holds about 40 percent less oxygen than at the beach.
+f La Rinconada in Peru, over 5,000 meters up, is the highest lasting settlement in the world. | La Rinconada, Peru | highest
+p La Rinconada, Peru;El Alto | A town on a bare mountain slope
+# highest-trains | Highest railways | Where do trains climb above 2,400 meters? | Only above 2,400 meters counts
+= T("^highest railways by country",0,3,lo=2400)
+L 1=CH PE 2=CN BO AR EC US 3=KE 4=DE TW FR
+w Its highest track is at {v:,.0f} meters.
+r Countries where a railway climbs to at least 2,400 meters.
+s Trains on the line to Tibet carry extra oxygen for the passengers.
+f The line to Tibet crosses frozen ground that would turn soft if it warmed. | Qinghai–Tibet railway | permafrost
+p Qinghai–Tibet railway;Jungfrau Railway | A train crossing high grassland
+# most-neighbors | Most neighbors | Which countries touch at least eight others by land? | Only 8 or more counts
+= H("CN RU BR DE CD FR AT TZ TR ZM RS SA","List of countries and territories by number of land borders")
+L 1=CN RU 2=DE BR AT CD 4=RS x=SA
+w It touches at least eight countries by land.
+r Countries with at least eight neighbors by land. Islands and lands overseas are not counted.
+s China and Russia both touch 14 countries, the most of all.
+f Four countries nearly meet at one point near Kazungula: Zambia, Zimbabwe, Botswana and Namibia. | Kazungula | quadripoint
+p Kazungula Bridge;Border | A border marker stone
+# one-neighbor | One neighbor | Which countries touch only one other by land? | Only one land neighbor counts
+= M("^countries that border only one other country",[0,1])
+L 1=PT 2=MC KR IE VA LS HT DO GB 3=QA 4=BN PG GM TL ?=CA DK
+! CA=It touched only the United States until 2022, when it split tiny Hans Island with Denmark.
+! DK=It touched only Germany until 2022, when it split tiny Hans Island with Canada.
+w It touches just one other country by land.
+r Countries with a land border with exactly one other country.
+s The Gambia is a thin strip along a river, inside Senegal on every side but the sea.
+f Portugal and Spain have one of the oldest borders in Europe, mostly unchanged since 1297. | Portugal–Spain border | 1297
+p Portugal–Spain border;The Gambia | A river winding to the sea
+# two-oceans | Two oceans | Which American countries touch both the Atlantic and the Pacific? | Only both coasts count
+= H("CA US MX GT HN NI CR PA CO CL","Panama Canal")
+L 1=US PA CA 2=MX CO CR NI 4=GT HN ?=CL
+! CL=Its far south touches the Strait of Magellan, where the oceans meet.
+w It touches both oceans.
+r Countries on the American mainland with a coast on both the Atlantic, with the Caribbean, and the Pacific.
+s In Panama, the Caribbean end of the canal lies farther west than the Pacific end.
+f Before the Panama Canal, ships from New York to California had to go around South America. | Panama Canal | around
+p Panama Canal | A ship in a lock of a canal
+# landlocked | No sea coast | Which countries have no coast at all? | Only no sea coast counts
+= M("Landlocked country",0)
+L 1=CH MN NP 2=AT HU CZ BO PY AF KZ ET 4=MD SM VA MK LI SZ XK AZ
+w It has no coast on the ocean.
+r Countries with no coast on the ocean. The Caspian Sea does not count, because it is a lake.
+s Bolivia lost its coast in a war with Chile in the 1880s. It still has a navy, on Lake Titicaca.
+f Uzbekistan and Liechtenstein are the only two countries with nothing but landlocked neighbors. | Landlocked country | doubly landlocked
+p Liechtenstein;Lake Titicaca | Mountains around a small green valley
+# deepest-lakes | Deepest lakes | Which countries have one of the deepest lakes on Earth? | Only the deepest lakes count
+= C("^lakes by depth",[0,1])
+L 1=RU 2=TZ CD US CA NO CH 3=MW ID KG 4=TJ TR PH IS
+w It has one of the deepest lakes.
+r Countries with a lake on Wikipedia's lists of deep lakes.
+s Many of the deepest lakes fill cracks in the crust, or valleys dug by ice.
+f Lake Baikal in Russia holds more than a fifth of the world's fresh surface water. | Lake Baikal | 2\d(\.\d+)?(–\d+)?%
+p Lake Baikal | Clear turquoise ice on a deep lake
+# biggest-lakes | Giant lakes | Which countries share the largest lakes on Earth? | Only the largest lakes count
+= H("RU KZ TM AZ IR CA US TZ UG KE BI CD ZM MW MZ","List of lakes by area")
+L 1=US CA 2=RU TZ UG KE 3=KZ 4=BI AZ TM ZM
+w It has a shore on one of the ten largest lakes.
+r Countries with a shore on one of the ten largest lakes: the Caspian, the five biggest in North America, Victoria, Tanganyika, Baikal and Malawi.
+s The Caspian Sea is a lake, and it is larger than Germany.
+f Over 700 kinds of cichlid fish live in Lake Malawi, more than in any other lake. | Lake Malawi | cichlid
+p Lake Malawi;Lake Superior | A lake as wide as a sea
+# tall-waterfalls | Tallest waterfalls | Where are the tallest waterfalls in the world? | Only the tallest falls count
+= C("^waterfalls by height",[0,1])
+L 1=VE NO 2=US ZA PE NZ 3=CH CL 4=MY ZW MX JP x=ZW
+w It has one of the tallest waterfalls.
+r Countries with a waterfall on Wikipedia's lists of the tallest.
+s Niagara is nowhere near this list. It is wide, but only about 50 meters high.
+f Angel Falls in Venezuela is named after Jimmie Angel, a pilot who crash-landed on top of the mountain. | Angel Falls | Jimmie Angel
+p Angel Falls;Tugela Falls | A thin waterfall down a huge cliff
+# deep-caves | Deepest caves | Where are the deepest caves in the world? | Only the deepest caves count
+= C("^deepest caves",0)
+L 1=ES FR 2=MX AT SI IT TR HR CH 3=GE 4=UZ PG IR
+w It has a cave more than a kilometer deep.
+r Countries with a cave on Wikipedia's list of the deepest.
+s The four deepest are all in one block of limestone in Georgia, by the Black Sea.
+f The Veryovkina Cave in Georgia is over 2,200 meters deep. | Veryovkina Cave | 2,?2\d\d
+p Veryovkina Cave;Caving | A caver on a rope in a deep shaft
+# long-caves | Longest caves | Where are the longest caves in the world? | Only the longest caves count
+= C("^longest caves",0)
+L 1=US 2=MX CH FR CN ES 3=AT AU 4=UA MG MY BR
+w It has one of the longest caves.
+r Countries with a cave on Wikipedia's list of the longest.
+s Mexico's longest caves are full of water, and divers map them.
+f Mammoth Cave in Kentucky has over 680 kilometers of mapped passages. | Mammoth Cave National Park | 686 km
+p Mammoth Cave National Park;Sistema Sac Actun | A diver in a flooded cave
+# big-islands | Giant islands | Which countries have land on one of the 12 largest islands? | Only the 12 largest count
+= H("DK ID PG BN MY MG CA JP GB NZ","List of islands by area")
+L 1=JP GB MG 2=ID CA NZ PG 3=MY 4=DK BN
+! DK=Greenland, the largest island of all, is part of the kingdom.
+! BN=It sits on Borneo, the third largest.
+w It has land on one of the 12 largest islands.
+r Countries with land on Greenland, New Guinea, Borneo, Madagascar, Baffin, Sumatra, Honshu, Victoria, Great Britain, Ellesmere, Sulawesi or New Zealand's South Island.
+s Australia is left out because it is counted as a continent.
+f Borneo is the only island shared by three countries. | Borneo | three countries
+p Borneo;Greenland | A coast of ice and mountains
+# skyscrapers | Tall towers by the dozen | Who has more than 100 buildings over 150 meters tall? | Only over 100 towers counts
+= T("^countries with the most skyscrapers",0,2,lo=100)
+L 1=US CN AE 2=JP MY KR SG 3=TH ID PH 4=VN
+w It has about {v:,.0f} of them.
+r Countries with more than 100 buildings at least 150 meters tall.
+s China has about four times as many as the United States, in second place.
+f The first skyscraper, in Chicago in 1885, had only ten floors. | Home Insurance Building | 1885 ++ ten
+p Skyscraper;Home Insurance Building | A city full of glass towers
+# tower-300 | Three hundred meters | Which countries have a building over 300 meters tall? | Only over 300 meters counts
+= T("^tallest buildings by country",0,3,lo=300)
+L 1=AE US CN 2=MY SA KR TW RU JP 3=VN EG KW TH ID 4=KP CI KZ PL CL IL
+w Its tallest building is {v:.0f} meters.
+r Countries whose tallest building is 300 meters or more, in the source's latest list.
+s North Korea's tallest is a pyramid-shaped hotel begun in 1987 that has never had a guest.
+f The Burj Khalifa in Dubai is 828 meters tall. Its shape, a Y seen from above, breaks up the wind. | Burj Khalifa | 828
+p Burj Khalifa;Ryugyong Hotel | A tower rising above the clouds
+# low-towns | No tall buildings | Where is the tallest building under 40 meters? | Only under 40 meters counts
+= T("^tallest buildings by country",0,3,hi=39.9,rev=True)
+L 1=TV 2=TO VU SB WS KI 3=GD 4=ST ER SC KM
+w Its tallest building is only {v:.0f} meters.
+r Countries where the tallest building is less than 40 meters, about ten floors.
+s Storms, quakes and small towns keep buildings low.
+f Tuvalu may be the first country to vanish under the sea. Its highest point is under 5 meters. | Tuvalu | 4\.\d+ met
+p Funafuti;Palm tree | A palm tree beside a low house
+# tall-statues | Giant statues | Where are the tallest statues in the world? | Only the tallest statues count
+= C("^tallest statues",0)
+L 1=CN IN US 2=JP TH RU BR 3=TW ID VN 4=SN BO MM NP PL MX x=BR
+w It has one of the tallest statues.
+r Countries with a statue on Wikipedia's list of the tallest, all at least 50 meters.
+s Most of them show the Buddha or Guanyin.
+f The Statue of Unity in India is 182 meters tall, almost four times the Statue of Liberty without its base. | Statue of Unity | 182
+p Statue of Unity;Ushiku Daibutsu | A huge statue above trees
+# long-suspension | Long hanging bridges | Where are the longest suspension bridges? | Only the longest bridges count
+= C("^longest suspension bridge spans",0)
+L 1=US CN JP 2=GB DK TR 3=NO KR SE 4=PT RO
+w It has one of the longest hanging bridges.
+r Countries with a bridge on Wikipedia's list of the longest suspension bridge spans.
+s The towers of a long bridge lean apart, because the Earth is curved.
+f The 1915 Çanakkale Bridge in Turkey has the longest span of all, 2,023 meters. | 1915 Çanakkale Bridge | 2,?023
+p 1915 Çanakkale Bridge;Akashi Kaikyō Bridge | A long red hanging bridge
+# long-tunnels | Long tunnels | Where are the longest tunnels, with at least three on the list? | Only 3 or more counts
+= C("^longest tunnels",0,3)
+L 1=CN CH JP 2=NO KR AT IT GB ES TR 3=FI 4=PE AM GR SG
+w It has {v:.0f} on the list.
+r Countries with at least three tunnels on Wikipedia's list of the longest.
+s China has by far the most, and most of them were dug in the last 20 years.
+f The longest road tunnel, in Norway, has blue-lit caves so that drivers stay awake. | Lærdal Tunnel | blue
+p Lærdal Tunnel;Gotthard Base Tunnel | A blue-lit cave inside a road tunnel
+# metros | Underground trains | Who has the most kilometers of metro lines? | Only the top 14 count
+= T("^metro systems",1,2,14)
+L 1=CN US GB 2=JP KR RU FR ES IN 3=IR TR
+w It has about {v:,.0f} kilometers of metro.
+r The 14 countries with the longest metro networks.
+s Thirty years ago China had almost none. Now it has more than the next ten countries together.
+f The London Underground opened in 1863, with steam trains. | London Underground | 1863
+p Moscow Metro;Rapid transit | A grand metro station with chandeliers
+# fast-trains | Fast trains | Who has the most kilometers of high-speed railway? | Only the top 14 count
+= T("^high-speed railway lines",0,2,14)
+L 1=CN JP FR 2=ES DE IT 3=KR TR SE FI 4=UZ
+w It has about {v:,.0f} kilometers of fast track.
+r The 14 countries with the longest high-speed railways in use, in the source's latest table.
+s China has about two thirds of all the fast track in the world.
+f Japan opened the first fast line in 1964, just before the Tokyo Olympics. | Shinkansen | 1964
+p Shinkansen;TGV | A white bullet train
+# busy-airports | Busiest airports | Which countries have one of the 50 busiest airports? | Only the busiest count
+= C("^busiest airports by passenger traffic",0)
+L 1=US GB AE 2=FR DE NL JP CN TR SG 3=TH QA 4=PH TW SA x=GE
+w It has one of the busiest airports.
+r Countries with an airport on Wikipedia's latest list of the busiest by passengers.
+s Dubai and Singapore have few local flights, but the whole world changes planes there.
+f Hartsfield-Jackson in Atlanta has been the busiest airport nearly every year since 1998. | Hartsfield–Jackson Atlanta International Airport | busiest
+p Airport;Air traffic control | Planes lined up at an airport
+# busy-ports | Busiest ports | Which countries have one of the busiest container ports? | Only the busiest count
+= C("^busiest container ports",0)
+L 1=CN SG US 2=NL DE BE KR AE JP 3=MY VN IN 4=LK MA OM EG GR PA
+w It has one of the busiest container ports.
+r Countries with a port on Wikipedia's latest list of the busiest container ports.
+s Some of these ports are small countries' crossroads, where boxes change ships.
+f Malcom McLean sent the first modern container ship out from Newark in 1956, with 58 boxes. | Containerization | 1956 ++ 58
+p Containerization;Container ship | Colorful containers stacked at a port
+# giant-malls | Giant shopping malls | Where are the largest shopping malls in the world? | Only the largest malls count
+= C("^largest shopping malls",0)
+L 1=US CN AE 2=CA TH PH MY 3=ID SA 4=IR PK KW BD IQ VE
+w It has one of the largest malls.
+r Countries with a mall on Wikipedia's list of the largest.
+s The Philippines has more of them than the United States. The malls are cool, and the streets are hot.
+f The New South China Mall opened in 2005 and stood almost empty for more than ten years. | New South China Mall | 2005 ++ vacant|empty
+p Shopping mall;West Edmonton Mall | Many floors inside a shopping mall
+# tall-churches | Tallest churches | Where are the tallest church towers in the world? | Only the tallest ones count
+= C("^tallest church buildings",1)
+L 1=DE IT FR 2=ES GB AT US 4=CI BR EC AR RU LV EE
+w It has one of the tallest churches.
+r Countries with a church on Wikipedia's list of the tallest church buildings.
+s Ivory Coast built a copy of Saint Peter's in Rome, and made it a little taller.
+f Ulm Minster in Germany took over 500 years to build. It was finished in 1890. | Ulm Minster | 1890
+p Ulm Minster;Cologne Cathedral | A pointed stone church tower
+# big-cities | Giant cities | Which countries have a city of five million or more? | Only the largest cities count
+= C("^largest cities",0)
+L 1=CN JP IN 2=EG BD NG TR ID PK 3=PE 4=SD TZ ET MM AO IQ
+w It has one of the largest cities.
+r Countries with a city on Wikipedia's list of the largest.
+s Kinshasa in DR Congo may have more French speakers than Paris.
+f Kinshasa and Brazzaville, two capital cities, face each other across the Congo River. | Kinshasa | Brazzaville
+p Kinshasa;Megacity | A huge city stretching to the horizon
+# tall-flagpoles | Tallest flagpoles | Where are the tallest flagpoles? | Only the tallest poles count
+= C("^tallest flagpoles",0)
+L 1=AE SA 2=MX IN KP AZ TR 3=JO MY EG 4=TJ TM BG FI UA MN PK
+w It has one of the tallest flagpoles.
+r Countries with a flagpole on Wikipedia's list of the tallest.
+s Tajikistan, Azerbaijan, Saudi Arabia and Egypt each took the record in turn.
+f North Korea and South Korea once raced to fly the taller flag at their border. | Kijong-dong | flagpole
+p Dushanbe Flagpole;Flagpole | A giant flag on a very tall pole
+# big-telescopes | Giant telescopes | Where are the largest telescopes for starlight? | Only the largest ones count
+= C("^largest optical reflecting telescopes",0)
+L 1=US CL 2=ES ZA GB JP CA 4=TR IR BE IN CN IT +=RU AU
+w It has built or hosts one of them.
+r Countries named for a telescope on Wikipedia's list of the largest that gather visible light.
+s Chile's desert has over 300 clear nights a year. Much of the world's telescope glass points up from there.
+f The Extremely Large Telescope being built in Chile will have a mirror 39 meters wide. | Extremely Large Telescope | 39
+p Paranal Observatory;Extremely Large Telescope | Telescope domes under the Milky Way
+# high-airports | Highest airports | Where are the highest airports, above 3,300 meters? | Only the highest ones count
+= C("^highest airports",0)
+L 1=CN PE 2=BO NP EC CO 4=US BT MX x=IN
+w It has one of the highest airports.
+r Countries with an airport on Wikipedia's list of the highest.
+s In thin air a plane needs a longer run to take off, so these runways are very long.
+f Daocheng Yading Airport in China, at 4,411 meters, is the highest in the world. | Daocheng Yading Airport | 4,?411
+p Daocheng Yading Airport;El Alto International Airport | A runway among bare mountains
+# mountain-telescopes | Highest observatories | Where are the highest star watching stations? | Only the highest ones count
+= C("^highest astronomical observatories",0)
+L 1=CL US 2=CH CN MX AR IN 4=BO VE PE IR LB x=RU LB
+w It has one of the highest observatories.
+r Countries with an observatory on Wikipedia's list of the highest.
+s The higher you go, the less air there is to make the stars twinkle.
+f Stars twinkle because their light bends as it passes through moving air. | Twinkling | atmosphere
+p Llano de Chajnantor Observatory;Mauna Kea Observatories | Telescopes above the clouds
+# giant-mosques | Largest mosques | Where are the largest mosques in the world? | Only the largest mosques count
+= C("^largest mosques",0)
+L 1=SA 2=TR ID PK EG IN MA AE 3=DZ IR 4=RU KZ GN PH CN SN
+w It has one of the largest mosques.
+r Countries with a mosque on Wikipedia's list of the largest.
+s The tallest minaret in the world is in Algiers. It has lifts and a museum.
+f The Great Mosque of Djenné in Mali is made of mud, and the whole town repairs it every year. | Great Mosque of Djenné | festival
+p Great Mosque of Djenné;Sheikh Zayed Grand Mosque | A mosque with white domes
+# giant-lakes-made | Giant made lakes | Where are the largest lakes made by dams? | Only the largest ones count
+= C("^reservoirs by volume",0)
+L 1=RU CN 2=CA US EG BR GH 4=ZM CI MZ VE KZ UA SD x=AZ
+w It has one of the largest lakes made by a dam.
+r Countries with a reservoir on Wikipedia's list of the largest by volume.
+s Whole temples were moved uphill to save them from the lake behind Egypt's Aswan High Dam.
+f Lake Kariba, between Zambia and Zimbabwe, is the largest made lake by volume. | Lake Kariba | largest
+p Lake Kariba;Abu Simbel temples | Dead trees standing in a lake
+# high-volcanoes | High volcanoes | Where is there a volcano over 5,500 meters? | Only over 5,500 meters counts
+= H("AR CL BO PE EC MX TZ RU IR CN","List of volcanoes by elevation")
+L 1=CL AR 2=EC PE BO TZ 3=MX 4=IR RU CN
+! RU=Elbrus, 5,642 meters, is an old volcano.
+! IR=Damavand is 5,610 meters.
+! CN=The Kunlun volcanoes in Tibet pass 5,800 meters.
+w It has a volcano over 5,500 meters.
+r Countries with a volcano more than 5,500 meters tall.
+s The very highest all stand in the Andes, and most of them are asleep.
+f Ojos del Salado, on the border of Argentina and Chile, is the highest volcano on Earth. | Ojos del Salado | highest volcano
+p Ojos del Salado;Cotopaxi | A tall volcano with snow on top
+# island-peaks | Mountain islands | Which countries have a high mountain on an island? | Only the highest islands count
+= C("^islands by highest point",0)
+L 1=ID JP 2=PH US NZ ES IT PG FR 3=GR NO MY 4=KM CV ST GQ SB VU DK KN AG
+w It has one of the highest islands.
+r Countries with an island on Wikipedia's list of islands by highest point.
+s Most of these islands are volcanoes, built up from the sea floor.
+f Measured from the sea floor, Mauna Kea in Hawaii is taller than Mount Everest. | Mauna Kea | tall
+p Mauna Kea;Mount Teide | A volcano rising from the sea
+# tall-masts | Tallest towers | Where are the tallest towers and masts? | Only the tallest ones count
+= C("^tallest towers",0)
+L 1=US CN JP 2=RU CA DE MY AE FR GB 3=PL 4=KZ BY NO UZ
+w It has one of the tallest.
+r Countries with a tower, mast or building on Wikipedia's list of the tallest structures.
+s Most of the American ones are thin television masts on empty plains that nobody visits.
+f A radio mast in Poland was the tallest structure in the world until it fell in 1991. | Warsaw Radio Mast | 1991
+p Tokyo Skytree;Warsaw Radio Mast | A tall broadcasting tower
+# long-railways | Longest railways | Who has the most kilometers of railway? | Only the top 14 count
+= T("~rail transport network size",0,1,14)
+L 1=US RU IN 2=CN CA DE ZA 4=UA
+w It has about {v:,.0f} kilometers of track.
+r The 14 countries with the longest railway networks.
+s America's network carries mostly freight. Some of its trains are three kilometers long.
+f The Trans-Siberian Railway is 9,289 kilometers long and crosses eight time zones. | Trans-Siberian Railway | 9,?289
+p Trans-Siberian Railway;Railway track | Railway tracks running to the horizon
+# no-railways | No railways | Which countries have no railway at all? | Only no trains counts
+= M("~rail transport network size",[1,2])
+L 1=IS BT 2=CY YE MT KW 4=AD PG OM GY BI SR GW
+w It has no working railway.
+r Countries listed as having no railway in use today.
+s Some of these once had trains and closed them. Cyprus shut its line in 1951.
+f Vatican City does have a railway, about 300 meters of track with its own station. | Vatican Railway | station
+p Vatican Railway;Abandoned railway | Old rusty rails in the grass
+# dense-roads | Most roads | Where are roads packed most tightly? | Only the top 12 count
+= T("~road network size",0,2,12)
+L 1=MC SG 2=BE NL BH MT LI 3=IL BB SM 4=MH VA x=CN GB
+w It has {v:.0f} kilometers of road for each 100 square kilometers.
+r The countries with the most kilometers of road for their size.
+s Monaco's roads would stretch across the country about 20 times.
+f Part of Monaco's street race for Formula One cars runs through a tunnel. | Circuit de Monaco | tunnel
+p Circuit de Monaco;Interchange (road) | Roads looping over each other
+# most-lakewater | Covered in water | Where do lakes and rivers cover the most of the country? | Only the top 12 count
+= T("~area",0,5,12)
+L 1=BS NL 2=FI UG BD 3=MW 4=GW GM ER LR x=FR TW GB
+w Water covers {v:.0f} percent of it.
+r Countries where lakes, rivers and inland water cover the largest share of the area.
+s A fifth of Malawi is lake. Fishing boats go out at night with lamps.
+f Finland counts about 188,000 lakes. | List of lakes of Finland | 18\d,?\d\d\d
+p Finnish Lakeland;Saimaa | Lakes and forests from the air
+# wood-towers | Tall wooden buildings | Where are the tallest new buildings made of wood? | Only the tallest ones count
+= C("^tallest wooden buildings",0)
+L 1=US SE NO 2=CA FI JP AT DE AU 3=CH NL 4=RO PL TH GY HR SG
+w It has one of the tallest wooden buildings.
+r Countries with a building on Wikipedia's list of the tallest made of wood, old or new.
+s Thick wood chars on the outside in a fire, and the inside stays strong.
+f The Horyu-ji pagoda in Japan is about 1,300 years old, and one of the oldest wooden buildings. | Hōryū-ji | oldest wooden
+p Mjøstårnet;Hōryū-ji | A tall building made of wood
+# busy-stations | Busiest train stations | Where are the busiest railway stations? | Only the busiest ones count
+= C("^busiest railway stations",0)
+L 1=JP IN 2=FR DE GB CN IT CH NL 3=BE DK KR 4=ID AR BD MY AU
+w It has one of the busiest stations.
+r Countries with a station on Wikipedia's list of the busiest.
+s Most of them are in Japan, where millions ride to work each day.
+f Shinjuku in Tokyo is the busiest station in the world, with over 200 exits. | Shinjuku Station | 200
+p Shinjuku Station;Grand Central Terminal | Crowds in a railway station
+# deadly-quakes | Great earthquakes | Where have the largest or worst earthquakes struck? | Only the listed quakes count
+= C("Lists of earthquakes",[0,1,2])
+L 1=JP CL ID 2=CN IR TR US NP PE IT IN 3=HT 4=RO SV
+w It has one on the lists.
+r Countries with a quake on Wikipedia's lists of the largest or deadliest.
+s The strongest quakes happen where one plate of crust slides under another.
+f The strongest quake ever measured hit Chile in 1960, at magnitude 9.4 to 9.6. | 1960 Valdivia earthquake | 9\.[4-6]
+p Seismometer;1960 Valdivia earthquake | The needle of a quake recorder
+# grand-prix | Grand Prix races | Which countries have hosted a Formula One Grand Prix? | Only real hosts count
+= M("^Formula One Grands Prix",1)
+L 1=GB IT MC 2=FR DE BE ES JP US AE BR 3=HU BH SG 4=MA IN KR SE AZ TR
+w It has held at least one race.
+r Countries that have hosted a Formula One Grand Prix.
+s Morocco held just one, in 1958.
+f Monaco's track is so slow and narrow that passing another car is almost impossible. | Monaco Grand Prix | overtak
+p Formula One;Checkered flag | A racing car at speed
+# between-tropics | Sun all year | Which countries on the American mainland lie wholly in the tropics? | Only the mainland counts
+= H("GT BZ HN SV NI CR PA CO VE GY SR EC PE BO","Tropics")
+L 1=CO CR PA 2=EC VE PE NI 3=GT 2=BO 4=BZ SV GY SR
+w All of it lies between the tropics.
+r Countries on the American mainland that lie completely between the Tropic of Cancer and the Tropic of Capricorn.
+s Here the sun passes straight overhead twice a year, and a stick has no shadow at noon.
+f The moment when upright things lose their shadow is called Lahaina Noon in Hawaii. | Lahaina Noon | shadow
+p Lahaina Noon;Sundial | A sundial in bright sun
+# no-rivers | No rivers | Which countries have no river that flows all year? | Only no lasting river counts
+= H("DJ LY KW MV QA SA AE YE BH MT LI MC VA KI MH NR TO TV","List of countries without rivers")
+L 1=SA AE KW 2=QA LY YE VA MC 3=BH MV MT KI TV NR 4=DJ TO MH ?=LI
+! LI=The list names it, but the Rhine runs along its border.
+! SA=It is the largest country in the world without one.
+! DJ=Its streams run only after rain.
+! TO=Rain sinks straight into the coral rock.
+! MH=Its low coral islands are too small for one.
+w No natural river runs here all year.
+r Countries on Wikipedia's list with no permanent natural river.
+s In the desert, a wadi is a riverbed that is dry until it rains. Then it can flood within minutes.
+f Libya's Great Man-Made River pumps old water from under the Sahara to its cities, through giant pipes. | Great Man-Made River | largest irrigation project
+p Wadi;Dry lake | A dry riverbed in a desert
+# land-border | Longest borders | Which countries have the most kilometers of land border? | Only the top 14 count
+= T("^countries and territories by number of land borders",0,1,14)
+L 1=CN RU 2=BR IN US KZ 3=CD AR CA MN PK 4=ML SD BO
+w Its land borders add up to {t:.1f} thousand kilometers.
+r The 14 countries with the longest land borders, all neighbors added up.
+s China's land borders would reach more than halfway around the world.
+f Russia and Kazakhstan share 7,600 kilometers. No other two countries have a longer unbroken border. | Kazakhstan–Russia border | Longest international border
+p Border;Boundary marker | A border post in open country
+# sea-area | Rulers of the sea | Which countries control the most sea? | Only the top 16 count
+= T("Exclusive economic zone",1,2,16)
+L 1=US AU 2=FR RU GB ID CA JP 3=NZ BR CL MX 4=KI FM DK PG
+! FR=It is first in the world, thanks to islands in three oceans.
+! DK=Greenland and the Faroe Islands are part of the kingdom.
+w It controls {m:.1f} million square kilometers of sea.
+r The 16 countries with the largest sea zones, where only they may fish and drill. Their islands count.
+s Every speck of land adds a circle of sea about 370 kilometers wide on each side.
+f Kiribati is the only country with land in all four halves of the globe: north, south, east and west. | Kiribati | eastern and western hemispheres
+p Atoll;Buoy | A small island in a wide blue sea
+# polar-stations | Living in Antarctica | Who runs a station in Antarctica all year round? | Only all year stations count
+= C("Research stations in Antarctica",[0])
+L 1=US RU GB AR 2=CL AU NO FR DE CN JP NZ 3=IN KR ZA BR PL 4=UA UY CZ
+! CZ=One Czech station there is private, and very small.
+w It has a station with a crew through the dark winter.
+r Countries on Wikipedia's list of Antarctic stations that are open all year.
+s About a thousand people stay for the winter. In some months no plane can reach them.
+f Russia's Vostok Station had the coldest air ever measured on the ground, 89.2 degrees below zero. | Vostok Station | -89\.2
+p Halley Research Station;Research stations in Antarctica | Red and blue huts on stilts in the snow
+# heritage | World Heritage Sites | Who has the most World Heritage Sites? | Only the top 15 count
+= H("IT CN DE FR ES IN MX GB IR RU JP US BR CA TR","List of World Heritage Sites by year of inscription")
+L 1=IT FR CN 2=ES GB DE IN MX US 3=IR JP RU TR 4=BR CA
+! BR=It has more than 20, half of them old towns and buildings.
+! CA=It has more than 20, many of them for fossils and wild parks.
+w It has more than 20 places on the list.
+r The 15 countries with the most sites on the World Heritage list.
+s Italy and China lead, with about 60 each.
+f Egypt's temples at Abu Simbel were cut up and moved uphill in 1968, to save them from a new lake. | Abu Simbel | relocated in its entirety in 1968
+p Abu Simbel;Machu Picchu | Giant stone figures at a temple
+

@@ -1,0 +1,158 @@
+{
+  "id": "city-people",
+  "specimen": "city-people",
+  "wing": "people",
+  "name": "City people",
+  "question": "Where do nearly all people live in cities?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the largest share of people in towns and cities, in the source's latest table.",
+  "countries": [
+    {
+      "code": "MC",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 3,
+      "why": "98 percent of its people live in towns and cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "95 percent of its people live in towns and cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "94 percent of its people live in towns and cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 4,
+      "why": "100 percent of its people live in towns and cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "96 percent of its people live in towns and cities.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Iceland is empty, but almost everyone lives in or near Reykjavík.",
+  "fact": {
+    "text": "In 2007, for the first time, more people lived in cities than in the country.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by urban population",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_urban_population",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Urbanization",
+      "url": "https://en.wikipedia.org/wiki/Urbanization",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "city-people",
+    "alt": "A big block of flats",
+    "credit": "scevdog, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/127878246@N03/15723114405"
+  },
+  "review": "draft"
+}

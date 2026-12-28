@@ -1,0 +1,135 @@
+{
+  "id": "concentrated-solar",
+  "specimen": "concentrated-solar",
+  "wing": "power",
+  "name": "Power from mirrors",
+  "question": "Who has power plants that use mirrors to catch the sun's heat?",
+  "tag": "Only mirror plants count",
+  "rule": "Countries listed with solar plants that focus sunlight with mirrors to make heat.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "It has at least one plant that uses mirrors.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "It has at least one plant that uses mirrors.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "It has at least one plant that uses mirrors.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 4,
+      "why": "It has at least one plant that uses mirrors.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The heat can be kept in melted salt, so the plant still works after dark.",
+  "fact": {
+    "text": "A plant in Morocco stores heat in melted salt, so it can make power for hours after sunset.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Concentrated solar power",
+      "url": "https://en.wikipedia.org/wiki/Concentrated_solar_power",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Ouarzazate Solar Power Station",
+      "url": "https://en.wikipedia.org/wiki/Ouarzazate_Solar_Power_Station",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "concentrated-solar",
+    "alt": "A tower glowing in a ring of mirrors",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

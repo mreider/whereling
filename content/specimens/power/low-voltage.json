@@ -1,0 +1,256 @@
+{
+  "id": "low-voltage",
+  "specimen": "low-voltage",
+  "wing": "power",
+  "name": "Low voltage",
+  "question": "Where is the power at home only 100 to 127 volts?",
+  "tag": "Only under 130 volts counts",
+  "rule": "Countries where wall sockets give 100 to 127 volts.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 3,
+      "why": "Its homes get 110 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "Its homes get 115 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "Its homes get 115 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "Its homes get 120 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "Its homes get 127 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "Its homes get 110 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "Its homes get 115 volts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 4,
+      "why": "Its homes get 127 volts.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Most of the world uses about twice as much. That is why kettles boil faster in Europe.",
+  "fact": {
+    "text": "Japan has two grids that do not match. The east runs at 50 hertz and the west at 60.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mains electricity by country",
+      "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Electricity sector in Japan",
+      "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_Japan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "low-voltage",
+    "alt": "A light bulb with a glowing wire",
+    "credit": "Geoff Wake, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/99946551@N05/15508441777"
+  },
+  "review": "draft"
+}

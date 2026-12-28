@@ -1,0 +1,135 @@
+{
+  "id": "deep-caves",
+  "specimen": "deep-caves",
+  "wing": "extremes",
+  "name": "Deepest caves",
+  "question": "Where are the deepest caves in the world?",
+  "tag": "Only the deepest caves count",
+  "rule": "Countries with a cave on Wikipedia's list of the deepest.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "It has a cave more than a kilometer deep.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It has a cave more than a kilometer deep.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It has a cave more than a kilometer deep.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It has a cave more than a kilometer deep.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The four deepest are all in one block of limestone in Georgia, by the Black Sea.",
+  "fact": {
+    "text": "The Veryovkina Cave in Georgia is over 2,200 meters deep.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of deepest caves",
+      "url": "https://en.wikipedia.org/wiki/List_of_deepest_caves",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Veryovkina Cave",
+      "url": "https://en.wikipedia.org/wiki/Veryovkina_Cave",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "deep-caves",
+    "alt": "A caver with a lamp in a dark cave",
+    "credit": "Abhinaba Basu, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/abhinaba/5067449286"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "oil-producers",
+  "specimen": "oil-producers",
+  "wing": "power",
+  "name": "Oil pumpers",
+  "question": "Who pumps the most oil?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that pump the most crude oil.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "It pumps about 1994.0 thousand barrels a day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "It pumps about 1398.0 thousand barrels a day.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The United States passed Saudi Arabia and Russia by cracking open shale rock.",
+  "fact": {
+    "text": "Edwin Drake struck oil in Pennsylvania in 1859, only 21 meters down.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by oil production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_oil_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Drake Well",
+      "url": "https://en.wikipedia.org/wiki/Drake_Well",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oil-producers",
+    "alt": "A pumpjack nodding over an oil well",
+    "credit": "Tony Hisgett, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/hisgett/8037088873"
+  },
+  "review": "draft"
+}

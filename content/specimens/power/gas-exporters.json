@@ -1,0 +1,136 @@
+{
+  "id": "gas-exporters",
+  "specimen": "gas-exporters",
+  "wing": "power",
+  "name": "Gas sellers",
+  "question": "Who sells the most natural gas abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that sell the most natural gas abroad.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It sells about 45 billion cubic meters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It sells about 39 billion cubic meters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "It sells about 22 billion cubic meters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "It sells about 43 billion cubic meters a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The Netherlands had one of the biggest gas fields in Europe. It stopped pumping because the ground shook.",
+  "fact": {
+    "text": "Chilled to minus 162 degrees Celsius, natural gas turns liquid and shrinks to 1/600 of its size.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by natural gas exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_natural_gas_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Liquefied natural gas",
+      "url": "https://en.wikipedia.org/wiki/Liquefied_natural_gas",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gas-exporters",
+    "alt": "A giant storage tank",
+    "credit": "UNIDO, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/unido/15011311269"
+  },
+  "review": "draft"
+}

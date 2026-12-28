@@ -1,0 +1,137 @@
+{
+  "id": "fishing",
+  "specimen": "fishing",
+  "wing": "made",
+  "name": "Biggest fishing fleets",
+  "question": "Who catches the most wild fish?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that catch the most wild fish, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 4,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PH",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Peru's catch is nearly all one small fish, the anchoveta. Most of it is ground up for animal feed.",
+  "fact": {
+    "text": "The Peruvian anchoveta has given bigger catches than any other wild fish in history.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fishing industry by country",
+      "url": "https://en.wikipedia.org/wiki/Fishing_industry_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Peruvian anchoveta",
+      "url": "https://en.wikipedia.org/wiki/Peruvian_anchoveta",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fishing",
+    "alt": "A rusty fishing boat",
+    "credit": "NOAA Marine Debris Program, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/noaamarinedebris/11465288725"
+  },
+  "review": "draft"
+}

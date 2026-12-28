@@ -1,0 +1,159 @@
+{
+  "id": "newcomers-share",
+  "specimen": "newcomers",
+  "wing": "people",
+  "name": "Born elsewhere",
+  "question": "Where were the biggest share of people born abroad?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries where the largest share of people were born abroad, in the source's latest table.",
+  "countries": [
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 3,
+      "why": "71 percent of its people were born in another country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 3,
+      "why": "56 percent of its people were born in another country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 3,
+      "why": "54 percent of its people were born in another country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 4,
+      "why": "67 percent of its people were born in another country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 4,
+      "why": "35 percent of its people were born in another country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "31 percent of its people were born in another country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JO",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In Dubai you may go all day without meeting anyone from there.",
+  "fact": {
+    "text": "People from India are the largest group in the United Arab Emirates.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of sovereign states by immigrant and emigrant population",
+      "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_by_immigrant_and_emigrant_population",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Demographics of the United Arab Emirates",
+      "url": "https://en.wikipedia.org/wiki/Demographics_of_the_United_Arab_Emirates",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "newcomers-share",
+    "alt": "Old suitcases in a pile",
+    "credit": "Drew Coffman, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/drewcoffman/4603358068"
+  },
+  "review": "draft"
+}

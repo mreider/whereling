@@ -60,7 +60,7 @@ export interface Entry {
   count: number;
   mine: boolean;
   /** Why it is worth a look. */
-  note?: "Top answer" | "Top mistake" | "Rare find" | "Nobody said it";
+  note?: "Top answer" | "Top mistake" | "Few said it" | "Nobody said it";
 }
 /** The answers worth showing from one round, most named first: the player's own, the favorite, the usual mistake, and one that few or none thought of. */
 export function highlights(reveal: Pick<Reveal, "countries" | "disputed">, round: Round, picks: Record<string, number>, most = 6): Entry[] {
@@ -83,7 +83,7 @@ export function highlights(reveal: Pick<Reveal, "countries" | "disputed">, round
   add(Object.keys(picks).map(entry).filter((e) => e.kind === "miss").sort((a, b) => b.count - a.count || (a.code < b.code ? -1 : 1))[0], "Top mistake");
   const unsaid = right.filter((e) => !e.count).sort((a, b) => b.level! - a.level!)[0];
   if (unsaid) add(unsaid, "Nobody said it");
-  else if (said.length > 3) add([...said].sort((a, b) => a.count - b.count || b.level! - a.level!)[0], "Rare find");
+  else if (said.length > 3) add([...said].sort((a, b) => a.count - b.count || b.level! - a.level!)[0], "Few said it");
   for (const e of said) add(e);
   return list.sort((a, b) => b.count - a.count || Number(b.mine) - Number(a.mine));
 }

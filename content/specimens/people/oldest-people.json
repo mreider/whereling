@@ -1,0 +1,161 @@
+{
+  "id": "oldest-people",
+  "specimen": "oldest-people",
+  "wing": "people",
+  "name": "Oldest populations",
+  "question": "Where is the average person oldest?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the highest median age, in the source's latest table. Half the people are older than that age.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 3,
+      "why": "Half the people there are over 49.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Half the people there are over 46.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Half the people there are over 46.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "Half the people there are over 46.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 3,
+      "why": "Half the people there are over 46.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "Half the people there are over 46.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Half the people there are over 46.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Half the people there are over 45.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "HR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Long lives and few babies push the number up.",
+  "fact": {
+    "text": "In Japan, over 90,000 people are at least 100 years old.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by median age",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_median_age",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Centenarian",
+      "url": "https://en.wikipedia.org/wiki/Centenarian",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oldest-people",
+    "alt": "An empty garden bench",
+    "credit": "SA-Venues.com, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sa-venues/5751004276"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,274 @@
+{
+  "id": "plug-d",
+  "specimen": "plug-d",
+  "wing": "power",
+  "name": "Plug with three big round pins",
+  "question": "Where does the old British plug with three round pins fit?",
+  "tag": "Only common sockets count",
+  "rule": "Countries where the type D plug, with three large round pins, is in use.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 4,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 4,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 4,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 4,
+      "why": "Its sockets take the plug with three round pins.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Britain gave this plug up in the 1960s. The countries it had wired kept it.",
+  "fact": {
+    "text": "An early standard for this kind of plug, BS 546, is still made for lamps on British theater stages.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mains electricity by country",
+      "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: AC power plugs and sockets: British and related types",
+      "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets:_British_and_related_types",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "plug-d",
+    "alt": "A wall socket with three round holes",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

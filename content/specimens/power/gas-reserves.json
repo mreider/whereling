@@ -1,0 +1,126 @@
+{
+  "id": "gas-reserves",
+  "specimen": "gas-reserves",
+  "wing": "power",
+  "name": "Gas still in the ground",
+  "question": "Who has the most natural gas left in the ground?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the largest known gas reserves.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "Only a few countries have more gas left.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "Only a few countries have more gas left.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Qatar and Iran share the largest gas field in the world, under the sea between them.",
+  "fact": {
+    "text": "The South Pars field, shared by Iran and Qatar, is the largest gas field in the world.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by natural gas proven reserves",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_natural_gas_proven_reserves",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: South Pars/North Dome Gas-Condensate field",
+      "url": "https://en.wikipedia.org/wiki/South_Pars%2FNorth_Dome_Gas-Condensate_field",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gas-reserves",
+    "alt": "Yellow and blue pipes on a wall",
+    "credit": "J B, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/lobsterstew/144560431"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,145 @@
+{
+  "id": "coconuts",
+  "specimen": "coconuts",
+  "wing": "made",
+  "name": "Coconuts",
+  "question": "Who grows the most coconuts?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most coconuts, in the source's latest table.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "One tree can drop 75 nuts a year, on good soil.",
+  "fact": {
+    "text": "Wild coconuts float well, so the sea carried them from island to island.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by coconut production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_coconut_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Coconut",
+      "url": "https://en.wikipedia.org/wiki/Coconut",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "coconuts",
+    "alt": "Orange coconuts on the palm",
+    "credit": "Simon_sees, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/39551170@N02/11267574635"
+  },
+  "review": "draft"
+}

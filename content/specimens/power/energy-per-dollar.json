@@ -1,0 +1,146 @@
+{
+  "id": "energy-per-dollar",
+  "specimen": "energy-per-dollar",
+  "wing": "power",
+  "name": "High energy, low output",
+  "question": "Who uses the most energy for each dollar earned?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that use the most energy for each dollar of output, in the source's latest table.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It uses a lot of energy for each dollar its economy makes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "It uses a lot of energy for each dollar its economy makes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "It uses a lot of energy for each dollar its economy makes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "It uses a lot of energy for each dollar its economy makes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "It uses a lot of energy for each dollar its economy makes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 4,
+      "why": "It uses a lot of energy for each dollar its economy makes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 4,
+      "why": "It uses a lot of energy for each dollar its economy makes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Cheap fuel gets wasted, and smelters need a lot of it.",
+  "fact": {
+    "text": "James Watt's engine wasted far less heat than earlier ones, so it burned much less coal.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by energy intensity",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_energy_intensity",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Watt steam engine",
+      "url": "https://en.wikipedia.org/wiki/Watt_steam_engine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "energy-per-dollar",
+    "alt": "An old steam engine",
+    "credit": "SheltieBoy, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/montanapets/15032909599"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,160 @@
+{
+  "id": "money-home",
+  "specimen": "money-home",
+  "wing": "people",
+  "name": "Money from abroad",
+  "question": "Where does money sent home by family abroad matter most?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries where money sent home is the largest share of the economy, in the source's latest table.",
+  "countries": [
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "It equals 27 percent of the whole economy.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 3,
+      "why": "It equals 26 percent of the whole economy.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "It equals 19 percent of the whole economy.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 4,
+      "why": "It equals 50 percent of the whole economy.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 4,
+      "why": "It equals 22 percent of the whole economy.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 4,
+      "why": "It equals 21 percent of the whole economy.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 4,
+      "why": "It equals 21 percent of the whole economy.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Half of all Tongans live overseas, mostly in New Zealand.",
+  "fact": {
+    "text": "Tonga earns a large part of its income from Tongans who live overseas.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by remittances received",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_remittances_received",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Tonga",
+      "url": "https://en.wikipedia.org/wiki/Tonga",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "money-home",
+    "alt": "A pile of old letters",
+    "credit": "Leila Lindholm, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/leilalindholm/6498568127"
+  },
+  "review": "draft"
+}

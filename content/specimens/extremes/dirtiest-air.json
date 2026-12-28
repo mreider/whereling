@@ -1,0 +1,146 @@
+{
+  "id": "dirtiest-air",
+  "specimen": "dirtiest-air",
+  "wing": "extremes",
+  "name": "Dirtiest air",
+  "question": "Where does the air hold the most fine dust?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the most fine dust in the air, including desert dust.",
+  "countries": [
+    {
+      "code": "BD",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "Its air holds 39 micrograms of fine dust per cubic meter. The safe limit is 5.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "Its air holds 34 micrograms of fine dust per cubic meter. The safe limit is 5.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "Its air holds 33 micrograms of fine dust per cubic meter. The safe limit is 5.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "Its air holds 32 micrograms of fine dust per cubic meter. The safe limit is 5.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 4,
+      "why": "Its air holds 34 micrograms of fine dust per cubic meter. The safe limit is 5.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 4,
+      "why": "Its air holds 33 micrograms of fine dust per cubic meter. The safe limit is 5.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "Its air holds 33 micrograms of fine dust per cubic meter. The safe limit is 5.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Not all of it is smoke. Desert dust pushes Qatar and Iraq up the list.",
+  "fact": {
+    "text": "London's Great Smog of 1952 was so thick that it got into buildings and people could not see across a room.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by air pollution",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_air_pollution",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Great Smog of London",
+      "url": "https://en.wikipedia.org/wiki/Great_Smog_of_London",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dirtiest-air",
+    "alt": "The sun behind brown haze",
+    "credit": "Tschäff, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/tschaff/3901792462"
+  },
+  "review": "draft"
+}

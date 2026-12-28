@@ -1,0 +1,138 @@
+{
+  "id": "flag-green-gold-red",
+  "specimen": "flag-green-gold-red",
+  "wing": "people",
+  "name": "Green, yellow and red",
+  "question": "Whose flag has only green, yellow and red?",
+  "tag": "Only those three colors count",
+  "rule": "Countries whose national flag has only green, yellow and red.",
+  "countries": [
+    {
+      "code": "SN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "Its flag has only green, yellow and red.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Its flag has only green, yellow and red.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "Its flag has only green, yellow and red.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 4,
+      "why": "Its flag has only green, yellow and red.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 4,
+      "why": "Even the nutmeg on the side is yellow, green and red.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "Its flag has only green, yellow and red.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BO",
+      "why": "The plain flag has only these colors, but the one with the arms has more.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "Its flag has a blue disk in the middle.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "Its star is black.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Ethiopia was never fully ruled by Europe, so new nations in Africa took its colors.",
+  "fact": {
+    "text": "Ethiopia's colors inspired so many flags that they are called the Pan-African colors.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of national flags of sovereign states",
+      "url": "https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Pan-African colours",
+      "url": "https://en.wikipedia.org/wiki/Pan-African_colours",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "flag-green-gold-red",
+    "alt": "A flag of green, yellow and red",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

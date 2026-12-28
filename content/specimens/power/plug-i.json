@@ -1,0 +1,171 @@
+{
+  "id": "plug-i",
+  "specimen": "plug-i",
+  "wing": "power",
+  "name": "Plug with slanted pins",
+  "question": "Where does the plug with slanted flat pins fit?",
+  "tag": "Only common sockets count",
+  "rule": "Countries where the type I plug, with two slanted flat pins, is in use.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 3,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 3,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 3,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 3,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 3,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 3,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 4,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "Its sockets take the slanted plug.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The design began in the United States, but it only caught on far to the south.",
+  "fact": {
+    "text": "Argentina's version looks the same as Australia's, but the live and neutral pins are swapped.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mains electricity by country",
+      "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: AC power plugs and sockets",
+      "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "plug-i",
+    "alt": "A wall socket with two slanted slots and one straight one",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

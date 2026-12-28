@@ -1,0 +1,149 @@
+{
+  "id": "skyscrapers",
+  "specimen": "skyscrapers",
+  "wing": "extremes",
+  "name": "Tall towers by the dozen",
+  "question": "Who has more than 100 buildings over 150 meters tall?",
+  "tag": "Only over 100 towers counts",
+  "rule": "Countries with more than 100 buildings at least 150 meters tall.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It has about 224 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It has about 140 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It has about 133 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 4,
+      "why": "It has about 115 of them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China has about four times as many as the United States, in second place.",
+  "fact": {
+    "text": "The first skyscraper, in Chicago in 1885, had only ten floors.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries with the most skyscrapers",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_with_the_most_skyscrapers",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Home Insurance Building",
+      "url": "https://en.wikipedia.org/wiki/Home_Insurance_Building",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "skyscrapers",
+    "alt": "A dark skyscraper from below",
+    "credit": "Shaun Fisher, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/87007001@N04/12297360504"
+  },
+  "review": "draft"
+}

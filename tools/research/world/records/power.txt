@@ -1,0 +1,676 @@
+# hydro-share | Dam power | Where do dams make nearly all the electricity? | Only 85 percent or more counts
+= O("hydro_share_elec",lo=85)
+L 1=NO 2=NP PY 4=CF SL
+w Dams made {v:.0f} percent of its electricity in 2023.
+r Dams made at least 85 percent of the country's electricity in 2023.
+s Steep rivers and steady rain can run a whole country. The weak spot is a dry year, when the lights can go out.
+f Paraguay gets far more power from the shared Itaipu Dam than it needs, and sells the rest to Brazil. | Itaipu Dam | sell excess power
+p Hydroelectricity;Itaipu Dam | A dam with water pouring through its gates
+# solar-share | Sun-powered grids | Who gets the biggest share of its electricity from the sun? | Only the top 14 count
+= O("solar_share_elec",top=14)
+L 1=AU ES 2=NA CL GR 4=PS KI LU SO
+w The sun made {v:.0f} percent of its electricity in 2023.
+r The 14 countries with the largest share of solar power in 2023.
+s Roofs matter as much as deserts. In places with weak grids, families buy their own panels.
+f A solar panel makes power from light, not heat. Hot panels work a little less well. | Solar panel | temperature
+p Solar panel;Photovoltaic system | Rows of blue solar panels in the sun
+# wind-share | Wind-powered grids | Who gets the biggest share of its electricity from the wind? | Only the top 14 count
+= O("wind_share_elec",top=14)
+L 1=DK 2=IE PT NL 4=DJ UY LU
+w Wind made {v:.0f} percent of its electricity in 2023.
+r The 14 countries with the largest share of wind power in 2023.
+s Windy coasts help, but plans help more. Uruguay went from almost no wind power to a third in about ten years.
+f Some of the first windmills turned in Persia over a thousand years ago. | Windmill | first appeared in Persia
+p Wind turbine;Wind farm | White wind turbines on a green hill
+# nuclear-share | Atom-powered grids | Who gets the biggest share of its electricity from nuclear power? | Only the top 14 count
+= O("nuclear_share_elec",top=14)
+L 1=FR 2=BE CH SE FI 4=AM AE BY
+w Reactors made {v:.0f} percent of its electricity in 2023.
+r The 14 countries with the largest share of nuclear power in 2023.
+s Several small countries lean on just one or two plants. That is enough to supply a third of the grid.
+f The clouds above a cooling tower are only water vapor. | Cooling tower | water vapo
+p Cooling tower;Nuclear power plant | Cooling towers with white clouds above them
+# coal-share | Coal-powered grids | Who gets the biggest share of its electricity from coal? | Only the top 14 count
+= O("coal_share_elec",top=14)
+L 1=CN 2=ZA PL ID KZ 4=BW MA KH
+w Coal made {v:.0f} percent of its electricity in 2023.
+r The 14 countries with the largest share of coal power in 2023.
+s Coal is heavy to move, so many of these countries burn what they dig up at home.
+f Much of the world's coal began as swamp forests over 300 million years ago. | Carboniferous | coal
+p Coal;Coal-fired power station | A pile of shiny black coal
+# gas-share | Gas-powered grids | Where does natural gas make nearly all the electricity? | Only 85 percent or more counts
+= O("gas_share_elec",lo=85)
+L 1=QA 2=DZ AZ TM OM 4=SG MD MT
+w Gas made {v:.0f} percent of its electricity in 2023.
+r Natural gas made at least 85 percent of the country's electricity in 2023.
+s Most of these sit on huge gas fields. Singapore, Malta and Moldova buy theirs.
+f Natural gas has no smell. The smell is added so that people notice a leak. | Natural gas | odorless
+p Gas flare;Natural gas | A blue gas flame in the dark
+# oil-share | Oil-powered grids | Where does oil make at least 80 percent of the electricity? | Only 80 percent or more counts
+= O("oil_share_elec",lo=80)
+L 1=BB BS 2=CU MV SC 4=TL GW ST NR ER
+w Oil made {v:.0f} percent of its electricity in 2023.
+r Oil or diesel made at least 80 percent of the country's electricity in 2023.
+s Small islands often burn diesel because one ship can bring months of fuel. It is one of the dearest ways to make power.
+f At the 1900 World's Fair in Paris, a diesel engine ran on peanut oil. | Biodiesel | peanut
+p Diesel generator | A large diesel generator
+# bio-share | Plant power | Who gets the biggest share of its electricity from wood, waste and other plant fuel? | Only the top 12 count
+= O("biofuel_share_elec",top=12)
+L 1=FI 2=DK EE LT 4=BZ SZ NI SV
+w Plant fuel and waste made {v:.0f} percent of its electricity in 2023.
+r The 12 countries with the largest share of power from plants and waste in 2023.
+s The north burns wood chips. Sugar countries burn bagasse, the dry stalks left when cane is crushed.
+f Bagasse, the dry pulp of crushed sugar cane, can also be made into paper and plates. | Bagasse | paper
+p Bagasse;Woodchips | A heap of wood chips
+# clean-grid | Nearly carbon-free | Where does at least 95 percent of electricity come without burning coal, oil or gas? | Only 95 percent or more counts
+= O("low_carbon_share_elec",lo=95)
+L 1=IS NO 2=CH SE CR PY 4=CF SL SZ NA
+w {v:.0f} percent of its electricity came without coal, oil or gas in 2023.
+r At least 95 percent of electricity made in 2023 came from water, wind, sun, heat, plants or the atom.
+s Rich and poor countries share this list. Some have plenty of clean power, others have very little power at all.
+f Iceland heats about nine in ten of its homes with hot water from the ground. | Geothermal power in Iceland | at least 90%
+p Transmission tower;Renewable energy | A power line crossing green hills
+# fossil-grid | All from fossil fuel | Where does nearly all electricity come from coal, oil or gas? | Only 99 percent or more counts
+= O("fossil_share_elec",lo=99)
+L 1=LY 2=DZ BH TT BS 4=TL GW NR KM
+w {v:.0f} percent of its electricity came from fossil fuel in 2023.
+r Coal, oil and gas made at least 99 percent of electricity in 2023.
+s Two kinds of country share this list: those rich in oil and gas, and small ones that ship in diesel.
+f Thomas Edison's Pearl Street Station in New York burned coal to light its first lamps in 1882. | Pearl Street Station | coal ++ 1882
+p Fossil fuel power station;Smokestack | Tall smokestacks against the sky
+# most-hydro | Most dam power | Who makes the most electricity with dams? | Only the top 12 count
+= O("hydro_electricity",top=12)
+L 1=CN BR CA 2=NO TR SE 4=VE
+w Its dams made {v:.0f} terawatt hours in 2023.
+r The 12 countries that made the most hydropower in 2023.
+s China's dams make more power than those of Brazil, Canada and the United States together.
+f The Three Gorges Dam in China is the largest power station in the world. | Three Gorges Dam | largest power station
+p Three Gorges Dam;Hoover Dam | A giant concrete dam across a river
+# most-solar | Most solar power | Who makes the most electricity from the sun? | Only the top 12 count
+= O("solar_electricity",top=12)
+L 1=CN US 3=VN MX
+w Its panels made {v:.0f} terawatt hours in 2023.
+r The 12 countries that made the most solar power in 2023.
+s Germany and Japan are not very sunny, but they started early.
+f The first practical silicon solar cell was shown at Bell Labs in 1954. | Solar cell | 1954
+p Solar cell;Photovoltaic power station | A solar farm seen from above
+# most-wind | Most wind power | Who makes the most electricity from the wind? | Only the top 12 count
+= O("wind_electricity",top=12)
+L 1=US CN DE 3=TR
+w Its turbines made {v:.0f} terawatt hours in 2023.
+r The 12 countries that made the most wind power in 2023.
+s Brazil's strong, steady coastal winds have put it near the top.
+f A wind turbine can take at most 59 percent of the energy in the wind. This is called Betz's law. | Betz's law | 59
+p Wind power;Wind turbine design | The blades of a wind turbine up close
+# most-nuclear | Most nuclear power | Who makes the most electricity from nuclear power? | Only the top 12 count
+= O("nuclear_electricity",top=12)
+L 1=US FR 4=AE
+w Its reactors made {v:.0f} terawatt hours in 2023.
+r The 12 countries that made the most nuclear power in 2023.
+s The United States runs the most reactors. The United Arab Emirates only switched on its first in 2020.
+f The first nuclear power plant to feed a grid opened in Obninsk, near Moscow, in 1954. | Obninsk Nuclear Power Plant | 1954
+p Nuclear reactor;Cherenkov radiation | Blue light glowing in the water of a reactor
+# most-coal-power | Most coal power | Who makes the most electricity from coal? | Only the top 12 count
+= O("coal_electricity",top=12)
+L 1=CN IN US 2=ZA ID 3=TW VN
+w Its coal plants made {v:.0f} terawatt hours in 2023.
+r The 12 countries that made the most power from coal in 2023.
+s China makes more power from coal than all other countries put together.
+f Britain closed its last coal power station, Ratcliffe-on-Soar, in 2024. | Ratcliffe-on-Soar Power Station | 2024
+p Coal mining;Bucket-wheel excavator | A giant machine digging coal
+# most-gas-power | Most gas power | Who makes the most electricity from natural gas? | Only the top 12 count
+= O("gas_electricity",top=12)
+L 1=US RU 2=SA AE IR 3=EG TH
+w Its gas plants made {v:.0f} terawatt hours in 2023.
+r The 12 countries that made the most power from gas in 2023.
+s The United States makes three times as much power from gas as Russia, in second place.
+f A combined cycle plant uses its fuel twice: first in a gas turbine, then the hot exhaust makes steam for another. | Combined-cycle power plant | exhaust ++ steam
+p Gas turbine;Combined-cycle power plant | A large gas turbine on a stand
+# most-bio-power | Most plant power | Who makes the most electricity from plants and waste? | Only the top 12 count
+= O("biofuel_electricity",top=12)
+L 1=BR US 3=ID TH 2=SE
+w Plants and waste made {v:.0f} terawatt hours there in 2023.
+r The 12 countries that made the most power from wood, crops and waste in 2023.
+s Britain brings wood pellets across the Atlantic by ship to burn in one huge power station.
+f Drax, in England, was built for coal and now burns wood pellets. | Drax Power Station | pellets
+p Wood pellet;Biomass (energy) | A handful of wood pellets
+# most-oil-power | Most oil power | Who makes the most electricity by burning oil? | Only the top 12 count
+= O("oil_electricity",top=12)
+L 1=SA US 2=KW IQ IR 4=BD PK DE
+w Oil made {v:.0f} terawatt hours there in 2023.
+r The 12 countries that made the most power from oil in 2023.
+s Most countries stopped burning oil for power after its price jumped in the 1970s. Places with cheap oil did not.
+f Oil is measured in barrels of 42 US gallons, about 159 liters. | Barrel (unit) | 42 US gallons
+p Barrel (unit);Oil terminal | Stacked oil barrels
+# most-electricity | Most electricity | Who makes the most electricity? | Only the top 15 count
+= O("electricity_generation",top=15)
+L 1=US CN 2=SA ID 3=IR TR
+w It made {v:.0f} terawatt hours in 2023.
+r The 15 countries that made the most electricity in 2023.
+s China makes more than twice as much as the United States.
+f New York's lights went out on 13 July 1977, and stayed out into the next day. | New York City blackout of 1977 | July 13
+p Electric power transmission;Light pollution | City lights at night from above
+# electricity-per-person | Power per person | Who makes the most electricity for each person? | Only the top 12 count
+= O("per_capita_electricity",top=12)
+L 1=IS NO US 2=QA KW AE SA 3=BH FI 4=BT
+w It made {t:.0f} megawatt hours for each person in 2023.
+r The 12 countries that made the most electricity per person in 2023.
+s Metal smelters need huge amounts of power, so they move to where it is cheap, such as Iceland.
+f Making aluminum takes so much power that smelters are often built next to cheap electricity. | Aluminium smelting | inexpensive electricity
+p Aluminium smelting;Aurora | Northern lights over Iceland
+# least-electricity | Least power per person | Who makes the least electricity for each person? | Only the bottom 13 count
+= O("per_capita_electricity",13,None,None,True,mn=.001)
+L 1=TD SO 2=AF SS HT NE 4=RW GW
+w It made only {v:.0f} kilowatt hours for each person in 2023.
+r The 13 countries that made the least electricity per person in 2023.
+s A fridge alone can use more in a year than one person has here for everything.
+f Kerosene lamps still light homes where there is no grid. | Kerosene lamp | electricity
+p Kerosene lamp | A glowing kerosene lamp
+# solar-per-person | Solar per person | Who makes the most solar power for each person? | Only the top 12 count
+= O("solar_elec_per_capita",top=12)
+L 1=AU 2=AE NL IL GR 3=CL 4=HU AT
+w It made {v:.0f} kilowatt hours of solar power for each person in 2023.
+r The 12 countries that made the most solar power per person in 2023.
+s About one in three Australian homes has panels on its roof.
+f The sun gives Earth more energy in about an hour or two than people use in a year. | Solar energy | more energy in
+p Rooftop solar power | Solar panels on the roof of a house
+# wind-per-person | Wind power per person | Who makes the most wind power for each person? | Only the top 12 count
+= O("wind_elec_per_capita",top=12)
+L 1=DK 2=IE NL NO SE FI 3=BE PT 4=UY
+w It made {v:.0f} kilowatt hours of wind power for each person in 2023.
+r The 12 countries that made the most wind power per person in 2023.
+s Small, windy countries win this one. Uruguay is the only one here from South America.
+f Denmark built the world's first offshore wind farm, Vindeby, in 1991. | Vindeby Offshore Wind Farm | 1991 ++ first
+p Vindeby Offshore Wind Farm;Offshore wind power | Wind turbines standing in the sea
+# hydro-per-person | Dam power per person | Who makes the most dam power for each person? | Only the top 12 count
+= O("hydro_elec_per_capita",top=12)
+L 1=NO 2=CA IS SE NZ CH AT 3=PY 4=LA ME AL
+w Its dams made {v:.0f} kilowatt hours for each person in 2023.
+r The 12 countries that made the most hydropower per person in 2023.
+s Mountains, rain and few people make a winning mix.
+f Bhutan sells most of the power from its rivers to India. | Energy in Bhutan | India
+p Waterfall;Penstock | Big pipes running down a mountain to a power station
+# coal-per-person | Coal power per person | Who makes the most coal power for each person? | Only the top 12 count
+= O("coal_elec_per_capita",top=12)
+L 1=AU CN 2=ZA PL 3=TW 4=ME BA RS
+w Coal plants made {v:.0f} kilowatt hours for each person in 2023.
+r The 12 countries that made the most coal power per person in 2023.
+s The Balkans burn lignite, a soft brown coal that is mostly used close to where it is dug.
+f A fire in a coal seam under Centralia, Pennsylvania, has been burning since 1962. | Centralia mine fire | 1962
+p Centralia mine fire;Lignite | A lump of brown coal
+# power-importers | Borrowed power | Who depends most on electricity bought from neighbors? | Only the top 15 count
+= O("net_elec_imports_share_demand",top=15)
+L 1=LU 2=LT EE NA 3=PS 4=LS BZ DJ
+w It bought {v:.0f} percent of its electricity from abroad in 2023.
+r The 15 countries that got the largest share of their electricity from abroad in 2023.
+s Some of these will soon build their own plants. Others find it cheaper to buy from a big neighbor.
+f The Cahora Bassa line carries power about 1,400 kilometers from Mozambique to South Africa. | Cahora Bassa (HVDC) | 1,?4\d\d
+p High-voltage direct current;Substation | An electrical substation
+# power-exporters | Power for sale | Who sells the largest share of its electricity to neighbors? | Only the top 12 count
+= O("net_elec_imports_share_demand",12,None,None,True)
+L 1=SE 2=PY LA CZ 3=ZM 4=ML AM TM
+w It made {p:.0f} percent more electricity than it used in 2023.
+r The 12 countries with the most electricity left over to sell, compared with their own use, in 2023.
+s Laos calls itself the battery of Southeast Asia, because it sells dam power to Thailand and Vietnam.
+f Two countries can share a dam. Itaipu belongs to both Brazil and Paraguay. | Itaipu Dam | Brazil and Paraguay
+p Electricity pylon;Overhead power line | Power lines at sunset
+# dirtiest-grid | Dirtiest electricity | Whose electricity gives off the most carbon per unit? | Only the top 12 count
+= O("carbon_intensity_elec",top=12)
+L 1=ZA IN 2=KZ LY MN 3=BH 4=NR UZ BN
+w Each unit gave off {v:.0f} grams of carbon dioxide in 2023.
+r The 12 countries whose electricity gave off the most carbon dioxide per unit in 2023.
+s Old gas plants and leaking pipes can make gas as bad for the climate as coal.
+f Before coal, people knew carbon dioxide as "wild gas", a name from the 1600s. | Carbon dioxide | Helmont
+p Air pollution;Smog | Smoke rising from factory chimneys
+# geothermal-share | Heat from below | Who gets the biggest share of its electricity from underground heat? | Only the top 10 count
+= T("Geothermal power",0,2,10)
+L 1=IS 2=NZ KE ID PH 4=PG NI
+w Underground heat made {v:.0f} percent of its electricity.
+r The 10 countries with the largest share of power from underground heat.
+s Kenya's steam comes from the Rift Valley, where the ground is pulling apart.
+f The first power from underground heat lit four bulbs in Larderello, Italy, in 1904. | Geothermal power | four light bulbs ++ 1904
+p Geothermal power;Geothermal energy | Steam rising from a geothermal power plant
+# geothermal-total | Most underground power | Who makes the most electricity from underground heat? | Only the top 12 count
+= T("Geothermal power",0,1,12)
+L 1=IS US 2=NZ ID PH IT 4=SV TR
+w It made {v:.1f} terawatt hours from underground heat.
+r The 12 countries that make the most power from underground heat.
+s Almost all of these sit where plates of the Earth's crust meet.
+f The Geysers in California is the largest group of geothermal plants in the world. | The Geysers | largest
+p The Geysers;Hot spring | Steam pipes at a geothermal field
+# oil-producers | Oil pumpers | Who pumps the most oil? | Only the top 14 count
+= T("~oil production",0,1,14)
+L 1=SA US RU 2=AE IQ IR KW NG 3=NO LY
+w It pumps about {v:.1f} thousand barrels a day.
+r The 14 countries that pump the most crude oil.
+s The United States passed Saudi Arabia and Russia by cracking open shale rock.
+f Edwin Drake struck oil in Pennsylvania in 1859, only 21 meters down. | Drake Well | 1859
+p Pumpjack | A pumpjack nodding over an oil well
+# oil-per-person | Oil for each person | Who pumps the most oil for each person? | Only the top 12 count
+= O("oil_prod_per_capita",top=12)
+L 1=KW SA AE 2=QA NO OM LY IQ 3=BN GA 4=GY
+w It pumps far more oil than its people could use.
+r The 12 countries that pumped the most oil per person in 2023.
+s Guyana found oil at sea in 2015. It now pumps more per person than Saudi Arabia.
+f Norway puts its oil money in a fund that owns about 1.5 percent of all the world's listed shares. | Government Pension Fund of Norway | 1\.\d*\s*(%|percent)
+p Oil platform | An oil platform at sea
+# oil-exporters | Oil sellers | Who sells the most oil abroad? | Only the top 12 count
+= T("~oil exports",0,1,12)
+L 1=SA RU 2=AE IQ IR KW NG NO 3=KZ
+w Oil is one of the biggest things it sells abroad.
+r The 12 countries that earn the most from selling crude oil.
+s Kazakhstan has no ocean coast, so its oil crosses Russia by pipe to reach a port.
+f About a quarter of the oil that travels by sea passes through the Strait of Hormuz, near Iran. | Strait of Hormuz | 25% of seaborne oil
+p Oil tanker | A long oil tanker at sea
+# oil-reserves | Oil still in the ground | Who has the most oil left in the ground? | Only the top 12 count
+= T("~proven oil reserves",0,1,12)
+L 1=SA VE 2=IR IQ AE KW LY NG 3=KZ
+w It has about {t:.0f} billion barrels left.
+r The 12 countries with the largest known oil reserves.
+s Venezuela has the most of all, but its oil is as thick as tar and hard to pump.
+f The La Brea Tar Pits in Los Angeles trapped mammoths in natural asphalt. | La Brea Tar Pits | mammoth
+p Oil sands;Petroleum | Thick black crude oil
+# oil-importers | Oil buyers | Who buys the most oil from abroad? | Only the top 12 count
+= T("~oil imports",0,1,12)
+L 1=CN US 2=IN JP 3=NL TH KR
+w It buys about {m:.1f} million barrels a day.
+r The 12 countries that buy the most crude oil.
+s The United States is on this list and on the list of top sellers. Its refineries want heavier oil than it pumps.
+f Rotterdam in the Netherlands is the largest port in Europe. | Port of Rotterdam | largest (sea)?port in Europe
+p Oil refinery | An oil refinery lit up at night
+# gas-producers | Gas producers | Who produces the most natural gas? | Only the top 12 count
+= T("~natural gas production",0,1,12)
+L 1=RU US QA 2=IR SA NO DZ 4=MY TM
+w It produces about {t:.0f} billion cubic meters a year.
+r The 12 countries that produce the most natural gas.
+s A gas crater in Turkmenistan has been burning for over 50 years. People call it the Door to Hell.
+f The Door to Hell in Turkmenistan is a burning gas crater about 70 meters wide. | Darvaza gas crater | Door to Hell|Gates of Hell
+p Darvaza gas crater | A burning crater at night
+# gas-exporters | Gas sellers | Who sells the most natural gas abroad? | Only the top 12 count
+= T("~natural gas exports",0,2,12)
+L 1=RU US QA 2=NO DZ 3=AZ TM MY 4=NL
+w It sells about {t:.0f} billion cubic meters a year.
+r The 12 countries that sell the most natural gas abroad.
+s The Netherlands had one of the biggest gas fields in Europe. It stopped pumping because the ground shook.
+f Chilled to minus 162 degrees Celsius, natural gas turns liquid and shrinks to 1/600 of its size. | Liquefied natural gas | 1/600 ++ 162
+p LNG carrier | A gas ship with round tanks on deck
+# gas-reserves | Gas still in the ground | Who has the most natural gas left in the ground? | Only the top 12 count
+= T("~natural gas proven reserves",0,1,12)
+L 1=RU QA IR 2=SA AE US DZ NG VE 3=IQ 4=TM
+w Only a few countries have more gas left.
+r The 12 countries with the largest known gas reserves.
+s Qatar and Iran share the largest gas field in the world, under the sea between them.
+f The South Pars field, shared by Iran and Qatar, is the largest gas field in the world. | South Pars/North Dome Gas-Condensate field | largest natural gas field
+p Pipeline transport;Trans-Alaska Pipeline System | A long steel pipeline
+# gas-importers | Gas buyers | Who buys the most natural gas from abroad? | Only the top 12 count
+= T("~natural gas imports",0,1,12)
+L 1=CN JP 2=KR NL 3=TH SG PK 4=EG
+w It buys about {b:.0f} billion cubic meters a year.
+r The 12 countries that buy the most natural gas in the source's latest table.
+s Japan has almost no gas of its own, so it arrives by ship.
+f Gas lamps lit London's Pall Mall in 1807. | Pall Mall, London | gas
+p Gas lighting | An old gas street lamp glowing
+# gas-per-person | Gas for each person | Who produces the most natural gas for each person? | Only the top 10 count
+= O("gas_prod_per_capita",top=10)
+L 1=QA 2=NO AU AE CA OM 3=BH TM 4=BN TT
+w It produces far more gas than its people could use.
+r The 10 countries that produced the most natural gas per person in 2023.
+s Trinidad and Tobago turns much of its gas into fertilizer.
+f Bamboo pipes carried natural gas to boil salt water in China over 2,000 years ago. | Natural gas | bamboo
+p Gas stove;Bunsen burner | A ring of blue gas flames
+# coal-producers | Coal diggers | Who digs the most coal? | Only the top 12 count
+= T("~coal production",0,1,12)
+L 1=CN US 2=ID ZA PL KZ 4=MN TR
+w It dug about {v:.0f} million tonnes in 2024.
+r The 12 countries that dug the most coal in 2024.
+s China digs about half of all the coal in the world.
+f Canaries were kept in coal mines to warn of poison gas. If the bird fell, the miners ran. | Domestic canary | coal mines
+p Coal mining;Underground mining (hard rock) | A coal miner's lamp in a dark tunnel
+# coal-reserves | Coal still in the ground | Who has the most coal left in the ground? | Only the top 12 count
+= T("~coal reserves",0,1,12)
+L 1=US CN 2=ID PL KZ UA 4=KG TR
+w It is one of the 12 largest stores of coal.
+r The 12 countries with the largest known coal reserves.
+s At today's pace, some of these would take centuries to dig out.
+f Jet, the black gemstone, is a kind of coal made from ancient wood. | Jet (gemstone) | lignite
+p Anthracite;Jet (gemstone) | Shiny black anthracite coal
+# coal-dug-per-person | Coal for each person | Who digs the most coal for each person? | Only the top 10 count
+= O("coal_prod_per_capita",top=10)
+L 1=AU 2=ZA PL CN KZ 3=ID 4=MN CZ CO
+w It digs far more coal per person than most countries.
+r The 10 countries that dug the most coal per person in 2023.
+s Mongolia has few people and huge open mines. Trucks haul the coal across the desert to China.
+f The Bagger 288 digging machine is as tall as a 30-story building. | Bagger 288 | 96 m|tall
+p Bagger 288;Open-pit mining | A huge open coal mine
+# shale-gas | Gas in shale | Where is the most shale gas that could be pumped? | Only the top 12 count
+= T("~recoverable shale gas",0,2,12)
+L 1=US CN 2=AR DZ 4=AE
+w It could hold {v:.0f} trillion cubic feet of shale gas.
+r The 12 countries with the most shale gas that could be pumped, by a US government estimate.
+s Having it is not the same as pumping it. Very few of these countries do.
+f To free the gas, water and sand are pumped into the rock until it cracks. | Fracking | sand
+p Shale;Fracking | Thin layers of dark shale rock
+# thorium | Thorium | Where is the most thorium in the ground? | Only the top 12 count
+= T("~thorium resources",0,1,12)
+L 1=IN US 2=AU BR NO 4=EG TR VE
+w It has one of the largest stores of thorium.
+r The 12 countries with the most thorium in the ground.
+s Thorium could fuel reactors, though no country runs on it yet. India has plans, because its beaches are full of it.
+f Thorium is named after Thor, the Norse god of thunder. | Thorium | Thor\b
+p Thorium;Monazite | A brown crystal of monazite
+# pipelines | Pipelines | Who has the longest network of oil and gas pipes? | Only the top 12 count
+= T("~total length of pipelines",0,1,12)
+L 1=US RU 2=CA IR 3=UA AR
+w It has about {v:,.0f} kilometers of pipes.
+r The 12 countries with the most kilometers of oil and gas pipelines.
+s The pipes of the United States would reach the moon and back almost three times.
+f The Trans-Alaska pipeline stands on stilts in places so that it does not melt the frozen ground. | Trans-Alaska Pipeline System | permafrost
+p Trans-Alaska Pipeline System;Druzhba pipeline | A pipeline zigzagging across snowy land
+# without-power | Homes without power | Where do the fewest people have electricity at home? | Only the bottom 13 count
+= T("~electrification rate",0,1,13,rev=True)
+L 1=TD SS 2=NE CF CD BI 3=MG 4=PG
+w Only about {v:.0f} percent of people have electricity.
+r The 13 countries where the smallest share of people have electricity.
+s Small solar kits are changing this quickly, one roof at a time.
+f In Malawi, William Kamkwamba built a windmill from scrap as a teenager after reading library books. | William Kamkwamba | library
+p Solar lamp;Candle | A single candle burning
+# energy-per-person | Biggest energy users | Who uses the most energy for each person? | Only the top 12 count
+= O("energy_per_capita",top=12)
+L 1=QA AE 2=IS SA KW CA NO 3=SG BH BN 4=TT
+w It uses about {t:.0f} megawatt hours for each person in a year.
+r The 12 countries that used the most energy per person, counting all fuel, in the latest data for 2023.
+s Heat, cold and heavy industry all push the number up. Singapore fuels many of the world's ships.
+f The first modern air conditioner was built in 1902 to keep paper flat in a printing plant. | Air conditioning | 1902 ++ printing
+p Air conditioning;Neon sign | Neon signs glowing at night
+# energy-least | Smallest energy users | Who uses the least energy for each person? | Only the bottom 12 count
+= O("energy_per_capita",12,None,None,True)
+L 1=SO TD 2=NE BI CF SS 3=MG x=TV 4=RW
+w It uses only about {v:.0f} kilowatt hours for each person in a year.
+r The 12 countries that used the least energy per person, counting coal, oil, gas and electricity.
+s Firewood and charcoal do most of the cooking here, and are not counted.
+f Charcoal burns hotter than the wood it is made from. | Charcoal | higher temperature
+p Charcoal;Campfire | Glowing charcoal
+# carbon-per-person | Most carbon per person | Who gives off the most carbon dioxide for each person? | Only the top 12 count
+= T("~carbon dioxide emissions per capita",0,3,13)
+L 1=QA US 2=AE KW AU CA SA 3=BH 4=PW TT BN x=NL
+w It gives off about {v:.0f} tonnes for each person in a year.
+r The countries that give off the most carbon dioxide per person, from burning fuel and making cement.
+s Palau is tiny, but ships and planes fuel up there, which counts against it.
+f Trees and other plants take in carbon dioxide and give off oxygen. | Photosynthesis | oxygen
+p Exhaust gas;Chimney | A chimney against a gray sky
+# carbon-total | Most carbon in total | Who gives off the most carbon dioxide? | Only the top 12 count
+= T("~carbon dioxide emissions",0,2,12)
+L 1=CN US 2=ID SA 3=IR KR MX
+w It gives off about {v:.0f} million tonnes a year.
+r The 12 countries that give off the most carbon dioxide in total.
+s China gives off nearly three times as much as the United States, but has four times as many people.
+f The carbon dioxide in the air has been measured on Mauna Loa in Hawaii since 1958. | Keeling Curve | 1958
+p Mauna Loa Observatory;Keeling Curve | An observatory on a volcano
+# tallest-dams | Tallest dams | Which countries have the tallest dams? | Only the tallest dams count
+= C("^tallest dams",0)
+L 1=CN US CH 2=IR IT TR CO ET 4=TJ EC RO GR MY AL UZ
+w It has one of the tallest dams.
+r Countries with a dam on Wikipedia's list of the tallest dams.
+s The Alps are full of tall, thin dams squeezed into narrow valleys.
+f The Jinping-I Dam in China is 305 meters tall, about as high as the Eiffel Tower. | Jinping-I Dam | 305
+p Arch dam;Jinping-I Dam | A tall curved dam in a narrow valley
+# giant-hydro | Giant power dams | Where are the biggest hydroelectric power stations? | Only the biggest dams count
+= C("^largest hydroelectric power stations",0)
+L 1=CN BR 2=EG VE NO 4=TJ LA GE BT KG
+w It has one of the world's biggest hydroelectric stations.
+r Countries with a station on Wikipedia's list of the largest hydroelectric power stations.
+s One big dam can change a country. Ethiopia's new one on the Nile doubled its power.
+f The lake behind Ghana's Akosombo Dam is one of the largest lakes ever made by people. | Lake Volta | largest
+p Akosombo Dam;Grand Coulee Dam | Water rushing down a spillway
+# nuclear-any | Countries with reactors | Which countries run nuclear power plants? | Only working reactors count
+= T("Nuclear power by country",0,1,lo=1)
+L 1=FR US 2=UA SE CH BE FI 4=AM SI AE BY PK x=BD
+! BD=Its first reactor was only just starting up.
+! AM=Metsamor, its one old plant, makes about a third of the power.
+! SI=It shares one plant with Croatia.
+w It has {v:.0f} working reactors.
+r Countries with at least one working nuclear power reactor.
+s Germany switched off its last three reactors in 2023. Italy closed all of its own by 1990.
+f Slovenia's only nuclear plant is shared by Slovenia and Croatia. | Krško Nuclear Power Plant | co-owned|jointly|ownership
+p Nuclear power;Containment building | The domes of a nuclear power plant
+# new-reactors | Reactors being built | Where are new nuclear reactors being built? | Only started reactors count
+= T("Nuclear power by country",0,3,lo=1)
+L 1=CN 2=IN UA 4=BD EG TR PK
+w It is building {v:.0f} now.
+r Countries where at least one nuclear power reactor was under construction in the source's latest table.
+s China is building far more reactors than anyone else.
+f The rods in a reactor hold small pellets of uranium, each about the size of a fingertip. | Nuclear fuel | pellet
+p Construction;Tower crane | Cranes over a building site
+# electric-cars | Electric cars | Where are most new cars sold electric or plug-in? | Only the top 14 count
+= T("Electric car use by country",0,1,14)
+L 1=NO 2=CN SE DK NL IS FI BE 3=SG PT VN 4=NP ET AL
+w Plug-in cars were {v:.0f} percent of new sales in 2025.
+r The 14 countries where plug-in cars were the largest share of new car sales in 2025.
+s Ethiopia banned the import of petrol cars. Nepal has cheap dam power and dear fuel.
+f In 1900, 28 percent of the cars on American roads were electric. | History of the electric vehicle | 28 percent
+p Electric car;Charging station | An electric car plugged in
+# offshore-wind | Wind farms at sea | Who has wind farms in the sea? | Only the top 16 count
+= T("Offshore wind power",1,8,16)
+L 1=GB DK 2=NL DE BE CN 4=VN TW FI IT
+w It has turbines standing in the sea.
+r The 16 countries with the most wind power at sea.
+s Wind blows harder and steadier over water, but salt and storms make repairs hard.
+f Hywind Scotland was the first floating wind farm. Its turbines are chained to the sea floor. | Hywind Scotland | first ++ floating
+p Offshore wind power;Hywind Scotland | Turbines in a gray sea
+# opec | Oil club | Which countries belong to OPEC, the club of oil sellers? | Only current members count
+= M("OPEC",0)
+L 1=SA IR VE 2=IQ KW NG LY DZ 4=CG GQ GA
+w It is a member today.
+r Members of OPEC, the Organization of the Petroleum Exporting Countries, in the source's latest list.
+s The club meets to decide how much oil to pump. Several countries have left, and some came back.
+f OPEC was founded in Baghdad in 1960 and has its office in Vienna, which is not in a member country. | OPEC | Vienna ++ Baghdad
+p OPEC;Petroleum industry | An oil pump at sunset
+# left-opec | Left the oil club | Which countries have left OPEC, the club of oil sellers? | Only former members count
+= M("OPEC",1)
+L 1=QA 2=ID AO 3=EC AE
+w It left the group.
+r Countries that were once members of OPEC and are not now, in the source's latest list.
+s Indonesia ran short of oil and began to buy it, which is odd for a club of sellers.
+f Ecuador joined OPEC in 1973, left in 1992, came back in 2007 and left again in 2020. | OPEC | Ecuador
+p Gas station;Fuel dispenser | An old petrol pump
+# concentrated-solar | Power from mirrors | Who has power plants that use mirrors to catch the sun's heat? | Only mirror plants count
+= M("Concentrated solar power",0)
+L 1=ES US 2=MA ZA AE SA 4=TH IT DZ
+w It has at least one plant that uses mirrors.
+r Countries listed with solar plants that focus sunlight with mirrors to make heat.
+s The heat can be kept in melted salt, so the plant still works after dark.
+f A plant in Morocco stores heat in melted salt, so it can make power for hours after sunset. | Ouarzazate Solar Power Station | molten salt
+p Solar power tower;Concentrated solar power | A tower glowing in a ring of mirrors
+# giant-solar | Giant solar parks | Where are the largest solar parks, of 1,000 megawatts or more? | Only giant parks count
+= T("^photovoltaic power stations",2,1,lo=1000)
+L 1=CN 2=IN SA AE 3=TR BR 4=EG
+w Its largest park has {v:,.0f} megawatts.
+r Countries whose largest solar park has at least 1,000 megawatts, in the source's latest list.
+s Benban in Egypt can be seen from space, a blue patch in the yellow desert.
+f India's Bhadla Solar Park covers 56 square kilometers of the Thar Desert. | Bhadla Solar Park | 56 square
+p Benban Solar Park;Bhadla Solar Park | A huge solar park in the desert
+# plug-a | Plug with two flat pins | Where does this plug with two flat pins fit? | Only common sockets count
+= M("Mains electricity by country",0,1,r"(^|[^A-Z])A([^a-zA-Z]|$)")
+L 1=US CA JP 2=MX TW PH TH CO CU 4=NE LB MM YE BD
+w Its sockets take the flat two-pin plug.
+r Countries where the type A plug, with two flat parallel pins, is in use.
+s American plugs spread with American appliances, and Japan's are almost the same.
+f Harvey Hubbell patented the American plug in 1904. Before that, lamps were often wired in for good. | Harvey Hubbell | 1904
+p NEMA connector;AC power plugs and sockets | A plug with two flat pins
+# plug-d | Plug with three big round pins | Where does the old British plug with three round pins fit? | Only common sockets count
+= M("Mains electricity by country",0,1,r"(^|[^A-Z])D([^a-zA-Z]|$)")
+L 1=IN 2=PK LK NP NG 4=DM GY LB QA
+w Its sockets take the plug with three round pins.
+r Countries where the type D plug, with three large round pins, is in use.
+s Britain gave this plug up in the 1960s. The countries it had wired kept it.
+f An early standard for this kind of plug, BS 546, is still made for lamps on British theater stages. | AC power plugs and sockets: British and related types | theat
+p AC power plugs and sockets;BS 546 | A plug with three round pins
+# plug-g | Plug with three square pins | Where does the British plug with three square pins fit? | Only common sockets count
+= M("Mains electricity by country",0,1,r"(^|[^A-Z])G([^a-zA-Z]|$)")
+L 1=GB IE 2=MY SG KE CY MT AE 3=SA NG 4=BT KH IQ MM
+w Its sockets take the plug with three square pins.
+r Countries where the type G plug, with three square pins, is in use.
+s Every one of these plugs holds its own small fuse.
+f The longer top pin opens little shutters over the live holes, so children cannot poke things in. | AC power plugs and sockets: British and related types | shutter
+p BS 1363;AC power plugs and sockets | A plug with three square pins
+# plug-i | Plug with slanted pins | Where does the plug with slanted flat pins fit? | Only common sockets count
+= M("Mains electricity by country",0,1,r"(^|[^A-Z])I([^a-zA-Z]|$)")
+L 1=AU NZ 2=CN AR FJ 4=UY TJ TL
+w Its sockets take the slanted plug.
+r Countries where the type I plug, with two slanted flat pins, is in use.
+s The design began in the United States, but it only caught on far to the south.
+f Argentina's version looks the same as Australia's, but the live and neutral pins are swapped. | AC power plugs and sockets | Argentin
+p AS/NZS 3112;AC power plugs and sockets | A plug with two slanted pins
+# plug-l | Plug with three pins in a row | Where does the plug with three round pins in a row fit? | Only common sockets count
+= M("Mains electricity by country",0,1,r"(^|[^A-Z])L([^a-zA-Z]|$)")
+L 1=IT 2=CL SM LY 3=UY CU 4=MV ER QA
+w Its sockets take the plug with three pins in a row.
+r Countries where the type L plug, with three round pins in a line, is in use.
+s This is Italy's plug. Chile picked it up too.
+f Early plugs screwed into a lamp socket, because power for light was often sold at a lower price. | AC power plugs and sockets | lower rate was applied
+p CEI 23-50;AC power plugs and sockets | A socket with holes in a row
+# plug-m | Plug with extra big pins | Where does the big South African plug with three round pins fit? | Only common sockets count
+= M("Mains electricity by country",0,1,r"(^|[^A-Z])M([^a-zA-Z]|$)")
+L 1=ZA 2=LS SZ NA BW 3=IN PK MZ 4=SG BT
+w Its sockets take the big three-pin plug.
+r Countries where the type M plug, with three extra large round pins, is in use.
+s In India the same plug is kept for hungry machines, such as heaters and air conditioners.
+f South Africa has a newer, smaller standard plug, but the big one is still everywhere. | AC power plugs and sockets | South Africa
+p BS 546;AC power plugs and sockets | A plug with three large round pins
+# plug-e | Socket with a pin | Where does the wall socket itself have a pin sticking out? | Only common sockets count
+= M("Mains electricity by country",0,1,r"(^|[^A-Z])E([^a-zA-Z]|$)")
+L 1=FR 2=BE PL CZ MA TN CI 4=DK MN SK
+w Its sockets have the pin.
+r Countries where the type E socket, with an earth pin sticking out of the wall, is in use.
+s This is the French socket. It went with France to much of Africa, and to its friends in eastern Europe.
+f The pin connects to the ground, which carries a fault away safely. | AC power plugs and sockets | earth
+p CEE 7;AC power plugs and sockets | A round wall socket with a pin
+# plug-jkn | Swiss plug | Where does the small six-sided Swiss plug fit? | Only common sockets count
+= M("Mains electricity by country",0,1,r"(^|[^A-Z])J([^a-zA-Z]|$)")
+L 1=CH 2=LI 4=JO MV
+w Its sockets take the Swiss plug.
+r Countries where the type J plug is in use.
+s Switzerland uses its own plug, and tiny Liechtenstein next door shares it.
+f A thin European plug with two pins also fits in a Swiss socket. | AC power plugs and sockets | Swiss
+p SN 441011;AC power plugs and sockets | A small Swiss plug
+# low-voltage | Low voltage | Where is the power at home only 100 to 127 volts? | Only under 130 volts counts
+= T("Mains electricity by country",0,3,hi=130,rev=True)
+L 1=US CA JP 2=MX CU CO TW JM 3=BR 4=SR BZ TT
+w Its homes get {v:.0f} volts.
+r Countries where wall sockets give 100 to 127 volts.
+s Most of the world uses about twice as much. That is why kettles boil faster in Europe.
+f Japan has two grids that do not match. The east runs at 50 hertz and the west at 60. | Electricity sector in Japan | 50 Hz ++ 60 Hz
+p Incandescent light bulb;Electric kettle | A light bulb with a glowing wire
+# sixty-hertz | Sixty beats a second | Where does the power at home beat 60 times a second? | Only 60 hertz counts
+= M("Mains electricity by country",0,4,"60")
+L 1=US CA MX 2=CO CU PH TW PE 4=SA KP MH
+w Its power runs at 60 hertz.
+r Countries where mains power runs at 60 hertz. Most of the world uses 50.
+s You can sometimes hear it, as the low hum of a big transformer.
+f The hum of the grid is recorded by police labs, which use it to date sound recordings. | Electrical network frequency analysis | record
+p Oscilloscope;Transformer | A wave on a green oscilloscope screen
+# power-boom | Power boom | Where is over 3.5 times as much electricity made as in 2000? | Only 3.5 times or more counts
+= pick({k:O_("electricity_generation",2023)[k]/v for k,v in O_("electricity_generation",2000).items() if v>.5 and k in O_("electricity_generation",2023)},lo=3.5)
+L 1=CN 2=VN BD ET AE ID QA 4=LA BT ML GN AO
+w It makes {v:.0f} times as much as in 2000.
+r Countries that made at least 3.5 times as much electricity in 2023 as in 2000. The very smallest grids are left out.
+s Laos dammed its rivers. Vietnam filled up with factories.
+f Ethiopia's Grand Renaissance Dam is the largest hydroelectric dam in Africa. | Grand Ethiopian Renaissance Dam | largest hydroelectric
+p Electricity;Lineworker | Electricians working on a power pole
+# power-fell | Less power than before | Where is less electricity made than in 2000? | Only a clear drop counts
+= pick({k:100-100*O_("electricity_generation",2023)[k]/v for k,v in O_("electricity_generation",2000).items() if v>5 and k in O_("electricity_generation",2023)},lo=5)
+L 1=GB 2=DE JP VE LB 3=GR 4=KG LT JM EE
+w It made {v:.0f} percent less in 2023 than in 2000.
+r Countries that made at least 5 percent less electricity in 2023 than in 2000. The smallest grids are left out.
+s Lamps and machines now need less power. Lithuania closed its nuclear plant. Lebanon ran out of money for fuel.
+f An LED bulb uses far less power than a glowing wire bulb, which turns most of its energy into heat. | LED lamp | incandescent
+p LED lamp;Light-emitting diode | An LED light bulb
+# coal-gone | Quit coal power | Who made power from coal in 2000 and had stopped by 2023? | Only a full stop counts
+= pick({k:v for k,v in O_("coal_electricity",2000).items() if v>.05 and O_("coal_electricity",2023).get(k,1)<.02},lo=0)
+L 1=SE 2=BE PT AT 4=TZ
+w It made {v:.1f} terawatt hours from coal in 2000, and none in 2023.
+r Countries that made power from coal in 2000 and made none in 2023, or almost none.
+s Belgium was first in Europe, in 2016. Britain and Ireland followed soon after the date used here.
+f Coal gas was once made in almost every town. The gas holders left behind became flats in Vienna. | Gasometer, Vienna | gas
+p Gasometer, Vienna;Coal | An old brick gas holder
+# coal-new | New to coal power | Who began making power from coal after 2000? | Only new coal users count
+= pick({k:v for k,v in O_("coal_electricity",2023).items() if v>.05 and O_("coal_electricity",2000).get(k,1)<.02},lo=0)
+L 1=BD 2=KH MM 3=SG PA 4=RW LA HN SN BN
+w It made {v:.1f} terawatt hours from coal in 2023, and none in 2000.
+r Countries that made no power from coal in 2000, but did in 2023.
+s While some countries closed their coal plants, others built their first.
+f Rwanda digs peat, which is halfway to coal, and burns it for power. | Energy in Rwanda | peat
+p Conveyor belt;Coal-fired power station | Coal riding on a conveyor belt
+# lng-plants | Frozen gas | Where is natural gas chilled into a liquid for shipping? | Only gas chilling plants count
+= M("Liquefied natural gas",0)
+L 1=QA AU 2=US RU NO MY NG DZ 4=AO GQ PE YE BN
+w It has at least one plant that chills gas for ships.
+r Countries with a plant listed as chilling natural gas for export.
+s Gas is easy to pipe but hard to ship, until it is made cold enough to pour.
+f A tank of liquid gas must stay near minus 162 degrees Celsius. | Liquefied natural gas | 162
+p LNG carrier;Liquefied natural gas | A ship carrying liquid gas
+# coal-end-date | A date to end coal | Which countries have a date to stop using coal power, or already have? | Only listed countries count
+= M("Coal phase-out",0)
+L 1=GB DE 2=DK SE FR CA 4=MA CL x=IS
+w It is on the list, with a year.
+r Countries on Wikipedia's list of coal phase-outs, with a target year or with coal already gone.
+s Dates are promises, not facts. Some have been moved later, and a few were met early.
+f Portugal closed its last coal power plant in 2021, nine years before its deadline. | Coal phase-out | Portugal
+p Coal phase-out;Powering Past Coal Alliance | An empty coal power station
+# electric-rail | Electric railways | Where are at least three quarters of the railways electric? | Only 75 percent or more counts
+= T("~rail transport network size",0,3,lo=75)
+L 1=CH 2=JP BE NL AT SE IN x=US CN 3=KR 4=AM LA ME DJ GE MU ZA
+w About {v:.0f} percent of its track is electric.
+r Countries where at least 75 percent of railway track is electric, among those with a railway.
+s Switzerland had little coal and many waterfalls, so its trains went electric early.
+f Werner von Siemens showed the first electric passenger train in Berlin in 1879. | Electric locomotive | 1879
+p Electric locomotive;Overhead line | A train under electric wires
+# trams | Trams | Which countries in Africa have trams or light rail? | Only African countries count
+= C("^tram and light rail transit systems",0)
+L 1=MA EG 2=DZ TN 4=ET MU ?=NG
+! NG=Its city trains count as light rail for some, and as a metro for others.
+w It has a tram or light rail line in service.
+r African countries with a tram or light rail system running, in the source's latest list.
+s Algeria has built trams in seven cities since 2011.
+f Alexandria in Egypt had the first trams in Africa. They began in 1863. | Trams in Alexandria | 1863
+p Tram;Trams in Alexandria | A tram in a city street
+# energy-per-dollar | High energy, low output | Who uses the most energy for each dollar earned? | Only the top 12 count
+= T("~energy intensity",0,1,12)
+L 1=RU 2=CA IS VE KP 3=TM OM BH 4=MT TT MZ LA
+w It uses a lot of energy for each dollar its economy makes.
+r The 12 countries that use the most energy for each dollar of output, in the source's latest table.
+s Cheap fuel gets wasted, and smelters need a lot of it.
+f James Watt's engine wasted far less heat than earlier ones, so it burned much less coal. | Watt steam engine | coal
+p Steam engine;Watt steam engine | An old steam engine
+# renewables-total | Most green power | Who makes the most electricity from water, wind and sun? | Only the top 14 count
+= O("renewables_electricity",top=14)
+L 1=CN US 2=NO 3=VN TR
+w It made {v:.0f} terawatt hours from green sources in 2023.
+r The 14 countries that made the most electricity from renewable sources in 2023.
+s China leads by far. Norway makes the list with only five and a half million people.
+f The Rance station in France has made power from the tide since 1966. | Rance Tidal Power Station | 1966
+p Rance Tidal Power Station;Tidal power | A barrier across a river mouth
+# oil-users | Oil users | Who uses the most oil? | Only the top 12 count
+= T("~oil consumption",0,1,12)
+L 1=US CN 2=SA 3=IR KR
+w It uses about {m:.1f} million barrels a day.
+r The 12 countries that use the most oil.
+s Planes, trucks and plastics all start as oil. Saudi Arabia even burns it to make power for cooling.
+f Most plastics are made from oil and gas. | Plastic | petroleum|fossil
+p Traffic congestion;Plastic | Cars in a long traffic jam
+# nuclear-per-person | Nuclear power per person | Who makes the most nuclear power for each person? | Only the top 10 count
+= O("nuclear_elec_per_capita",top=10)
+L 1=FR 2=SE FI BE CH 3=KR 4=AE SI SK
+w It made {v:.0f} kilowatt hours of nuclear power for each person in 2023.
+r The 10 countries that made the most nuclear power per person in 2023.
+s Finland went to the top when it switched on one of Europe's largest reactors in 2023.
+f Finland is digging a store for nuclear waste over 400 meters deep, made to last 100,000 years. | Onkalo spent nuclear fuel repository | 100,000
+p Onkalo spent nuclear fuel repository;Radioactive waste | A tunnel cut in solid rock
+# petrol-car-end | Ending petrol cars | Which countries plan to stop sales of new petrol cars? | Only listed countries count
+= M("Phase-out of fossil fuel vehicles",0)
+L 1=GB 2=DE NL SE CA 4=ET RW SV GH AZ KH PK CV
+w It is on the list, with a target or a law.
+r Countries on Wikipedia's list of plans to end sales of new cars that burn fuel.
+s Plans differ. Some are laws, others only goals, and dates keep moving.
+f Karl Benz built his first petrol car in 1885. His wife Bertha made the first long drive in one. | Bertha Benz | first
+p Benz Patent-Motorwagen;Exhaust system | One of the first petrol cars, with three wheels

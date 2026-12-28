@@ -41,6 +41,10 @@ a { color: var(--level1); }
 .stage.earth { --a: #200a35; --b: #2d0e47; --c1: #3c1459; --d: #4e1b6b; }
 .stage.gone { --a: #0a1430; --b: #0f1c42; --c1: #152755; --d: #1c3469; }
 .stage.invaders { --a: #2a0820; --b: #3a0b2b; --c1: #4c1036; --d: #611640; }
+.stage.extremes { --a: #0f0c38; --b: #17124b; --c1: #211a60; --d: #2d2478; }
+.stage.made { --a: #2b0d12; --b: #3b131a; --c1: #4d1a22; --d: #62232b; }
+.stage.power { --a: #041a33; --b: #072645; --c1: #0a3358; --d: #0f426d; }
+.stage.people { --a: #26082e; --b: #340d3e; --c1: #441350; --d: #571b64; }
 .world { position: absolute; inset: 0; }
 .camera { position: absolute; transform-origin: 0 0; transition: transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1); }
 .camera canvas { position: absolute; inset: 0; }

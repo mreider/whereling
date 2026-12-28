@@ -1,0 +1,143 @@
+{
+  "id": "avocados",
+  "specimen": "avocado",
+  "wing": "made",
+  "name": "Avocados",
+  "question": "Who grows the most avocados?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most avocados, in the source's latest table.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Most are eaten at home. Indonesia grows a huge crop, and likes it in a sweet drink with chocolate.",
+  "fact": {
+    "text": "Every Hass avocado tree goes back to one tree planted by Rudolph Hass in California.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by avocado production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_avocado_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Hass avocado",
+      "url": "https://en.wikipedia.org/wiki/Hass_avocado",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "avocados",
+    "alt": "Whole green avocados",
+    "credit": "olle svensson, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ollesvensson/3114503026"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "absolute",
+  "specimen": "absolute",
+  "wing": "people",
+  "name": "Rule of one",
+  "question": "Where does a monarch still hold full power?",
+  "tag": "Only full power counts",
+  "rule": "Countries listed as absolute monarchies today, in the source's latest list.",
+  "countries": [
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "Its ruler holds full power.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 4,
+      "why": "Its ruler holds full power.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "QA",
+      "why": "Some lists include it. Others say it now has a constitution that limits the ruler.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The pope is elected, but once chosen he rules Vatican City alone.",
+  "fact": {
+    "text": "The sultan of Brunei has ruled since 1967.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Absolute monarchy",
+      "url": "https://en.wikipedia.org/wiki/Absolute_monarchy",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Hassanal Bolkiah",
+      "url": "https://en.wikipedia.org/wiki/Hassanal_Bolkiah",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "absolute",
+    "alt": "An empty golden throne",
+    "credit": "Mike Shelby, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mikeshelby/8300008317"
+  },
+  "review": "draft"
+}

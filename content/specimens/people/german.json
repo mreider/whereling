@@ -1,0 +1,85 @@
+{
+  "id": "german",
+  "specimen": "german",
+  "wing": "people",
+  "name": "German",
+  "question": "Where is German an official language?",
+  "tag": "Only official status counts",
+  "rule": "Countries where German is an official language of the state, in the source's latest list.",
+  "countries": [
+    {
+      "code": "AT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "German is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "German is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 4,
+      "why": "German is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Namibia has a German newspaper, but German is not official there.",
+  "fact": {
+    "text": "The Allgemeine Zeitung in Namibia is the oldest daily paper in the country, and it is in German.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of official languages by country and territory",
+      "url": "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Allgemeine Zeitung (Namibia)",
+      "url": "https://en.wikipedia.org/wiki/Allgemeine_Zeitung_(Namibia)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "german",
+    "alt": "A speech bubble that says Guten Tag",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

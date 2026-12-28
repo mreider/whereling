@@ -1,0 +1,161 @@
+{
+  "id": "land-border",
+  "specimen": "land-border",
+  "wing": "extremes",
+  "name": "Longest borders",
+  "question": "Which countries have the most kilometers of land border?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the longest land borders, all neighbors added up.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "Its land borders add up to 10.7 thousand kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "Its land borders add up to 9.7 thousand kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "Its land borders add up to 8.9 thousand kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "Its land borders add up to 8.2 thousand kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Its land borders add up to 7.5 thousand kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 4,
+      "why": "Its land borders add up to 7.2 thousand kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 4,
+      "why": "Its land borders add up to 6.8 thousand kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 4,
+      "why": "Its land borders add up to 6.7 thousand kilometers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DZ",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "China's land borders would reach more than halfway around the world.",
+  "fact": {
+    "text": "Russia and Kazakhstan share 7,600 kilometers. No other two countries have a longer unbroken border.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries and territories by number of land borders",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_number_of_land_borders",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Kazakhstan–Russia border",
+      "url": "https://en.wikipedia.org/wiki/Kazakhstan%E2%80%93Russia_border",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "land-border",
+    "alt": "A fence post with barbed wire",
+    "credit": "Håkan Dahlström, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dahlstroms/5994901274"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "crowns",
+  "specimen": "crowns",
+  "wing": "people",
+  "name": "Crowns",
+  "question": "Whose money has a name that means crown?",
+  "tag": "Only krone-like names count",
+  "rule": "Countries where the money is the krone, krona, króna or koruna, in the source's latest list.",
+  "countries": [
+    {
+      "code": "DK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "Its money is named after a crown.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Sweden, Norway and Denmark once shared one kind of money. They split up during the First World War.",
+  "fact": {
+    "text": "Danish coins have had a hole in the middle, so you can tell them by touch.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of circulating currencies",
+      "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Danish krone",
+      "url": "https://en.wikipedia.org/wiki/Danish_krone",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "crowns",
+    "alt": "A gold coin with a crown",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

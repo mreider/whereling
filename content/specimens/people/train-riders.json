@@ -1,0 +1,149 @@
+{
+  "id": "train-riders",
+  "specimen": "train-riders",
+  "wing": "people",
+  "name": "Train riders",
+  "question": "Who travels the farthest by train, per person?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries where people travel the most kilometers by train, per person, in the source's latest table.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "Each person rides about 965 kilometers a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 4,
+      "why": "Each person rides about 1,692 kilometers a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "Each person rides about 944 kilometers a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NL",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In Hungary, everyone over 65 rides free.",
+  "fact": {
+    "text": "Tokyo's trains are so full that staff in gloves push people in.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by rail usage",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rail_usage",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Oshiya",
+      "url": "https://en.wikipedia.org/wiki/Oshiya",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "train-riders",
+    "alt": "A long train in a station",
+    "credit": "Catherine, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/_cck_/3377583697"
+  },
+  "review": "draft"
+}

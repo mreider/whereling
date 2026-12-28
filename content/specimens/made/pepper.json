@@ -1,0 +1,79 @@
+{
+  "id": "pepper",
+  "specimen": "pepper",
+  "wing": "made",
+  "name": "Black pepper",
+  "question": "Who grows the most black pepper?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most black pepper, in the source's latest table.",
+  "countries": [
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Black, white and green pepper are all the same berry, picked or dried in different ways.",
+  "fact": {
+    "text": "Peppercorns were found in the nose of the mummy of Ramesses II.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Black pepper",
+      "url": "https://en.wikipedia.org/wiki/Black_pepper",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pepper",
+    "alt": "A wooden pepper mill",
+    "credit": "Didriks, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dinnerseries/15009562005"
+  },
+  "review": "draft"
+}

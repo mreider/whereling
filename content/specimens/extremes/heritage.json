@@ -1,0 +1,151 @@
+{
+  "id": "heritage",
+  "specimen": "heritage",
+  "wing": "extremes",
+  "name": "World Heritage Sites",
+  "question": "Who has the most World Heritage Sites?",
+  "tag": "Only the top 15 count",
+  "rule": "The 15 countries with the most sites on the World Heritage list.",
+  "countries": [
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It has more than 20 places on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It has more than 20 places on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It has more than 20 places on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has more than 20 places on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It has more than 20, half of them old towns and buildings.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 4,
+      "why": "It has more than 20, many of them for fossils and wild parks.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Italy and China lead, with about 60 each.",
+  "fact": {
+    "text": "Egypt's temples at Abu Simbel were cut up and moved uphill in 1968, to save them from a new lake.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of World Heritage Sites by year of inscription",
+      "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_by_year_of_inscription",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Abu Simbel",
+      "url": "https://en.wikipedia.org/wiki/Abu_Simbel",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "heritage",
+    "alt": "Stone ruins in the mist",
+    "credit": "Lee Coursey, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/leeco/939660008"
+  },
+  "review": "draft"
+}

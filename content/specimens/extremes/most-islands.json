@@ -1,0 +1,134 @@
+{
+  "id": "most-islands",
+  "specimen": "most-islands",
+  "wing": "extremes",
+  "name": "Most islands",
+  "question": "Which countries have the most islands?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the most islands, by each country's own count.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It counts about 198,146 islands.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It counts about 43,471 islands.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Sweden counts every rock above a certain size, so it wins with over 200,000. Greece counts far fewer.",
+  "fact": {
+    "text": "Sweden has more islands than any other country, but people live on fewer than 1,000 of them.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by number of islands",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_islands",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Islands of Sweden",
+      "url": "https://en.wikipedia.org/wiki/Islands_of_Sweden",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-islands",
+    "alt": "Many small islands with trees",
+    "credit": "Dmitry Teslya, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dteslya/4254871326"
+  },
+  "review": "draft"
+}

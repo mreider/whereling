@@ -1,0 +1,76 @@
+{
+  "id": "nordic-cross",
+  "specimen": "nordic-cross",
+  "wing": "people",
+  "name": "Flag of one cross",
+  "question": "Whose flag is a sideways cross?",
+  "tag": "Only that cross counts",
+  "rule": "Countries whose national flag is a Nordic cross.",
+  "countries": [
+    {
+      "code": "DK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "Its flag has a cross that sits off center.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Denmark's flag came first. The others copied the shape and changed the colors.",
+  "fact": {
+    "text": "A legend says the Danish flag fell from the sky during a battle in 1219.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nordic cross flag",
+      "url": "https://en.wikipedia.org/wiki/Nordic_cross_flag",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Flag of Denmark",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Denmark",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nordic-cross",
+    "alt": "A flag with a cross",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

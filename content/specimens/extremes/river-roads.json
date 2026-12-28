@@ -1,0 +1,159 @@
+{
+  "id": "river-roads",
+  "specimen": "river-roads",
+  "wing": "extremes",
+  "name": "River roads",
+  "question": "Where can boats travel the farthest on rivers and canals?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the longest rivers, canals and lakes that boats can use.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It has about 17,702 kilometers of river and canal for boats.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It has about 12,800 kilometers of river and canal for boats.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It has about 11,000 kilometers of river and canal for boats.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It has about 8,808 kilometers of river and canal for boats.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It has about 11,000 kilometers of river and canal for boats.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 4,
+      "why": "It has about 10,000 kilometers of river and canal for boats.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NG",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In parts of DR Congo and the Amazon, the river is the only road there is.",
+  "fact": {
+    "text": "Bull sharks have swum over 3,000 miles up the Amazon, as far as Iquitos in Peru.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by waterways length",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_waterways_length",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Iquitos",
+      "url": "https://en.wikipedia.org/wiki/Iquitos",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "river-roads",
+    "alt": "A boat pushing barges on a river",
+    "credit": "SD Dirk, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dirkhansen/2561605321"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,162 @@
+{
+  "id": "most-forest",
+  "specimen": "most-forest",
+  "wing": "extremes",
+  "name": "Covered in trees",
+  "question": "Where does forest cover the most of the land?",
+  "tag": "Only the top 14 count",
+  "rule": "The countries where forest covers the largest share of the land.",
+  "countries": [
+    {
+      "code": "GA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "Forest covers 87 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 3,
+      "why": "Forest covers 73 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "Forest covers 72 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Forest covers 72 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "Forest covers 92 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "Forest covers 90 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 4,
+      "why": "Forest covers 90 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 4,
+      "why": "Forest covers 78 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "Forest covers 73 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BT",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "These are mostly wet, warm places with few people. Finland is the odd one out.",
+  "fact": {
+    "text": "Rainforest covers over 90 percent of Suriname.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by forest area",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_forest_area",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Suriname",
+      "url": "https://en.wikipedia.org/wiki/Suriname",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-forest",
+    "alt": "Rainforest seen from above",
+    "credit": "Abhishek Kumar, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/abhishek_kr7/3433351741"
+  },
+  "review": "draft"
+}

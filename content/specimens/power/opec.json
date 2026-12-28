@@ -1,0 +1,114 @@
+{
+  "id": "opec",
+  "specimen": "opec",
+  "wing": "power",
+  "name": "Oil club",
+  "question": "Which countries belong to OPEC, the club of oil sellers?",
+  "tag": "Only current members count",
+  "rule": "Members of OPEC, the Organization of the Petroleum Exporting Countries, in the source's latest list.",
+  "countries": [
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 4,
+      "why": "It is a member today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "It is a member today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 4,
+      "why": "It is a member today.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The club meets to decide how much oil to pump. Several countries have left, and some came back.",
+  "fact": {
+    "text": "OPEC was founded in Baghdad in 1960 and has its office in Vienna, which is not in a member country.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: OPEC",
+      "url": "https://en.wikipedia.org/wiki/OPEC",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "opec",
+    "alt": "Oil pumps in a dry field",
+    "credit": "CGP Grey, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/cgpgrey/4889462844"
+  },
+  "review": "draft"
+}

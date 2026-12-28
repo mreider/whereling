@@ -1,0 +1,162 @@
+{
+  "id": "most-farmland",
+  "specimen": "most-farmland",
+  "wing": "extremes",
+  "name": "Plowed land",
+  "question": "Where does plowed land cover the most of the country?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries where fields for crops cover the largest share of the land.",
+  "countries": [
+    {
+      "code": "BD",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "Plowed fields cover 52 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "Plowed fields cover 51 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "Plowed fields cover 40 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Plowed fields cover 40 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 3,
+      "why": "Plowed fields cover 38 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 4,
+      "why": "Plowed fields cover 49 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 4,
+      "why": "Plowed fields cover 49 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 4,
+      "why": "Plowed fields cover 43 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 4,
+      "why": "Plowed fields cover 42 percent of it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RO",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Dark, deep soil covers much of Ukraine and Moldova. It is some of the richest in the world.",
+  "fact": {
+    "text": "Moldova and Ukraine sit on chernozem, a black soil whose name means \"black ground\" in Russian.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by arable land density",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_arable_land_density",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Chernozem",
+      "url": "https://en.wikipedia.org/wiki/Chernozem",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-farmland",
+    "alt": "A tractor on a plowed field",
+    "credit": "Linda Hartley, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/lindah/13946802636"
+  },
+  "review": "draft"
+}

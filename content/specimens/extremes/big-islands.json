@@ -1,0 +1,113 @@
+{
+  "id": "big-islands",
+  "specimen": "big-islands",
+  "wing": "extremes",
+  "name": "Giant islands",
+  "question": "Which countries have land on one of the 12 largest islands?",
+  "tag": "Only the 12 largest count",
+  "rule": "Countries with land on Greenland, New Guinea, Borneo, Madagascar, Baffin, Sumatra, Honshu, Victoria, Great Britain, Ellesmere, Sulawesi or New Zealand's South Island.",
+  "countries": [
+    {
+      "code": "MG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It has land on one of the 12 largest islands.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "Greenland, the largest island of all, is part of the kingdom.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "It sits on Borneo, the third largest.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Australia is left out because it is counted as a continent.",
+  "fact": {
+    "text": "Borneo is the only island shared by three countries.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of islands by area",
+      "url": "https://en.wikipedia.org/wiki/List_of_islands_by_area",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Borneo",
+      "url": "https://en.wikipedia.org/wiki/Borneo",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "big-islands",
+    "alt": "A coast of ice and mountains",
+    "credit": "MindsEye_PJ, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mindseye_pj/7999292581/"
+  },
+  "review": "draft"
+}

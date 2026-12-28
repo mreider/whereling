@@ -1,0 +1,122 @@
+{
+  "id": "energy-least",
+  "specimen": "energy-least",
+  "wing": "power",
+  "name": "Smallest energy users",
+  "question": "Who uses the least energy for each person?",
+  "tag": "Only the bottom 12 count",
+  "rule": "The 12 countries that used the least energy per person, counting coal, oil, gas and electricity.",
+  "countries": [
+    {
+      "code": "SO",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "It uses only about 525 kilowatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "It uses only about 532 kilowatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "It uses only about 534 kilowatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "It uses only about 660 kilowatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 4,
+      "why": "It uses only about 530 kilowatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Firewood and charcoal do most of the cooking here, and are not counted.",
+  "fact": {
+    "text": "Charcoal burns hotter than the wood it is made from.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Charcoal",
+      "url": "https://en.wikipedia.org/wiki/Charcoal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "energy-least",
+    "alt": "Glowing charcoal",
+    "credit": "grotos, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/grotos/10248337983"
+  },
+  "review": "draft"
+}

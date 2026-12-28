@@ -1,0 +1,114 @@
+{
+  "id": "high-volcanoes",
+  "specimen": "high-volcanoes",
+  "wing": "extremes",
+  "name": "High volcanoes",
+  "question": "Where is there a volcano over 5,500 meters?",
+  "tag": "Only over 5,500 meters counts",
+  "rule": "Countries with a volcano more than 5,500 meters tall.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It has a volcano over 5,500 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "Elbrus, 5,642 meters, is an old volcano.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "Damavand is 5,610 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "The Kunlun volcanoes in Tibet pass 5,800 meters.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The very highest all stand in the Andes, and most of them are asleep.",
+  "fact": {
+    "text": "Ojos del Salado, on the border of Argentina and Chile, is the highest volcano on Earth.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of volcanoes by elevation",
+      "url": "https://en.wikipedia.org/wiki/List_of_volcanoes_by_elevation",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Ojos del Salado",
+      "url": "https://en.wikipedia.org/wiki/Ojos_del_Salado",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "high-volcanoes",
+    "alt": "A tall volcano above fields",
+    "credit": "David Amsler, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/amslerpix/16653240138"
+  },
+  "review": "draft"
+}

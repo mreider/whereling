@@ -1,0 +1,71 @@
+{
+  "id": "almonds",
+  "specimen": "almonds",
+  "wing": "made",
+  "name": "Almonds",
+  "question": "Who grows the most almonds?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most almonds, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Every February, trucks bring over a million beehives to California to pollinate the almond trees.",
+  "fact": {
+    "text": "Wild bitter almonds are poisonous. Farmers long ago picked trees with sweet ones.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Almond",
+      "url": "https://en.wikipedia.org/wiki/Almond",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "almonds",
+    "alt": "Almonds",
+    "credit": "Swetlana P., Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/vanillacube/173692128"
+  },
+  "review": "draft"
+}

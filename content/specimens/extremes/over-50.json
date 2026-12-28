@@ -1,0 +1,195 @@
+{
+  "id": "over-50",
+  "specimen": "over-50",
+  "wing": "extremes",
+  "name": "Fifty degree days",
+  "question": "Where has the air ever reached 50 degrees Celsius?",
+  "tag": "Only 50 or hotter counts",
+  "rule": "Countries with an official air temperature record of 50 degrees Celsius or more. That is 122 degrees Fahrenheit.",
+  "countries": [
+    {
+      "code": "KW",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "Its record is 51.1 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "Its record is 50.4 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "Its record is 50.4 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "Its record is 52.2 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 4,
+      "why": "Its record is 51.2 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 4,
+      "why": "Its record is 50.5 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "Its record is 50.3 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "Its record is 50.1 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "No country wholly in Europe is on the list. The record there is 48.8 degrees, set in Sicily in 2021.",
+  "fact": {
+    "text": "The hottest air ever officially recorded was 56.7 degrees, in Death Valley in 1913.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of weather records",
+      "url": "https://en.wikipedia.org/wiki/List_of_weather_records",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Highest temperature recorded on Earth",
+      "url": "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "over-50",
+    "alt": "Desert dunes in front of far mountains",
+    "credit": "Marc Smith, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/marc_smith/5300495451"
+  },
+  "review": "draft"
+}

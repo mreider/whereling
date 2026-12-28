@@ -1,0 +1,144 @@
+{
+  "id": "between-tropics",
+  "specimen": "between-tropics",
+  "wing": "extremes",
+  "name": "Sun all year",
+  "question": "Which countries on the American mainland lie wholly in the tropics?",
+  "tag": "Only the mainland counts",
+  "rule": "Countries on the American mainland that lie completely between the Tropic of Cancer and the Tropic of Capricorn.",
+  "countries": [
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "All of it lies between the tropics.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "All of it lies between the tropics.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "All of it lies between the tropics.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 4,
+      "why": "All of it lies between the tropics.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 4,
+      "why": "All of it lies between the tropics.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 4,
+      "why": "All of it lies between the tropics.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Here the sun passes straight overhead twice a year, and a stick has no shadow at noon.",
+  "fact": {
+    "text": "The moment when upright things lose their shadow is called Lahaina Noon in Hawaii.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tropics",
+      "url": "https://en.wikipedia.org/wiki/Tropics",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Lahaina Noon",
+      "url": "https://en.wikipedia.org/wiki/Lahaina_Noon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "between-tropics",
+    "alt": "A sundial in bright sun",
+    "credit": "Jim, the Photographer, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jcapaldi/2615212986"
+  },
+  "review": "draft"
+}

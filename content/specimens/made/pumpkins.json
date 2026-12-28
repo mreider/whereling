@@ -1,0 +1,85 @@
+{
+  "id": "pumpkins",
+  "specimen": "pumpkins",
+  "wing": "made",
+  "name": "Pumpkins",
+  "question": "Who grows the most pumpkins and squash?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most pumpkins, squash and gourds, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Pumpkin seed is a favorite snack in Egypt, where people crack it while they talk.",
+  "fact": {
+    "text": "The first jack-o'-lanterns in Ireland were carved from turnips.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pumpkin",
+      "url": "https://en.wikipedia.org/wiki/Pumpkin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Jack-o'-lantern",
+      "url": "https://en.wikipedia.org/wiki/Jack-o'-lantern",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pumpkins",
+    "alt": "Big orange pumpkins",
+    "credit": "Damian Gadal, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/23024164@N06/3349189616"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "oil-exporters",
+  "specimen": "oil-exporters",
+  "wing": "power",
+  "name": "Oil sellers",
+  "question": "Who sells the most oil abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling crude oil.",
+  "countries": [
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Oil is one of the biggest things it sells abroad.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Kazakhstan has no ocean coast, so its oil crosses Russia by pipe to reach a port.",
+  "fact": {
+    "text": "About a quarter of the oil that travels by sea passes through the Strait of Hormuz, near Iran.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by oil exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_oil_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Strait of Hormuz",
+      "url": "https://en.wikipedia.org/wiki/Strait_of_Hormuz",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oil-exporters",
+    "alt": "A long oil tanker at sea",
+    "credit": "McKay Savage, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mckaysavage/255451790"
+  },
+  "review": "draft"
+}

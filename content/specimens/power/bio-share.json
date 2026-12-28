@@ -1,0 +1,131 @@
+{
+  "id": "bio-share",
+  "specimen": "bio",
+  "wing": "power",
+  "name": "Plant power",
+  "question": "Who gets the biggest share of its electricity from wood, waste and other plant fuel?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the largest share of power from plants and waste in 2023.",
+  "countries": [
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "Plant fuel and waste made 27 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "Plant fuel and waste made 24 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "Plant fuel and waste made 23 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "Plant fuel and waste made 33 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 4,
+      "why": "Plant fuel and waste made 32 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 4,
+      "why": "Plant fuel and waste made 20 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 4,
+      "why": "Plant fuel and waste made 13 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The north burns wood chips. Sugar countries burn bagasse, the dry stalks left when cane is crushed.",
+  "fact": {
+    "text": "Bagasse, the dry pulp of crushed sugar cane, can also be made into paper and plates.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Bagasse",
+      "url": "https://en.wikipedia.org/wiki/Bagasse",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bio-share",
+    "alt": "A heap of wood chips",
+    "credit": "William Warby, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/wwarby/12140895823"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "rice-top",
+  "specimen": "rice",
+  "wing": "made",
+  "name": "Rice",
+  "question": "Who grows the most rice?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most rice, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It grew 25 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "It grew 12 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It grew 11 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It grew 11 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "It grew 9 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 4,
+      "why": "It grew 7 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Not all rice grows in Asia. Brazil and Nigeria both make the top 14.",
+  "fact": {
+    "text": "Rice terraces in the Philippines have been farmed for hundreds of years on steep mountains.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by rice production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rice_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Banaue Rice Terraces",
+      "url": "https://en.wikipedia.org/wiki/Banaue_Rice_Terraces",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rice-top",
+    "alt": "Rows of green rice",
+    "credit": "Jason Hickey, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/exquisitur/2549687637"
+  },
+  "review": "draft"
+}

@@ -1,7 +1,8 @@
 /** Plays entirely in the browser, for trying out the pilot. Answers are inside this build, so never deploy it as the game. */
 import { boardOf, countsOf, TOP, type Board, type Counts } from "../shared/board";
 import { newRound, resume, submit, view, type Round } from "../shared/engine";
-import { WINGS, type Specimen } from "../shared/schema";
+import { RESTING } from "../shared/resting";
+import { NATURE, WORLD, type Specimen, type Wing } from "../shared/schema";
 import { buyError, nameError, newCode, NOBODY, owns, priceOf, randomName, readCode, sendError, type Wallet } from "../shared/wallet";
 import { STARTER, WHERELINGS } from "../shared/wherelings";
 import type { Api, DayView } from "./api";
@@ -13,11 +14,20 @@ const PILOT = [
   ["atlantic-puffin", "baobab", "precious-opal", "lion-lost", "cane-toad"],
   ["lion-today", "venus-flytrap", "amber", "woolly-mammoth", "gray-squirrel"],
 ];
-const rest = WINGS.map((wing) => [...byId.values()].filter((s) => s.wing === wing && !PILOT.flat().includes(s.id)).map((s) => s.id));
-/** Steps through each wing by a different prime number, so a set is not five things from the same part of the alphabet. */
+const ready = [...byId.values()].filter((s) => !RESTING.has(s.id) && !PILOT.flat().includes(s.id));
+/** Steps through each group by a prime number, so a set is not five things from the same part of the alphabet. */
+const deal = (wings: readonly Wing[], step: number) => {
+  const all = wings.map((w) => ready.filter((s) => s.wing === w).map((s) => s.id));
+  return (n: number, w: number) => all[w]![(n * step + w * 7) % all[w]!.length]!;
+};
+const nature = deal(NATURE, 101), world = deal(WORLD, 37);
+/** Three of the older wings and two of the newer ones, as in the real game. */
 const SETS = [
   ...PILOT,
-  ...Array.from({ length: Math.min(...rest.map((r) => r.length)) }, (_, n) => rest.map((r, w) => r[(n * [101, 103, 107, 109, 113][w]! + w * 7) % r.length]!)),
+  ...Array.from({ length: 178 }, (_, n) => {
+    const a = [0, 1, 2].map((i) => nature(n, (n + i * 2) % 5)), b = [0, 1].map((i) => world(n, (n + i) % 4));
+    return [b[0]!, a[0]!, a[1]!, b[1]!, a[2]!];
+  }),
 ];
 
 let memory: string | null = null;

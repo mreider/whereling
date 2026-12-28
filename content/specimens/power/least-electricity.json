@@ -1,0 +1,138 @@
+{
+  "id": "least-electricity",
+  "specimen": "least-electricity",
+  "wing": "power",
+  "name": "Least power per person",
+  "question": "Who makes the least electricity for each person?",
+  "tag": "Only the bottom 13 count",
+  "rule": "The 13 countries that made the least electricity per person in 2023.",
+  "countries": [
+    {
+      "code": "TD",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "It made only 25 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "It made only 27 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "It made only 37 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "It made only 71 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "It made only 73 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "It made only 37 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 4,
+      "why": "It made only 79 kilowatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "A fridge alone can use more in a year than one person has here for everything.",
+  "fact": {
+    "text": "Kerosene lamps still light homes where there is no grid.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Kerosene lamp",
+      "url": "https://en.wikipedia.org/wiki/Kerosene_lamp",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "least-electricity",
+    "alt": "An old oil lamp on a hook",
+    "credit": "aimee.craze, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/43885388@N00/357776598"
+  },
+  "review": "draft"
+}

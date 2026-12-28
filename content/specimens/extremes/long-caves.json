@@ -1,0 +1,130 @@
+{
+  "id": "long-caves",
+  "specimen": "long-caves",
+  "wing": "extremes",
+  "name": "Longest caves",
+  "question": "Where are the longest caves in the world?",
+  "tag": "Only the longest caves count",
+  "rule": "Countries with a cave on Wikipedia's list of the longest.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "It has one of the longest caves.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It has one of the longest caves.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "It has one of the longest caves.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "It has one of the longest caves.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 4,
+      "why": "It has one of the longest caves.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It has one of the longest caves.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Mexico's longest caves are full of water, and divers map them.",
+  "fact": {
+    "text": "Mammoth Cave in Kentucky has over 680 kilometers of mapped passages.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of longest caves",
+      "url": "https://en.wikipedia.org/wiki/List_of_longest_caves",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Mammoth Cave National Park",
+      "url": "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "long-caves",
+    "alt": "Stone curtains in a cave",
+    "credit": "k lachshand, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/lachshand/3294283032"
+  },
+  "review": "draft"
+}

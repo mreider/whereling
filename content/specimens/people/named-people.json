@@ -1,0 +1,212 @@
+{
+  "id": "named-people",
+  "specimen": "named-people",
+  "wing": "people",
+  "name": "Named after a person",
+  "question": "Which countries are named after a real or holy person?",
+  "tag": "Only named after people counts",
+  "rule": "Countries that Wikipedia lists as named after a person. Some of the links are old stories.",
+  "countries": [
+    {
+      "code": "BO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ST",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "Its name goes back to a person.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Simón Bolívar and Christopher Columbus each have one. So does a Scottish sailor called Gilbert.",
+  "fact": {
+    "text": "Kiribati is how the name Gilbert sounds in the local language.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries named after people",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_named_after_people",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Kiribati",
+      "url": "https://en.wikipedia.org/wiki/Kiribati",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "named-people",
+    "alt": "A statue of a man in a long coat",
+    "credit": "Denise Krebs, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mrsdkrebs/5894630596"
+  },
+  "review": "draft"
+}

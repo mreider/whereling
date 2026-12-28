@@ -1,9 +1,9 @@
 # Whereling
-A daily game about where things on Earth are found: animals, plants, minerals and fossils, things that are gone, and invaders.
+A daily game about where things on Earth are found: animals, plants, minerals and fossils, things that are gone, invaders, and the extremes, products, power and people of the world.
 
-Each day has five specimens. You name three countries where each one is found, and can change them until you submit. Surprising answers score more.
+Each day has five questions. You name three countries for each one, and can change them until you submit. Surprising answers score more.
 
-**Status: pilot.** 600 draft records, daily high scores, and a wallet with wherelings to buy and send. No private boards yet.
+**Status: pilot.** 960 draft records (900 in play), daily high scores, and a wallet with wherelings to buy and send. No private boards yet.
 
 Deployed at [wherel.ing](https://wherel.ing), marked so search engines do not list it.
 

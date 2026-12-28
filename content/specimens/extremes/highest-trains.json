@@ -1,0 +1,121 @@
+{
+  "id": "highest-trains",
+  "specimen": "highest-trains",
+  "wing": "extremes",
+  "name": "Highest railways",
+  "question": "Where do trains climb above 2,400 meters?",
+  "tag": "Only above 2,400 meters counts",
+  "rule": "Countries where a railway climbs to at least 2,400 meters.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Its highest track is at 2,785 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 4,
+      "why": "Its highest track is at 2,650 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 4,
+      "why": "Its highest track is at 2,451 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "Its highest track is at 2,412 meters.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Trains on the line to Tibet carry extra oxygen for the passengers.",
+  "fact": {
+    "text": "The line to Tibet crosses frozen ground that would turn soft if it warmed.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of highest railways by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_highest_railways_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Qinghai–Tibet railway",
+      "url": "https://en.wikipedia.org/wiki/Qinghai%E2%80%93Tibet_railway",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "highest-trains",
+    "alt": "Rails climbing a steep slope",
+    "credit": "xlibber, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/xlibber/2480108207"
+  },
+  "review": "draft"
+}

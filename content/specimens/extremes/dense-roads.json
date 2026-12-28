@@ -1,0 +1,144 @@
+{
+  "id": "dense-roads",
+  "specimen": "dense-roads",
+  "wing": "extremes",
+  "name": "Most roads",
+  "question": "Where are roads packed most tightly?",
+  "tag": "Only the top 12 count",
+  "rule": "The countries with the most kilometers of road for their size.",
+  "countries": [
+    {
+      "code": "MC",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 3,
+      "why": "It has 479 kilometers of road for each 100 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "It has 435 kilometers of road for each 100 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "It has 395 kilometers of road for each 100 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 4,
+      "why": "It has 2045 kilometers of road for each 100 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 4,
+      "why": "It has 1120 kilometers of road for each 100 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GD",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Monaco's roads would stretch across the country about 20 times.",
+  "fact": {
+    "text": "Part of Monaco's street race for Formula One cars runs through a tunnel.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by road network size",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_road_network_size",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Circuit de Monaco",
+      "url": "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dense-roads",
+    "alt": "A wide highway seen from above",
+    "credit": "Curtis Palmer, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/techbirmingham/293106770"
+  },
+  "review": "draft"
+}

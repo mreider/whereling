@@ -1,0 +1,143 @@
+{
+  "id": "coldest-average",
+  "specimen": "coldest-average",
+  "wing": "extremes",
+  "name": "Coldest all year",
+  "question": "Where is it coldest, averaged over the whole year?",
+  "tag": "Only the bottom 12 count",
+  "rule": "The 12 countries with the lowest average temperature over a year.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "The average for the year is 3 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "The average for the year is 6 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "The average for the year is 4 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 4,
+      "why": "The average for the year is 7 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KP",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Height counts as much as latitude. Kyrgyzstan and Tajikistan are cold because they are high.",
+  "fact": {
+    "text": "In Oymyakon, Russia, people leave cars running outdoors in winter so that they do not freeze.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by average yearly temperature",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Oymyakon",
+      "url": "https://en.wikipedia.org/wiki/Oymyakon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "coldest-average",
+    "alt": "Frost on barbed wire",
+    "credit": "Anders Palovaara, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/borevagen/3027305434"
+  },
+  "review": "draft"
+}

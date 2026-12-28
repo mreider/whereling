@@ -1,0 +1,152 @@
+{
+  "id": "highest-average",
+  "specimen": "highest-average",
+  "wing": "extremes",
+  "name": "Highest on average",
+  "question": "Which countries are highest above the sea, on average?",
+  "tag": "Only the top 14 count",
+  "rule": "The countries with the highest land, averaged over the whole country.",
+  "countries": [
+    {
+      "code": "BT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 3,
+      "why": "Its land is 2,161 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 3,
+      "why": "Its land is 1,996 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "Its land is 1,792 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "Its land is 1,504 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 4,
+      "why": "Its land is 1,598 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "Its land is 1,580 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GE",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In Lesotho, herders wear thick wool blankets, because the mountains get snow.",
+  "fact": {
+    "text": "Lesotho is the only country that lies wholly above 1,000 meters.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by average elevation",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_average_elevation",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Lesotho",
+      "url": "https://en.wikipedia.org/wiki/Lesotho",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "highest-average",
+    "alt": "A snowy mountain peak",
+    "credit": "Saurabh Jain, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/saurabh99/16031252363"
+  },
+  "review": "draft"
+}

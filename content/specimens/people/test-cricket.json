@@ -1,0 +1,150 @@
+{
+  "id": "test-cricket",
+  "specimen": "test-cricket",
+  "wing": "people",
+  "name": "Five-day cricket",
+  "question": "Whose team plays Test cricket, the game that lasts five days?",
+  "tag": "Only full Test teams count",
+  "rule": "Countries with their own full Test cricket team. The West Indies is one team for many countries.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It has a full Test team.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 4,
+      "why": "It has a full Test team.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 4,
+      "why": "It has a full Test team.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 4,
+      "why": "It has a full Test team.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JM",
+      "why": "Its players join the West Indies, one team for many countries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "why": "Its players join the West Indies, one team for many countries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "why": "Its players join the West Indies, one team for many countries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "why": "Its players join the West Indies, one team for many countries.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A game can last five days and still end with no winner.",
+  "fact": {
+    "text": "One Test in 1939 went on for nine days of play, until England had to catch its ship home.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Test cricket",
+      "url": "https://en.wikipedia.org/wiki/Test_cricket",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Timeless Test",
+      "url": "https://en.wikipedia.org/wiki/Timeless_Test",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "test-cricket",
+    "alt": "Players on a cricket field",
+    "credit": "James Cridland, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jamescridland/929043886/"
+  },
+  "review": "draft"
+}

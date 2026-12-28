@@ -1,0 +1,128 @@
+{
+  "id": "diamonds-trade",
+  "specimen": "diamond",
+  "wing": "made",
+  "name": "Diamonds for sale",
+  "question": "Who sells the most diamonds abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling diamonds, rough or cut, in the source's latest table.",
+  "countries": [
+    {
+      "code": "BW",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "It sold 11.6 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "It sold 3.4 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It sold 1.8 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 4,
+      "why": "It sold 1.4 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Nine of every ten diamonds are cut in India, mostly in the city of Surat.",
+  "fact": {
+    "text": "The Cullinan, the largest rough diamond ever found of its kind, was sent to London by ordinary post.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by diamond exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_diamond_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Cullinan Diamond",
+      "url": "https://en.wikipedia.org/wiki/Cullinan_Diamond",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "diamonds-trade",
+    "alt": "A sparkling cut diamond",
+    "credit": "fullthrottleinteractive, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/87294707@N02/7994671643"
+  },
+  "review": "draft"
+}

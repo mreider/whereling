@@ -1,0 +1,158 @@
+{
+  "id": "high-prices",
+  "specimen": "high-prices",
+  "wing": "people",
+  "name": "Highest prices",
+  "question": "Where does the same shopping cost the most?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the highest prices, in the source's latest table of World Bank data.",
+  "countries": [
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "Prices there are 179 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "Prices there are 163 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "Prices there are 147 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 4,
+      "why": "Prices there are 189 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 4,
+      "why": "Prices there are 155 on a scale where the world average is 100.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Islands pay more because nearly everything comes by ship.",
+  "fact": {
+    "text": "A magazine compares prices with the cost of a Big Mac. It began as a joke in 1986.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by price level",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_price_level",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Big Mac Index",
+      "url": "https://en.wikipedia.org/wiki/Big_Mac_Index",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "high-prices",
+    "alt": "An old cash register",
+    "credit": "Elliott Brown, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ell-r-brown/7247890652"
+  },
+  "review": "draft"
+}

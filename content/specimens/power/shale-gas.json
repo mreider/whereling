@@ -1,0 +1,127 @@
+{
+  "id": "shale-gas",
+  "specimen": "shale-gas",
+  "wing": "power",
+  "name": "Gas in shale",
+  "question": "Where is the most shale gas that could be pumped?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the most shale gas that could be pumped, by a US government estimate.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It could hold 390 trillion cubic feet of shale gas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It could hold 167 trillion cubic feet of shale gas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 4,
+      "why": "It could hold 205 trillion cubic feet of shale gas.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Having it is not the same as pumping it. Very few of these countries do.",
+  "fact": {
+    "text": "To free the gas, water and sand are pumped into the rock until it cracks.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by recoverable shale gas",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_recoverable_shale_gas",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Fracking",
+      "url": "https://en.wikipedia.org/wiki/Fracking",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "shale-gas",
+    "alt": "Thin layers in red-brown rock",
+    "credit": "Grand Canyon National Park, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/grand_canyon_nps/4749606608"
+  },
+  "review": "draft"
+}

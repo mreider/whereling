@@ -1,0 +1,79 @@
+{
+  "id": "kiwifruit",
+  "specimen": "kiwifruit",
+  "wing": "made",
+  "name": "Kiwi fruit",
+  "question": "Who grows the most kiwi fruit?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most kiwi fruit, in the source's latest table.",
+  "countries": [
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It comes from China. New Zealand gave it a new name in 1959, after its bird.",
+  "fact": {
+    "text": "In China, one name for it means macaque peach, because monkeys like it.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kiwifruit",
+      "url": "https://en.wikipedia.org/wiki/Kiwifruit",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kiwifruit",
+    "alt": "Sliced green kiwi fruit",
+    "credit": "Christian Schnettelker, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/manoftaste-de/11905241696"
+  },
+  "review": "draft"
+}

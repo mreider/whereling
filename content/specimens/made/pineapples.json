@@ -1,0 +1,147 @@
+{
+  "id": "pineapples",
+  "specimen": "pineapple",
+  "wing": "made",
+  "name": "Pineapples",
+  "question": "Who grows the most pineapples?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most pineapples, in the source's latest table.",
+  "countries": [
+    {
+      "code": "PH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It grew 2.0 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It grew 1.9 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "It grew 1.6 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It grew 1.2 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It grew 0.9 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It grew 0.7 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "It grew 0.7 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 4,
+      "why": "It grew 0.7 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "It grew 0.6 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Costa Rica sells more pineapples abroad than any other country.",
+  "fact": {
+    "text": "In the 1700s a pineapple was so dear in Europe that people showed the same one at party after party.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by pineapple production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_pineapple_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Pineapple",
+      "url": "https://en.wikipedia.org/wiki/Pineapple",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pineapples",
+    "alt": "A ripe pineapple",
+    "credit": "Camera Eye Photography, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/camera_is_a_mirror_with_memory/16273171042"
+  },
+  "review": "draft"
+}

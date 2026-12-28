@@ -1,0 +1,93 @@
+{
+  "id": "us-dollars",
+  "specimen": "us-dollars",
+  "wing": "people",
+  "name": "American dollars abroad",
+  "question": "Who else uses the United States dollar as its own money?",
+  "tag": "Only official use counts",
+  "rule": "Countries outside the United States where the American dollar is official money, in the source's latest list.",
+  "countries": [
+    {
+      "code": "EC",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 3,
+      "why": "The American dollar is its official money.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "The American dollar is its official money.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "The American dollar is its official money.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 4,
+      "why": "The American dollar is its official money.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Panama has used it since 1904, but still mints its own coins.",
+  "fact": {
+    "text": "Zimbabwe once printed a banknote of 100 trillion dollars.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of circulating currencies",
+      "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Hyperinflation in Zimbabwe",
+      "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "us-dollars",
+    "alt": "A silver coin with a dollar sign",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "cheese",
+  "specimen": "cheese",
+  "wing": "made",
+  "name": "Cheese",
+  "question": "Who makes the most cheese?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that make the most cheese, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It is one of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It is one of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The United States makes more than twice as much as Germany or France.",
+  "fact": {
+    "text": "People in England chase a rolling cheese down a steep hill each spring.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cheese",
+      "url": "https://en.wikipedia.org/wiki/Cheese",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Cooper's Hill Cheese-Rolling and Wake",
+      "url": "https://en.wikipedia.org/wiki/Cooper's_Hill_Cheese-Rolling_and_Wake",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cheese",
+    "alt": "Pieces of cheese",
+    "credit": "Robert Couse-Baker, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/29233640@N07/16989438268"
+  },
+  "review": "draft"
+}

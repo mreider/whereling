@@ -1,0 +1,92 @@
+{
+  "id": "sisal",
+  "specimen": "sisal",
+  "wing": "made",
+  "name": "Sisal",
+  "question": "Who grows the most sisal, the rope plant?",
+  "tag": "Only the top 7 count",
+  "rule": "The 7 countries that grow the most sisal, in the source's latest table.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Ropes, dartboards and cat scratching posts are made from its stiff leaves.",
+  "fact": {
+    "text": "Good dartboards are made from sisal, so the holes close up again.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sisal",
+      "url": "https://en.wikipedia.org/wiki/Sisal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Darts",
+      "url": "https://en.wikipedia.org/wiki/Darts",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sisal",
+    "alt": "A spiky agave plant",
+    "credit": "ppudmiap, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/30640644@N06/5854872028"
+  },
+  "review": "draft"
+}

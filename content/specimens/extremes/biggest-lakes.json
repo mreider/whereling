@@ -1,0 +1,154 @@
+{
+  "id": "biggest-lakes",
+  "specimen": "biggest-lakes",
+  "wing": "extremes",
+  "name": "Giant lakes",
+  "question": "Which countries share the largest lakes on Earth?",
+  "tag": "Only the largest lakes count",
+  "rule": "Countries with a shore on one of the ten largest lakes: the Caspian, the five biggest in North America, Victoria, Tanganyika, Baikal and Malawi.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It has a shore on one of the ten largest lakes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It has a shore on one of the ten largest lakes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "It has a shore on one of the ten largest lakes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "It has a shore on one of the ten largest lakes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "It has a shore on one of the ten largest lakes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "It has a shore on one of the ten largest lakes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "It has a shore on one of the ten largest lakes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 4,
+      "why": "It has a shore on one of the ten largest lakes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 4,
+      "why": "It has a shore on one of the ten largest lakes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The Caspian Sea is a lake, and it is larger than Germany.",
+  "fact": {
+    "text": "Over 700 kinds of cichlid fish live in Lake Malawi, more than in any other lake.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of lakes by area",
+      "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_area",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Lake Malawi",
+      "url": "https://en.wikipedia.org/wiki/Lake_Malawi",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "biggest-lakes",
+    "alt": "A wide lake between hills",
+    "credit": "Greg Walters, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/gregwalters/294452512"
+  },
+  "review": "draft"
+}

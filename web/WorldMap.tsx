@@ -52,7 +52,7 @@ grid.forEach((id, i) => {
 });
 
 /** Hue and strength of the land in each wing. It stays dark so that answers stand out. */
-const LAND: Record<Wing, [number, number]> = { animals: [262, 34], plants: [186, 46], earth: [285, 34], gone: [222, 36], invaders: [335, 34] };
+const LAND: Record<Wing, [number, number]> = { animals: [262, 34], plants: [186, 46], earth: [285, 34], gone: [222, 36], invaders: [335, 34], extremes: [248, 40], made: [18, 34], power: [205, 44], people: [316, 32] };
 
 function paintLand(c: CanvasRenderingContext2D, wing: Wing) {
   const [h, s] = LAND[wing];

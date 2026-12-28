@@ -1,0 +1,128 @@
+{
+  "id": "gas-importers",
+  "specimen": "gas-importers",
+  "wing": "power",
+  "name": "Gas buyers",
+  "question": "Who buys the most natural gas from abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that buy the most natural gas in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It buys about 11 billion cubic meters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It buys about 8 billion cubic meters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It buys about 7 billion cubic meters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It buys about 9 billion cubic meters a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Japan has almost no gas of its own, so it arrives by ship.",
+  "fact": {
+    "text": "Gas lamps lit London's Pall Mall in 1807.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by natural gas imports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_natural_gas_imports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Pall Mall, London",
+      "url": "https://en.wikipedia.org/wiki/Pall_Mall,_London",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gas-importers",
+    "alt": "An old street lamp with four lights",
+    "credit": "candiche, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/candiche/472825433"
+  },
+  "review": "draft"
+}

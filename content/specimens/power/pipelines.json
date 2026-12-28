@@ -1,0 +1,126 @@
+{
+  "id": "pipelines",
+  "specimen": "pipelines",
+  "wing": "power",
+  "name": "Pipelines",
+  "question": "Who has the longest network of oil and gas pipes?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the most kilometers of oil and gas pipelines.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It has about 45,597 kilometers of pipes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It has about 39,850 kilometers of pipes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The pipes of the United States would reach the moon and back almost three times.",
+  "fact": {
+    "text": "The Trans-Alaska pipeline stands on stilts in places so that it does not melt the frozen ground.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by total length of pipelines",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_total_length_of_pipelines",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Trans-Alaska Pipeline System",
+      "url": "https://en.wikipedia.org/wiki/Trans-Alaska_Pipeline_System",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pipelines",
+    "alt": "A long pipeline on posts",
+    "credit": "Arthur Chapman, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/arthur_chapman/3926239540"
+  },
+  "review": "draft"
+}

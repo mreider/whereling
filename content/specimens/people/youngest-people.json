@@ -1,0 +1,161 @@
+{
+  "id": "youngest-people",
+  "specimen": "youngest-people",
+  "wing": "people",
+  "name": "Youngest populations",
+  "question": "Where is the average person youngest?",
+  "tag": "Only the bottom 14 count",
+  "rule": "The 14 countries with the lowest median age, in the source's latest table. Half the people are younger than that age.",
+  "countries": [
+    {
+      "code": "NE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "Half the people there are under 17.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "Half the people there are under 17.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "Half the people there are under 18.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 3,
+      "why": "Half the people there are under 18.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "Half the people there are under 18.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Half the people there are under 19.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "Half the people there are under 19.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "Half the people there are under 19.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SO",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In these countries a grandmother may be 35.",
+  "fact": {
+    "text": "In Niger, about half of all people are under 15.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by median age",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_median_age",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Demographics of Niger",
+      "url": "https://en.wikipedia.org/wiki/Demographics_of_Niger",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "youngest-people",
+    "alt": "Chalk drawings on a blackboard",
+    "credit": "Charles J Danoff, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/danoff/3348611967"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "blueberries",
+  "specimen": "blueberries",
+  "wing": "made",
+  "name": "Blueberries",
+  "question": "Who grows the most blueberries?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most blueberries, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Peru had almost none in 2010. It now sells more abroad than anyone, from watered desert.",
+  "fact": {
+    "text": "Farm blueberries were first bred in New Jersey, from wild bushes, over 100 years ago.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Blueberry",
+      "url": "https://en.wikipedia.org/wiki/Blueberry",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Elizabeth Coleman White",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Coleman_White",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "blueberries",
+    "alt": "Blueberries",
+    "credit": "Rebecca Siegel, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/grongar/7551583034"
+  },
+  "review": "draft"
+}

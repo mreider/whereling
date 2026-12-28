@@ -1,0 +1,84 @@
+{
+  "id": "cassava",
+  "specimen": "cassava",
+  "wing": "made",
+  "name": "Cassava",
+  "question": "Who grows the most cassava?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most cassava, in the source's latest table.",
+  "countries": [
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "This root feeds about half a billion people. Some kinds are poisonous until they are soaked and cooked.",
+  "fact": {
+    "text": "Tapioca pearls in bubble tea are made from cassava starch.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cassava",
+      "url": "https://en.wikipedia.org/wiki/Cassava",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Tapioca",
+      "url": "https://en.wikipedia.org/wiki/Tapioca",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cassava",
+    "alt": "Fried sticks of cassava",
+    "credit": "Barbara Dieu, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/bee/8877692"
+  },
+  "review": "draft"
+}

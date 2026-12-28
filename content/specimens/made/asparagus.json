@@ -1,0 +1,64 @@
+{
+  "id": "asparagus",
+  "specimen": "asparagus",
+  "wing": "made",
+  "name": "Asparagus",
+  "question": "Who grows the most asparagus?",
+  "tag": "Only the top 4 count",
+  "rule": "The 4 countries that grow the most asparagus, in the source's latest table.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Peru grows it in the desert all year. Germans go wild for the white kind each spring.",
+  "fact": {
+    "text": "White asparagus is the same plant as green. It is kept under soil, away from light.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Asparagus",
+      "url": "https://en.wikipedia.org/wiki/Asparagus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "asparagus",
+    "alt": "Five spears of asparagus",
+    "credit": "david pacey, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/63723146@N08/17560111500"
+  },
+  "review": "draft"
+}

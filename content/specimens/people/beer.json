@@ -1,0 +1,160 @@
+{
+  "id": "beer",
+  "specimen": "beer",
+  "wing": "people",
+  "name": "Beer drinkers",
+  "question": "Who drinks the most beer per person?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that drink the most beer per person, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Each person drinks 100 liters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "Each person drinks 86 liters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "Each person drinks 81 liters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "Each person drinks 80 liters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "Each person drinks 80 liters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Each person drinks 79 liters a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 4,
+      "why": "Each person drinks 96 liters a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PA",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Namibia was once a German colony, and its beer still follows the German rules of 1516.",
+  "fact": {
+    "text": "Pilsner beer is named after the Czech city of Plzeň.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by beer consumption per capita",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_beer_consumption_per_capita",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Pilsner",
+      "url": "https://en.wikipedia.org/wiki/Pilsner",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "beer",
+    "alt": "A glass of beer with foam",
+    "credit": "Yusuke Kawasaki, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/u-suke/5387036125"
+  },
+  "review": "draft"
+}

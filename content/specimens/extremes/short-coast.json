@@ -1,0 +1,84 @@
+{
+  "id": "short-coast",
+  "specimen": "short-coast",
+  "wing": "extremes",
+  "name": "Tiny coasts",
+  "question": "Which countries touch the sea, but only just?",
+  "tag": "Only under 100 km counts",
+  "rule": "Countries with some coast, but less than 100 kilometers of it.",
+  "countries": [
+    {
+      "code": "BE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 4,
+      "why": "Its coast is only about 53 kilometers long.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 4,
+      "why": "Its coast is only about 97 kilometers long.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Bosnia has one seaside town, Neum. It cuts Croatia in two.",
+  "fact": {
+    "text": "Neum is Bosnia's only town on the sea.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by length of coastline",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_length_of_coastline",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Neum",
+      "url": "https://en.wikipedia.org/wiki/Neum",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "short-coast",
+    "alt": "A small town by the sea",
+    "credit": "Daniel ............, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/loshak/9648408358"
+  },
+  "review": "draft"
+}

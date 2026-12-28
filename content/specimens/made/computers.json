@@ -1,0 +1,130 @@
+{
+  "id": "computers",
+  "specimen": "computers",
+  "wing": "made",
+  "name": "Computers",
+  "question": "Who sells the most computers abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling computers, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It sold 33 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It sold 18 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It sold 15 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "It sold 19 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "It sold 10 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "It sold 6 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Some build them. The Netherlands mostly unloads and sells them on.",
+  "fact": {
+    "text": "The computer \"bug\" got famous in 1947, when a moth was found in a machine at Harvard.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by computer exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_computer_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Software bug",
+      "url": "https://en.wikipedia.org/wiki/Software_bug",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "computers",
+    "alt": "The circuit board of a computer",
+    "credit": "Michael Mayer, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/michael_mayer/8178141158"
+  },
+  "review": "draft"
+}

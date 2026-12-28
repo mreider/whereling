@@ -1,0 +1,86 @@
+{
+  "id": "pounds",
+  "specimen": "pounds",
+  "wing": "people",
+  "name": "Pounds",
+  "question": "Whose money is called the pound?",
+  "tag": "Only money called pound counts",
+  "rule": "Countries where the money is called the pound, in the source's latest list.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "why": "The pound sterling is the oldest money still in use.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "People pay with pounds there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "People pay with pounds there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 4,
+      "why": "People pay with pounds there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Pounds once meant a pound in weight of silver.",
+  "fact": {
+    "text": "The British pound is the oldest money still in use.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of circulating currencies",
+      "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Pound sterling",
+      "url": "https://en.wikipedia.org/wiki/Pound_sterling",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pounds",
+    "alt": "A gold coin with a pound sign",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

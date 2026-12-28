@@ -1,0 +1,134 @@
+{
+  "id": "most-wind",
+  "specimen": "most-wind",
+  "wing": "power",
+  "name": "Most wind power",
+  "question": "Who makes the most electricity from the wind?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that made the most wind power in 2023.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "Its turbines made 34 terawatt hours in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Its turbines made 34 terawatt hours in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NL",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Brazil's strong, steady coastal winds have put it near the top.",
+  "fact": {
+    "text": "A wind turbine can take at most 59 percent of the energy in the wind. This is called Betz's law.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Betz's law",
+      "url": "https://en.wikipedia.org/wiki/Betz's_law",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-wind",
+    "alt": "A wind turbine at sunset",
+    "credit": "Alan Cleaver, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/alancleaver/2255593941"
+  },
+  "review": "draft"
+}

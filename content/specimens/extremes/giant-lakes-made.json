@@ -1,0 +1,176 @@
+{
+  "id": "giant-lakes-made",
+  "specimen": "giant-lakes-made",
+  "wing": "extremes",
+  "name": "Giant made lakes",
+  "question": "Where are the largest lakes made by dams?",
+  "tag": "Only the largest ones count",
+  "rule": "Countries with a reservoir on Wikipedia's list of the largest by volume.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 4,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 4,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 4,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 4,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "It has one of the largest lakes made by a dam.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Whole temples were moved uphill to save them from the lake behind Egypt's Aswan High Dam.",
+  "fact": {
+    "text": "Lake Kariba, between Zambia and Zimbabwe, is the largest made lake by volume.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of reservoirs by volume",
+      "url": "https://en.wikipedia.org/wiki/List_of_reservoirs_by_volume",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Lake Kariba",
+      "url": "https://en.wikipedia.org/wiki/Lake_Kariba",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "giant-lakes-made",
+    "alt": "A blue-green lake between mountains",
+    "credit": "Tavis Jacobs, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mrtavis/4316264017"
+  },
+  "review": "draft"
+}

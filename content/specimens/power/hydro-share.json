@@ -1,0 +1,149 @@
+{
+  "id": "hydro-share",
+  "specimen": "hydro",
+  "wing": "power",
+  "name": "Dam power",
+  "question": "Where do dams make nearly all the electricity?",
+  "tag": "Only 85 percent or more counts",
+  "rule": "Dams made at least 85 percent of the country's electricity in 2023.",
+  "countries": [
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "Dams made 100 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "Dams made 97 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Dams made 96 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "Dams made 94 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Dams made 92 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "Dams made 90 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "Dams made 88 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "Dams made 86 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "Dams made 86 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 4,
+      "why": "Dams made 100 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 4,
+      "why": "Dams made 86 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Steep rivers and steady rain can run a whole country. The weak spot is a dry year, when the lights can go out.",
+  "fact": {
+    "text": "Paraguay gets far more power from the shared Itaipu Dam than it needs, and sells the rest to Brazil.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Itaipu Dam",
+      "url": "https://en.wikipedia.org/wiki/Itaipu_Dam",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hydro-share",
+    "alt": "A dam with water pouring through its gates",
+    "credit": "usacetulsa, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/usacetulsa/18833694995"
+  },
+  "review": "draft"
+}

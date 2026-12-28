@@ -1,0 +1,138 @@
+{
+  "id": "live-animals",
+  "specimen": "live-animals",
+  "wing": "made",
+  "name": "Animals for sale",
+  "question": "Who sells the most live animals abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling live animals, in the source's latest table.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It earned 1.9 billion dollars from them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It earned 1.2 billion dollars from them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It earned 1.2 billion dollars from them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It earned 0.9 billion dollars from them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It earned 0.9 billion dollars from them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 4,
+      "why": "It earned 0.9 billion dollars from them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SD",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Denmark sells millions of piglets. Ireland sells racehorses that cost more than houses.",
+  "fact": {
+    "text": "A racehorse named Fusaichi Pegasus was bought as a yearling for 4 million dollars, and then won the Kentucky Derby.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by live animal exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_live_animal_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Fusaichi Pegasus",
+      "url": "https://en.wikipedia.org/wiki/Fusaichi_Pegasus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "live-animals",
+    "alt": "A horse jumping in a race",
+    "credit": "Paul, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/vegaseddie/3310051436"
+  },
+  "review": "draft"
+}

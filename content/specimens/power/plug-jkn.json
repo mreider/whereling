@@ -1,0 +1,70 @@
+{
+  "id": "plug-jkn",
+  "specimen": "plug-jkn",
+  "wing": "power",
+  "name": "Swiss plug",
+  "question": "Where does the small six-sided Swiss plug fit?",
+  "tag": "Only common sockets count",
+  "rule": "Countries where the type J plug is in use.",
+  "countries": [
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 4,
+      "why": "Its sockets take the Swiss plug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 4,
+      "why": "Its sockets take the Swiss plug.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Switzerland uses its own plug, and tiny Liechtenstein next door shares it.",
+  "fact": {
+    "text": "A thin European plug with two pins also fits in a Swiss socket.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mains electricity by country",
+      "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: AC power plugs and sockets",
+      "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "plug-jkn",
+    "alt": "A six-sided wall socket with three holes",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

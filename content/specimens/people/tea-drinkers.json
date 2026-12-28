@@ -1,0 +1,144 @@
+{
+  "id": "tea-drinkers",
+  "specimen": "tea-drinkers",
+  "wing": "people",
+  "name": "Tea drinkers",
+  "question": "Who drinks the most tea per person?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that use the most tea per person, in the source's latest table.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "Each person uses 2.1 kilograms of tea leaves a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Each person uses 1.0 kilograms of tea leaves a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Each person uses 1.0 kilograms of tea leaves a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "Each person uses 0.9 kilograms of tea leaves a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 4,
+      "why": "Each person uses 1.2 kilograms of tea leaves a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 4,
+      "why": "Each person uses 1.2 kilograms of tea leaves a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The Irish drink more tea than the British. Chileans have a tea-time meal called once.",
+  "fact": {
+    "text": "In Turkey, tea is served in small glasses shaped like a tulip.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by tea consumption per capita",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_tea_consumption_per_capita",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Turkish tea",
+      "url": "https://en.wikipedia.org/wiki/Turkish_tea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tea-drinkers",
+    "alt": "A glass cup of tea",
+    "credit": "Rie H, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/rieorie/366890567"
+  },
+  "review": "draft"
+}
