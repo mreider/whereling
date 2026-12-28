@@ -25,7 +25,7 @@ npm run dev
 | `npm run simulate` | Tests the points against players of different skill |
 
 ## Release
-Merge to `main`, then push a tag such as `v0.2.0` or publish a GitHub release with it. GitHub Actions checks, builds and deploys it. This needs a `CLOUDFLARE_API_TOKEN` repository secret.
+Run `npm version 0.2.0 --no-git-tag-version` with the new number and merge that to `main`. GitHub Actions checks, builds and deploys it, then makes the tag and the GitHub release. Pushing a tag, or publishing a GitHub release with one, also works. Other merges do not deploy. This needs a `CLOUDFLARE_API_TOKEN` repository secret.
 
 ## How it fits together
 `AGENTS.md` has the rules that must stay true, and `docs/design.md` the reasons and the roadmap.
