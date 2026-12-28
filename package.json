@@ -1,5 +1,5 @@
 {
-  "name": "geopets",
+  "name": "whereling",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -8,7 +8,7 @@
     "dev": "npm run db:local && vite",
     "build": "vite build",
     "build:solo": "vite build --config vite.solo.config.ts",
-    "db:local": "wrangler d1 migrations apply geopets --local",
+    "db:local": "wrangler d1 migrations apply whereling --local",
     "validate": "tsx tools/validate.ts",
     "simulate": "tsx tools/simulate.ts",
     "typecheck": "tsc --noEmit",

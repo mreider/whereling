@@ -14,6 +14,7 @@ let memory: string | null = null;
 const store = {
   read(): { set: number; rounds: Record<string, Round> } {
     try {
+      // The key keeps the first working name, so saved playtests still load.
       memory = localStorage.getItem("geopets-solo") ?? memory;
     } catch {}
     return memory ? JSON.parse(memory) : { set: 0, rounds: {} };

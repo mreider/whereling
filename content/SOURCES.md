@@ -1,6 +1,6 @@
 # Sources
 
-geopets may earn money one day, so nothing here may forbid commercial use.
+Whereling may earn money one day, so nothing here may forbid commercial use.
 Checked 27 December 2026.
 
 | Source | Used for | License | How it was confirmed |

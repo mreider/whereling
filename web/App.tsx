@@ -81,7 +81,7 @@ export function App({ api }: { api: Api }) {
   return (
     <>
       <header class="top">
-        <p class="brand">geopets</p>
+        <p class="brand">Whereling</p>
         <p class="total">{day.score}<span> today</span></p>
       </header>
       <nav class="drawers" aria-label="Today's specimens">

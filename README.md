@@ -1,4 +1,4 @@
-# geopets
+# Whereling
 A daily game about where things on Earth are found: animals, plants, minerals and fossils, things that are gone, and invaders.
 
 Each day has five specimens. Name a country where one is found and points go in your pot, with more for a surprising answer. Then bank the pot or name another country. One wrong country loses it.
