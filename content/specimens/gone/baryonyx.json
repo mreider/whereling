@@ -1,0 +1,80 @@
+{
+  "id": "baryonyx",
+  "specimen": "baryonyx",
+  "wing": "gone",
+  "name": "Baryonyx",
+  "scientific": "Baryonyx",
+  "question": "Where have Baryonyx fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Baryonyx found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "Teeth and bones found here have been put in this group.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "Part of a skeleton from here has been put in this group.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A fossil hunter found one huge claw in a clay pit in England in 1983. The rest of the animal was lying there too.",
+  "fact": {
+    "text": "It ate fish. Scales were found where its stomach had been.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Baryonyx",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Baryonyx",
+      "url": "https://en.wikipedia.org/wiki/Baryonyx",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "baryonyx",
+    "alt": "A dinosaur skeleton on a wall",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1291324945"
+  },
+  "review": "draft"
+}

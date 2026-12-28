@@ -1,0 +1,106 @@
+{
+  "id": "paranthropus",
+  "specimen": "paranthropus",
+  "wing": "gone",
+  "name": "Paranthropus",
+  "scientific": "Paranthropus",
+  "question": "Where have Paranthropus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Paranthropus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "One find here links the ones in the east with those in the south.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It lived at the same time as our own early family. It had broad teeth for grinding plants.",
+  "fact": {
+    "text": "Mary Leakey found a famous skull of it in Tanzania in 1959.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paranthropus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Paranthropus",
+      "url": "https://en.wikipedia.org/wiki/Paranthropus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "paranthropus",
+    "alt": "A dark, heavy skull with a ridge on top",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322462811"
+  },
+  "review": "draft"
+}

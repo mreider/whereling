@@ -1,0 +1,100 @@
+{
+  "id": "homo-habilis",
+  "specimen": "homo-habilis",
+  "wing": "gone",
+  "name": "Homo habilis",
+  "scientific": "Homo habilis",
+  "question": "Where have Homo habilis fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Homo habilis found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ZA",
+      "why": "Some scientists put bones from here in this group, and others do not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Bones and stone tools lay together in Olduvai Gorge. That is how it got the name \"handy man\".",
+  "fact": {
+    "text": "Most of its stone tools were for cutting up meat.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homo%20habilis",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Homo habilis",
+      "url": "https://en.wikipedia.org/wiki/Homo_habilis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "homo-habilis",
+    "alt": "An early human skull, put together from pieces",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322468852"
+  },
+  "review": "draft"
+}

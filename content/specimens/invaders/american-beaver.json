@@ -1,0 +1,155 @@
+{
+  "id": "american-beaver",
+  "specimen": "american-beaver",
+  "wing": "invaders",
+  "name": "North American beaver",
+  "scientific": "Castor canadensis",
+  "question": "Where has the North American beaver been brought?",
+  "tag": "North America doesn't count",
+  "rule": "Places outside North America where it now lives wild.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "Some were set free here in 1937.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SE",
+      "why": "A register lists it, but the beavers here are thought to be the European kind.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "In 1946 Argentina let 20 go at the tip of South America, to sell the fur. There may be more than 100,000 now.",
+  "fact": {
+    "text": "The plan to remove them from South America is called the largest of its kind ever tried.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: North American beaver",
+      "url": "https://en.wikipedia.org/wiki/North_American_beaver",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Beavers in Southern Patagonia",
+      "url": "https://en.wikipedia.org/wiki/Beavers_in_Southern_Patagonia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "american-beaver",
+    "alt": "A brown beaver in the water",
+    "credit": "Aidan Hamilton, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/661642839"
+  },
+  "review": "draft"
+}

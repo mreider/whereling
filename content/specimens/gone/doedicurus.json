@@ -1,0 +1,87 @@
+{
+  "id": "doedicurus",
+  "specimen": "doedicurus",
+  "wing": "gone",
+  "name": "Doedicurus",
+  "scientific": "Doedicurus",
+  "question": "Where have Doedicurus fossils been found?",
+  "tag": "Its relatives don't count",
+  "rule": "Fossils of Doedicurus itself, not of other giant armadillos. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PY",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was a relative of the armadillo, but it weighed as much as a small car.",
+  "fact": {
+    "text": "It had a spiked club on its tail, and may have fought others with it.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Doedicurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Doedicurus",
+      "url": "https://en.wikipedia.org/wiki/Doedicurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "doedicurus",
+    "alt": "A painting of a giant armadillo-like animal with a spiked tail",
+    "credit": "Martinelli and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/15724361"
+  },
+  "review": "draft"
+}

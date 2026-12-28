@@ -1,0 +1,657 @@
+{
+  "id": "egyptian-goose",
+  "specimen": "egyptian-goose",
+  "wing": "invaders",
+  "name": "Egyptian goose",
+  "scientific": "Alopochen aegyptiaca",
+  "question": "Where has the Egyptian goose spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside its home in Africa where it now lives wild.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "A world register of invaders lists it as living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "Flocks breed in Florida, Texas and other states.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "It was brought here, and now breeds wild.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 4,
+      "why": "It was brought here, and now breeds wild.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "It was brought to this island, and now breeds wild.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AT",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LI",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "QA",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "A register lists it, but we could not confirm it living wild here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "MC",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BS",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "EG",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It was brought here, but did not last.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "It was brought here, but did not last.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It came to Britain in the 1600s, to live in the parks of big houses.",
+  "fact": {
+    "text": "It can live for 15 years in the wild, and 35 years in a zoo.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Alopochen%20aegyptiaca",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Egyptian goose",
+      "url": "https://en.wikipedia.org/wiki/Egyptian_goose",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "egyptian-goose",
+    "alt": "A brown goose with a dark patch around its eye",
+    "credit": "John Ashburner, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/604760002"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,212 @@
+{
+  "id": "cougar",
+  "specimen": "cougar",
+  "wing": "animals",
+  "name": "Cougar",
+  "scientific": "Puma concolor",
+  "question": "Where do cougars live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today. The cougar, the puma and the mountain lion are the same animal.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "It was found in Montecristo National Park.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UY",
+      "why": "The mammal database is not certain that it still lives here.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its range runs from the Yukon in Canada to the southern Andes in Chile. No other wild land mammal in the Americas spreads so far.",
+  "fact": {
+    "text": "Puma, mountain lion, panther and catamount are all names for the same cat.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cougar",
+      "url": "https://en.wikipedia.org/wiki/Cougar",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cougar",
+    "alt": "A cougar",
+    "credit": "Zoltán Stekkelpak, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/468305695"
+  },
+  "review": "draft"
+}

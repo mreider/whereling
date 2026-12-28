@@ -404,3 +404,849 @@ disputed: SD = It lives near the southern border, but we could not confirm that 
 story: The shoebill can stay so still that people call it statue-like. It lives in swamps full of papyrus. {statue-like ++ papyrus}
 fact: It hunts big fish, such as lungfish, 60 to 80 cm long. {fish around 60–80 cm}
 alt: A gray bird with a huge bill
+
+@ african-elephant | African elephants | Loxodonta | Where do African elephants live wild? | Zoos don't count
+rule: Either kind of African elephant, savanna or forest, living wild today.
+data: mdd Loxodonta
+wiki: African elephant, African bush elephant, African forest elephant
+1: KE TZ BW ZA
+2: *
+3: ML = Some of them live in desert and near-desert. {In Mali and Namibia, it also inhabits desert}
+3: ER = A small group lives far to the north of most others. {data}
+4: SN = Only a few remain, at the far west of the range. {data}
+4: GW = Now and then a few are found here, at the far west of the range. {data}
+disputed: SO = The animals living here are thought to have died out. {Somalia went locally extinct}
+story: There are two kinds of African elephant. The forest elephant is smaller, and its tusks are straighter. {smaller African forest elephant ++ straight, down-pointing tusks}
+fact: The largest bull ever recorded stood almost 4 meters tall and weighed about 10 tonnes. {3\.96 m at the shoulder ++ 10\.4 t}
+alt: An African elephant with wide ears
+
+@ zebra | Zebras | Equus | Where do zebras live wild? | Zoos don't count
+rule: Any of the three kinds of zebra, living wild today in its natural range.
+data: mdd Equus_quagga, Equus_zebra, Equus_grevyi
+wiki: Zebra, Plains zebra
+1: KE TZ ZA
+2: *
+3: ET = The rare Grevy's zebra lives here, as well as the plains zebra. {southern Ethiopia}
+3: SS = This is about as far north as plains zebras live. {from South Sudan and southern Ethiopia}
+3: AO = Zebras live in the south of the country. {data}
+out: US = A herd runs free in California, but people brought it there. {San Simeon, California}
+story: There are three kinds: the plains zebra, the mountain zebra and Grevy's zebra. {Grévy ++ mountain zebra}
+fact: No two zebras have the same stripes. {unique to each individual}
+alt: A zebra
+
+@ white-rhino | White rhinoceros | Ceratotherium simum | Where do white rhinos live wild? | Zoos don't count
+rule: Living wild or guarded in reserves today. Herds that people brought back count.
+data: mdd Ceratotherium_simum
+wiki: White rhinoceros
+1: ZA
+2: KE NA ZW BW
+3: UG = It is one of only five countries that hold almost all white rhinos. {five countries \(South Africa, Namibia, Zimbabwe, Kenya, and Uganda\)}
+3: ZM SZ MZ = People brought them back here. {data}
+disputed: CD = The last northern white rhinos lived in Garamba, and have not been seen for years. {Garamba National Park}
+disputed: SS = Northern white rhinos once lived here. None are known to be left. {data}
+story: The northern white rhino is almost gone. The last male, called Sudan, died in 2018, and only two females are left. {died in Kenya in March 2018 ++ only two confirmed left}
+fact: A white rhino can run at about 64 km an hour for a short time. {run up to 40 mph}
+alt: A white rhinoceros
+
+@ black-rhino | Black rhinoceros | Diceros bicornis | Where do black rhinos live wild? | Zoos don't count
+rule: Living wild or guarded in reserves today. Herds that people brought back count.
+data: mdd Diceros_bicornis
+wiki: Black rhinoceros
+1: ZA KE NA
+2: TZ ZW
+3: MW = It died out here in 1990, and came back in 1993. {reintroduced to Malawi since 1993}
+3: RW = Eighteen were moved here from South Africa in 2017. {18 eastern black rhinos were translocated}
+3: BW ZM SZ = Few live here now. {data}
+3: MZ AO = Very few are left. {data}
+out: TD = It was wiped out here in the 1970s. {wiped out from Chad in the 1970s}
+story: One kind, the western black rhino, was declared extinct in 2011. {declared extinct by the International Union .{0,60}in 2011}
+fact: A black rhino runs on its toes, at up to 55 km an hour. {55 km/h running on their toes}
+alt: A black rhinoceros in dry grass
+
+@ leopard | Leopard | Panthera pardus | Where do leopards live wild? | Zoos don't count
+rule: Living wild today, even if only a few remain. Snow leopards and clouded leopards are different animals.
+data: mdd Panthera_pardus
+wiki: Leopard, Arabian leopard
+1: KE TZ ZA IN
+2: *
+3: RU = The Amur leopard, one of the rarest cats, lives in the far east. {Amur leopard}
+3: LK = The island has its own kind of leopard. {Sri Lankan leopard}
+3: IR TR = Persian leopards live in the mountains. {data}
+disputed: EG = One killed here in 2014 was the first seen in the area for 65 years. {first sighting of a leopard in this area in 65 years}
+disputed: SA = It may have died out here. {possibly extinct in Saudi Arabia}
+disputed: AE = It is thought to have died out here. {extinct in Egypt.s Sinai Peninsula, Israel, Palestine, Jordan and United Arab Emirates}
+disputed: LA = One source says it has died out here, another recorded it. {locally extinct in Hong Kong, Singapore, Laos and Vietnam}
+4: AM AZ = A few Persian leopards live in the Caucasus mountains. {data}
+4: OM YE = Only about 100 Arabian leopards are left, all in these two countries. {100–120 individuals in Oman and Yemen}
+story: Leopards can live almost anywhere, from rainforest to dry plains and mountains. {ranging from rainforest to steppe, including arid and montane areas}
+fact: Black panthers are not a separate animal. In Africa and Asia, they are dark leopards. {melanis}
+alt: A leopard resting on a branch
+
+@ cougar | Cougar | Puma concolor | Where do cougars live wild? | Zoos don't count
+rule: Living wild today. The cougar, the puma and the mountain lion are the same animal.
+data: mdd Puma_concolor
+wiki: Cougar
+1: US CA
+2: *
+3: FR = French Guiana is part of France. {data}
+3: SV = It was found in Montecristo National Park. {In El Salvador, it was recorded}
+disputed: UY = The mammal database is not certain that it still lives here. {data}
+story: Its range runs from the Yukon in Canada to the southern Andes in Chile. No other wild land mammal in the Americas spreads so far. {most extensive range of any wild land animal in the Americas}
+fact: Puma, mountain lion, panther and catamount are all names for the same cat. {puma, mountain lion, catamount and panther}
+alt: A cougar
+
+@ gray-wolf | Gray wolf | Canis lupus | Where do gray wolves live wild? | Dogs and zoos don't count
+rule: Living wild today, even if only a few remain.
+data: mdd Canis_lupus
+wiki: Wolf, List of grey wolf populations by country
+1: US CA RU
+2: *
+3: BE NL DK LU = Wolves were gone for a long time, and have come back by themselves. {data}
+3: SA AE OM YE = Small desert wolves live in Arabia. {inhabit the Arabian Peninsula}
+3: IN = One kind lives on the dry plains, another in the Himalayas. {Himalayan wolf and the Indian plains wolf}
+4: MX = They were wiped out here, then people set some free again. {data}
+disputed: QA = One source lists it here, but we could not confirm it. {data}
+out: JP = It is completely extinct here. {completely extinct in the British Isles and Japan}
+out: GB = It is completely extinct here. {completely extinct in the British Isles and Japan}
+story: The wolf is the largest wild member of the dog family, and there are thought to be about 300,000 in the wild. {estimated to be 300,000}
+fact: The largest wolf packs known had up to 42 wolves. {up to 42 wolves}
+alt: A gray wolf
+
+@ brown-bear | Brown bear | Ursus arctos | Where do brown bears live wild? | Zoos don't count
+rule: Living wild today, even if only a few remain. The grizzly is a brown bear.
+data: mdd Ursus_arctos
+wiki: Brown bear
+1: US CA RU
+2: *
+3: JP = They live on the northern island of Hokkaido. {Hokkaido}
+3: ES FR = A few dozen live in the Pyrenees mountains. {Pyrenees}
+3: IT = About 50 live in the mountains of central Italy. {population of (?:only )?(?:about|just) 50 bears}
+4: NP IN PK = The rare Himalayan brown bear lives high in the mountains. {Himalayan brown bear}
+4: IQ SY = A few still live in the mountains of the Middle East. {data}
+story: Russia has the most, with about 130,000. The United States and Canada come next. {Russia with 130,000}
+fact: Brown bears look fierce, but plants make up most of their diet. {90% of its diet from plants}
+alt: A brown bear
+
+@ sloth-bear | Sloth bear | Melursus ursinus | Where do sloth bears live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Melursus_ursinus
+wiki: Sloth bear
+1: IN
+2: LK NP
+3: BT = Only in the warmer south. {temperate climatic zones of Bhutan|Bhutan}
+out: BD = It has died out here. {regionally extinct in Bangladesh}
+story: It eats fruit, ants and termites, and lives only in and around India. {feeds on fruits, ants and termites}
+fact: A sloth bear can smell grubs almost a meter under the ground. {detect grubs 3 ft below ground}
+alt: A shaggy black sloth bear on a road
+
+@ sun-bear | Sun bear | Helarctos malayanus | Where do sun bears live wild? | Zoos don't count
+rule: Living wild today, even if only a few remain.
+data: mdd Helarctos_malayanus
+wiki: Sun bear
+1: MY ID
+2: TH VN KH LA MM
+3: BN = A small country on Borneo, where the smallest sun bears live. {occurs only in Borneo}
+3: IN = Only in the forests of the northeast. {montane areas in northeast India}
+4: BD = This is the western edge of its range. {Bangladesh}
+4: CN = It was only confirmed here in 2017, in Yunnan. {presence in China was confirmed in 2017}
+out: SG = It is extinct here. {extinct in Singapore}
+story: It is the smallest bear, and spends much of its time in trees. {smallest}
+fact: Sun bears sunbathe and sleep in trees, up to 7 meters above the ground. {sleeps in trees 2–7 m}
+alt: A small black sun bear
+
+@ spectacled-bear | Spectacled bear | Tremarctos ornatus | Where do spectacled bears live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Tremarctos_ornatus
+wiki: Spectacled bear
+1: PE EC
+2: CO BO
+3: VE = This is the northern end of its range. {found in Venezuela}
+disputed: AR = Some live near the border with Bolivia, but sources do not agree on how settled they are. {northwestern Argentina}
+disputed: PA = A few wander in from Colombia. {spilling-over into eastern Panama}
+story: It is the only bear that comes from South America, and the last of the short-faced bears. {last remaining short-faced bear}
+fact: Paddington Bear, from the children's books, is a spectacled bear from Peru. {Paddington Bear is a spectacled bear from Peru}
+alt: A black bear with pale marks on its face, standing up
+
+@ clouded-leopard | Clouded leopard | Neofelis | Where do clouded leopards live wild? | Zoos don't count
+rule: Either kind of clouded leopard, living wild today.
+data: mdd Neofelis
+wiki: Clouded leopard, Sunda clouded leopard
+1: ID MY TH
+2: *
+3: NP = This is the western end of its range. {specimen from Nepal|Nepal}
+3: BD = It was recorded in the hills of the southeast in 2016. {Chittagong Hill Tracts in 2016}
+disputed: VN = It may have died out here. {possibly also in Hainan Island and Vietnam}
+out: TW = It has died out here. The last confirmed record is from 1989. {Formosan clouded leopard dates to 1989}
+out: SG = It has died out here. {locally extinct in Singapore}
+story: There are two kinds. One lives on the mainland of Asia, the other only on Borneo and Sumatra. {restricted to the islands of Borneo and Sumatra}
+fact: It can climb down a tree trunk head first. {down vertical tree trunks head first}
+alt: A clouded leopard with cloud-shaped spots
+
+@ caracal | Caracal | Caracal caracal | Where do caracals live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Caracal_caracal
+wiki: Caracal
+1: ZA KE
+2: *
+3: IN = Only a few places in the dry northwest. {Sariska Tiger Reserve and Ranthambhore}
+3: TR = They live in the southwest. {provinces of Antalya and Muğla}
+4: AE = One was photographed in 2019, the first record in the area since the 1980s. {first such record since the mid-1980s}
+4: UZ = Only in the deserts. {desert regions of the Ustyurt Plateau}
+disputed: KW = One source lists it here, but we could not confirm it. {data}
+disputed: LB = One source lists it here, but we could not confirm it. {data}
+story: Its name comes from Turkish words that mean "black ear". {black ear}
+fact: A caracal can leap more than 3 meters into the air to catch a bird. {leap more than 3 m in the air}
+alt: A caracal with long black ear tufts
+
+@ serval | Serval | Leptailurus serval | Where do servals live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Leptailurus_serval
+wiki: Serval
+1: KE TZ ZA
+2: *
+3: MA = A few live north of the Sahara, far from the rest. {in North Africa, the serval is known only from Morocco}
+4: TN = People set some free here, after the serval had gone. {reintroduced in Tunisia}
+disputed: DZ = It is feared to be extinct here. {feared to be extinct in Algeria}
+story: A serval finds mice by sound, then leaps high and lands on them. {using its hearing to locate prey ++ leaps over 2 m}
+fact: For its size, the serval has the longest legs of any cat. {longest legs of any cat relative to its body size}
+alt: A serval with large ears and black spots
+
+@ ocelot | Ocelot | Leopardus pardalis | Where do ocelots live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Leopardus_pardalis
+wiki: Ocelot
+1: BR MX
+2: *
+3: US = A few live in the far south, in Texas and Arizona. {southwestern United States}
+3: FR = French Guiana is part of France. {data}
+4: TT = It lives on the island of Trinidad. {islands of Trinidad and Margarita}
+story: It mostly hunts small animals of less than 1 kg, such as mice. {weigh less than 1 kg}
+fact: Every ocelot has its own coat pattern, like a fingerprint. {unique color pattern}
+alt: An ocelot with dark spots and stripes
+
+@ eurasian-lynx | Eurasian lynx | Lynx lynx | Where do Eurasian lynx live wild? | Other lynx don't count
+rule: The Eurasian lynx, living wild today. The Iberian, Canada and bobcat kinds do not count.
+data: mdd Lynx_lynx
+wiki: Eurasian lynx
+1: RU SE NO FI
+2: *
+3: DE CH FR = It had been wiped out here, and people brought it back. {data}
+3: CN = Some live in Tibet. {China \(Tibet\)}
+4: IN NP PK = It lives high in the northern mountains. {Northern \[*South Asia}
+4: IQ = It lives in the northern mountains. {data}
+disputed: IT = A few are seen in the north, but sources do not agree on how settled they are. {Northern Italy}
+story: It is the largest of the four kinds of lynx. Its favorite food is roe deer. {largest of the four lynx species ++ roe deer appear to be the preferred prey}
+fact: It lives as high as 5,500 meters above the sea. {elevation of 5500 m}
+alt: A lynx walking through grass
+
+@ fennec-fox | Fennec fox | Vulpes zerda | Where do fennec foxes live wild? | Pets don't count
+rule: Living wild today, in its natural range.
+data: mdd Vulpes_zerda
+wiki: Fennec fox
+1: EG MA DZ
+2: TN LY
+3: MR SD = It lives across the whole width of the Sahara. {from Morocco and Mauritania to northern Sudan}
+3: ML NE TD = It lives along the southern side of the Sahara. {data}
+story: It is the smallest fox. Its big ears let out heat, and hear prey moving under the sand. {smallest fox species ++ dissipate heat and listen for underground prey}
+fact: Fennec foxes dig big dens, with up to 15 ways in. {up to 15 different entrances}
+alt: A small fennec fox with huge ears
+
+@ arctic-fox | Arctic fox | Vulpes lagopus | Where do Arctic foxes live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Vulpes_lagopus
+wiki: Arctic fox
+1: CA RU US
+2: NO IS
+3: SE FI = Very few are left here. {threatened population is the one in Fennoscandia}
+3: DK = Greenland is part of the Kingdom of Denmark. {data}
+story: It is made for the cold: its winter coat is twice as long as its summer coat, and white as snow. {winter coat is twice the length ++ camouflage against snow}
+fact: The Arctic fox is the only land mammal that reached Iceland without people. {only land mammal native to Iceland}
+alt: A white Arctic fox
+
+@ dhole | Dhole | Cuon alpinus | Where do dholes live wild? | Zoos don't count
+rule: Living wild today, even if only a few remain. The dhole is also called the Asian wild dog.
+data: mdd Cuon_alpinus
+wiki: Dhole
+1: IN
+2: TH ID
+3: * = Only a few are left here. {data}
+disputed: VN = The mammal database is not certain that any are left. {data}
+disputed: PK = The mammal database is not certain that any are left. {data}
+disputed: RU = There are claims from the last few years, but none is certain. {claimed to have been shot in 2013}
+out: MN = It is thought to have died out here. {Mongolia, Tajikistan and Uzbekistan, though it is now considered to be extinct}
+story: Fewer than 2,500 adults are thought to be left in the wild. {fewer than 2,500 mature individuals}
+fact: Dholes whistle to each other. Another name for them is whistling dog. {whistling dog ++ produce whistles}
+alt: A red-brown dhole
+
+@ wild-dog | African wild dog | Lycaon pictus | Where do African wild dogs live wild? | Zoos don't count
+rule: Living wild today, even if only a few remain.
+data: mdd Lycaon_pictus
+wiki: African wild dog
+1: ZA BW TZ
+2: KE ZW ZM NA MZ
+3: * = Only a few are left here. {data}
+4: SN = It is one of the last places for them in West Africa. {other parts of Senegal}
+disputed: UG = The mammal database is not certain that any are left. {data}
+story: They live in packs. A mother keeps the rest of the pack away from her pups until they can eat solid food. {drives away pack members approaching the pups}
+fact: They are among the best hunters of all. More than 60 percent of their chases end in a kill. {more than 60% of their chases end in a kill}
+alt: An African wild dog with a patchy coat and round ears
+
+@ maned-wolf | Maned wolf | Chrysocyon brachyurus | Where do maned wolves live wild? | Zoos don't count
+rule: Living wild today, even if only a few remain.
+data: mdd Chrysocyon_brachyurus
+wiki: Maned wolf
+1: BR
+2: AR PY BO
+3: PE = Only in one corner of the far southeast. {far southeastern Peru}
+4: UY = It is very rare here, and may be gone. {very rare in Uruguay}
+story: It looks like a fox on stilts, but it is neither a fox nor a wolf. It has no close living relatives. {only species in the genus Chrysocyon}
+fact: Its scent is so like cannabis that police once searched a zoo for smokers. {police on a hunt for cannabis smokers}
+alt: A long-legged red maned wolf
+
+@ giant-otter | Giant otter | Pteronura brasiliensis | Where do giant otters live wild? | Zoos don't count
+rule: Living wild today, even if only a few remain.
+data: mdd Pteronura_brasiliensis
+wiki: Giant otter
+1: BR PE
+2: BO CO EC VE
+3: GY SR = The rivers here are among its best homes. {importance of Suriname and the other Guianas}
+3: FR = French Guiana is part of France. {data}
+4: PY = Very few are left. {data}
+disputed: AR = Its presence is uncertain. {presence in Argentina and Uruguay uncertain}
+disputed: UY = Its presence is uncertain. {presence in Argentina and Uruguay uncertain}
+story: It lives in family groups of three to eight. Hunters took it for its soft fur, and fewer than 5,000 may be left. {three to eight members ++ velvety pelt ++ below 5,000}
+fact: It is the longest member of the weasel family. {longest member of the weasel family}
+alt: A giant otter
+
+@ honey-badger | Honey badger | Mellivora capensis | Where do honey badgers live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Mellivora_capensis
+wiki: Honey badger
+1: ZA KE
+2: *
+3: IN NP = It lives here as well as in Africa. {Indian Peninsula}
+3: MA = It has been found high in the Atlas Mountains. {Moroccan High Atlas}
+4: KZ UZ TM = It lives in the dry lands of Central Asia too. {Western Asia to Turkmenistan}
+story: Its skin is so loose and tough that it can twist around and bite whatever holds it. {remarkably loose skin}
+fact: A honey badger will raid beehives for honey and bee grubs. {beehives|honeybee|bee larvae}
+alt: A honey badger with a pale back
+
+@ pangolins | Pangolins | Manidae | Where do pangolins live wild? | Captive ones don't count
+rule: Any of the eight kinds of pangolin, living wild today.
+data: mdd Manidae
+wiki: Pangolin
+1: CN ZA ID
+2: *
+3: TW = It protects them well, and has more for its size than anywhere else. {highest population density of pangolins in the world}
+3: SG = A city-state, but about a thousand live there. {Population in Singapore is estimated to be 1,068}
+3: PK = The Indian pangolin lives here. {data}
+3: LK = The Indian pangolin lives here. {data}
+story: Pangolins are covered in hard scales. People buy the scales and meat, so more of them are smuggled than any other mammal. {most trafficked mammals in the world}
+fact: When scared, a pangolin rolls into a ball, with its hard scales on the outside. {ball}
+alt: A pangolin covered in scales
+
+@ nine-banded-armadillo | Nine-banded armadillo | Dasypus novemcinctus | Where do nine-banded armadillos live wild? | Zoos don't count
+rule: Living wild today. New studies split it into several very similar kinds, and all of them count.
+data: mdd Dasypus_novemcinctus, Dasypus_mexicanus, Dasypus_fenestratus, Dasypus_guianensis
+wiki: Nine-banded armadillo
+1: US MX BR
+2: *
+3: FR = French Guiana is part of France. {data}
+4: GD = It lives on this Caribbean island. {data}
+4: TT = It lives on this Caribbean island country. {data}
+story: When frightened, it jumps about a meter straight up. That is a bad idea in front of a car. {jump 3–4 ft straight in the air}
+fact: It has four young at a time, and all four are identical. {splits into four identical embryos}
+alt: An armadillo with bands around its middle
+
+@ three-toed-sloths | Three-toed sloths | Bradypus | Where do three-toed sloths live wild? | Two-toed ones don't count
+rule: Any kind of three-toed sloth, living wild today.
+data: mdd Bradypodidae
+wiki: Three-toed sloth, Brown-throated sloth, Pygmy three-toed sloth
+1: BR CR
+2: CO PA EC PE VE BO
+3: HN NI = This is the northern end of their range. {from Honduras in the north, through Nicaragua}
+3: GY SR = The pale-throated sloth lives here. {data}
+3: FR = French Guiana is part of France. {data}
+3: PY = A recent source lists them this far south. {Paraguay, Peru, and Venezuela}
+out: AR = They are believed to have died out here. {now believed to be extinct there}
+story: One kind, the pygmy sloth, lives on a single small island off Panama. {small island off the Caribbean coast of Panama}
+fact: Green algae grow in a sloth's fur, and the sloth eats some of them. {consume the algae growing on their fur}
+alt: A three-toed sloth in a tree
+
+@ tapirs | Tapirs | Tapirus | Where do tapirs live wild? | Zoos don't count
+rule: Any kind of tapir, living wild today.
+data: mdd Tapiridae
+wiki: Tapir, Malayan tapir, Baird's tapir, Lowland tapir
+1: BR MY
+2: *
+3: ID TH MM = One kind lives in Asia, half a world from the others. {Sumatra in Indonesia, Peninsular Malaysia, Myanmar, and Thailand}
+3: MX = This is the northern end of their range in the Americas. {data}
+3: FR = French Guiana is part of France. {data}
+disputed: IN = One was recorded in 2025, the first in modern times. {single tapir was recorded in Arunachal Pradesh in 2025}
+story: Tapirs look like pigs, but their closest relatives are horses and rhinos. {alongside equines and rhinoceroses}
+fact: Baby tapirs have stripes and spots, like a watermelon, whatever kind they are. {stripe}
+alt: A tapir with a short trunk
+
+@ wildebeest | Wildebeest | Connochaetes | Where do wildebeest live wild? | Zoos don't count
+rule: Either kind of wildebeest, black or blue, living wild today. Herds that people brought back count.
+data: mdd Connochaetes
+wiki: Wildebeest, Blue wildebeest
+1: TZ KE
+2: ZA BW ZM ZW
+3: AO MZ SZ = Its range reaches here too. {Mozambique, South Africa, Eswatini and Angola}
+3: NA = People brought the black wildebeest here, where it now does well. {introduced to Namibia, where it has become well established}
+4: LS = The black wildebeest was hunted out here, and people brought it back. {data}
+out: MW = It is extinct here. {extinct in Malawi}
+story: Great herds follow the rains across the plains, and graze where the grass is new. {annual pattern of rainfall and grass growth}
+fact: Dutch settlers gave it its name, because it looked like a wild ox to them. {resemble wild ox}
+alt: A wildebeest with curved horns
+
+@ impala | Impala | Aepyceros melampus | Where do impalas live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Aepyceros
+wiki: Impala
+1: ZA KE TZ
+2: BW ZW ZM MZ UG
+3: NA AO = The black-faced impala lives only in this corner of Africa. {black-faced impala is confined to southwestern Angola}
+3: RW MW SZ = A small country with a few wild herds. {data}
+4: CD = Only in the far southeast. {data}
+disputed: GA = People brought some to reserves here, far outside its range. {introduced in protected areas in Gabon}
+out: BI = It has disappeared from here. {disappeared from a few places, such as Burundi}
+story: Only the males have horns, which can grow longer than 90 cm. {45–92 cm long}
+fact: An impala can jump 3 meters high and 10 meters far. {jump up to 3 m ++ up to 10 m}
+alt: An impala with long curved horns
+
+@ saiga | Saiga | Saiga tatarica | Where do saiga antelopes live wild? | Zoos don't count
+rule: Living wild today, including places it visits every year.
+data: mdd Saiga_tatarica
+wiki: Saiga antelope
+1: KZ
+2: RU MN
+3: UZ = Herds come from Kazakhstan for the winter. {migrates south to Uzbekistan}
+4: TM = Some herds come here, but not every winter. {occasionally to Turkmenistan in winter}
+out: UA = It was wiped out here in the 18th century. {Ukraine were driven to extirpation in the 18th century}
+story: In 2015 an illness killed more than 120,000 in a few weeks. By 2025 Kazakhstan had about 3.9 million. {more than 120,000 saigas had been confirmed dead ++ reached 3\.9 million}
+fact: In the Ice Age, saigas lived from Britain all the way to Alaska and Canada. {British Isles through Central Asia and the Bering Strait into Alaska}
+alt: The face of a saiga, with its big, soft nose
+
+@ chamois | Chamois | Rupicapra | Where do chamois live wild? | Zoos don't count
+rule: Either kind of chamois, living wild today. Places where people brought it count.
+data: mdd Rupicapra
+wiki: Chamois, Pyrenean chamois
+1: CH AT FR IT
+2: ES DE SI RO SK
+2: *
+3: PL = Only in the Tatra mountains. {Poland \(Tatras\)}
+3: TR = It has its own kind of chamois. {Anatolian chamois or Turkish chamois}
+3: GE AZ RU = It lives in the Caucasus mountains. {data}
+4: NZ = People brought it to the South Island. {introduced to the South Island of New Zealand}
+story: It is a goat-antelope, and lives on steep mountain slopes. {goat-antelope}
+fact: The soft leather used to polish cars and windows is named after it. {Chamois leather}
+alt: A chamois with short hooked horns
+
+@ gaur | Gaur | Bos gaurus | Where do gaurs live wild? | Farm cattle don't count
+rule: Living wild today, even if only a few remain. The gaur is also called the Indian bison.
+data: mdd Bos_gaurus
+wiki: Gaur
+1: IN
+2: TH MY MM NP
+3: BT = It lives along the southern foothills. {southern foothill zone}
+3: KH LA VN = Few are left here. {data}
+3: CN = Only in Yunnan and southeastern Tibet. {heavily fragmented populations in Yunnan}
+disputed: BD = A few are said to live in the hills of the southeast. {a few gaur occur in the Chittagong Hill Tracts}
+story: In one forest in Cambodia, about 500 gaurs were counted in 2010. Ten years later only 33 were met. {only 33 individuals were encountered in 2020}
+fact: The gaur is the largest wild cattle in the world. {largest living bovid}
+alt: A gaur, a huge dark wild ox
+
+@ guanaco | Guanaco | Lama guanicoe | Where do guanacos live wild? | Farmed ones don't count
+rule: Living wild today, including places where people set them free.
+data: mdd Lama_guanicoe
+wiki: Guanaco
+1: AR CL
+2: PE BO
+3: PY = Only a small group lives here. {small population in Paraguay}
+4: GB = About 400 live on one of the Falkland Islands, where people brought them. {Staats Island in the Falkland Islands}
+story: The llama was bred from the guanaco. {domestic descendant, the llama}
+fact: A young guanaco is called a chulengo. {called chulengos}
+alt: A guanaco
+
+@ vicuna | Vicuña | Lama vicugna | Where do vicuñas live wild? | Farmed ones don't count
+rule: Living wild today, including places where people set them free.
+data: mdd Lama_vicugna
+wiki: Vicuña
+1: PE BO
+2: AR CL
+3: EC = People brought a small herd to the center of the country. {introduced population lives in central Ecuador}
+story: In 1974 only about 6,000 were left. With protection, hundreds of thousands live in the Andes again. {Only about 6,000 animals were left ++ (?:350,000|\d{3},000)}
+fact: Vicuña wool is some of the finest and costliest. Each animal can only be shorn every three years. {shorn every three years}
+alt: A slender vicuña
+
+@ gibbons | Gibbons | Hylobatidae | Where do gibbons live wild? | Zoos don't count
+rule: Any kind of gibbon, living wild today.
+data: mdd Hylobatidae
+wiki: Gibbon
+1: ID MY TH
+2: VN KH LA MM
+3: CN = A few of the rarest gibbons live in the far south. {data}
+3: IN = The hoolock gibbon lives in the northeast. {Northeast India}
+3: BD = The hoolock gibbon lives in the east. {eastern Bangladesh}
+3: BN = A small country on Borneo, with its own gibbons. {data}
+story: Gibbons are apes, not monkeys. Pairs sing duets that can be heard 1 km away. {lesser apes ++ distances up to 1 km, consists of a duet}
+fact: A gibbon can swing through the trees at up to 55 km an hour. {as fast as 55 km/h}
+alt: Two gibbons sitting in a tree
+
+@ baboons | Baboons | Papio | Where do baboons live wild? | Zoos don't count
+rule: Any of the six kinds of baboon, living wild today.
+data: mdd Papio
+wiki: Baboon, Hamadryas baboon
+1: ZA KE TZ
+2: *
+3: SA YE = The hamadryas baboon lives in the mountains by the Red Sea. {both Yemen and Saudi Arabia}
+4: MR = Some live here, at the edge of the Sahara. {data}
+out: EG = The ancient Egyptians held it sacred, but it has died out here. {sacred animal to the ancient Egyptians ++ locally extinct in Egypt}
+story: Baboons live in troops and will eat almost anything. In South Africa some break into homes and cars for food. {break into homes and cars}
+fact: The biggest baboons weigh 40 kg, almost three times as much as the smallest kind. {weighs only 14 kg ++ weighs 40 kg}
+alt: A baboon
+
+@ howler-monkeys | Howler monkeys | Alouatta | Where do howler monkeys live wild? | Zoos don't count
+rule: Any kind of howler monkey, living wild today.
+data: mdd Alouatta
+wiki: Howler monkey, Mantled howler
+1: BR CR
+2: *
+3: MX = They live in the far south, such as in Veracruz. {Los Tuxtlas Biosphere Reserve in Veracruz}
+3: TT = They live on the island of Trinidad. {data}
+3: FR = French Guiana is part of France. {data}
+disputed: UY = The mammal database is not certain that they live here. {data}
+story: They are named for their loud howls. They eat mainly leaves, but not too many of one kind, as some are poisonous. {famous for their howls|howls ++ toxins that can poison them}
+fact: They can smell ripe fruit and nuts from up to 2 kilometers away. {smell out food \(primarily fruit and nuts\) up to 2 km}
+alt: A dark howler monkey in a tree
+
+@ mandrill | Mandrill | Mandrillus sphinx | Where do mandrills live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Mandrillus_sphinx
+wiki: Mandrill
+1: GA CM
+2: CG
+3: GQ = Only on the mainland, and fewer than before. {habitat has declined in Cameroon and Equatorial Guinea}
+story: Mandrills live in huge groups. In Gabon, one had 845 animals. {as large as 845}
+fact: The mandrill is the largest monkey in the world. {largest monkey}
+alt: A mandrill's face, with a red nose and blue cheeks
+
+@ eurasian-beaver | Eurasian beaver | Castor fiber | Where do Eurasian beavers live wild? | American ones don't count
+rule: The Eurasian beaver, living wild today. Places where people brought it back count.
+data: mdd Castor_fiber
+wiki: Eurasian beaver
+1: RU NO SE DE PL
+2: *
+3: GB = People brought it back to Scotland and England. {England ++ Scotland}
+3: ES = It lives along the Ebro river, after 18 were set free without permission in 2003. {In 2003, 18 beavers were unofficially released}
+4: MN CN = This is the far eastern edge of its range. {Russia through China and Mongolia}
+story: It was hunted for fur and scent. By about 1900 only 1,200 were left, in eight places. {only about 1,200 beavers in eight relict populations}
+fact: About 83 percent of all Eurasian beavers live in what used to be the Soviet Union. {About 83% of Eurasian beavers}
+alt: A Eurasian beaver
+
+@ crested-porcupine | Crested porcupine | Hystrix cristata | Where do crested porcupines live wild? | Zoos don't count
+rule: Living wild today. Other kinds of porcupine do not count.
+data: mdd Hystrix_cristata
+wiki: Crested porcupine
+1: KE TZ
+2: *
+3: MA TN DZ = It lives along the Mediterranean too. {Morocco, Algeria, and Tunisia}
+4: IT = It lives on the mainland and in Sicily. {mainland Italy and the island of Sicily}
+out: EG = It is locally extinct here. {locally extinct in Egypt}
+story: Its strongest quills are about 35 cm long, and come off easily. It uses them to defend itself. {35 cm in length ++ not firmly attached}
+fact: It is the only porcupine found in Europe. {only species of porcupine found in Europe}
+alt: A porcupine with long black and white quills
+
+@ naked-mole-rat | Naked mole-rat | Heterocephalus glaber | Where do naked mole-rats live wild? | Labs and zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Heterocephalus
+wiki: Naked mole-rat
+1: KE ET
+2: SO
+3: DJ = A small country at the north end of its range. {data}
+story: They live a bit like ants: only a few have young, and the others work for the group. {eusociality, a complex social structure}
+fact: A naked mole-rat can live for about 30 years. A mouse lives for about 3. {120, 30 and 3 years}
+alt: A pink, wrinkled naked mole-rat
+
+@ warthog | Warthogs | Phacochoerus | Where do warthogs live wild? | Zoos don't count
+rule: Either kind of warthog, common or desert, living wild today in its natural range.
+data: mdd Phacochoerus
+wiki: Common warthog, Desert warthog
+1: KE TZ ZA
+2: *
+3: MR = This is the edge of the Sahara. {data}
+3: SO = The desert warthog lives here. {western Somalia}
+out: US = Some escaped from ranches in Texas, but that is not their natural range. {southern Texas}
+story: Warthogs often bend their front feet back and shuffle around as they eat. {bend their front feet backwards}
+fact: Warthogs sleep in old aardvark burrows. They go in backward, so their tusks face the way out. {abandoned burrows of aardvarks ++ reverses into burrows}
+alt: A warthog with curved tusks
+
+@ manatees | Manatees | Trichechus | Where do manatees live wild? | Zoos don't count
+rule: Any of the three kinds of manatee, living wild today.
+data: mdd Trichechidae
+wiki: Manatee, African manatee, West Indian manatee
+1: US MX BR
+2: BZ CR CU PA NI HN GT CO VE
+2: *
+3: GB NL = A few reach the country's islands in the Caribbean. {data}
+3: SN GM GH NG CI = One kind lives along the coast of West Africa, from Senegal to Angola. {from Senegal to Angola}
+4: ML NE TD = They swim up the great rivers, very far from the sea. {data}
+disputed: HT = The mammal database is not certain that they still live here. {data}
+story: Many manatees carry scars from boat propellers. {scars on them from propeller blades}
+fact: Manatees are related to elephants. {elephant}
+alt: A manatee under water
+
+@ vampire-bat | Common vampire bat | Desmodus rotundus | Where do common vampire bats live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Desmodus_rotundus
+wiki: Common vampire bat
+1: MX BR
+2: *
+3: CL UY = This is the southern end of its range. {Uruguay, northern Argentina, and central Chile}
+3: FR = French Guiana is part of France. {data}
+4: TT = Trinidad is the only Caribbean island where it lives. {only found on Trinidad}
+disputed: US = Its fossils are known from Florida, but it does not live here today. {Fossils of this species have been found in Florida}
+story: It lands near a sleeping animal, makes a tiny cut and laps up the blood. {while they are sleeping ++ blood}
+fact: Vampire bats share meals. A bat that has fed will give blood to a hungry one. {food sharing}
+alt: A common vampire bat
+
+@ flying-foxes | Flying foxes | Pteropus | Where do flying foxes live wild? | Other bats don't count
+rule: Any of the big fruit bats of the group Pteropus, living wild today.
+data: mdd Pteropus
+wiki: Pteropus
+1: AU ID IN
+2: PH TH MY BD LK VN MM
+2: *
+3: JP = They live on its southern islands. {Several flying fox species occur in Japan}
+3: MG MU SC = They live on islands in the Indian Ocean. {data}
+4: TZ = They live on islands off the coast, but not on the mainland. {data}
+4: US = They live on Pacific islands such as Guam, not on the American mainland. {Despite not occurring in the continental United States}
+4: FR = They live on French islands far from Europe. {data}
+disputed: CN = The mammal database is not certain that they live here. {data}
+story: There are about 60 kinds. Unlike most bats they cannot find their way by echo, and use sharp eyes instead. {at least 60 extant species ++ cannot echolocate}
+fact: The largest flying fox has a wingspan of up to 1.5 meters. {wingspan is up to 1\.5 m}
+alt: A flying fox hanging upside down in a tree
+
+@ pygmy-hippo | Pygmy hippopotamus | Choeropsis liberiensis | Where do pygmy hippos live wild? | Zoos don't count
+rule: Living wild today, even if only a few remain.
+data: mdd Choeropsis_liberiensis
+wiki: Pygmy hippopotamus
+1: LR
+2: CI
+3: SL GN = Small numbers live in the forests here. {data}
+out: NG = A kind that lived here is thought to be extinct. {Heslop}
+story: It is shy and comes out at night. In 2024 one in a zoo in Thailand, Moo Deng, became famous online. {reclusive and nocturnal ++ Moo Deng}
+fact: A pygmy hippo weighs less than a quarter as much as a common hippo. {weighs less than 1/4 as much}
+alt: A hippo skull with a short snout
+
+@ sable-antelope | Sable antelope | Hippotragus niger | Where do sable antelopes live wild? | Zoos don't count
+rule: Living wild today, in its natural range.
+data: mdd Hippotragus_niger
+wiki: Sable antelope
+1: ZA ZW
+2: ZM BW TZ MZ
+3: MW NA KE = Its range only just reaches here. {data}
+3: AO = The giant sable lives only here, far from the others. {separated population in Angola}
+4: CD = Only in the far southeast. {data}
+story: Males turn black after three years. Females and young are brown. {males begin darkening and turn black after three years}
+fact: Males fight on their knees, horn against horn. {drop to their knees and use their horns}
+alt: A black sable antelope with long curved horns, lying down
+
+@ ibex | Ibex | Capra | Where do ibexes live wild? | Wild goats don't count
+rule: The Alpine, Iberian, Nubian and Siberian ibex, living wild today.
+data: mdd Capra_ibex, Capra_pyrenaica, Capra_nubiana, Capra_sibirica
+wiki: Alpine ibex, Nubian ibex, Siberian ibex
+1: CH IT FR ES
+2: AT DE IL JO EG
+2: *
+3: PT = The Iberian ibex came back here from Spain. {data}
+3: SD OM YE SA = The Nubian ibex lives in the desert mountains. {data}
+3: MN KZ KG TJ = The Siberian ibex lives in the high mountains. {Mongolia}
+4: LI = One of the smallest countries in the world, high in the Alps. {Liechtenstein}
+disputed: SY = It may have died out here. {data}
+disputed: ER = The mammal database is not certain that it lives here. {data}
+disputed: ET = The mammal database is not certain that it lives here. {data}
+story: By the 19th century, hunters had killed almost every Alpine ibex. All those alive today come from fewer than 100 in one Italian park. {fewer than 100 individuals, all living in Gran Paradiso}
+fact: Ibexes climb the steep wall of an Italian dam to lick salt from it. {Cingino Dam}
+alt: An ibex with long ridged horns
+
+@ echidnas | Echidnas | Tachyglossidae | Where do echidnas live wild? | Zoos don't count
+rule: Any kind of echidna, living wild today.
+data: mdd Tachyglossidae
+wiki: Echidna
+1: AU
+2: PG
+3: ID = They live in the Indonesian half of New Guinea. {data}
+story: Echidnas look like hedgehogs, but are closer to the platypus. {platypus}
+fact: Echidnas and the platypus are the only mammals alive that lay eggs. {monotremes ++ egg-laying mammals|lay eggs}
+alt: A spiny echidna with a long snout
+
+@ greater-flamingo | Greater flamingo | Phoenicopterus roseus | Where do greater flamingos live wild? | Zoo birds don't count
+rule: Seen wild every year today, breeding or not. Other kinds of flamingo do not count.
+data: gbif Phoenicopterus roseus
+wiki: Greater flamingo
+1: ES FR KE TZ
+2: IT GR TR EG TN MA DZ IN PT CY IL ZA NA BW IR SN MZ ET SA MR AO JO DJ YE ZW ZM MW GM GW
+3: AL HR SI BG ME = It has spread along the coasts and lakes of southeast Europe. {Albania.{0,200}Montenegro}
+3: AE OM KW QA BH = It lives on the hot, salty shores of the Gulf and Arabia. {Oman}
+3: LY UG MG = It feeds on salty lakes and shores here. {Kenya, Madagascar, Rwand}
+3: LK PK = Flocks come here from the north for the winter. {data}
+4: KZ = Thousands of pairs breed on a cold steppe lake, further north than any others. {several thousand pairs breed}
+4: DE = A few nest in the west, among birds that escaped. {Zwillbrocker Venn in western Germany}
+story: It eats by holding its head upside down and straining tiny food from the water. {shrimp|filter|suck}
+fact: The oldest known greater flamingo lived in a zoo in Australia, and was at least 83 years old. {83}
+alt: A pale pink flamingo by the water
+
+@ toco-toucan | Toco toucan | Ramphastos toco | Where do toco toucans live wild? | Other toucans don't count
+rule: The toco toucan, the one with the big orange beak, living wild today.
+data: gbif Ramphastos toco
+wiki: Toco toucan
+1: BR
+2: AR PY BO
+3: GY SR = A second group lives in the northeast, far from the rest. {found in the Guianas}
+3: FR = French Guiana is part of France, and the first one named came from there. {Cayenne, French Guiana}
+3: PE = Only in one corner of the far southeast. {Pampas del Heath in far southeastern Peru}
+4: UY = It was found here for the first time only a few years ago. {only been recorded from Uruguay recently}
+story: Most toucans live in deep rainforest. This one likes open woodland. {semi-open habitats}
+fact: It is the largest toucan of all. {largest toucan species}
+alt: A black and white toucan with a huge orange beak
+
+@ harpy-eagle | Harpy eagle | Harpia harpyja | Where do harpy eagles live wild? | Zoo birds don't count
+rule: Living wild today, even if only a few remain.
+data: gbif Harpia harpyja
+wiki: Harpy eagle
+1: BR PA
+2: PE CO EC VE GY BO
+3: AR = Only in the forests of the far northeast. {province of Misiones}
+3: SR = It lives in its untouched rainforest. {data}
+3: FR = French Guiana is part of France. {data}
+3: BZ = Birds raised by people have been set free here. {birds in Panama and Belize}
+3: CR = It is almost gone from here. {almost so from Costa Rica}
+3: MX = Only in the far south. {southern Mexico}
+out: SV = It has disappeared from here. {disappeared from El Salvador}
+story: It lives high in the rainforest, and hunts sloths and monkeys in the treetops. {sloth}
+fact: It has the largest claws of any eagle alive. {largest talons of any living eagle}
+alt: A harpy eagle with a double crest
+
+@ scarlet-macaw | Scarlet macaw | Ara macao | Where do scarlet macaws live wild? | Pets don't count
+rule: Living wild today, even if only a few remain.
+data: gbif Ara macao
+wiki: Scarlet macaw
+1: CR BR
+2: MX PE CO EC VE BO HN GT PA GY
+3: NI = Only small groups are left here. {Nicaragua}
+3: SR = It lives in the rainforest here. {data}
+3: FR = French Guiana is part of France. {data}
+3: BZ = A small group lives in the south. {Belize}
+3: TT = It lives on the island of Trinidad. {Caribbean island of Trinidad}
+out: US = A few escaped pets live in Florida, but it does not come from there. {data}
+disputed: SV = One source lists it here, but there are few or no sightings. {range extends from the Yucatán Peninsula .{0,120}El Salvador}
+story: It spends almost all its time high in the treetops, and is rarely seen on the ground. {rarely seen near or on the ground}
+fact: It is the national bird of Honduras. {national bird of Honduras}
+alt: Two red, yellow and blue macaws in a tree
+
+@ nile-crocodile | Nile crocodile | Crocodylus niloticus | Where do Nile crocodiles live wild? | Farmed ones don't count
+rule: Living wild today, in its natural range.
+data: gbif Crocodylus niloticus
+wiki: Nile crocodile, West African crocodile
+1: EG KE TZ ZA
+2: UG ZM ZW BW MZ NA SD ET MW CD CM
+2: AO RW BI SS SO GQ CG CF GA
+3: MG = The ones here have learned to live in caves. {remnant population of Nile crocodiles has adapted to living within caves}
+disputed: MR BJ GM SN = Crocodiles here are now seen as a separate kind, the West African crocodile. {West African crocodile}
+disputed: US = A few have been found loose in Florida. {how many Nile crocodiles are present in Florida}
+out: IL = It died out here in the last few centuries. {extinction of Nile crocodiles in the last few centuries in Syria, Israel and Tunisia}
+out: SY = It died out here in the last few centuries. {extinction of Nile crocodiles in the last few centuries in Syria, Israel and Tunisia}
+out: TN = It died out here in the last few centuries. {extinction of Nile crocodiles in the last few centuries in Syria, Israel and Tunisia}
+out: MA = It once lived this far north, but is gone. {historic range extended to the Mediterranean coast}
+story: It has 64 to 68 teeth. Its bite is very strong, but a person can hold its mouth shut, because the muscles that open it are weak. {64 to 68 sharply pointed ++ muscles responsible for opening the mouth are exceptionally weak}
+fact: It is the largest predator in Africa. {largest predator in Africa}
+alt: A Nile crocodile
+
+@ american-crocodile | American crocodile | Crocodylus acutus | Where do American crocodiles live wild? | Alligators don't count
+rule: The American crocodile, living wild today.
+data: gbif Crocodylus acutus
+wiki: American crocodile
+1: US MX
+2: CR CU BZ JM CO PA
+3: EC PE = Its range runs down the Pacific coast to here. {far south as Peru, Ecuador}
+3: NI VE = It lives in rivers and along the coast here. {Nicaragua}
+3: HN GT SV = It lives along the coast of Central America. {Mexico, Central America and South America}
+3: HT DO = A big group lives in the salty lakes on this island. {Etang Saumâtre in Haiti, and Lago Enriquillo}
+story: It can live in salt water, so it reached many islands in the Caribbean. {salt|saline}
+fact: South Florida is the only place where crocodiles and alligators live side by side. {only place in the world where alligators and crocodiles coexist}
+alt: An American crocodile
+
+@ gharial | Gharial | Gavialis gangeticus | Where do gharials live wild? | Zoos don't count
+rule: Living wild today, even if only a few remain.
+data: gbif Gavialis gangeticus
+wiki: Gharial
+1: IN
+2: NP
+3: BD = A few were recorded in its big rivers up to 2015. {recorded in Padma, Jamuna, Mahananda and Brahmaputra}
+4: PK = It was thought to be gone, but was seen again in Punjab in 2023. {In May 2023, sightings of the gharial were reported}
+out: MM = It is locally extinct here. {locally extinct in Bhutan and Myanmar}
+out: BT = It is locally extinct here. {locally extinct in Bhutan and Myanmar}
+story: It has lost 98 percent of the places where it once lived. {only 2% of its historical range}
+fact: Its long, thin snout holds 110 sharp teeth, just right for catching fish. {110 sharp, interlocking teeth}
+alt: A gharial with a very long, thin snout
+
+@ green-anaconda | Green anaconda | Eunectes murinus | Where do green anacondas live wild? | Zoos don't count
+rule: Living wild today. Scientists may split it into two kinds, and both count.
+data: gbif Eunectes murinus
+wiki: Green anaconda
+1: BR
+2: PE CO VE EC BO
+3: GY SR = It lives in the northeast of the continent too. {the Guianas}
+3: FR = French Guiana is part of France. {the Guianas}
+3: PY = This is the southern end of its range. {as far south as northern Paraguay}
+4: TT = It lives in a swamp on Trinidad, its only island home. {Nariva Swamp, Trinidad}
+story: It is not venomous. It squeezes its prey and swallows it whole. {non-venomous constrictor}
+fact: It is one of the longest and heaviest snakes alive. {one of the longest and heaviest extant snakes}
+alt: A thick, shiny snake coiled up under a tree
+
+@ poison-frogs | Poison dart frogs | Dendrobatidae | Where do poison dart frogs live wild? | Introduced ones don't count
+rule: Any kind of poison dart frog, in its natural range.
+data: gbif Dendrobatidae
+wiki: Poison dart frog
+1: CO BR CR
+2: PE EC PA VE BO
+3: SR GY = They live in the forests of the northeast coast too. {Suriname, French Guiana, Peru, Panama, Guyana}
+3: FR = French Guiana is part of France. {French Guiana}
+3: NI = This is the northern end of their range. {Nicaragua}
+out: US = People set some free in Hawaii, but they are not from there. {Hawaii \(introduced\)}
+story: Some people of the forest rub their darts on the frogs' skin. Only a few kinds are strong enough for that. {blowgun|blow ?dart|darts}
+fact: Frogs raised in captivity are not poisonous. The poison comes from the insects they eat in the wild. {captiv ++ diet}
+alt: A yellow and black poison dart frog
+
+@ snowy-owl | Snowy owl | Bubo scandiacus | Where do snowy owls nest? | Only nesting places count
+rule: Places where snowy owls breed today. Places they only visit in winter do not count.
+data: gbif Bubo scandiacus
+wiki: Snowy owl
+1: CA RU US
+2: NO SE
+3: FI = Some years it has up to 100 pairs, other years none. {Finland holding 0–100 pairs}
+3: DK = It nests in the north of Greenland. {northern Greenland}
+3: IS = Rarely, in the empty highlands. {isolated parts of the highlands}
+out: NL FR BE DE IE CN = It only wanders here in some winters. {data}
+disputed: GB = A pair nested on one Scottish island, but not today. {Fetlar in the Shetland Isles}
+story: When there are many lemmings, a pair can raise a big family. When there are few, they may not nest at all. {lemming}
+fact: A female can lay up to 11 eggs at a time. {about 5 to 11}
+alt: A white snowy owl
+
+@ great-hornbill | Great hornbill | Buceros bicornis | Where do great hornbills live wild? | Other hornbills don't count
+rule: The great hornbill, living wild today in its natural range.
+data: gbif Buceros bicornis
+wiki: Great hornbill
+1: IN TH
+2: MY ID NP MM LA VN
+3: BT = Flocks of 150 to 200 have been seen here. {congregation of 150 to 200 birds}
+3: KH = It lives in the forested hills. {data}
+3: BD = Only in the hills of the southeast. {data}
+4: CN = Only in the far south, by the border. Linnaeus thought all of them came from China. {Linnaeus specified the location as China}
+disputed: SG = It is seen here, but these may be escaped birds. {data}
+story: It eats mostly fruit. In the Indian state of Kerala it is the official state bird. {predominantly frugivorous ++ official Kerala state bird}
+fact: Great hornbills have lived for nearly 50 years in captivity. {nearly 50 years in captivity}
+alt: A great hornbill with a big yellow bill

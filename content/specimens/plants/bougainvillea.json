@@ -1,0 +1,121 @@
+{
+  "id": "bougainvillea",
+  "specimen": "bougainvillea",
+  "wing": "plants",
+  "name": "Bougainvillea",
+  "scientific": "Bougainvillea",
+  "question": "Where is bougainvillea native?",
+  "tag": "Garden plants don't count",
+  "rule": "Any wild kind of bougainvillea, in its natural home.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CO",
+      "why": "Other sources say it is native here, but Kew does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "Other sources say it is native here, but Kew does not list it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "MX",
+      "why": "It is planted everywhere here, but comes from South America.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It is planted on every island, but comes from South America.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The bright \"petals\" are really leaves. Each set surrounds three small, simple flowers.",
+  "fact": {
+    "text": "It is named after a French explorer, Louis Antoine de Bougainville. It was written down on one of his voyages.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Bougainvillea",
+      "url": "https://en.wikipedia.org/wiki/Bougainvillea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bougainvillea",
+    "alt": "Pink bougainvillea",
+    "credit": "wobegoneid6, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/558231852"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,215 @@
+{
+  "id": "tourmaline",
+  "specimen": "tourmaline",
+  "wing": "earth",
+  "name": "Tourmaline",
+  "question": "Where is tourmaline mined for gems?",
+  "tag": "Lab-made gems don't count",
+  "rule": "Places that our source names for gem tourmaline. Plain black tourmaline is found in many more places.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "Gems have been dug up here for a long time.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "Gems have been dug up here for a long time.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "Few people link this country with it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "Few people link this country with it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 4,
+      "why": "Few people link this country with it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CD",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "It has been reported here, but our source does not name it as a place for gems.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Some crystals are pink inside and green outside. They are called watermelon tourmaline.",
+  "fact": {
+    "text": "When it gets warm, it pulls in dust and ash.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tourmaline",
+      "url": "https://en.wikipedia.org/wiki/Tourmaline",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tourmaline",
+    "alt": "A long, deep pink crystal",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3ff6e21bd-aa98-48fa-8a9c-b1800cffa2c5"
+  },
+  "review": "draft"
+}

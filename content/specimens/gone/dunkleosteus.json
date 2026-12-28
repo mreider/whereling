@@ -1,0 +1,98 @@
+{
+  "id": "dunkleosteus",
+  "specimen": "dunkleosteus",
+  "wing": "gone",
+  "name": "Dunkleosteus",
+  "scientific": "Dunkleosteus",
+  "question": "Where have Dunkleosteus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Dunkleosteus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "Seas covered this land in its time, and its armor has been found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Seas covered this land in its time, and its armor has been found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Seas covered this land in its time, and its armor has been found here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 4,
+      "why": "Its fossils have been found this far north and east.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "Its fossils have been found this far north and east.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "This fish had armor plates on its head and sharp blades of bone in place of teeth.",
+  "fact": {
+    "text": "It was one of the first big hunters with a backbone in any sea.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dunkleosteus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dunkleosteus",
+      "url": "https://en.wikipedia.org/wiki/Dunkleosteus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dunkleosteus",
+    "alt": "An armored fish skull with blades for teeth",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3ec33152b-62d5-4288-86fc-7f445189e3ab"
+  },
+  "review": "draft"
+}

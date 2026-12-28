@@ -1,0 +1,220 @@
+{
+  "id": "peat",
+  "specimen": "peat",
+  "wing": "earth",
+  "name": "Peat",
+  "question": "Which countries dig up the most peat?",
+  "tag": "Only top miners count",
+  "rule": "Named as a peat miner in the 2026 US Geological Survey report. Smaller miners are not named there.",
+  "countries": [
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BI",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RW",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "The industry closed down not long ago, and the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is made of old, soaked plants. In Ireland and Scotland, people cut it, dried it and burned it to keep warm.",
+  "fact": {
+    "text": "Peat covers just 3 percent of the land, but holds more carbon than all the forests on Earth.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Peat",
+      "url": "https://en.wikipedia.org/wiki/Peat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "peat",
+    "alt": "A stack of dark brown peat blocks",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

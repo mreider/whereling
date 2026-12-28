@@ -1,0 +1,138 @@
+{
+  "id": "lychee",
+  "specimen": "lychee",
+  "wing": "plants",
+  "name": "Lychee",
+  "scientific": "Litchi chinensis",
+  "question": "Where does the lychee come from?",
+  "tag": "Farms elsewhere don't count",
+  "rule": "Its natural home, as listed by Kew. There are three kinds, and all count.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It has a kind of its own, found nowhere else.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Kew lists wild ones on its islands.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "It grows wild in the forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It grows wild in the forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "Kew lists it as native here too.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "Kew lists it as native here too.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Kew lists it with its neighbors on Borneo, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "One source says it grows wild here, but Kew does not list it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "An emperor of China had fresh lychees rushed to his court by riders on fast horses.",
+  "fact": {
+    "text": "People in China have farmed it since the 11th century.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lychee",
+      "url": "https://en.wikipedia.org/wiki/Lychee",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lychee",
+    "alt": "A bunch of red and pink lychees",
+    "credit": "Dhiraj Kumar Sah, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/512179956"
+  },
+  "review": "draft"
+}

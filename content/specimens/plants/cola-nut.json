@@ -1,0 +1,192 @@
+{
+  "id": "cola-nut",
+  "specimen": "cola-nut",
+  "wing": "plants",
+  "name": "Cola nut trees",
+  "scientific": "Cola acuminata",
+  "question": "Where do cola nut trees grow wild?",
+  "tag": "Farms elsewhere don't count",
+  "rule": "The two trees whose nuts people chew, in their natural home.",
+  "countries": [
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 3,
+      "why": "At least one of the two trees grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "At least one of the two trees grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "At least one of the two trees grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 3,
+      "why": "At least one of the two trees grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "At least one of the two trees grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "At least one of the two trees grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ST",
+      "why": "Kew lists these places together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "Kew lists these places together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "BR",
+      "why": "People use cola nuts here, but the trees come from Africa.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "People have traded the nuts across West Africa since at least the 11th century.",
+  "fact": {
+    "text": "The nuts hold caffeine, and cola drinks are named after them.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kola nut",
+      "url": "https://en.wikipedia.org/wiki/Kola_nut",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cola-nut",
+    "alt": "Pale cola flowers with dark red centers",
+    "credit": "fmunoz, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/723559673"
+  },
+  "review": "draft"
+}

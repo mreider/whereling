@@ -8,7 +8,7 @@ Checked 28 December 2026.
 | [GRIIS Country Compendium 1.0](https://zenodo.org/records/6348164) | Invaders | CC BY 4.0 | License field on the Zenodo record |
 | [Kew World Checklist of Vascular Plants](https://sftp.kew.org/pub/data-repositories/WCVP/) | Plants | CC BY, version unclear | GBIF says 4.0, another listing says 3.0. Read the README in the download before launch |
 | [Paleobiology Database](https://paleobiodb.org) | Fossils, amber | CC BY 4.0 | GBIF's listing of the dataset. Confirm on their own site before launch |
-| [GBIF](https://www.gbif.org) | Record counts | Varies | Queries are limited to CC0 and CC BY 4.0 |
+| [GBIF](https://www.gbif.org) | Record counts, and sightings by country for birds, reptiles and frogs | Varies | Queries are limited to CC0 and CC BY 4.0. A sighting alone never sets a level: a person lists each country, and the rest become disputed |
 | [Mammal Diversity Database](https://zenodo.org/records/21654811) | Mammals, by country | CC BY 4.0 | License field on the Zenodo record |
 | [USGS Mineral Commodity Summaries](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf) | Mined minerals | Public domain | Work of the US government |
 | [iNaturalist](https://www.inaturalist.org) photos, through GBIF | Pictures | Per file | CC0 or CC BY only. The photographer is credited in each record |
@@ -16,13 +16,14 @@ Checked 28 December 2026.
 | Museum photos through GBIF, and figures on [Zenodo](https://zenodo.org) | Pictures | Per file | CC0 or CC BY only, from the license on the file itself |
 | Wikipedia | Ranges, facts | CC BY-SA 4.0 | Facts only, rewritten. No text copied |
 | Wikimedia Commons | Pictures | Per file | Public domain, CC0 or CC BY only. Credit is in each record |
-| [Natural Earth](https://www.naturalearthdata.com), through world-atlas | Map | Public domain | |
+| [Natural Earth](https://www.naturalearthdata.com) | The map (through world-atlas), and the river, sea and globe pictures | Public domain | |
+| Our own drawings | Pictures | Original | Made by `tools/research/draw.py` where no free photo was good enough |
 
 **Not used:** IUCN Red List and Mindat. Both restrict commercial use. Link to them, but never copy their data.
 
 **Weak spot:** many countries rest on one source. `npm run validate` counts them for each record.
 
-**How the 140 newer records were made:** `tools/research/records` holds one short text per question. Every claim
+**How the 440 newer records were made:** `tools/research/records` holds one short text per question. Every claim
 carries the words that prove it, and `tools/research/build.py` refuses to build a record if those words are not in
 the downloaded source. `content/pictures.json` holds the picture credits. Change those files, not the built JSON.
 

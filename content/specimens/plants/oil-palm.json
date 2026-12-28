@@ -1,0 +1,253 @@
+{
+  "id": "oil-palm",
+  "specimen": "oil-palm",
+  "wing": "plants",
+  "name": "African oil palm",
+  "scientific": "Elaeis guineensis",
+  "question": "Where does the oil palm grow wild?",
+  "tag": "Plantations don't count",
+  "rule": "Its natural home in Africa, as listed by Kew.",
+  "countries": [
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "It grows wild this far east.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It grows wild this far east.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ST",
+      "why": "Kew lists these places together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "Kew lists these places together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Kew lists the two together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists the two together, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "ID",
+      "why": "It makes the most palm oil, but the trees came from Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "It makes a lot of palm oil, but the trees came from Africa.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Oil is pressed from both the fruit and the seed. It goes into food and soap.",
+  "fact": {
+    "text": "It gives about nine times more oil than soy on the same land.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Elaeis guineensis",
+      "url": "https://en.wikipedia.org/wiki/Elaeis_guineensis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oil-palm",
+    "alt": "Bunches of dark red oil palm fruits",
+    "credit": "Светлана Царахова, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/624408125"
+  },
+  "review": "draft"
+}

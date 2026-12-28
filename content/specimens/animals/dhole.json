@@ -1,0 +1,162 @@
+{
+  "id": "dhole",
+  "specimen": "dhole",
+  "wing": "animals",
+  "name": "Dhole",
+  "scientific": "Cuon alpinus",
+  "question": "Where do dholes live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, even if only a few remain. The dhole is also called the Asian wild dog.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Only a few are left here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "Only a few are left here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "Only a few are left here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Only a few are left here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Only a few are left here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Only a few are left here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Only a few are left here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "Only a few are left here.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "VN",
+      "why": "The mammal database is not certain that any are left.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "The mammal database is not certain that any are left.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "There are claims from the last few years, but none is certain.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "MN",
+      "why": "It is thought to have died out here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Fewer than 2,500 adults are thought to be left in the wild.",
+  "fact": {
+    "text": "Dholes whistle to each other. Another name for them is whistling dog.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dhole",
+      "url": "https://en.wikipedia.org/wiki/Dhole",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dhole",
+    "alt": "A red-brown dhole",
+    "credit": "Darren Obbard, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/628598657"
+  },
+  "review": "draft"
+}

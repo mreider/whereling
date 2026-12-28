@@ -1,0 +1,215 @@
+{
+  "id": "straight-tusked-elephant",
+  "specimen": "straight-tusked-elephant",
+  "wing": "gone",
+  "name": "Straight-tusked elephant",
+  "scientific": "Palaeoloxodon antiquus",
+  "question": "Where have straight-tusked elephant fossils been found?",
+  "tag": "Its dwarf cousins don't count",
+  "rule": "Fossils of this one species. Small relatives from islands do not count. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "Its range reached this far.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Its range reached this far.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "It lived this far north in warm times.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "It lived this far north in warm times.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "It lived this far north in warm times.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "Its fossils have been reported this far east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "Its fossils have been reported this far east.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TR",
+      "why": "Fossils here may belong to it, or to a close relative.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "Fossils here may belong to it, or to a close relative.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Fossils here may belong to it, or to a close relative.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In warm times, elephants bigger than today's walked the woods of Europe. Early people hunted them.",
+  "fact": {
+    "text": "On some islands, its descendants shrank to a small part of its size.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeoloxodon%20antiquus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Straight-tusked elephant",
+      "url": "https://en.wikipedia.org/wiki/Straight-tusked_elephant",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "straight-tusked-elephant",
+    "alt": "Part of a big, brown tooth with ridges",
+    "credit": "Isaak Eijkelboom",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/2570379487"
+  },
+  "review": "draft"
+}

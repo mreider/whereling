@@ -1,0 +1,135 @@
+{
+  "id": "mahogany",
+  "specimen": "mahogany",
+  "wing": "plants",
+  "name": "Big-leaf mahogany",
+  "scientific": "Swietenia macrophylla",
+  "question": "Where does big-leaf mahogany grow wild?",
+  "tag": "Plantations don't count",
+  "rule": "Its natural home, as listed by Kew. Countries that only plant it do not count.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "PH",
+      "why": "It grows here, but people brought it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Its strong wood is used for furniture, ships and musical instruments.",
+  "fact": {
+    "text": "Its leaves can be 45 cm long, about as long as an adult's lower leg.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Swietenia macrophylla",
+      "url": "https://en.wikipedia.org/wiki/Swietenia_macrophylla",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mahogany",
+    "alt": "A mahogany tree with a brown pod",
+    "credit": "Robert H. Wardell, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/521204007"
+  },
+  "review": "draft"
+}

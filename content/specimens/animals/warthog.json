@@ -1,0 +1,343 @@
+{
+  "id": "warthog",
+  "specimen": "warthog",
+  "wing": "animals",
+  "name": "Warthogs",
+  "scientific": "Phacochoerus",
+  "question": "Where do warthogs live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Either kind of warthog, common or desert, living wild today in its natural range.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "This is the edge of the Sahara.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "The desert warthog lives here.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "Some escaped from ranches in Texas, but that is not their natural range.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Warthogs often bend their front feet back and shuffle around as they eat.",
+  "fact": {
+    "text": "Warthogs sleep in old aardvark burrows. They go in backward, so their tusks face the way out.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Common warthog",
+      "url": "https://en.wikipedia.org/wiki/Common_warthog",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Desert warthog",
+      "url": "https://en.wikipedia.org/wiki/Desert_warthog",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "warthog",
+    "alt": "A warthog with curved tusks",
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/703777622"
+  },
+  "review": "draft"
+}

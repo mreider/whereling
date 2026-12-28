@@ -1,0 +1,96 @@
+{
+  "id": "cynognathus",
+  "specimen": "cynognathus",
+  "wing": "gone",
+  "name": "Cynognathus",
+  "scientific": "Cynognathus",
+  "question": "Where have Cynognathus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Cynognathus found inside today's borders. Antarctica has them too, but is not a country. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "Africa and South America were joined back then, so it could walk across.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ZM",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LS",
+      "why": "The right rocks are here, but we could not confirm a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was a hunter with fangs, close to the family that led to mammals, and so to us.",
+  "fact": {
+    "text": "It turns up on both sides of the ocean because the land was once one piece.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cynognathus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cynognathus",
+      "url": "https://en.wikipedia.org/wiki/Cynognathus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cynognathus",
+    "alt": "A brown skull seen from above",
+    "credit": "Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039441455"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "himalaya",
+  "specimen": "himalaya",
+  "wing": "earth",
+  "name": "The Himalaya",
+  "question": "Which countries share the Himalaya?",
+  "tag": "The Karakoram doesn't count",
+  "rule": "Countries with part of the Himalaya itself. Other ranges close by, such as the Karakoram and the Hindu Kush, do not count.",
+  "countries": [
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "The range ends here in the west, at the huge peak Nanga Parbat.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MM",
+      "why": "Some count the hills at the far ends of the range, but our source does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "Some count the hills at the far ends of the range, but our source does not.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "BD",
+      "why": "The mountains do not reach this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "The mountains do not reach this country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "India was once far away. It pushed into Asia, and the crash raised these mountains.",
+  "fact": {
+    "text": "Its name means \"home of snow\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Himalayas",
+      "url": "https://en.wikipedia.org/wiki/Himalayas",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "himalaya",
+    "alt": "A drawing of high, snowy mountain peaks",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

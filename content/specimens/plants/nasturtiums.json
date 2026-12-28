@@ -1,0 +1,171 @@
+{
+  "id": "nasturtiums",
+  "specimen": "nasturtiums",
+  "wing": "plants",
+  "name": "Nasturtiums",
+  "scientific": "Tropaeolum",
+  "question": "Where do nasturtiums grow wild?",
+  "tag": "Garden plants don't count",
+  "rule": "Any wild kind of nasturtium, in its natural home.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "At least one kind grows wild here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "A few kinds grow in the mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "A few kinds grow in the mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "A few kinds grow in the mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "A few kinds grow in the mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "A few kinds grow in the mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "A few kinds grow in the mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "A few kinds grow in the mountains here.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Linnaeus named it after a trophy, as the round leaves looked like shields and the flowers like helmets.",
+  "fact": {
+    "text": "You can eat the flowers and leaves. They taste peppery, like watercress.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tropaeolum",
+      "url": "https://en.wikipedia.org/wiki/Tropaeolum",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nasturtiums",
+    "alt": "An orange nasturtium flower",
+    "credit": "Peter Gabler, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/614244123"
+  },
+  "review": "draft"
+}

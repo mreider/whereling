@@ -1,0 +1,107 @@
+{
+  "id": "niger-river",
+  "specimen": "niger-river",
+  "wing": "earth",
+  "name": "The Niger River",
+  "question": "Which countries does the Niger River touch?",
+  "tag": "Side rivers don't count",
+  "rule": "Countries that the main river flows through or along.",
+  "countries": [
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "It starts in the hills here, only 240 km from the sea, but flows the other way.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 4,
+      "why": "The river forms its border with the country of Niger.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "CM",
+      "why": "Only side rivers or dry valleys that belong to the Niger are here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "Only side rivers or dry valleys that belong to the Niger are here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "Only side rivers or dry valleys that belong to the Niger are here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "Only side rivers or dry valleys that belong to the Niger are here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "Only side rivers or dry valleys that belong to the Niger are here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It heads inland to the edge of the Sahara, then turns back to the sea. From above, it looks like a boomerang.",
+  "fact": {
+    "text": "Its name is not from the Latin for \"black\". It may come from Berber words for \"river of rivers\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Niger River",
+      "url": "https://en.wikipedia.org/wiki/Niger_River",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "niger-river",
+    "alt": "A map drawing of a river with a big bend",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

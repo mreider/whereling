@@ -1,0 +1,228 @@
+{
+  "id": "topaz",
+  "specimen": "topaz",
+  "wing": "earth",
+  "name": "Topaz",
+  "question": "Where is topaz found?",
+  "tag": "Lab-made gems don't count",
+  "rule": "Places that our source names for natural topaz.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It has been found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "Few people link this country with gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 4,
+      "why": "Few people link this country with gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 4,
+      "why": "Few people link this country with gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "Few people link this country with gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "Few people link this country with gems.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 4,
+      "why": "Few people link this country with gems.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MM",
+      "why": "It has been reported here, but our source does not name it as a place to find topaz.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "It has been reported here, but our source does not name it as a place to find topaz.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "It has been reported here, but our source does not name it as a place to find topaz.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "It has been reported here, but our source does not name it as a place to find topaz.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It has been reported here, but our source does not name it as a place to find topaz.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "It has been reported here, but our source does not name it as a place to find topaz.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It has been reported here, but our source does not name it as a place to find topaz.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It has been reported here, but our source does not name it as a place to find topaz.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It has been reported here, but our source does not name it as a place to find topaz.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Most topaz has no color at all. The blue ones in shops were made blue with rays and heat.",
+  "fact": {
+    "text": "The American Golden Topaz weighs 22,892 carats, about 4.6 kilograms.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Topaz",
+      "url": "https://en.wikipedia.org/wiki/Topaz",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "topaz",
+    "alt": "A golden, see-through crystal",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3d00e6bc8-42d8-4f69-a577-0c62e0718de4"
+  },
+  "review": "draft"
+}

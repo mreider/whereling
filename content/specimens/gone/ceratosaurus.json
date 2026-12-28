@@ -1,0 +1,94 @@
+{
+  "id": "ceratosaurus",
+  "specimen": "ceratosaurus",
+  "wing": "gone",
+  "name": "Ceratosaurus",
+  "scientific": "Ceratosaurus",
+  "question": "Where have Ceratosaurus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Ceratosaurus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Bones from here proved that it lived outside America too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TZ",
+      "why": "A few pieces were put in this group, but most experts do not agree.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "A few pieces were put in this group, but most experts do not agree.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "A few pieces were put in this group, but most experts do not agree.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It lived beside Allosaurus and Stegosaurus, but was much rarer.",
+  "fact": {
+    "text": "The horn on its nose was probably just for show.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ceratosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ceratosaurus",
+      "url": "https://en.wikipedia.org/wiki/Ceratosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ceratosaurus",
+    "alt": "A dark, curved claw",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1317056868"
+  },
+  "review": "draft"
+}

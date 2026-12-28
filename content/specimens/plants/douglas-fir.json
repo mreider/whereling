@@ -1,0 +1,80 @@
+{
+  "id": "douglas-fir",
+  "specimen": "douglas-fir",
+  "wing": "plants",
+  "name": "Douglas fir",
+  "scientific": "Pseudotsuga menziesii",
+  "question": "Where does the Douglas fir grow wild?",
+  "tag": "Planted trees don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "It has its own kind of Douglas fir.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "NZ",
+      "why": "It was planted here, and now spreads too well.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It grows in much of Europe, but people planted it first.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It has been a favorite Christmas tree since the 1920s.",
+  "fact": {
+    "text": "It is not a true fir, and not a spruce, a pine or a hemlock either.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Douglas fir",
+      "url": "https://en.wikipedia.org/wiki/Douglas_fir",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "douglas-fir",
+    "alt": "A long cone held in a hand",
+    "credit": "Nathan Odgers, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/604912398"
+  },
+  "review": "draft"
+}

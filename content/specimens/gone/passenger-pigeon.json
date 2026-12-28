@@ -1,0 +1,85 @@
+{
+  "id": "passenger-pigeon",
+  "specimen": "passenger-pigeon",
+  "wing": "gone",
+  "name": "Passenger pigeon",
+  "scientific": "Ectopistes migratorius",
+  "question": "Where did passenger pigeons live?",
+  "tag": "Lost strays don't count",
+  "rule": "Countries where they lived in large numbers. Birds blown off course do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MX",
+      "why": "Some came here in very cold winters, but it was not their normal home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "Some came here in very cold winters, but it was not their normal home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "A few were seen here, but they may have escaped from cages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "A few were seen here, but they may have escaped from cages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "A few were seen here, but they may have escaped from cages.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "There were once 3 billion or more, and their flocks hid the sun. People hunted them until none were left.",
+  "fact": {
+    "text": "The last one, named Martha, died in a zoo in Cincinnati in 1914.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Passenger pigeon",
+      "url": "https://en.wikipedia.org/wiki/Passenger_pigeon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "passenger-pigeon",
+    "alt": "A pigeon with a gray back, an orange chest and a long tail",
+    "credit": "Natural History Museum, University of Oslo",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1208944701"
+  },
+  "review": "draft"
+}

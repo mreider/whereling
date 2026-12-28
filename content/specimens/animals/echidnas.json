@@ -1,0 +1,63 @@
+{
+  "id": "echidnas",
+  "specimen": "echidnas",
+  "wing": "animals",
+  "name": "Echidnas",
+  "scientific": "Tachyglossidae",
+  "question": "Where do echidnas live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Any kind of echidna, living wild today.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "They live in the Indonesian half of New Guinea.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Echidnas look like hedgehogs, but are closer to the platypus.",
+  "fact": {
+    "text": "Echidnas and the platypus are the only mammals alive that lay eggs.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Echidna",
+      "url": "https://en.wikipedia.org/wiki/Echidna",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "echidnas",
+    "alt": "A spiny echidna with a long snout",
+    "credit": "John Cull, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/615945051"
+  },
+  "review": "draft"
+}

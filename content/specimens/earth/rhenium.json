@@ -1,0 +1,148 @@
+{
+  "id": "rhenium",
+  "specimen": "rhenium",
+  "wing": "earth",
+  "name": "Rhenium",
+  "question": "Which countries produce the most rhenium?",
+  "tag": "Only top producers count",
+  "rule": "Named as a rhenium producer in the 2026 US Geological Survey report. Smaller producers are not named there.",
+  "countries": [
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PE",
+      "why": "The report does not name it. Smaller producers may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "The report does not name it. Smaller producers may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "The report does not name it. Smaller producers may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "The report does not name it. Smaller producers may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "The report does not name it. Smaller producers may be left out.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It hardly ever melts, so it goes into the hottest parts of jet engines.",
+  "fact": {
+    "text": "It is one of the rarest elements in Earth's crust.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rhenium",
+      "url": "https://en.wikipedia.org/wiki/Rhenium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rhenium",
+    "alt": "A lump of gray metal",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

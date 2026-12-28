@@ -1,0 +1,114 @@
+{
+  "id": "bluebell",
+  "specimen": "bluebell",
+  "wing": "plants",
+  "name": "Common bluebell",
+  "scientific": "Hyacinthoides non-scripta",
+  "question": "Where do common bluebells grow wild?",
+  "tag": "Garden plants don't count",
+  "rule": "Its natural home, as listed by Kew. Places where it escaped from gardens do not count.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "Only in the wet northwest of this peninsula.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Only in the wet northwest of this peninsula.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "It grows here, but probably came from gardens.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It grows here, but people brought it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In old woods it can cover the whole ground in blue.",
+  "fact": {
+    "text": "The plant is protected by law in the United Kingdom.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hyacinthoides non-scripta",
+      "url": "https://en.wikipedia.org/wiki/Hyacinthoides_non-scripta",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bluebell",
+    "alt": "Hanging blue bluebell flowers",
+    "credit": "Piermario Maculan, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/629791801"
+  },
+  "review": "draft"
+}

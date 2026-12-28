@@ -1,0 +1,107 @@
+{
+  "id": "bubal-hartebeest",
+  "specimen": "bubal-hartebeest",
+  "wing": "gone",
+  "name": "Bubal hartebeest",
+  "scientific": "Alcelaphus buselaphus buselaphus",
+  "question": "Where did the bubal hartebeest live?",
+  "tag": "Other hartebeests don't count",
+  "rule": "Countries where this northern kind lived wild. Other hartebeests still live south of the Sahara and do not count.",
+  "countries": [
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "It lived all along the north of Africa.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PS",
+      "why": "Old reports put it here, but they are weak.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Old reports put it here, but they are weak.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Old reports put it here, but they are weak.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "Old reports put it here, but they are weak.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "why": "It may have lived this far, but our source does not say so.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Big herds once roamed north of the Sahara. Hunters with guns had killed nearly all of them by 1925.",
+  "fact": {
+    "text": "It shows up in Roman floor pictures made of small stones.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Bubal hartebeest",
+      "url": "https://en.wikipedia.org/wiki/Bubal_hartebeest",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bubal-hartebeest",
+    "alt": "A hartebeest with curved horns",
+    "credit": "Scott Edmunds, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/343886716"
+  },
+  "review": "draft"
+}

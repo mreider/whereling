@@ -7,7 +7,7 @@
 A record looks like this:
   @ id | Name | Scientific name | Question | Tag
   rule: what counts
-  data: mdd Panthera_onca          (or wcvp, griis, pbdb, mcs; several names split by commas)
+  data: mdd Panthera_onca          (or gbif, wcvp, griis, pbdb, mcs; several names split by commas)
   wiki: Jaguar, Another page
   1: BR MX                         level, then countries, and a {proof} if the text is not plain
   3: AR = why {proof}
@@ -17,6 +17,7 @@ A record looks like this:
   story: text {proof}
   fact: text {proof}
   alt: what the picture shows
+  sightings: Vulpes vulpes         places with GBIF sightings that nothing else lists become disputed
   all: yes                         also count what GRIIS lists as alien but not as invasive
 A proof is a pattern that must be found in the sources, so nothing is written from memory alone.
 Several proofs are split by " ++ ". The picture credit comes from content/pictures.json.
@@ -29,6 +30,7 @@ HERE = Path(__file__).parent
 PICS = json.loads((L.ROOT / "content/pictures.json").read_text()) if (L.ROOT / "content/pictures.json").exists() else {}
 DATASETS = {
     "mdd": ("Mammal Diversity Database 2.5", "https://zenodo.org/records/21654811", "CC BY 4.0", "The mammal database marks this country as possible, not certain."),
+    "gbif": ("GBIF sightings with an open license", "https://www.gbif.org/species/search?q=", "CC0 and CC BY 4.0", "It has been seen here, but it may have been a lost or escaped one."),
     "wcvp": ("Kew World Checklist of Vascular Plants, June 2026", "https://sftp.kew.org/pub/data-repositories/WCVP/", "CC BY", ""),
     "griis": ("GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)", "https://zenodo.org/records/6348164", "CC BY 4.0", "A register lists it, but we could not confirm it living wild here."),
     "pbdb": ("Paleobiology Database", "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=", "CC BY 4.0", "Only doubtful fossils are on record."),
@@ -131,6 +133,8 @@ def build(wing, r):
                 if data.get(code, "?").startswith("?") and code not in str([s.keys() for s in seen]) and not src:
                     say(f"{code} is in no source")
                 e = {"code": code, "level": int(key)}
+                if not text and key in "34" and kind == "griis":
+                    text = "A world register of invaders lists it as living wild here."
                 if text:
                     e["why"] = text.replace("%n", L.NAME[code]).replace("%d", data.get(code, "").lstrip("? "))
                 lists["countries"].append(e | {"sources": cite(code, src)})
@@ -151,6 +155,10 @@ def build(wing, r):
             lists["countries"].append({"code": code} | rest | own | {"sources": cite(code, None)})
         else:
             lists["disputed"].append({"code": code, "why": DATASETS[kind][3] or "Listed in one source, but we could not confirm it.", "sources": [kind]})
+    seen_at = L.gbif(*[n.strip() for n in r["sightings"].split(",")]) if r.get("sightings") else {}
+    for code in seen_at:
+        if code not in used and code not in data:
+            lists["disputed"].append({"code": code, "why": DATASETS["gbif"][3], "sources": ["gbif"]})
     lists["countries"].sort(key=lambda c: c["level"])
     story, _ = proven(r["story"])
     fact, src = proven(r["fact"])
@@ -158,9 +166,10 @@ def build(wing, r):
         say("the fact has no proof")
     sources = []
     cited = {s for l in lists.values() for c in l for s in c["sources"]} | set(src or [])
-    if kind in cited:
-        t, u, lic, _ = DATASETS[kind]
-        sources.append({"id": kind, "title": t, "url": u + (names[0].replace(" ", "%20") if kind == "pbdb" else ""), "license": lic})
+    for k, n in ((kind, names[:1]), ("gbif", [r.get("sightings", "").split(",")[0].strip()] if kind != "gbif" else [])):
+        if k in cited and n:
+            t, u, lic, _ = DATASETS[k]
+            sources.append({"id": k, "title": t, "url": u + (n[0].replace(" ", "%20") if k in ("pbdb", "gbif") else ""), "license": lic})
     for i, (t, _) in enumerate(pages):
         if "w%d" % (i + 1) in cited:
             sources.append({"id": "w%d" % (i + 1), "title": "Wikipedia: " + t, "url": "https://en.wikipedia.org/wiki/" + L.urllib.parse.quote(t.replace(" ", "_")), "license": "CC BY-SA 4.0 (facts only, no text copied)"})

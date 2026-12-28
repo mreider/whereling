@@ -4,7 +4,7 @@ Needs the downloads named in content/SOURCES.md, in the folder $WHERELING_DATA:
   mdd.csv, wcvp/wcvp_names.csv, wcvp/wcvp_distribution.csv, griis.csv, mcs.txt (pdftotext -layout)
 Every lookup returns {code: note}. A note that starts with "?" means the dataset itself is unsure.
 """
-import csv, functools, html, json, os, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import csv, functools, hashlib, html, json, os, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -50,6 +50,24 @@ def get(url):
     return f.read_text()
 
 
+# ---- GBIF, only records with an open license
+OWNER = {"GF": "FR", "GP": "FR", "MQ": "FR", "RE": "FR", "YT": "FR", "NC": "FR", "GL": "DK", "FO": "DK", "SJ": "NO", "AX": "FI", "PR": "US", "VI": "US", "GU": "US", "HK": "CN", "MO": "CN", "FK": "GB", "KY": "GB", "BM": "GB", "GI": "GB", "AW": "NL", "CW": "NL", "BQ": "NL"}
+
+
+def gbif(*names, least=10):
+    """Countries where a species was recorded at least ten times since 1980. A sighting can be a lost or escaped animal, so list by hand what counts."""
+    out = {}
+    for n in names:
+        key = json.loads(get("https://api.gbif.org/v1/species/match?name=" + urllib.parse.quote(n)))["usageKey"]
+        r = json.loads(get(f"https://api.gbif.org/v1/occurrence/search?taxonKey={key}&limit=0&facet=country&facetLimit=200&year=1980,2026&license=CC0_1_0&license=CC_BY_4_0"
+                           "&basisOfRecord=HUMAN_OBSERVATION&basisOfRecord=PRESERVED_SPECIMEN&occurrenceStatus=PRESENT"))
+        for c in r["facets"][0]["counts"] if r["facets"] else []:
+            code = OWNER.get(c["name"], c["name"])
+            if code in NAME:
+                out[code] = out.get(code, 0) + c["count"]
+    return {c: "" for c, n in out.items() if n >= least}
+
+
 # ---- Mammal Diversity Database
 @functools.cache
 def mammals():
@@ -84,7 +102,7 @@ def _regions():
         "CN": "CHC CHH CHI CHM CHN CHQ CHS CHT CHX", "AU": "NSW NTA QLD SOA TAS VIC WAU LHN NFK CKI XMS", "BR": "BZC BZE BZL BZN BZS",
         "AR": "AGE AGS AGW", "CL": "CLC CLN CLS JNF EAS", "ZA": "CPP NAT OFS TVL", "ID": "JAW LSI MOL NWG_ SUL SUM", "ES": "SPA BAL CNY", "PT": "POR AZO MDR",
         "FR": "FRA COR FRG GNL_ REU MRQ TUA SCI NWC WAL MRTQ GUAD", "IT": "ITA SAR SIC", "GR": "GRC KRI EAI", "GB": "GRB BER CAY FAL TCI", "DK": "DEN FOR GNL", "NO": "NOR SVA",
-        "JP": "JAP NNS OGA", "TR": "TUR TUE", "EC": "ECU GAL", "IN": "IND ASS EHM WHM AND NCB LDV", "MY": "MLY", "NZ": "NZN NZS CTM KER", "UA": "UKR KRY", "GQ": "EQG", "YE": "YEM SOC"}
+        "JP": "JAP NNS OGA", "TR": "TUR TUE", "EC": "ECU GAL", "IN": "IND ASS WHM AND NCB LDV", "MY": "MLY", "NZ": "NZN NZS CTM KER", "UA": "UKR KRY", "GQ": "EQG", "YE": "YEM SOC"}
     for code, areas in r.items():
         for a in areas.split():
             REGION[a.rstrip("_")] = code
@@ -299,6 +317,16 @@ NAMES["CN"] += ["Tibet", "Yunnan"]
 
 
 def mentions(text):
+    """Remembers the slow search below, by the text it was given."""
+    f = CACHE / ("mentions_" + hashlib.md5((repr(sorted(NAMES.items())) + text).encode()).hexdigest() + ".json")
+    if not f.exists():
+        tmp = f.with_suffix(f".{os.getpid()}")
+        tmp.write_text(json.dumps(find_mentions(text)))
+        tmp.rename(f)
+    return json.loads(f.read_text())
+
+
+def find_mentions(text):
     """For each country, the sentences in the lead and the sections about places that name it."""
     parts = re.split(r"\n(=+ ?.+? ?=+) *\n", "\n" + text)
     keep = [parts[0]]

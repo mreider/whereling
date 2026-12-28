@@ -1,0 +1,87 @@
+{
+  "id": "mango",
+  "specimen": "mango",
+  "wing": "plants",
+  "name": "Mango",
+  "scientific": "Mangifera indica",
+  "question": "Where does the mango tree come from?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew. Countries that only farm it do not count.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It grows wild in the far southwest.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BD",
+      "why": "The mango is its national tree, but Kew does not list it as native here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It comes from the area between northeast India and Myanmar. People have farmed it there since ancient times.",
+  "fact": {
+    "text": "The mango is the national fruit of three countries: India, Pakistan and the Philippines.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mango",
+      "url": "https://en.wikipedia.org/wiki/Mango",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mango",
+    "alt": "A pink mango hanging from a tree",
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/290252596"
+  },
+  "review": "draft"
+}

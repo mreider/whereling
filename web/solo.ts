@@ -11,10 +11,10 @@ const PILOT = [
   ["lion-today", "venus-flytrap", "amber", "woolly-mammoth", "gray-squirrel"],
 ];
 const rest = WINGS.map((wing) => [...byId.values()].filter((s) => s.wing === wing && !PILOT.flat().includes(s.id)).map((s) => s.id));
-/** Steps through each wing by a different amount, so a set is not five things from the same part of the alphabet. */
+/** Steps through each wing by a different prime number, so a set is not five things from the same part of the alphabet. */
 const SETS = [
   ...PILOT,
-  ...Array.from({ length: Math.min(...rest.map((r) => r.length)) }, (_, n) => rest.map((r, w) => r[(n * [11, 5, 9, 13, 3][w]! + w * 7) % r.length]!)),
+  ...Array.from({ length: Math.min(...rest.map((r) => r.length)) }, (_, n) => rest.map((r, w) => r[(n * [101, 103, 107, 109, 113][w]! + w * 7) % r.length]!)),
 ];
 
 let memory: string | null = null;

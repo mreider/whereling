@@ -1,0 +1,113 @@
+{
+  "id": "nile",
+  "specimen": "nile",
+  "wing": "earth",
+  "name": "The Nile",
+  "question": "Which countries does the Nile flow through?",
+  "tag": "Lakes and streams don't count",
+  "rule": "Countries on the White Nile or the Blue Nile, from Lake Victoria and Lake Tana to the sea. Countries with only smaller streams that feed it do not count.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "The White Nile runs through the whole country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TZ",
+      "why": "It shares Lake Victoria, which feeds the river.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "It shares Lake Victoria, which feeds the river.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "why": "The farthest streams that feed the river start around here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "why": "The farthest streams that feed the river start around here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "Part of its land drains into the Nile.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "why": "Part of its land drains into the Nile.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Two rivers join to make it. The White Nile is longer, but the Blue Nile brings most of the water.",
+  "fact": {
+    "text": "It gives far less water than the Amazon or the Congo.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nile",
+      "url": "https://en.wikipedia.org/wiki/Nile",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nile",
+    "alt": "A map drawing of a long river that runs north to a delta",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

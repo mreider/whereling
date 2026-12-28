@@ -1,0 +1,128 @@
+{
+  "id": "white-rhino",
+  "specimen": "white-rhino",
+  "wing": "animals",
+  "name": "White rhinoceros",
+  "scientific": "Ceratotherium simum",
+  "question": "Where do white rhinos live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild or guarded in reserves today. Herds that people brought back count.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "It is one of only five countries that hold almost all white rhinos.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "People brought them back here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "People brought them back here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "People brought them back here.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CD",
+      "why": "The last northern white rhinos lived in Garamba, and have not been seen for years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Northern white rhinos once lived here. None are known to be left.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The northern white rhino is almost gone. The last male, called Sudan, died in 2018, and only two females are left.",
+  "fact": {
+    "text": "A white rhino can run at about 64 km an hour for a short time.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: White rhinoceros",
+      "url": "https://en.wikipedia.org/wiki/White_rhinoceros",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "white-rhino",
+    "alt": "A white rhinoceros",
+    "credit": "Sri Srikumar, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/700165113"
+  },
+  "review": "draft"
+}

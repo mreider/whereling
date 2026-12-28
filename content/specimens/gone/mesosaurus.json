@@ -1,0 +1,102 @@
+{
+  "id": "mesosaurus",
+  "specimen": "mesosaurus",
+  "wing": "gone",
+  "name": "Mesosaurus",
+  "scientific": "Mesosaurus",
+  "question": "Where have Mesosaurus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Mesosaurus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "Even its unborn young have been found here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AR",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This small reptile lived in shallow water, not in the open ocean. Yet it is found on both sides of the Atlantic.",
+  "fact": {
+    "text": "Alfred Wegener used it to show that the continents had moved apart.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mesosaurus",
+      "url": "https://en.wikipedia.org/wiki/Mesosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mesosaurus",
+    "alt": "A small, thin reptile skeleton in pale stone",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322090729"
+  },
+  "review": "draft"
+}

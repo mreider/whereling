@@ -1,0 +1,101 @@
+{
+  "id": "kalahari",
+  "specimen": "kalahari",
+  "wing": "earth",
+  "name": "The Kalahari",
+  "question": "Which countries share the Kalahari?",
+  "tag": "Other deserts don't count",
+  "rule": "Countries with part of the Kalahari Desert, or with land where its sands reach.",
+  "countries": [
+    {
+      "code": "BW",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "Its edge reaches a corner of this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "Its edge reaches a corner of this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "Its edge reaches a corner of this country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CD",
+      "why": "Old sands of the same kind may lie here, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "why": "Old sands of the same kind may lie here, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "Old sands of the same kind may lie here, but our source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It looks green after rain, and more animals and plants live here than in a true desert.",
+  "fact": {
+    "text": "Huge lakes once covered part of it. Today, their beds are salt pans.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kalahari Desert",
+      "url": "https://en.wikipedia.org/wiki/Kalahari_Desert",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kalahari",
+    "alt": "A drawing of red sand with dry grass and a few trees",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

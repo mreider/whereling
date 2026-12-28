@@ -1,0 +1,86 @@
+{
+  "id": "dragon-tree",
+  "specimen": "dragon-tree",
+  "wing": "plants",
+  "name": "Dragon trees",
+  "scientific": "Dracaena draco",
+  "question": "Where do dragon trees grow wild?",
+  "tag": "Garden plants don't count",
+  "rule": "The dragon trees of the Atlantic islands and of Socotra, growing wild.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "A few wild ones are left on Madeira.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "It has its own kind, in the southwest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CV",
+      "level": 4,
+      "why": "It grows on some of these islands.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "One kind comes from islands in the Atlantic. The other lives far away on Socotra, an island group of Yemen.",
+  "fact": {
+    "text": "Cut the bark, and red sap comes out. It is known as dragon's blood.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dracaena draco",
+      "url": "https://en.wikipedia.org/wiki/Dracaena_draco",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Dracaena cinnabari",
+      "url": "https://en.wikipedia.org/wiki/Dracaena_cinnabari",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dragon-tree",
+    "alt": "A dragon tree shaped like an umbrella",
+    "credit": "famkoe, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/38040171"
+  },
+  "review": "draft"
+}

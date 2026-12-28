@@ -1,0 +1,97 @@
+{
+  "id": "spectacled-bear",
+  "specimen": "spectacled-bear",
+  "wing": "animals",
+  "name": "Spectacled bear",
+  "scientific": "Tremarctos ornatus",
+  "question": "Where do spectacled bears live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "This is the northern end of its range.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AR",
+      "why": "Some live near the border with Bolivia, but sources do not agree on how settled they are.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "A few wander in from Colombia.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is the only bear that comes from South America, and the last of the short-faced bears.",
+  "fact": {
+    "text": "Paddington Bear, from the children's books, is a spectacled bear from Peru.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Spectacled bear",
+      "url": "https://en.wikipedia.org/wiki/Spectacled_bear",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "spectacled-bear",
+    "alt": "A black bear with pale marks on its face, standing up",
+    "credit": "Dean Hester, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/714756563"
+  },
+  "review": "draft"
+}

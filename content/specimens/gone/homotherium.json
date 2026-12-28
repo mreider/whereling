@@ -1,0 +1,295 @@
+{
+  "id": "homotherium",
+  "specimen": "homotherium",
+  "wing": "gone",
+  "name": "Scimitar cat",
+  "scientific": "Homotherium",
+  "question": "Where have Homotherium fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Homotherium found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "Bones have come up in nets from the North Sea.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "A frozen cub was found in Siberia, still in its fur.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "It is on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "It is on record here, in a place few would guess.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "It is on record here, in a place few would guess.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "It is on record here, in a place few would guess.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "It is on record here, in a place few would guess.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "VE",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "Bones from Java have been put in this group, but we could not confirm them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was made for running, unlike the heavy saber-toothed cat of the tar pits. It may have hunted young mammoths.",
+  "fact": {
+    "text": "It lived until about 12,000 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homotherium",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Homotherium",
+      "url": "https://en.wikipedia.org/wiki/Homotherium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "homotherium",
+    "alt": "Two long, curved teeth",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1056926284"
+  },
+  "review": "draft"
+}

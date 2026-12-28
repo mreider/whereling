@@ -1,0 +1,72 @@
+{
+  "id": "atlas-bear",
+  "specimen": "atlas-bear",
+  "wing": "gone",
+  "name": "Atlas bear",
+  "scientific": "Ursus arctos crowtheri",
+  "question": "Where did wild bears once live in Africa?",
+  "tag": "Zoos don't count",
+  "rule": "Countries where the Atlas bear lived wild. Bears in zoos or in Roman shows do not count.",
+  "countries": [
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 4,
+      "why": "Its old home reached this far.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EG",
+      "why": "Bears were known here in ancient times, but they may have been brought in.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Bears lived in the woods of the Atlas Mountains long after the Romans left.",
+  "fact": {
+    "text": "It was the only bear living in Africa in modern times.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Atlas bear",
+      "url": "https://en.wikipedia.org/wiki/Atlas_bear",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "atlas-bear",
+    "alt": "A brown bear",
+    "credit": "Лариса Артемьева, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/736263273"
+  },
+  "review": "draft"
+}

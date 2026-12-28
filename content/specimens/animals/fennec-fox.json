@@ -1,0 +1,120 @@
+{
+  "id": "fennec-fox",
+  "specimen": "fennec-fox",
+  "wing": "animals",
+  "name": "Fennec fox",
+  "scientific": "Vulpes zerda",
+  "question": "Where do fennec foxes live wild?",
+  "tag": "Pets don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "It lives across the whole width of the Sahara.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "It lives across the whole width of the Sahara.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "It lives along the southern side of the Sahara.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "It lives along the southern side of the Sahara.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "It lives along the southern side of the Sahara.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It is the smallest fox. Its big ears let out heat, and hear prey moving under the sand.",
+  "fact": {
+    "text": "Fennec foxes dig big dens, with up to 15 ways in.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fennec fox",
+      "url": "https://en.wikipedia.org/wiki/Fennec_fox",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fennec-fox",
+    "alt": "A small fennec fox with huge ears",
+    "credit": "Horatiu Stefanie, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/615513692"
+  },
+  "review": "draft"
+}

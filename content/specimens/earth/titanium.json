@@ -1,0 +1,188 @@
+{
+  "id": "titanium",
+  "specimen": "titanium",
+  "wing": "earth",
+  "name": "Titanium",
+  "question": "Which countries mine the most titanium ore?",
+  "tag": "Only top miners count",
+  "rule": "Named as a titanium ore miner in the 2026 US Geological Survey report. Smaller miners are not named there.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "It is one of the biggest miners of all, from the sands of its coast.",
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "The metal comes from sand near the sea.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "The metal comes from sand near the sea.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "It mines rutile, one of the richest ores.",
+      "sources": [
+        "w1",
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KE",
+      "why": "The report still lists it, but its mine closed at the end of 2024.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This light, strong metal is in planes and new hips. But most of it ends up as the white in paint.",
+  "fact": {
+    "text": "It was found in Cornwall in 1791, and named after the Titans of Greek myth.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Titanium",
+      "url": "https://en.wikipedia.org/wiki/Titanium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "titanium",
+    "alt": "A black, heavy mineral with flat sides",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3a4ac688f-d659-4da6-b7cb-a1f3e02675a0"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "wildebeest",
+  "specimen": "wildebeest",
+  "wing": "animals",
+  "name": "Wildebeest",
+  "scientific": "Connochaetes",
+  "question": "Where do wildebeest live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Either kind of wildebeest, black or blue, living wild today. Herds that people brought back count.",
+  "countries": [
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "Its range reaches here too.",
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "Its range reaches here too.",
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "Its range reaches here too.",
+      "sources": [
+        "mdd",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "People brought the black wildebeest here, where it now does well.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 4,
+      "why": "The black wildebeest was hunted out here, and people brought it back.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "MW",
+      "why": "It is extinct here.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "story": "Great herds follow the rains across the plains, and graze where the grass is new.",
+  "fact": {
+    "text": "Dutch settlers gave it its name, because it looked like a wild ox to them.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Wildebeest",
+      "url": "https://en.wikipedia.org/wiki/Wildebeest",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Blue wildebeest",
+      "url": "https://en.wikipedia.org/wiki/Blue_wildebeest",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wildebeest",
+    "alt": "A wildebeest with curved horns",
+    "credit": "Darren Obbard, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/721177232"
+  },
+  "review": "draft"
+}

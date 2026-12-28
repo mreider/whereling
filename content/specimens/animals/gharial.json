@@ -1,0 +1,88 @@
+{
+  "id": "gharial",
+  "specimen": "gharial",
+  "wing": "animals",
+  "name": "Gharial",
+  "scientific": "Gavialis gangeticus",
+  "question": "Where do gharials live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, even if only a few remain.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "A few were recorded in its big rivers up to 2015.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "It was thought to be gone, but was seen again in Punjab in 2023.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "MM",
+      "why": "It is locally extinct here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "It is locally extinct here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It has lost 98 percent of the places where it once lived.",
+  "fact": {
+    "text": "Its long, thin snout holds 110 sharp teeth, just right for catching fish.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Gavialis%20gangeticus",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gharial",
+      "url": "https://en.wikipedia.org/wiki/Gharial",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gharial",
+    "alt": "A gharial with a very long, thin snout",
+    "credit": "Jean-Paul Boerekamps, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/93921714"
+  },
+  "review": "draft"
+}

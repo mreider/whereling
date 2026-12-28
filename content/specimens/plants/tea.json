@@ -60,7 +60,15 @@
       ]
     }
   ],
-  "disputed": [],
+  "disputed": [
+    {
+      "code": "BT",
+      "why": "Kew lists this place together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
   "ruledOut": [],
   "story": "Tea has been grown for so long that nobody is sure exactly where it began. Most experts look to the hills where China, India and Myanmar meet.",
   "fact": {

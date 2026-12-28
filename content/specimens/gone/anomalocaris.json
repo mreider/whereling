@@ -1,0 +1,74 @@
+{
+  "id": "anomalocaris",
+  "specimen": "anomalocaris",
+  "wing": "gone",
+  "name": "Anomalocaris",
+  "scientific": "Anomalocaris",
+  "question": "Where have Anomalocaris fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Anomalocaris found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "A second kind was found here, in rocks a little older than the others.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It was one of the biggest animals in the sea 500 million years ago, at less than 40 cm long.",
+  "fact": {
+    "text": "Its name means \"odd shrimp\". The first piece found, an arm, was taken for a whole animal.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anomalocaris",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Anomalocaris",
+      "url": "https://en.wikipedia.org/wiki/Anomalocaris",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "anomalocaris",
+    "alt": "A fossil of a curved, spiny arm in yellow stone",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/30d7dacb8-217d-427d-8a9b-162575bc4a23"
+  },
+  "review": "draft"
+}

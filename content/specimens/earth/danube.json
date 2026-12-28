@@ -1,0 +1,158 @@
+{
+  "id": "danube",
+  "specimen": "danube",
+  "wing": "earth",
+  "name": "The Danube",
+  "question": "Which countries does the Danube touch?",
+  "tag": "Side rivers don't count",
+  "rule": "Countries that the main river flows through or along. Countries reached only by its side rivers do not count.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "The river runs along its border.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "The river runs along its border.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 4,
+      "why": "It touches the river for less than one kilometer.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "Part of the delta is here, where the river meets the Black Sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "SI",
+      "why": "Only side rivers of the Danube flow here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "Only side rivers of the Danube flow here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "Only side rivers of the Danube flow here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "Only side rivers of the Danube flow here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "Only side rivers of the Danube flow here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "Only side rivers of the Danube flow here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "Only side rivers of the Danube flow here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "No river touches more countries. It starts in the Black Forest and ends in the Black Sea.",
+  "fact": {
+    "text": "It flows through four capital cities: Vienna, Bratislava, Budapest and Belgrade.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Danube",
+      "url": "https://en.wikipedia.org/wiki/Danube",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "danube",
+    "alt": "A map drawing of a long river that runs to the sea",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

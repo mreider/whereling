@@ -1,0 +1,116 @@
+{
+  "id": "gorgonops",
+  "specimen": "gorgonops",
+  "wing": "gone",
+  "name": "Gorgonops",
+  "scientific": "Gorgonops",
+  "question": "Where have Gorgonops fossils been found?",
+  "tag": "Its relatives don't count",
+  "rule": "Fossils of Gorgonops itself, not of its relatives. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "The rocks of its time crop out here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "The rocks of its time crop out here too.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "Its relatives lived here, but not Gorgonops itself as far as we know.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Its relatives lived here, but not Gorgonops itself as far as we know.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "Its relatives lived here, but not Gorgonops itself as far as we know.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was a top hunter long before the dinosaurs, and one of the first with saber teeth.",
+  "fact": {
+    "text": "It is named after the Gorgons, the monsters of Greek myth.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gorgonops",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gorgonops",
+      "url": "https://en.wikipedia.org/wiki/Gorgonops",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gorgonops",
+    "alt": "A pale, long skull",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1883671054"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "zambezi",
+  "specimen": "zambezi",
+  "wing": "earth",
+  "name": "The Zambezi",
+  "question": "Which countries does the Zambezi touch?",
+  "tag": "Side rivers don't count",
+  "rule": "Countries that the main river flows through or along.",
+  "countries": [
+    {
+      "code": "ZM",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "The river cuts across or along one corner of this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "The river cuts across or along one corner of this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 4,
+      "why": "It touches the river for only a very short way.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "MW",
+      "why": "Only side rivers reach this country, or none at all.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Only side rivers reach this country, or none at all.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "Only side rivers reach this country, or none at all.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "Only side rivers reach this country, or none at all.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "On its way it drops over Victoria Falls, one of the biggest waterfalls on Earth.",
+  "fact": {
+    "text": "It flows into the Indian Ocean. It is 2,574 km long.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Zambezi",
+      "url": "https://en.wikipedia.org/wiki/Zambezi",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "zambezi",
+    "alt": "A map drawing of a river that runs east to the sea",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

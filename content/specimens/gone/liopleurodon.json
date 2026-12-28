@@ -1,0 +1,103 @@
+{
+  "id": "liopleurodon",
+  "specimen": "liopleurodon",
+  "wing": "gone",
+  "name": "Liopleurodon",
+  "scientific": "Liopleurodon",
+  "question": "Where have Liopleurodon fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Liopleurodon found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Its teeth and bones are on record here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "One find was reported here, far from the others.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AR",
+      "why": "One find is on record, but we could not confirm it.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "One old tooth was put in this group, but we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "One old tooth was put in this group, but we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A TV show made it 25 meters long. The real one was about 8 meters at most.",
+  "fact": {
+    "text": "Its name means \"smooth-sided teeth\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Liopleurodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Liopleurodon",
+      "url": "https://en.wikipedia.org/wiki/Liopleurodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "liopleurodon",
+    "alt": "A long, curved, pointed tooth",
+    "credit": "Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039380802"
+  },
+  "review": "draft"
+}

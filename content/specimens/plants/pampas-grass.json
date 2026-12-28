@@ -1,0 +1,94 @@
+{
+  "id": "pampas-grass",
+  "specimen": "pampas-grass",
+  "wing": "plants",
+  "name": "Pampas grass",
+  "scientific": "Cortaderia selloana",
+  "question": "Where is pampas grass native?",
+  "tag": "Garden plants don't count",
+  "rule": "Its natural home, as listed by Kew. Places where it escaped from gardens do not count.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It grows wild outside the pampas too.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "It grows wild outside the pampas too.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It grows wild outside the pampas too.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "It spreads in California, but came from South America.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is named after the Pampas, the grasslands where it comes from.",
+  "fact": {
+    "text": "In Argentina it is called \"cortadera\", which means \"cutter\". The edges of its leaves are sharp.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cortaderia selloana",
+      "url": "https://en.wikipedia.org/wiki/Cortaderia_selloana",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pampas-grass",
+    "alt": "Tall white plumes of pampas grass",
+    "credit": "Prince Molokomme, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/622691636"
+  },
+  "review": "draft"
+}

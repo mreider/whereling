@@ -1,0 +1,111 @@
+{
+  "id": "cinchona",
+  "specimen": "cinchona",
+  "wing": "plants",
+  "name": "Quinine tree",
+  "scientific": "Cinchona",
+  "question": "Where do quinine trees grow wild?",
+  "tag": "Plantations don't count",
+  "rule": "Any wild kind of Cinchona, in its natural home.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It grows along the northern end of the Andes.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 4,
+      "why": "One kind grows in the mountains of Central America.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 4,
+      "why": "One kind grows in the mountains of Central America.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "ID",
+      "why": "It was planted on the island of Java.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It was planted here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Its bark holds quinine, for a long time the only good medicine for malaria.",
+  "fact": {
+    "text": "The national tree of Peru is a quinine tree.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cinchona",
+      "url": "https://en.wikipedia.org/wiki/Cinchona",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cinchona",
+    "alt": "A pale pink cinchona flower",
+    "credit": "葉子, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/363328570"
+  },
+  "review": "draft"
+}

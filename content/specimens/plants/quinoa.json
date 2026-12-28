@@ -1,0 +1,81 @@
+{
+  "id": "quinoa",
+  "specimen": "quinoa",
+  "wing": "plants",
+  "name": "Quinoa",
+  "scientific": "Chenopodium quinoa",
+  "question": "Where does quinoa come from?",
+  "tag": "Farms elsewhere don't count",
+  "rule": "Its natural home in South America, as listed by Kew.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "By 2015 only about 300 small farms still grew it here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It grows in the high northwest.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "People by Lake Titicaca first fed it to their animals, and later ate it too.",
+  "fact": {
+    "text": "Quinoa is not a grass like wheat. It is a relative of spinach.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Quinoa",
+      "url": "https://en.wikipedia.org/wiki/Quinoa",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "quinoa",
+    "alt": "A quinoa plant with a red seed head",
+    "credit": "Philipp, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/143908949"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,337 @@
+{
+  "id": "african-elephant",
+  "specimen": "african-elephant",
+  "wing": "animals",
+  "name": "African elephants",
+  "scientific": "Loxodonta",
+  "question": "Where do African elephants live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Either kind of African elephant, savanna or forest, living wild today.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "Some of them live in desert and near-desert.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "A small group lives far to the north of most others.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "Only a few remain, at the far west of the range.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "Now and then a few are found here, at the far west of the range.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SO",
+      "why": "The animals living here are thought to have died out.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "There are two kinds of African elephant. The forest elephant is smaller, and its tusks are straighter.",
+  "fact": {
+    "text": "The largest bull ever recorded stood almost 4 meters tall and weighed about 10 tonnes.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: African elephant",
+      "url": "https://en.wikipedia.org/wiki/African_elephant",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: African bush elephant",
+      "url": "https://en.wikipedia.org/wiki/African_bush_elephant",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: African forest elephant",
+      "url": "https://en.wikipedia.org/wiki/African_forest_elephant",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "african-elephant",
+    "alt": "An African elephant with wide ears",
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/699582375"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "poison-frogs",
+  "specimen": "poison-frogs",
+  "wing": "animals",
+  "name": "Poison dart frogs",
+  "scientific": "Dendrobatidae",
+  "question": "Where do poison dart frogs live wild?",
+  "tag": "Introduced ones don't count",
+  "rule": "Any kind of poison dart frog, in its natural range.",
+  "countries": [
+    {
+      "code": "CO",
+      "level": 1,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "They live in the forests of the northeast coast too.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "They live in the forests of the northeast coast too.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "This is the northern end of their range.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "People set some free in Hawaii, but they are not from there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Some people of the forest rub their darts on the frogs' skin. Only a few kinds are strong enough for that.",
+  "fact": {
+    "text": "Frogs raised in captivity are not poisonous. The poison comes from the insects they eat in the wild.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Dendrobatidae",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Poison dart frog",
+      "url": "https://en.wikipedia.org/wiki/Poison_dart_frog",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "poison-frogs",
+    "alt": "A yellow and black poison dart frog",
+    "credit": "Yves Bas, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/109403891"
+  },
+  "review": "draft"
+}

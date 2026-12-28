@@ -1,0 +1,99 @@
+{
+  "id": "caspian-sea",
+  "specimen": "caspian-sea",
+  "wing": "earth",
+  "name": "The Caspian Sea",
+  "question": "Which countries are on the Caspian Sea?",
+  "tag": "Rivers don't count",
+  "rule": "Countries with a shore on the Caspian Sea.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It lies along the east side of the sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "UZ",
+      "why": "It is close, but has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It is close, but has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "It is close, but has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It is close, but has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is the biggest lake in the world, and it is salty.",
+  "fact": {
+    "text": "Its surface lies about 27 meters lower than the ocean.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Caspian Sea",
+      "url": "https://en.wikipedia.org/wiki/Caspian_Sea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "caspian-sea",
+    "alt": "A map drawing of a long, curved lake",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

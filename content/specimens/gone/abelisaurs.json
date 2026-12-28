@@ -1,0 +1,220 @@
+{
+  "id": "abelisaurs",
+  "specimen": "abelisaurs",
+  "wing": "gone",
+  "name": "Abelisaurs",
+  "scientific": "Abelisauridae",
+  "question": "Where have abelisaur fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of abelisaurs found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "They reached the islands that later became Europe.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "They reached the islands that later became Europe.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "They were among the big hunters of northern Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "They were among the big hunters of northern Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "They were among the big hunters of northern Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "They were among the big hunters of northern Africa.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "They reached the islands that later became Europe.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 4,
+      "why": "They reached the islands that later became Europe.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 4,
+      "why": "One find is on record here, from within their old range.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 4,
+      "why": "One find is on record here, from within their old range.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "One find is on record here, from within their old range.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 4,
+      "why": "One find is on record here, from within their old range.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "One find is on record here, from within their old range.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 4,
+      "why": "A very big one was found here, but it has no name yet.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PK",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They were the big hunters of the southern lands, long before the continents split apart.",
+  "fact": {
+    "text": "In many of them, the arms were so small that they were of little use.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Abelisauridae",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Abelisauridae",
+      "url": "https://en.wikipedia.org/wiki/Abelisauridae",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "abelisaurs",
+    "alt": "A neck bone with long points",
+    "credit": "Méndez",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/13277504"
+  },
+  "review": "draft"
+}

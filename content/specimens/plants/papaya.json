@@ -1,0 +1,124 @@
+{
+  "id": "papaya",
+  "specimen": "papaya",
+  "wing": "plants",
+  "name": "Papaya",
+  "scientific": "Carica papaya",
+  "question": "Where does the papaya come from?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew. Countries that only farm it do not count.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "It grew here long before Europeans came.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "It grew here long before Europeans came.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 4,
+      "why": "Its range just reaches South America.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "Its range just reaches South America.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "Some say it has been in southern Florida since the year 300, but people brought it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "People in Mexico and Central America were the first to farm it.",
+  "fact": {
+    "text": "Green papayas hold an enzyme that makes tough meat soft.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Papaya",
+      "url": "https://en.wikipedia.org/wiki/Papaya",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "papaya",
+    "alt": "Green papayas on a tree",
+    "credit": "Robert H. Wardell, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/545700003"
+  },
+  "review": "draft"
+}

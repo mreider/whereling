@@ -1,0 +1,311 @@
+{
+  "id": "nile-crocodile",
+  "specimen": "nile-crocodile",
+  "wing": "animals",
+  "name": "Nile crocodile",
+  "scientific": "Crocodylus niloticus",
+  "question": "Where do Nile crocodiles live wild?",
+  "tag": "Farmed ones don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "The ones here have learned to live in caves.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MR",
+      "why": "Crocodiles here are now seen as a separate kind, the West African crocodile.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "why": "Crocodiles here are now seen as a separate kind, the West African crocodile.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "why": "Crocodiles here are now seen as a separate kind, the West African crocodile.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "Crocodiles here are now seen as a separate kind, the West African crocodile.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "A few have been found loose in Florida.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IL",
+      "why": "It died out here in the last few centuries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It died out here in the last few centuries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "It died out here in the last few centuries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "It once lived this far north, but is gone.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It has 64 to 68 teeth. Its bite is very strong, but a person can hold its mouth shut, because the muscles that open it are weak.",
+  "fact": {
+    "text": "It is the largest predator in Africa.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Crocodylus%20niloticus",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nile crocodile",
+      "url": "https://en.wikipedia.org/wiki/Nile_crocodile",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: West African crocodile",
+      "url": "https://en.wikipedia.org/wiki/West_African_crocodile",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nile-crocodile",
+    "alt": "A Nile crocodile",
+    "credit": "Irene, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/707510763"
+  },
+  "review": "draft"
+}

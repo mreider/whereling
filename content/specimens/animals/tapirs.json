@@ -1,0 +1,239 @@
+{
+  "id": "tapirs",
+  "specimen": "tapirs",
+  "wing": "animals",
+  "name": "Tapirs",
+  "scientific": "Tapirus",
+  "question": "Where do tapirs live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Any kind of tapir, living wild today.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w4"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w4"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w4"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w4"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w4"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w4"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w4"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w4"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "One kind lives in Asia, half a world from the others.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "One kind lives in Asia, half a world from the others.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "One kind lives in Asia, half a world from the others.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "This is the northern end of their range in the Americas.",
+      "sources": [
+        "mdd",
+        "w3"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "One was recorded in 2025, the first in modern times.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Tapirs look like pigs, but their closest relatives are horses and rhinos.",
+  "fact": {
+    "text": "Baby tapirs have stripes and spots, like a watermelon, whatever kind they are.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tapir",
+      "url": "https://en.wikipedia.org/wiki/Tapir",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Malayan tapir",
+      "url": "https://en.wikipedia.org/wiki/Malayan_tapir",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Baird's tapir",
+      "url": "https://en.wikipedia.org/wiki/Baird%27s_tapir",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: South American tapir",
+      "url": "https://en.wikipedia.org/wiki/South_American_tapir",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tapirs",
+    "alt": "A tapir with a short trunk",
+    "credit": "lallen, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/587025051"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "macrauchenia",
+  "specimen": "macrauchenia",
+  "wing": "gone",
+  "name": "Macrauchenia",
+  "scientific": "Macrauchenia",
+  "question": "Where have Macrauchenia fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Macrauchenia found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It lived here as well.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It lived here as well.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "VE",
+      "why": "A close relative lived here, and the one find may belong to that.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Charles Darwin found the first one in Patagonia in 1834. It looked like a camel without a hump.",
+  "fact": {
+    "text": "Its nose opening sat high on its head, near the eyes.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Macrauchenia",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Macrauchenia",
+      "url": "https://en.wikipedia.org/wiki/Macrauchenia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "macrauchenia",
+    "alt": "A painting of an animal with a long neck and a short trunk",
+    "credit": "Martinelli and others",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/15724365"
+  },
+  "review": "draft"
+}

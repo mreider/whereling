@@ -1,0 +1,250 @@
+{
+  "id": "stegodon",
+  "specimen": "stegodon",
+  "wing": "gone",
+  "name": "Stegodon",
+  "scientific": "Stegodon",
+  "question": "Where have Stegodon fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Stegodon found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It spread through eastern Asia, islands included.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It spread through eastern Asia, islands included.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It spread through eastern Asia, islands included.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It spread through eastern Asia, islands included.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "It spread through eastern Asia, islands included.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It is on record here, in the hills below the Himalaya.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "It is on record here, in the hills below the Himalaya.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "It is on record here, far to the west of the others.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 4,
+      "why": "It lived in Africa as well, long ago.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 4,
+      "why": "It lived in Africa as well, long ago.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 4,
+      "why": "It lived in Africa as well, long ago.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "It lived in Africa as well, long ago.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 4,
+      "why": "This is the only place in Europe where it is known.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TL",
+      "why": "It has been found on the island of Timor, but we could not confirm which side.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "On the island of Flores, one kind stood only 120 cm tall.",
+  "fact": {
+    "text": "It was a relative of elephants, but it has no living descendants.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stegodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Stegodon",
+      "url": "https://en.wikipedia.org/wiki/Stegodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "stegodon",
+    "alt": "A skull with very long tusks",
+    "credit": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/3322236505"
+  },
+  "review": "draft"
+}

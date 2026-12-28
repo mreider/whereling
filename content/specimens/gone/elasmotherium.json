@@ -1,0 +1,132 @@
+{
+  "id": "elasmotherium",
+  "specimen": "elasmotherium",
+  "wing": "gone",
+  "name": "Siberian unicorn",
+  "scientific": "Elasmotherium",
+  "question": "Where have Elasmotherium fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Elasmotherium found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It lived on the wide grasslands here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "It lived on the wide grasslands here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 4,
+      "why": "Its range reached this far.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "Its range reached this far.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TM",
+      "why": "Old finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This giant rhino may have had one big horn, but no one has ever found it.",
+  "fact": {
+    "text": "It lived until at least 39,000 years ago, so people may have met it.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elasmotherium",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Elasmotherium",
+      "url": "https://en.wikipedia.org/wiki/Elasmotherium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "elasmotherium",
+    "alt": "A long, thick tooth",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1057383094"
+  },
+  "review": "draft"
+}

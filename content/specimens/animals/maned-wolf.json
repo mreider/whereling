@@ -1,0 +1,91 @@
+{
+  "id": "maned-wolf",
+  "specimen": "maned-wolf",
+  "wing": "animals",
+  "name": "Maned wolf",
+  "scientific": "Chrysocyon brachyurus",
+  "question": "Where do maned wolves live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, even if only a few remain.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Only in one corner of the far southeast.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "It is very rare here, and may be gone.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It looks like a fox on stilts, but it is neither a fox nor a wolf. It has no close living relatives.",
+  "fact": {
+    "text": "Its scent is so like cannabis that police once searched a zoo for smokers.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Maned wolf",
+      "url": "https://en.wikipedia.org/wiki/Maned_wolf",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "maned-wolf",
+    "alt": "A long-legged red maned wolf",
+    "credit": "Fernando Sessegolo, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/756363657"
+  },
+  "review": "draft"
+}

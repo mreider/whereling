@@ -1,0 +1,142 @@
+{
+  "id": "banana",
+  "specimen": "banana",
+  "wing": "plants",
+  "name": "Wild banana",
+  "scientific": "Musa acuminata",
+  "question": "Where do wild bananas grow?",
+  "tag": "Farms don't count",
+  "rule": "The wild plant most bananas we eat come from, in its natural home. Countries that only farm bananas do not count.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "It grows wild on the island.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Only in the warm far south.",
+      "sources": [
+        "wcvp",
+        "w2"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "It grows wild in the forests.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It grows wild in the forests.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Kew lists it with its neighbors on Borneo, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Bananas are farmed all over the tropics, but the wild plant comes from Asia. People began to grow them in New Guinea thousands of years ago.",
+  "fact": {
+    "text": "Wild bananas are full of very hard seeds, about 5 mm wide.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Musa acuminata",
+      "url": "https://en.wikipedia.org/wiki/Musa_acuminata",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Banana",
+      "url": "https://en.wikipedia.org/wiki/Banana",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "banana",
+    "alt": "A big bunch of green bananas on the plant",
+    "credit": "Robert H. Wardell, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/771480477"
+  },
+  "review": "draft"
+}

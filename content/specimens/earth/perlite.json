@@ -1,0 +1,210 @@
+{
+  "id": "perlite",
+  "specimen": "perlite",
+  "wing": "earth",
+  "name": "Perlite",
+  "question": "Which countries mine the most perlite?",
+  "tag": "Only top miners count",
+  "rule": "Named as a perlite miner in the 2026 US Geological Survey report. Smaller miners are not named there.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IT",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "The report does not name it. It may be among the smaller miners it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is volcanic glass with water inside. Heat it, and it pops up like popcorn into the white bits you see in potting soil.",
+  "fact": {
+    "text": "It often forms when obsidian soaks up water.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Perlite",
+      "url": "https://en.wikipedia.org/wiki/Perlite",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "perlite",
+    "alt": "A flat, dark brown rock with tiny specks",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3cf21412a-e06f-4afa-bbc4-601bce779948"
+  },
+  "review": "draft"
+}

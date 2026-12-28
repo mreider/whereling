@@ -1,0 +1,363 @@
+{
+  "id": "salt",
+  "specimen": "salt",
+  "wing": "earth",
+  "name": "Salt",
+  "question": "Which countries produce the most salt?",
+  "tag": "Only top producers count",
+  "rule": "Named as a salt producer in the 2026 US Geological Survey report. Smaller producers are not named there.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UA",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "People once fought wars over salt, since it was the best way to keep meat from going bad.",
+  "fact": {
+    "text": "The word \"salary\" comes from the Latin word for salt.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Salt",
+      "url": "https://en.wikipedia.org/wiki/Salt",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "salt",
+    "alt": "A clear crystal shaped like a cube",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3a57d1ea6-ff1e-4586-8428-29c8d1304c70"
+  },
+  "review": "draft"
+}

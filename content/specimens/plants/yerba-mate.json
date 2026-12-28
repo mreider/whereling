@@ -1,0 +1,89 @@
+{
+  "id": "yerba-mate",
+  "specimen": "yerba-mate",
+  "wing": "plants",
+  "name": "Yerba mate",
+  "scientific": "Ilex paraguariensis",
+  "question": "Where does the yerba mate tree grow wild?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "It drinks the most, but only a few wild trees grow here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "CL",
+      "why": "People here drink it, but the tree does not grow wild.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It drinks a lot of mate, but it all comes from South America.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Its dried leaves make mate, a drink full of caffeine that friends pass around in one cup.",
+  "fact": {
+    "text": "The tree is a kind of holly.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Yerba mate",
+      "url": "https://en.wikipedia.org/wiki/Yerba_mate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "yerba-mate",
+    "alt": "Yerba mate leaves and small yellow flowers",
+    "credit": "Jhonatan Matheus, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/465758487"
+  },
+  "review": "draft"
+}

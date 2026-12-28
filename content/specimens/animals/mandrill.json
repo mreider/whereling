@@ -1,0 +1,74 @@
+{
+  "id": "mandrill",
+  "specimen": "mandrill",
+  "wing": "animals",
+  "name": "Mandrill",
+  "scientific": "Mandrillus sphinx",
+  "question": "Where do mandrills live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "GA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "Only on the mainland, and fewer than before.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Mandrills live in huge groups. In Gabon, one had 845 animals.",
+  "fact": {
+    "text": "The mandrill is the largest monkey in the world.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mandrill",
+      "url": "https://en.wikipedia.org/wiki/Mandrill",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mandrill",
+    "alt": "A mandrill's face, with a red nose and blue cheeks",
+    "credit": "Natural Sciences Museum of Barcelona",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1802524680"
+  },
+  "review": "draft"
+}

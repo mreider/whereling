@@ -1,0 +1,95 @@
+{
+  "id": "giant-water-lilies",
+  "specimen": "giant-water-lilies",
+  "wing": "plants",
+  "name": "Giant water lilies",
+  "scientific": "Victoria",
+  "question": "Where do giant water lilies grow wild?",
+  "tag": "Garden ponds don't count",
+  "rule": "Any wild kind of Victoria, the water lily with the biggest leaves.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It grows in the far south, by the Amazon.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "A second kind lives in cooler rivers here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "A second kind lives in cooler rivers here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The flowers are white on the first night, and pink on the second. Beetles carry the pollen.",
+  "fact": {
+    "text": "The leaves of one kind can be more than 3 meters wide.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Victoria (plant)",
+      "url": "https://en.wikipedia.org/wiki/Victoria_%28plant%29",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "giant-water-lilies",
+    "alt": "Giant water lily leaves with raised rims",
+    "credit": "Kristen Nelson, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/768763630"
+  },
+  "review": "draft"
+}

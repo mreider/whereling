@@ -1,0 +1,109 @@
+{
+  "id": "sarcosuchus",
+  "specimen": "sarcosuchus",
+  "wing": "gone",
+  "name": "Sarcosuchus",
+  "scientific": "Sarcosuchus",
+  "question": "Where have Sarcosuchus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Sarcosuchus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "NE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "Africa and South America were still close, and it lived on both sides.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LY",
+      "why": "Teeth found here may belong to it, but we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This giant relative of crocodiles ate fish, and big dinosaurs too.",
+  "fact": {
+    "text": "Its skull alone was about as long as a person is tall.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sarcosuchus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sarcosuchus",
+      "url": "https://en.wikipedia.org/wiki/Sarcosuchus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sarcosuchus",
+    "alt": "A tall, black, pointed tooth",
+    "credit": "Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039389416"
+  },
+  "review": "draft"
+}

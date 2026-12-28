@@ -1,0 +1,64 @@
+{
+  "id": "triceratops",
+  "specimen": "triceratops",
+  "wing": "gone",
+  "name": "Triceratops",
+  "scientific": "Triceratops",
+  "question": "Where have Triceratops fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Triceratops found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MX",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It lived at the very end of the age of dinosaurs, and T. rex hunted it.",
+  "fact": {
+    "text": "A famous scientist first took its horns for those of a giant bison.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Triceratops",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Triceratops",
+      "url": "https://en.wikipedia.org/wiki/Triceratops",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "triceratops",
+    "alt": "A skull with two long horns and a wide frill",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3ad1ec3da-127e-400b-aaf9-8ec0a69b36e5"
+  },
+  "review": "draft"
+}

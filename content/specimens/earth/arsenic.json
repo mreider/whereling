@@ -1,0 +1,116 @@
+{
+  "id": "arsenic",
+  "specimen": "arsenic",
+  "wing": "earth",
+  "name": "Arsenic",
+  "question": "Which countries produce the most arsenic?",
+  "tag": "Only top producers count",
+  "rule": "Named as an arsenic producer in the 2026 US Geological Survey report. Smaller producers are not named there.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mcs",
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 4,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "The US report names it among the top producers.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CL",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "The report does not name it. It may be among the smaller producers it counts together.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was once called \"inheritance powder\", because people used it to kill rich relatives.",
+  "fact": {
+    "text": "Early metal workers melted it with copper to make a kind of bronze.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Arsenic",
+      "url": "https://en.wikipedia.org/wiki/Arsenic",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "arsenic",
+    "alt": "Bright orange crystals of a mineral that holds arsenic",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3fa9db9a2-07fe-4c21-bd74-ed4aadfdf993"
+  },
+  "review": "draft"
+}

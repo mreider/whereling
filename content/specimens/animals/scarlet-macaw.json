@@ -1,0 +1,187 @@
+{
+  "id": "scarlet-macaw",
+  "specimen": "scarlet-macaw",
+  "wing": "animals",
+  "name": "Scarlet macaw",
+  "scientific": "Ara macao",
+  "question": "Where do scarlet macaws live wild?",
+  "tag": "Pets don't count",
+  "rule": "Living wild today, even if only a few remain.",
+  "countries": [
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "Only small groups are left here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "It lives in the rainforest here.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "A small group lives in the south.",
+      "sources": [
+        "gbif",
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "It lives on the island of Trinidad.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SV",
+      "why": "One source lists it here, but there are few or no sightings.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "A few escaped pets live in Florida, but it does not come from there.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "story": "It spends almost all its time high in the treetops, and is rarely seen on the ground.",
+  "fact": {
+    "text": "It is the national bird of Honduras.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Ara%20macao",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Scarlet macaw",
+      "url": "https://en.wikipedia.org/wiki/Scarlet_macaw",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "scarlet-macaw",
+    "alt": "Two red, yellow and blue macaws in a tree",
+    "credit": "Лариса Артемьева, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/621270672"
+  },
+  "review": "draft"
+}

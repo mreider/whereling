@@ -1,0 +1,175 @@
+{
+  "id": "nile-perch",
+  "specimen": "nile-perch",
+  "wing": "invaders",
+  "name": "Nile perch",
+  "scientific": "Lates niloticus",
+  "question": "Which countries have Nile perch in Lake Victoria?",
+  "tag": "Only Lake Victoria counts",
+  "rule": "Countries with a shore on Lake Victoria, where people let this fish go.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 1,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "A register lists it, but this is not Lake Victoria.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "A register lists it, but this is not Lake Victoria.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "A register lists it, but this is not Lake Victoria.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BJ",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "GN",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "EG",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "It lives here too, but this is its home, not Lake Victoria.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "People put it in the lake to catch for food. It is blamed for wiping out several hundred kinds of fish that lived there.",
+  "fact": {
+    "text": "It can grow to nearly 2 meters and weigh 200 kg.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Lates%20niloticus",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nile perch",
+      "url": "https://en.wikipedia.org/wiki/Nile_perch",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nile-perch",
+    "alt": "A large silver fish lying on wood",
+    "credit": "Lucy Keith-Diagne, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/170339702"
+  },
+  "review": "draft"
+}

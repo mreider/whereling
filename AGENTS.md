@@ -27,7 +27,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `web/solo.ts` | Runs the whole game in the browser for playtests |
 | `content/specimens/<wing>/<id>.json` | The questions and answers |
 | `content/plates`, `content/art.json`, `tools/art.py` | Source pictures, and how they become the pixel art in `web/public/art` |
-| `tools/research`, `content/pictures.json` | Notes and proofs behind 140 of the questions, and their picture credits. `build.py` turns them into records |
+| `tools/research`, `content/pictures.json` | Notes and proofs behind 440 of the questions, and their picture credits. `build.py` turns them into records, and `draw.py` draws the maps and scenes that are our own |
 | `tools/validate.ts`, `tools/simulate.ts` | Content checks, and a simulation for tuning points |
 | `content/SOURCES.md` | Which sources may be used and why. Read it before adding content |
 
@@ -46,7 +46,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 - `npm run check` (types, content, tests) and `npm run test:browser` (plays full days at six screen sizes) must pass before a push.
 - Look at screenshots after any visual change, on a phone, a phone with the keyboard open (about 390x508), and a desktop.
 - To try it without a server, `npm run build:solo` and serve `dist-solo`.
-- To change one of the 140 questions listed in `tools/research/records`, change it there and run `build.py`, not the JSON.
+- To change one of the 440 questions listed in `tools/research/records`, change it there and run `build.py`, not the JSON.
 - A new question needs: a record, a plate in `content/plates`, an entry in `content/art.json`, then `python3 tools/art.py <name>` and `npm run validate`.
 - `web/public/pets` holds the characters: 18 by 18 pixels, each with `-waiting` and `-lost` versions.
 - The repo and local folder may still be called `geopets`, the first working name. The browser storage key `geopets-solo` keeps it on purpose.

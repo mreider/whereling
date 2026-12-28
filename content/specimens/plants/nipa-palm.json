@@ -1,0 +1,175 @@
+{
+  "id": "nipa-palm",
+  "specimen": "nipa-palm",
+  "wing": "plants",
+  "name": "Nipa palm",
+  "scientific": "Nypa fruticans",
+  "question": "Where does the nipa palm grow wild?",
+  "tag": "Planted ones don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It grows along the tropical north coast.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "It grows in river mouths here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Only on the warm island of Hainan.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "Only on the islands of the far south.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "It grows on small islands in the Pacific.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Kew lists it with its neighbors on Borneo, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "NG",
+      "why": "It grows here now, but it comes from Asia.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Its trunk grows under the ground, so you only see leaves and flowers. The seeds float away on the tide.",
+  "fact": {
+    "text": "It is the only palm made for life in mangrove swamps. Fossils of its pollen are 70 million years old.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nypa fruticans",
+      "url": "https://en.wikipedia.org/wiki/Nypa_fruticans",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nipa-palm",
+    "alt": "The round, brown fruit of a nipa palm",
+    "credit": "lallen, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/632702667"
+  },
+  "review": "draft"
+}

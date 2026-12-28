@@ -1,0 +1,101 @@
+{
+  "id": "rhine",
+  "specimen": "rhine",
+  "wing": "earth",
+  "name": "The Rhine",
+  "question": "Which countries does the Rhine touch?",
+  "tag": "Side rivers don't count",
+  "rule": "Countries that the river flows through or along, with its two main source streams. Countries reached only by smaller side rivers do not count.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "The river forms its border with Switzerland, down to Lake Constance.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 4,
+      "why": "The river is its whole border with Switzerland.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IT",
+      "why": "One small valley sends a stream to the river.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "BE",
+      "why": "Only side rivers of the Rhine flow here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "Only side rivers of the Rhine flow here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It runs from the snow of the Alps to the North Sea, and is one of Europe's busiest rivers.",
+  "fact": {
+    "text": "It has the most powerful waterfall in Europe, the Rhine Falls.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rhine",
+      "url": "https://en.wikipedia.org/wiki/Rhine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rhine",
+    "alt": "A map drawing of a river that runs from the mountains to the sea",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

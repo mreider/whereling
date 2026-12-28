@@ -1,0 +1,128 @@
+{
+  "id": "andes",
+  "specimen": "andes",
+  "wing": "earth",
+  "name": "The Andes",
+  "question": "Which countries do the Andes run through?",
+  "tag": "Other mountains don't count",
+  "rule": "Countries with part of the Andes.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "The range ends here in the north, near the Caribbean.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TT",
+      "why": "Its hills are sometimes seen as a last piece of the range.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "PA",
+      "why": "The Andes do not reach this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "The Andes do not reach this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "The Andes do not reach this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "The Andes do not reach this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "why": "The Andes do not reach this country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "No other mountain range on land is as long. It runs down the whole west side of South America.",
+  "fact": {
+    "text": "Its highest peak, Aconcagua, is the highest outside Asia, at about 6,961 meters.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Andes",
+      "url": "https://en.wikipedia.org/wiki/Andes",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "andes",
+    "alt": "A painting of a snowy mountain above brown hills",
+    "credit": "Cooper Hewitt, Smithsonian Design Museum",
+    "license": "CC0",
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22351"
+  },
+  "review": "draft"
+}

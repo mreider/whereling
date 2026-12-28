@@ -1,0 +1,119 @@
+{
+  "id": "columbian-mammoth",
+  "specimen": "columbian-mammoth",
+  "wing": "gone",
+  "name": "Columbian mammoth",
+  "scientific": "Mammuthus columbi",
+  "question": "Where have Columbian mammoth fossils been found?",
+  "tag": "Woolly mammoths don't count",
+  "rule": "Fossils of the Columbian mammoth, not of the woolly mammoth. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "It walked this far south, close to the Pacific coast.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "It walked this far south, close to the Pacific coast.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "It walked this far south, close to the Pacific coast.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 4,
+      "why": "The ones found here are the farthest south of all.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Many of them died in one big sinkhole in South Dakota, where the bones still lie.",
+  "fact": {
+    "text": "It was bigger than the woolly mammoth, and bigger than elephants today.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mammuthus%20columbi",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Columbian mammoth",
+      "url": "https://en.wikipedia.org/wiki/Columbian_mammoth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "columbian-mammoth",
+    "alt": "A big, yellow-brown tooth with many ridges",
+    "credit": "Peter Houde, Teresa J. Mayfield-Meyer",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1638520335"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "protoceratops",
+  "specimen": "protoceratops",
+  "wing": "gone",
+  "name": "Protoceratops",
+  "scientific": "Protoceratops",
+  "question": "Where have Protoceratops fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Protoceratops found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "MN",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KZ",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This early cousin of Triceratops was about as big as a sheep. It had a frill, but no real horns.",
+  "fact": {
+    "text": "It was first thought to be the ancestor of Triceratops.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protoceratops",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Protoceratops",
+      "url": "https://en.wikipedia.org/wiki/Protoceratops",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "protoceratops",
+    "alt": "A dinosaur skull with a beak and a frill",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/2446354923"
+  },
+  "review": "draft"
+}

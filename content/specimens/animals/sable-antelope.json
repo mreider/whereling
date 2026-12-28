@@ -1,0 +1,126 @@
+{
+  "id": "sable-antelope",
+  "specimen": "sable-antelope",
+  "wing": "animals",
+  "name": "Sable antelope",
+  "scientific": "Hippotragus niger",
+  "question": "Where do sable antelopes live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Its range only just reaches here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "Its range only just reaches here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Its range only just reaches here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "The giant sable lives only here, far from the others.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 4,
+      "why": "Only in the far southeast.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Males turn black after three years. Females and young are brown.",
+  "fact": {
+    "text": "Males fight on their knees, horn against horn.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sable antelope",
+      "url": "https://en.wikipedia.org/wiki/Sable_antelope",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sable-antelope",
+    "alt": "A black sable antelope with long curved horns, lying down",
+    "credit": "Darren Obbard, iNaturalist",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/566699250"
+  },
+  "review": "draft"
+}

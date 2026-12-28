@@ -1,0 +1,86 @@
+{
+  "id": "stupendemys",
+  "specimen": "stupendemys",
+  "wing": "gone",
+  "name": "Stupendemys",
+  "scientific": "Stupendemys",
+  "question": "Where have Stupendemys fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Stupendemys found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "VE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PE",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This turtle lived in the lakes and swamps of South America before the Amazon was as it is today.",
+  "fact": {
+    "text": "Its shell was over 2 meters long, the biggest of any river turtle.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stupendemys",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Stupendemys",
+      "url": "https://en.wikipedia.org/wiki/Stupendemys",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "stupendemys",
+    "alt": "A drawing of a giant turtle seen from above",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

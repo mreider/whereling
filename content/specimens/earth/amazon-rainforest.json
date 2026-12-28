@@ -1,0 +1,100 @@
+{
+  "id": "amazon-rainforest",
+  "specimen": "amazon-rainforest",
+  "wing": "earth",
+  "name": "Amazon rainforest",
+  "question": "Which countries share the Amazon rainforest?",
+  "tag": "Other rainforests don't count",
+  "rule": "Countries with part of the Amazon rainforest. French Guiana counts for France.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "Most of this country is covered by it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "Most of this country is covered by it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "French Guiana is part of France, and nearly all of it is forest.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Over half of the rainforest left on Earth is here. Six tenths of it is in Brazil.",
+  "fact": {
+    "text": "Dust from the Sahara blows across the ocean and feeds its trees.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Amazon rainforest",
+      "url": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "amazon-rainforest",
+    "alt": "A drawing of a brown river winding through thick forest",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

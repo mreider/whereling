@@ -1,0 +1,177 @@
+{
+  "id": "three-toed-sloths",
+  "specimen": "three-toed-sloths",
+  "wing": "animals",
+  "name": "Three-toed sloths",
+  "scientific": "Bradypus",
+  "question": "Where do three-toed sloths live wild?",
+  "tag": "Two-toed ones don't count",
+  "rule": "Any kind of three-toed sloth, living wild today.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "This is the northern end of their range.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "This is the northern end of their range.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "The pale-throated sloth lives here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "The pale-throated sloth lives here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "A recent source lists them this far south.",
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "AR",
+      "why": "They are believed to have died out here.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "story": "One kind, the pygmy sloth, lives on a single small island off Panama.",
+  "fact": {
+    "text": "Green algae grow in a sloth's fur, and the sloth eats some of them.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Three-toed sloth",
+      "url": "https://en.wikipedia.org/wiki/Three-toed_sloth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Brown-throated sloth",
+      "url": "https://en.wikipedia.org/wiki/Brown-throated_sloth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Pygmy three-toed sloth",
+      "url": "https://en.wikipedia.org/wiki/Pygmy_three-toed_sloth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "three-toed-sloths",
+    "alt": "A three-toed sloth in a tree",
+    "credit": "Dan Fitzgerald (Fitz), iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/631919441"
+  },
+  "review": "draft"
+}

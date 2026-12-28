@@ -1,0 +1,117 @@
+{
+  "id": "carcharodontosaurus",
+  "specimen": "carcharodontosaurus",
+  "wing": "gone",
+  "name": "Carcharodontosaurus",
+  "scientific": "Carcharodontosaurus",
+  "question": "Where have Carcharodontosaurus fossils been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Carcharodontosaurus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LY",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "It lived in this part of the world, but our fossil database has no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "Old finds are on record, but we could not confirm them.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its teeth look like those of a great white shark. That gave it its name.",
+  "fact": {
+    "text": "Bones found in Egypt were lost when bombs fell on Munich in 1944.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carcharodontosaurus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Carcharodontosaurus",
+      "url": "https://en.wikipedia.org/wiki/Carcharodontosaurus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "carcharodontosaurus",
+    "alt": "A large, brown, curved tooth",
+    "credit": "National Museum of Natural History Luxembourg",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/4978671096"
+  },
+  "review": "draft"
+}

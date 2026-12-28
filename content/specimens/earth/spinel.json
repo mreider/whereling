@@ -1,0 +1,172 @@
+{
+  "id": "spinel",
+  "specimen": "spinel",
+  "wing": "earth",
+  "name": "Spinel",
+  "question": "Where are gem spinels found?",
+  "tag": "Lab-made gems don't count",
+  "rule": "Places that our source names for spinel of gem quality.",
+  "countries": [
+    {
+      "code": "MM",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It is found in the gravel and rock of East Africa and Madagascar.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "It is found in the gravel and rock of East Africa and Madagascar.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "It is found in the gravel and rock of East Africa and Madagascar.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 4,
+      "why": "It has turned up far in the north, on Baffin Island.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TH",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It has been reported here, but our source does not name this place.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "For ages, people took red spinels for rubies. A big one in the British crown is still called the Black Prince's Ruby.",
+  "fact": {
+    "text": "Its name comes from the Latin word for a thorn, after its sharp crystals.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Spinel",
+      "url": "https://en.wikipedia.org/wiki/Spinel",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "spinel",
+    "alt": "A pinkish red, oval gem",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/371f9d7de-cc3e-478e-96db-5ddb07c985cd"
+  },
+  "review": "draft"
+}

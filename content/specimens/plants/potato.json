@@ -1,0 +1,111 @@
+{
+  "id": "potato",
+  "specimen": "potato",
+  "wing": "plants",
+  "name": "Potato",
+  "scientific": "Solanum tuberosum",
+  "question": "Where does the potato come from?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew. Countries that only farm it do not count.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It grows along the Andes mountains here too.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It grows along the Andes mountains here too.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "This is the northern end of its range.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "IE",
+      "why": "It only came here in the 1500s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Wild cousins grow here, but not the potato itself.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "People in the Andes began to farm it 7,000 to 10,000 years ago.",
+  "fact": {
+    "text": "Almost all potatoes eaten today come from a kind that grew in the lowlands of Chile.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Potato",
+      "url": "https://en.wikipedia.org/wiki/Potato",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "potato",
+    "alt": "White potato flowers with yellow centers",
+    "credit": "tracks73, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/318482681"
+  },
+  "review": "draft"
+}

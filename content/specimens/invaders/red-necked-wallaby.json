@@ -1,0 +1,122 @@
+{
+  "id": "red-necked-wallaby",
+  "specimen": "red-necked-wallaby",
+  "wing": "invaders",
+  "name": "Red-necked wallaby",
+  "scientific": "Macropus rufogriseus",
+  "question": "Where have red-necked wallabies been brought?",
+  "tag": "Australia doesn't count",
+  "rule": "Places outside Australia where it now lives wild.",
+  "countries": [
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Some live wild here, far from Australia.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Some live wild here, far from Australia.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "Some live wild here, far from Australia.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CO",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "A register lists it, but we could not confirm it.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "AU",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "A few were sent from Tasmania to New Zealand in 1870, and many live on the South Island now.",
+  "fact": {
+    "text": "In Tasmania, a mother can delay a birth by up to 8 months, to wait for summer.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Macropus%20rufogriseus",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Red-necked wallaby",
+      "url": "https://en.wikipedia.org/wiki/Red-necked_wallaby",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "red-necked-wallaby",
+    "alt": "A brown wallaby with a reddish neck",
+    "credit": "Cowirrie, iNaturalist",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/628790275"
+  },
+  "review": "draft"
+}
