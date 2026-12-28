@@ -5,8 +5,8 @@
   "name": "Dimetrodon",
   "scientific": "Dimetrodon",
   "question": "Where have Dimetrodon fossils been found?",
-  "tag": "Not a dinosaur",
-  "rule": "Fossils of Dimetrodon found inside today's borders.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Dimetrodon found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "US",

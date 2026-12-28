@@ -5,8 +5,8 @@
   "name": "Glossopteris",
   "scientific": "Glossopteris",
   "question": "Where have Glossopteris fossils been found?",
-  "tag": "Leaf of a lost world",
-  "rule": "Fossils found inside today's borders. Antarctica has them too, but is not a country.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils found inside today's borders. Antarctica has them too, but is not a country. Museum displays do not count.",
   "countries": [
     {
       "code": "AU",

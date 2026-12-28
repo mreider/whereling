@@ -5,7 +5,7 @@
   "name": "Rubber tree",
   "scientific": "Hevea brasiliensis",
   "question": "Where does the rubber tree grow wild?",
-  "tag": "Not plantations",
+  "tag": "Plantations don't count",
   "rule": "Its natural home. Plantations do not count.",
   "countries": [
     {

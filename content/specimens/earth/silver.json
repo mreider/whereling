@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Silver",
   "question": "Which countries mine the most silver?",
-  "tag": "The top miners",
+  "tag": "Only top miners count",
   "rule": "Named as mining silver in the 2026 US Geological Survey report.",
   "countries": [
     {

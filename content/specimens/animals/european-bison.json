@@ -5,7 +5,7 @@
   "name": "European bison",
   "scientific": "Bison bonasus",
   "question": "Where do European bison roam free?",
-  "tag": "Not in pens",
+  "tag": "Fenced herds don't count",
   "rule": "Herds that roam free today, all of them started by people. Fenced reserves do not count.",
   "countries": [
     {

@@ -5,7 +5,7 @@
   "name": "Tea",
   "scientific": "Camellia sinensis",
   "question": "Where does the tea plant come from?",
-  "tag": "Natural home",
+  "tag": "Farms don't count",
   "rule": "Its natural home, as listed by Kew. Countries that only farm it do not count.",
   "countries": [
     {

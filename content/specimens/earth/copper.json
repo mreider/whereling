@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Copper",
   "question": "Which countries mine the most copper?",
-  "tag": "The top miners",
+  "tag": "Only top miners count",
   "rule": "Named as a copper miner in the 2026 US Geological Survey report. Smaller miners are not named there.",
   "countries": [
     {

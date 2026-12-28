@@ -5,7 +5,7 @@
   "name": "Lion",
   "scientific": "Panthera leo",
   "question": "Where do lions still live wild?",
-  "tag": "Not in zoos",
+  "tag": "Zoos don't count",
   "rule": "A wild population today. Lions brought back to a park count. Zoos do not.",
   "countries": [
     {

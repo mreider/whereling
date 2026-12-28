@@ -5,8 +5,8 @@
   "name": "Spinosaurus",
   "scientific": "Spinosaurus",
   "question": "Where have Spinosaurus fossils been found?",
-  "tag": "A sail on its back",
-  "rule": "Fossils of Spinosaurus found inside today's borders.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Spinosaurus found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "EG",

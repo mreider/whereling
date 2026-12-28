@@ -5,8 +5,8 @@
   "name": "Homo erectus",
   "scientific": "Homo erectus",
   "question": "Where have Homo erectus fossils been found?",
-  "tag": "First out of Africa",
-  "rule": "Bones or teeth found inside today's borders. Finds that scientists still argue about are marked as disputed.",
+  "tag": "Museum fossils don't count",
+  "rule": "Bones or teeth found inside today's borders. Finds that scientists still argue about are marked as disputed. Museum displays do not count.",
   "countries": [
     {
       "code": "ID",

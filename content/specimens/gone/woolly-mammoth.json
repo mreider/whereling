@@ -5,7 +5,7 @@
   "name": "Woolly mammoth",
   "scientific": "Mammuthus primigenius",
   "question": "Where have woolly mammoth remains been found?",
-  "tag": "Not in museums",
+  "tag": "Museums don't count",
   "rule": "Natural finds inside the country. Bones bought or displayed by a museum do not count, and neither do other mammoth species.",
   "countries": [
     {

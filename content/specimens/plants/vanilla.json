@@ -5,7 +5,7 @@
   "name": "Vanilla",
   "scientific": "Vanilla planifolia",
   "question": "Where does the vanilla orchid grow wild?",
-  "tag": "Not farms",
+  "tag": "Farms don't count",
   "rule": "Its natural home. Countries that only farm it do not count.",
   "countries": [
     {

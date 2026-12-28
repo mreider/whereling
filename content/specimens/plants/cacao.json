@@ -5,7 +5,7 @@
   "name": "Cacao",
   "scientific": "Theobroma cacao",
   "question": "Where does the chocolate tree grow wild?",
-  "tag": "Not farms",
+  "tag": "Farms don't count",
   "rule": "Its natural home. Countries that only farm it do not count.",
   "countries": [
     {

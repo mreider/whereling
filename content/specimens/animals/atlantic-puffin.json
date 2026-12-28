@@ -5,7 +5,7 @@
   "name": "Atlantic puffin",
   "scientific": "Fratercula arctica",
   "question": "Where do Atlantic puffins nest?",
-  "tag": "Nesting only",
+  "tag": "Only nesting places count",
   "rule": "Breeding colonies count. Places where puffins only pass by or winter at sea do not.",
   "countries": [
     {

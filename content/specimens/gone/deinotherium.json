@@ -5,8 +5,8 @@
   "name": "Deinotherium",
   "scientific": "Deinotherium",
   "question": "Where have Deinotherium fossils been found?",
-  "tag": "Tusks upside down",
-  "rule": "Fossils of Deinotherium found inside today's borders.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Deinotherium found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "DE",

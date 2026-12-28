@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Bauxite",
   "question": "Where is bauxite mined?",
-  "tag": "It makes aluminum",
+  "tag": "Old mines don't count",
   "rule": "Named as mining bauxite in the 2026 US Geological Survey report.",
   "countries": [
     {

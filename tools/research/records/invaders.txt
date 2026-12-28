@@ -1,4 +1,4 @@
-@ water-hyacinth | Water hyacinth | Pontederia crassipes | Where has water hyacinth spread? | Pretty but choking
+@ water-hyacinth | Water hyacinth | Pontederia crassipes | Where has water hyacinth spread? | Its native home doesn't count
 rule: Places outside its South American home where it grows wild and does harm.
 data: griis Eichhornia crassipes, Pontederia crassipes
 all: yes
@@ -15,7 +15,7 @@ story: It has pretty flowers, but it can cover a whole river. In Louisiana it bl
 fact: A mat of it can double in size in one or two weeks. {double in size in one to two weeks}
 alt: A floating plant with pale purple flowers
 
-@ european-rabbit | European rabbit | Oryctolagus cuniculus | Where have people brought wild rabbits? | From Spain, mostly
+@ european-rabbit | European rabbit | Oryctolagus cuniculus | Where have people brought wild rabbits? | Its native home doesn't count
 rule: Places outside its home in Spain, Portugal and southern France where it now lives wild.
 data: griis Oryctolagus cuniculus
 all: yes
@@ -33,7 +33,7 @@ story: In 1859 a man in Australia let 13 rabbits go so he could hunt them. Withi
 fact: People have put them on at least 800 islands. {at least 800 islands}
 alt: A gray-brown wild rabbit
 
-@ starling | Common starling | Sturnus vulgaris | Where have people brought starlings? | A noisy settler
+@ starling | Common starling | Sturnus vulgaris | Where have people brought starlings? | Its native home doesn't count
 rule: Places outside its home in Europe and Asia where it now lives wild.
 data: griis Sturnus vulgaris
 all: yes
@@ -50,7 +50,7 @@ story: Farmers in Australia and New Zealand wanted starlings to eat insects. The
 fact: It copies other birds. Some wild starlings have copied a sound after hearing it once. {mimic a sound it has heard only once}
 alt: A dark bird with pale spots
 
-@ house-sparrow | House sparrow | Passer domesticus | Where have people brought house sparrows? | It follows people
+@ house-sparrow | House sparrow | Passer domesticus | Where have people brought house sparrows? | Its native home doesn't count
 rule: Places outside its home in Europe, Asia and North Africa where it now lives wild.
 data: griis Passer domesticus
 all: yes
@@ -66,7 +66,7 @@ story: In 1852 people let some go in New York to eat moths. They spread across m
 fact: It is the most widespread wild bird in the world. {most widely distributed wild bird}
 alt: A small brown bird with a gray cap
 
-@ raccoon | Raccoon | Procyon lotor | Where have raccoons spread? | Let loose abroad
+@ raccoon | Raccoon | Procyon lotor | Where have raccoons spread? | Its native home doesn't count
 rule: Places outside its home in North and Central America where it now lives wild.
 data: griis Procyon lotor
 wiki: Raccoon
@@ -82,7 +82,7 @@ story: A cartoon about a raccoon was a big hit in Japan in 1977. Up to 1,500 a y
 fact: Touch is a raccoon's most important sense. {most important sense for the raccoon is its sense of touch}
 alt: A raccoon with a black mask
 
-@ raccoon-dog | Raccoon dog | Nyctereutes procyonoides | Where have raccoon dogs spread? | Not a raccoon
+@ raccoon-dog | Raccoon dog | Nyctereutes procyonoides | Where have raccoon dogs spread? | Its native home doesn't count
 rule: Places outside its home in East Asia where it now lives wild.
 data: griis Nyctereutes procyonoides
 all: yes
@@ -98,7 +98,7 @@ story: The Soviet Union let 10,000 of them go for their fur. They have since spr
 fact: It is the only member of the dog family that sleeps through the winter. {only canids known to hibernate}
 alt: A furry animal with a dark mask, in tall grass
 
-@ nutria | Nutria (coypu) | Myocastor coypus | Where has the nutria spread? | A big river rat
+@ nutria | Nutria (coypu) | Myocastor coypus | Where has the nutria spread? | Its native home doesn't count
 rule: Places outside its South American home where it now lives wild.
 data: griis Myocastor coypus
 all: yes
@@ -114,7 +114,7 @@ story: People farmed them for fur. When the farms failed, many were let go or go
 fact: Its big front teeth are bright orange. {bright orange-yellow incisors}
 alt: A large brown rodent at the edge of the water
 
-@ american-mink | American mink | Neogale vison | Where has the American mink spread? | Fur farm escapee
+@ american-mink | American mink | Neogale vison | Where has the American mink spread? | Its native home doesn't count
 rule: Places outside its home in North America where it now lives wild.
 data: griis Neovison vison, Mustela vison
 all: yes
@@ -130,7 +130,7 @@ story: They were brought to Europe in the 1920s for fur farms. Many escaped, and
 fact: In Argentina, it is one of the main threats to a rare water bird, the hooded grebe. {Hooded grebe, which risks becoming extinct}
 alt: A slim, dark brown animal behind a rock by the water
 
-@ muskrat | Muskrat | Ondatra zibethicus | Where has the muskrat spread? | It digs up dikes
+@ muskrat | Muskrat | Ondatra zibethicus | Where has the muskrat spread? | Its native home doesn't count
 rule: Places outside its home in North America where it now lives wild.
 data: griis Ondatra zibethicus
 all: yes
@@ -146,7 +146,7 @@ story: In 1905, five of them were let go in a park near Prague. Muskrats now liv
 fact: In low countries like the Netherlands, its tunnels can damage the banks that hold back floods. {damages the dikes and levees}
 alt: A round brown rodent at the water's edge
 
-@ lionfish | Red lionfish | Pterois volitans | Where have lionfish invaded? | Spines and stripes
+@ lionfish | Red lionfish | Pterois volitans | Where have lionfish invaded? | Its native seas don't count
 rule: Places outside its home in the Indian and Pacific Oceans, along the Atlantic and the Caribbean.
 data: griis Pterois volitans
 all: yes
@@ -162,7 +162,7 @@ story: Someone probably let pet fish go in Florida in the 1980s. Now it eats its
 fact: Its back spines carry venom, so few hunters dare to eat it. {dorsal spines deter most potential predators}
 alt: A red and white striped fish with long fins
 
-@ zebra-mussel | Zebra mussel | Dreissena polymorpha | Where has the zebra mussel spread? | Tiny, stripy, costly
+@ zebra-mussel | Zebra mussel | Dreissena polymorpha | Where has the zebra mussel spread? | Its native home doesn't count
 rule: Places outside its home around the Black and Caspian Seas where it now lives wild.
 data: griis Dreissena polymorpha
 all: yes
@@ -178,7 +178,7 @@ story: It arrived in the Great Lakes in the 1980s. It eats so much floating food
 fact: It clogs water pipes. One British water company spends about 500,000 pounds a year to clear them. {costs £500,000 per year}
 alt: Two small striped shells on a stick
 
-@ giant-african-snail | Giant African snail | Lissachatina fulica | Where has the giant African snail spread? | As big as a hand
+@ giant-african-snail | Giant African snail | Lissachatina fulica | Where has the giant African snail spread? | Its native home doesn't count
 rule: Places outside its home in East Africa where it now lives wild.
 data: griis Lissachatina fulica
 all: yes
@@ -196,7 +196,7 @@ story: People carried it around the world for food and as a pet. It eats a lot, 
 fact: Among invading snails, it is the one that turns up most often. {most frequently occurring invasive species of snail}
 alt: A very large brown snail
 
-@ red-eared-slider | Red-eared slider | Trachemys scripta elegans | Where have red-eared sliders spread? | Pets set free
+@ red-eared-slider | Red-eared slider | Trachemys scripta elegans | Where have red-eared sliders spread? | Its native home doesn't count
 rule: Places outside its home in the United States and Mexico where it now lives wild.
 data: griis Trachemys scripta
 all: yes
@@ -211,7 +211,7 @@ story: They are sold as pets all over the world. Many got away or were let go. {
 fact: It is the most traded turtle in the world. {most commonly traded chelonian}
 alt: A turtle on a log, with yellow and red marks on its head
 
-@ bullfrog | American bullfrog | Lithobates catesbeianus | Where has the American bullfrog spread? | Eats all that fits
+@ bullfrog | American bullfrog | Lithobates catesbeianus | Where has the American bullfrog spread? | Its native home doesn't count
 rule: Places outside its home in eastern North America where it now lives wild.
 data: griis Lithobates catesbeianus
 wiki: American bullfrog
@@ -226,7 +226,7 @@ story: People took it to more than 40 countries for food. It has a huge appetite
 fact: In Utah, officials gave out tips on how to catch and cook them. {how to catch and cook bullfrogs}
 alt: A big yellow-green frog
 
-@ ring-necked-parakeet | Ring-necked parakeet | Psittacula krameri | Where have ring-necked parakeets spread? | City parrots
+@ ring-necked-parakeet | Ring-necked parakeet | Psittacula krameri | Where have ring-necked parakeets spread? | Its native home doesn't count
 rule: Places outside its home in Africa and South Asia where it now lives wild.
 data: griis Psittacula krameri
 all: yes
@@ -246,7 +246,7 @@ story: Pet birds that got away now fly in big noisy flocks over London and other
 fact: It can stand cold European winters because some of its kind come from the foothills of the Himalayas. {cold winters in the Himalayan foothills}
 alt: A bright green parrot with a red beak
 
-@ common-myna | Common myna | Acridotheres tristis | Where has the common myna spread? | Bold and loud
+@ common-myna | Common myna | Acridotheres tristis | Where has the common myna spread? | Its native home doesn't count
 rule: Places outside its home in southern Asia where it now lives wild.
 data: griis Acridotheres tristis
 all: yes
@@ -266,7 +266,7 @@ story: 110 of them were let go in Canberra around 1970. Twenty years later there
 fact: It is one of only three birds on a list of the 100 worst invaders. {one of only three birds}
 alt: A brown bird with a yellow patch around its eye
 
-@ argentine-ant | Argentine ant | Linepithema humile | Where has the Argentine ant spread? | One giant family
+@ argentine-ant | Argentine ant | Linepithema humile | Where has the Argentine ant spread? | Its native home doesn't count
 rule: Places outside its home in South America where it now lives wild.
 data: griis Linepithema humile
 wiki: Argentine ant
@@ -282,7 +282,7 @@ story: Most ants fight their neighbors. Abroad, these ones do not, and their nes
 fact: Its colonies on different continents all belong to the same giant family. {single global supercolony}
 alt: A small brown ant
 
-@ fire-ant | Red fire ant | Solenopsis invicta | Where has the red fire ant spread? | It stings
+@ fire-ant | Red fire ant | Solenopsis invicta | Where has the red fire ant spread? | Its native home doesn't count
 rule: Places outside its home in South America where it now lives wild.
 data: griis Solenopsis invicta
 wiki: Red imported fire ant
@@ -299,7 +299,7 @@ story: It came to Mobile, Alabama, on a cargo ship between 1933 and 1945, and sp
 fact: In a flood, the ants hold on to each other and make a living raft. {link together and form a ball or raft that floats}
 alt: Two small red ants
 
-@ harlequin-ladybird | Harlequin ladybird | Harmonia axyridis | Where has the harlequin ladybird spread? | Helper turned pest
+@ harlequin-ladybird | Harlequin ladybird | Harmonia axyridis | Where has the harlequin ladybird spread? | Its native home doesn't count
 rule: Places outside its home in East Asia where it now lives wild.
 data: griis Harmonia axyridis
 all: yes
@@ -316,7 +316,7 @@ story: Farmers bought it to eat plant pests. It then ate other ladybirds and the
 fact: If enough of them get in with the grapes, they spoil the taste of the wine. {alter the taste of wine}
 alt: An orange ladybird with many black spots
 
-@ colorado-beetle | Colorado beetle | Leptinotarsa decemlineata | Where has the Colorado beetle spread? | Potato enemy
+@ colorado-beetle | Colorado beetle | Leptinotarsa decemlineata | Where has the Colorado beetle spread? | Its native home doesn't count
 rule: Places outside its home in the United States and Mexico where it now lives wild.
 data: griis Leptinotarsa decemlineata
 all: yes
@@ -334,7 +334,7 @@ story: It lived quietly in the Rocky Mountains until farmers planted potatoes th
 fact: In East Germany, the government blamed it on American planes. {Yankee beetles}
 alt: A round yellow beetle with black stripes
 
-@ japanese-knotweed | Japanese knotweed | Reynoutria japonica | Where has Japanese knotweed spread? | It breaks walls
+@ japanese-knotweed | Japanese knotweed | Reynoutria japonica | Where has Japanese knotweed spread? | Its native home doesn't count
 rule: Places outside its home in East Asia where it now grows wild.
 data: griis Reynoutria japonica, Fallopia japonica
 all: yes
@@ -349,7 +349,7 @@ story: A plant hunter took it from a Japanese volcano to the Netherlands. Every 
 fact: Clearing it from part of the London 2012 Olympic site cost 70 million pounds. {£70 million}
 alt: A plant with broad leaves and strings of small white flowers
 
-@ giant-hogweed | Giant hogweed | Heracleum mantegazzianum | Where has giant hogweed spread? | Do not touch
+@ giant-hogweed | Giant hogweed | Heracleum mantegazzianum | Where has giant hogweed spread? | Its native home doesn't count
 rule: Places outside its home in the Caucasus where it now grows wild.
 data: griis Heracleum mantegazzianum
 all: yes
@@ -365,7 +365,7 @@ story: Gardeners in the 1800s loved its size, and planted it. It got out, and no
 fact: Its sap makes skin burn in sunlight and leaves blisters. {phototoxic and causes phytophotodermatitis}
 alt: A tall plant with a wide white flower head
 
-@ lantana | Lantana | Lantana camara | Where has lantana spread? | From garden to weed
+@ lantana | Lantana | Lantana camara | Where has lantana spread? | Its native home doesn't count
 rule: Places outside its home in the tropical Americas where it grows wild and does harm.
 data: griis Lantana camara
 all: yes
@@ -383,7 +383,7 @@ story: It was a garden flower that people carried around the world. In Sri Lanka
 fact: In places where it is a pest, people use its stalks to make chairs and tables. {construction of furniture, such as chairs and tables}
 alt: A round head of small pink and yellow flowers
 
-@ asian-hornet | Yellow-legged hornet | Vespa velutina | Where has the yellow-legged hornet spread? | It hunts bees
+@ asian-hornet | Yellow-legged hornet | Vespa velutina | Where has the yellow-legged hornet spread? | Its native home doesn't count
 rule: Places outside its home in South and Southeast Asia where it now lives wild.
 data: griis Vespa velutina
 wiki: Asian hornet
@@ -400,7 +400,7 @@ story: It probably came to France in 2004, in boxes of pots from China. By 2015 
 fact: Asian honeybees know how to dodge it. European honeybees do not. {evolved a strategy of avoiding hovering hornets}
 alt: A dark hornet with an orange band
 
-@ small-indian-mongoose | Small Indian mongoose | Urva auropunctata | Where has the small Indian mongoose been brought? | A bad idea
+@ small-indian-mongoose | Small Indian mongoose | Urva auropunctata | Where has the small Indian mongoose been brought? | Its native home doesn't count
 rule: Places outside its home in southern Asia where it now lives wild.
 data: griis Herpestes javanicus, Herpestes auropunctatus
 wiki: Small Indian mongoose
@@ -417,7 +417,7 @@ story: In 1872 nine of them were sent to Jamaica to kill rats in the sugar field
 fact: In 2024 Japan said that every one of them was gone from the island of Amami Oshima. {eradicated from Amami}
 alt: A golden brown mongoose
 
-@ tiger-mosquito | Tiger mosquito | Aedes albopictus | Where has the tiger mosquito spread? | It rides in tires
+@ tiger-mosquito | Tiger mosquito | Aedes albopictus | Where has the tiger mosquito spread? | Its native home doesn't count
 rule: Places outside its home in South and East Asia where it now lives wild.
 data: griis Aedes albopictus
 all: yes
@@ -437,7 +437,7 @@ story: It lays its eggs in standing water, and old tires hold a lot of it. The t
 fact: Its bite is so quick that it usually gets away before you can swat it. {rapid bite and an agility}
 alt: A black mosquito with white stripes
 
-@ ragweed | Common ragweed | Ambrosia artemisiifolia | Where has common ragweed spread? | It makes you sneeze
+@ ragweed | Common ragweed | Ambrosia artemisiifolia | Where has common ragweed spread? | Its native home doesn't count
 rule: Places outside its home in the Americas where it now grows wild.
 data: griis Ambrosia artemisiifolia
 all: yes
@@ -454,7 +454,7 @@ story: It came to Europe in the late 1800s. Now its pollen makes many people sne
 fact: Its pollen travels on the wind and is very bad for hay fever. {wind-blown pollen is highly allergenic}
 alt: A plant with feathery leaves and green flower spikes
 
-@ kudzu | Kudzu | Pueraria montana | Where has kudzu spread? | It buries houses
+@ kudzu | Kudzu | Pueraria montana | Where has kudzu spread? | Its native home doesn't count
 rule: Places outside its home in Asia where it now grows wild.
 data: griis Pueraria montana, Pueraria lobata
 wiki: Kudzu

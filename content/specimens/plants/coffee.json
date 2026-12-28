@@ -5,7 +5,7 @@
   "name": "Arabica coffee",
   "scientific": "Coffea arabica",
   "question": "Where does arabica coffee grow wild?",
-  "tag": "Not farms",
+  "tag": "Farms don't count",
   "rule": "Truly wild plants. Countries that only farm coffee do not count.",
   "countries": [
     {

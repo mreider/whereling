@@ -5,7 +5,7 @@
   "name": "Tiger",
   "scientific": "Panthera tigris",
   "question": "Where do tigers still live wild?",
-  "tag": "Not in zoos",
+  "tag": "Zoos and farms don't count",
   "rule": "A wild population today. Zoos and tiger farms do not count.",
   "countries": [
     {

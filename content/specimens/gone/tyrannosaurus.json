@@ -5,8 +5,8 @@
   "name": "Tyrannosaurus rex",
   "scientific": "Tyrannosaurus",
   "question": "Where have T. rex fossils been found?",
-  "tag": "Gone 66 million yrs",
-  "rule": "Fossils of Tyrannosaurus found inside today's borders.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Tyrannosaurus found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "US",

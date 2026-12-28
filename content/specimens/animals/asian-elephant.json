@@ -5,7 +5,7 @@
   "name": "Asian elephant",
   "scientific": "Elephas maximus",
   "question": "Where do Asian elephants live wild?",
-  "tag": "Wild herds only",
+  "tag": "Captive ones don't count",
   "rule": "Wild herds today. Working and temple elephants do not count.",
   "countries": [
     {

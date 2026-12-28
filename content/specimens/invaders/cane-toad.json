@@ -5,7 +5,7 @@
   "name": "Cane toad",
   "scientific": "Rhinella marina",
   "question": "Where has the cane toad invaded?",
-  "tag": "Brought by people",
+  "tag": "Only introduced ones count",
   "rule": "Anywhere people introduced it and it stayed, even if another part of that country is its natural home.",
   "countries": [
     {

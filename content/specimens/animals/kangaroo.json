@@ -5,7 +5,7 @@
   "name": "Kangaroos and wallabies",
   "scientific": "Macropodidae",
   "question": "Where do kangaroos and wallabies come from?",
-  "tag": "Natural range",
+  "tag": "Introduced ones don't count",
   "rule": "Any member of the family, wallabies and tree-kangaroos included, where they live naturally.",
   "countries": [
     {

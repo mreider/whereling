@@ -4,7 +4,7 @@
   "wing": "earth",
   "name": "Chromium",
   "question": "Which countries mine the most chromium?",
-  "tag": "It makes chrome",
+  "tag": "Only top miners count",
   "rule": "Named as mining chromium in the 2026 US Geological Survey report.",
   "countries": [
     {

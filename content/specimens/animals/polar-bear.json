@@ -5,7 +5,7 @@
   "name": "Polar bear",
   "scientific": "Ursus maritimus",
   "question": "Where do polar bears live wild?",
-  "tag": "Residents only",
+  "tag": "Stray bears don't count",
   "rule": "Places with a lasting population. A bear that drifts in on the ice does not count.",
   "countries": [
     {

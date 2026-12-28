@@ -5,8 +5,8 @@
   "name": "Allosaurus",
   "scientific": "Allosaurus",
   "question": "Where have Allosaurus fossils been found?",
-  "tag": "Jurassic hunter",
-  "rule": "Fossils of Allosaurus found inside today's borders.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Allosaurus found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "US",

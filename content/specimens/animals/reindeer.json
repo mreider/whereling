@@ -5,7 +5,7 @@
   "name": "Reindeer",
   "scientific": "Rangifer tarandus",
   "question": "Where do wild reindeer or caribou live?",
-  "tag": "Not farmed herds",
+  "tag": "Farmed herds don't count",
   "rule": "Wild herds today, called caribou in North America. Herded reindeer do not count.",
   "countries": [
     {

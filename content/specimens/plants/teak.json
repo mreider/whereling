@@ -5,7 +5,7 @@
   "name": "Teak",
   "scientific": "Tectona grandis",
   "question": "Where does teak grow wild?",
-  "tag": "Not plantations",
+  "tag": "Plantations don't count",
   "rule": "Natural forests, as listed by Kew. Plantations do not count.",
   "countries": [
     {

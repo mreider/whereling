@@ -171,8 +171,8 @@ def build(wing, r):
     for t in [question, r["rule"], story, fact, *[c.get("why", "") for l in lists.values() for c in l]]:
         if re.search("[\u2013\u2014]", t):
             say("has a long dash: " + t[:50])
-    if len(tag) > 20:
-        say("tag is too long")
+    if len(tag) > 30 or not re.search(" counts?$", tag):
+        say("tag must say what counts, in 30 letters or fewer")
     (L.ROOT / f"content/specimens/{wing}/{id}.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
     n = [sum(c["level"] == k for c in lists["countries"]) for k in (1, 2, 3, 4)]
     print(f"{id}: {n} disputed {' '.join(c['code'] for c in lists['disputed'])}")

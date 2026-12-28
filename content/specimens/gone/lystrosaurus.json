@@ -5,8 +5,8 @@
   "name": "Lystrosaurus",
   "scientific": "Lystrosaurus",
   "question": "Where have Lystrosaurus fossils been found?",
-  "tag": "A great survivor",
-  "rule": "Fossils of Lystrosaurus found inside today's borders. Antarctica has them too, but is not a country.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Lystrosaurus found inside today's borders. Antarctica has them too, but is not a country. Museum displays do not count.",
   "countries": [
     {
       "code": "ZA",

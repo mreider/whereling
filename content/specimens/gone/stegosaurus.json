@@ -5,8 +5,8 @@
   "name": "Stegosaurus",
   "scientific": "Stegosaurus",
   "question": "Where have Stegosaurus fossils been found?",
-  "tag": "Plates and spikes",
-  "rule": "Fossils of Stegosaurus found inside today's borders.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Stegosaurus found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "US",

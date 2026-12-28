@@ -5,8 +5,8 @@
   "name": "Velociraptor",
   "scientific": "Velociraptor",
   "question": "Where have Velociraptor fossils been found?",
-  "tag": "Small and feathered",
-  "rule": "Fossils of Velociraptor found inside today's borders.",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Velociraptor found inside today's borders. Museum displays do not count.",
   "countries": [
     {
       "code": "MN",
