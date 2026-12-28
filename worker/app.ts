@@ -1,6 +1,6 @@
 import { isCountry } from "../shared/countries";
 import { dayOf, pickDay } from "../shared/daily";
-import { bank, guess, newRound, view, type GuessKind, type Round } from "../shared/engine";
+import { guess, newRound, view, type GuessKind, type Round } from "../shared/engine";
 import type { Specimen } from "../shared/schema";
 
 export interface Env {
@@ -119,18 +119,11 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
   async function route(req: Request, env: Env): Promise<Response> {
     const path = new URL(req.url).pathname;
     if (req.method === "GET" && path === "/api/today") return json(await today(env, await known(req, env.DB)));
-    if (req.method === "POST" && (path === "/api/guess" || path === "/api/bank")) {
+    if (req.method === "POST" && path === "/api/guess") {
       if (!req.headers.get("content-type")?.startsWith("application/json")) throw new HttpError(415, "send JSON");
       const body = (await req.json().catch(() => null)) as Record<string, unknown> | null;
       if (!body || typeof body !== "object") throw new HttpError(400, "bad request");
       const playerId = await known(req, env.DB);
-      if (path === "/api/bank") {
-        if (!playerId) throw new HttpError(400, "Nothing to bank yet.");
-        return json(await move(env, playerId, body, (s, r) => {
-          if (!r.guesses.some((g) => g.kind === "found")) throw new HttpError(400, "Nothing to bank yet.");
-          return { round: bank(s, r) };
-        }));
-      }
       const code = body.code;
       if (!isCountry(code)) throw new HttpError(400, "unknown country");
       const act = (s: Specimen, r: Round) => guess(s, r, code);

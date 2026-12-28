@@ -5,12 +5,12 @@ A daily browser game about where things on Earth are found. Read this first, the
 ## The game in a minute
 - Five rounds a day, the same for everyone, one per **wing**: animals, plants, earth, gone, invaders. A new set starts at 00:00 UTC.
 - A round shows a picture and a question ("Where do Atlantic puffins nest?"). The player types countries.
-- A right country adds points to the **pot** by how surprising it is: Familiar 5, Lesser known 15, Surprising 40, Astonishing 100.
-- After each one, **bank** the pot or name another, up to five. A wrong country loses the pot and ends the round.
-- A disputed or repeated country costs nothing. Naming every country and then banking earns 25 extra.
+- There are five **tries** a round. A right country scores by how surprising it is: Familiar 5, Lesser known 15, Surprising 40, Astonishing 100.
+- A wrong country uses a try but never takes points away. A disputed or repeated one uses no try.
+- The round ends after five tries, or when every country is named, which earns 25 extra.
 - The game never says how many countries are left. That uncertainty is the game.
-- The picture is the pot: 40, 60, then 96 pixels wide, always recognizable as the pot grows, sharp when banked, in pieces when lost.
-- Five small characters, the **wherelings**, show progress along the top.
+- The picture sharpens with each right country: 40, 60, then 96 pixels wide, always recognizable, and full detail when the round ends.
+- Five small characters, the **wherelings**, show progress along the top. The current one asks the question in a speech bubble, then tells the fact.
 
 ## Where things are
 | Path | What |
@@ -19,7 +19,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `shared/schema.ts` | The shape of a record, and most content rules |
 | `shared/daily.ts` | Picks each day's set |
 | `shared/countries.ts` | Country names, aliases, territories, search |
-| `worker/app.ts` | The API: `GET /api/today`, `POST /api/guess`, `POST /api/bank` |
+| `worker/app.ts` | The API: `GET /api/today`, `POST /api/guess` |
 | `migrations/` | D1 tables. Add new files, never edit an applied one |
 | `web/App.tsx` | All screens. `Picture`, `WorldMap` and `CountryInput` sit beside it |
 | `web/style.css` | All styling. The colors and fonts are variables at the top |

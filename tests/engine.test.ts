@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { matchExact, suggest } from "../shared/countries";
-import { bank, guess, newRound, pot, RoundClosed, RULES, view } from "../shared/engine";
+import { guess, newRound, RoundClosed, RULES, view } from "../shared/engine";
 import { pickDay } from "../shared/daily";
 import type { Specimen } from "../shared/schema";
 import { load } from "../tools/content";
@@ -14,36 +14,31 @@ const spec = (n: number) =>
   }) as unknown as Specimen;
 const play = (s: Specimen, codes: string[]) => codes.reduce((r, c) => guess(s, r, c).round, newRound());
 
-test("right answers add to the pot and banking keeps it", () => {
-  const s = spec(6);
-  const r = play(s, ["KE", "IN"]);
-  assert.equal(pot(r), RULES.points[1]! + RULES.points[3]!);
-  assert.equal(bank(s, r).score, 45);
+test("right countries score by how surprising they are", () => {
+  const r = play(spec(6), ["KE", "IN"]);
+  assert.deepEqual([r.status, r.score], ["open", 45]);
 });
-test("a miss loses the pot and closes the round", () => {
+test("a wrong country uses a try and keeps the points", () => {
+  const r = play(spec(6), ["KE", "IN", "US"]);
+  assert.deepEqual([r.status, r.score], ["open", 45]);
+});
+test("the round ends after five tries, right or wrong", () => {
   const s = spec(6);
-  const r = play(s, ["KE", "IN", "US"]);
-  assert.deepEqual([r.status, r.score], ["lost", 0]);
+  const r = play(s, ["KE", "US", "IN", "CA", "BR"]);
+  assert.deepEqual([r.status, r.score], ["done", 45]);
   assert.throws(() => guess(s, r, "TZ"), RoundClosed);
-  assert.throws(() => bank(s, r), RoundClosed);
 });
-test("disputed and repeated countries cost nothing", () => {
+test("disputed and repeated countries use no try", () => {
   const s = spec(6);
-  const r = play(s, ["KE", "GH"]);
-  assert.deepEqual([r.status, pot(r)], ["open", 5]);
+  const r = play(s, ["KE", "GH", "US", "CA", "BR"]);
+  assert.equal(r.status, "open");
   const again = guess(s, r, "KE");
   assert.equal(again.kind, "repeat");
   assert.equal(again.round, r);
 });
-test("the fifth country banks by itself", () => {
-  const r = play(spec(6), ["KE", "TZ", "IN", "DK", "FR"]);
-  assert.deepEqual([r.status, r.score], ["banked", 5 + 15 + 40 + 100 + 100]);
-});
-test("naming every country earns the bonus, but only on banking", () => {
-  const s = spec(1);
-  const r = play(s, ["KE"]);
-  assert.equal(r.status, "open");
-  assert.equal(bank(s, r).score, 5 + RULES.completeBonus);
+test("naming every country ends the round with the bonus", () => {
+  const r = play(spec(1), ["US", "KE"]);
+  assert.deepEqual([r.status, r.score], ["done", 5 + RULES.completeBonus]);
 });
 test("an open round never shows answers", () => {
   for (const s of load()) {

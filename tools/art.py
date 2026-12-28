@@ -4,7 +4,7 @@
   python3 tools/art.py [name ...]      needs Pillow and numpy
 
 Each plate gives one sharp picture and three pixel versions (40, 60 and 96 blocks
-wide) that the game steps through as the pot grows. content/art.json says how to
+wide) that the game steps through as the player finds countries. content/art.json says how to
 crop each plate, which backdrop to use, and how to lift the subject off its paper:
   cut  "paper" (default) removes white paper from the edges inward
        "color" removes a plain gray photo background

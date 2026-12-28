@@ -41,16 +41,23 @@ test("the first look shows five questions and no answers", async () => {
   for (const r of data.rounds) assert.deepEqual(Object.keys(r).sort(), ["question", "round"]);
   assert.ok(!/"(countries|disputed|ruledOut|story)"/.test(JSON.stringify(data)));
 });
-test("guess, bank, and the answers appear only for that round", async () => {
+/** Uses every try in a round on places that are wrong for it. */
+async function finish(go: ReturnType<typeof client>, day: string, id: string) {
+  const s = answers(id);
+  const wrong = ["KI", "TV", "NR", "PW", "MH", "FM", "WS", "TO"].filter((w) => ![...s.countries, ...s.disputed].some((c) => c.code === w));
+  let last: Awaited<ReturnType<typeof go>>;
+  for (const code of wrong.slice(0, 5)) last = await go("guess", { day, id, code });
+  return last!;
+}
+test("the answers appear only when a round ends, and only for that round", async () => {
   const go = client();
   const { data: t } = await go("today");
   const id = t.rounds[0].question.id;
-  const first = answers(id).countries[0]!;
-  const g = await go("guess", { day: t.day, id, code: first.code });
+  const g = await go("guess", { day: t.day, id, code: answers(id).countries[0]!.code });
   assert.equal(g.data.kind, "found");
   assert.equal(g.data.rounds[0].reveal, undefined);
-  const b = await go("bank", { day: t.day, id });
-  assert.equal(b.data.rounds[0].round.status, "banked");
+  const b = await finish(go, t.day, id);
+  assert.equal(b.data.rounds[0].round.status, "done");
   assert.ok(b.data.rounds[0].reveal.countries.length);
   assert.equal(b.data.rounds[1].reveal, undefined);
   assert.equal((await go("today")).data.score, b.data.score);
@@ -69,13 +76,10 @@ test("a closed round cannot be reopened", async () => {
   const go = client();
   const { data: t } = await go("today");
   const id = t.rounds[2].question.id;
-  const s = answers(id);
-  const wrong = "KI";
-  assert.ok(![...s.countries, ...s.disputed].some((c) => c.code === wrong));
-  assert.equal((await go("guess", { day: t.day, id, code: wrong })).data.kind, "miss");
-  const again = await go("guess", { day: t.day, id, code: s.countries[0]!.code });
-  assert.equal(again.data.rounds[2].round.status, "lost");
-  assert.equal(again.data.rounds[2].round.guesses.length, 1);
+  await finish(go, t.day, id);
+  const again = await go("guess", { day: t.day, id, code: answers(id).countries[0]!.code });
+  assert.equal(again.data.rounds[2].round.guesses.length, 5);
+  assert.equal(again.data.rounds[2].round.score, 0);
 });
 test("players do not share runs", async () => {
   const a = client(), b = client();
@@ -89,7 +93,7 @@ test("a started day can be finished after midnight, but not started", async () =
   const id = t.rounds[0].question.id, code = answers(id).countries[0]!.code;
   await early("guess", { day: t.day, id, code });
   clock += 86_400_000 / 2 + 1000;
-  assert.equal((await early("bank", { day: t.day, id })).status, 200);
+  assert.equal((await early("guess", { day: t.day, id, code: "KI" })).status, 200);
   assert.equal((await late("guess", { day: t.day, id, code })).status, 409);
   assert.equal((await early("today")).data.day, "2027-01-11");
   assert.equal((await late("guess", { day: "2027-03-01", id, code })).status, 409);
@@ -116,6 +120,5 @@ test("bad requests are refused", async () => {
   assert.equal((await go("guess", { day: t.day, id, code: "XX" })).status, 400);
   assert.equal((await go("guess", { day: t.day, id: "nope", code: "KE" })).status, 404);
   assert.equal((await go("guess", { day: "x", id, code: "KE" })).status, 400);
-  assert.equal((await go("bank", { day: t.day, id })).status, 400);
   assert.equal((await go("nothing")).status, 404);
 });

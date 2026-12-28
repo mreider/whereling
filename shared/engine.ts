@@ -1,9 +1,10 @@
 import type { Specimen } from "./schema";
 
-/** Tuned with tools/simulate.ts. */
+/** Check changes with tools/simulate.ts. */
 export const RULES = {
   points: { 1: 5, 2: 15, 3: 40, 4: 100 } as Record<number, number>,
-  maxCountries: 5,
+  /** Right and wrong countries each use one. */
+  tries: 5,
   completeBonus: 25,
 };
 export const LEVELS = ["", "Familiar", "Lesser known", "Surprising", "Astonishing"];
@@ -17,25 +18,19 @@ export interface Guess {
 }
 export interface Round {
   guesses: Guess[];
-  status: "open" | "banked" | "lost";
+  /** Rounds saved before tries existed say "banked" or "lost". Anything but "open" is over. */
+  status: "open" | "done";
   score: number;
 }
 export const newRound = (): Round => ({ guesses: [], status: "open", score: 0 });
 
 export const found = (r: Round) => r.guesses.filter((g) => g.kind === "found");
-export const pot = (r: Round) => found(r).reduce((t, g) => t + g.points!, 0);
+/** The guesses that used a try. */
+export const spent = (r: Round) => r.guesses.filter((g) => g.kind !== "disputed");
 
 export class RoundClosed extends Error {}
 
-/** Bank the pot. Naming every country earns a bonus. */
-export function bank(s: Specimen, r: Round): Round {
-  if (r.status !== "open") throw new RoundClosed();
-  const n = found(r).length;
-  const bonus = n > 0 && n === s.countries.length ? RULES.completeBonus : 0;
-  return { ...r, status: "banked", score: pot(r) + bonus };
-}
-
-/** Name a country. The pot banks itself at the limit; a miss loses it. */
+/** Name a country. The round ends when the tries run out or every country is named. */
 export function guess(s: Specimen, r: Round, code: string): { round: Round; kind: GuessKind } {
   if (r.status !== "open") throw new RoundClosed();
   if (r.guesses.some((g) => g.code === code)) return { round: r, kind: "repeat" };
@@ -43,8 +38,9 @@ export function guess(s: Specimen, r: Round, code: string): { round: Round; kind
   const kind = hit ? "found" : s.disputed.some((c) => c.code === code) ? "disputed" : "miss";
   const g: Guess = hit ? { code, kind: "found", level: hit.level, points: RULES.points[hit.level]! } : { code, kind };
   const next: Round = { ...r, guesses: [...r.guesses, g] };
-  if (kind === "miss") return { round: { ...next, status: "lost", score: 0 }, kind };
-  if (kind === "found" && found(next).length >= RULES.maxCountries) return { round: bank(s, next), kind };
+  const all = found(next).length === s.countries.length;
+  next.score = found(next).reduce((t, x) => t + x.points!, 0) + (all ? RULES.completeBonus : 0);
+  if (all || spent(next).length >= RULES.tries) next.status = "done";
   return { round: next, kind };
 }
 

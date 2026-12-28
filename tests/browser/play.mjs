@@ -29,12 +29,13 @@ async function play(browser, viewport, calm) {
     const title = await page.textContent("#question");
     const s = records.find((r) => r.question === title);
     assert.ok(s, `no record asks "${title}"`);
-    await onScreen("#question", ".tag", ".pot", "#country", ".bank");
+    if (viewport.height > 430) await onScreen(".hud"); // a phone on its side has no room for it
+    await onScreen(".bubble", ".tag", ".plate", ".slots", "#country");
     const say = async (code) => {
       await page.focus("#country");
       await page.keyboard.type(names[code]);
       await page.keyboard.press("Enter");
-      await page.waitForFunction((n) => [...document.querySelectorAll(".chips li")].some((c) => c.textContent.startsWith(n)), names[code], { timeout: 8000 }).catch(() => {
+      await page.waitForFunction((n) => [...document.querySelectorAll(".slots li")].some((c) => c.textContent.startsWith(n)), names[code], { timeout: 8000 }).catch(() => {
         throw new Error(`${s.id}: ${names[code]} was not accepted at ${where}`);
       });
     };
@@ -44,22 +45,17 @@ async function play(browser, viewport, calm) {
       await page.focus("#country");
       await page.keyboard.type("a");
       await page.keyboard.press("Enter");
-      assert.equal(await page.locator(".chips li").count(), 0, "one letter must not name a country");
+      assert.equal(await page.locator(".slots li:not(.free)").count(), 0, "one letter must not name a country");
       await page.keyboard.press("Escape");
     }
-    await say(s.countries[0].code);
-    if (i === 1) {
-      const wrong = Object.keys(names).find((c) => ![...s.countries, ...s.disputed].some((x) => x.code === c));
-      await say(wrong);
-      assert.equal(await page.locator(".shards i").count(), 25, "a lost picture breaks up");
-    } else {
-      await onScreen(".pot", ".chips li", "#country", ".bank");
-      expected += Number(await page.textContent(".stake b"));
-      await page.focus(".bank");
-      await page.keyboard.press("Enter");
-    }
+    // Right countries first, then wrong ones until the tries run out.
+    const right = s.countries.slice(0, i + 1);
+    for (const c of right) await say(c.code);
+    const wrong = Object.keys(names).filter((c) => ![...s.countries, ...s.disputed].some((x) => x.code === c));
+    if (right.length < s.countries.length) for (const c of wrong.slice(0, 5 - right.length)) await say(c);
+    expected += right.reduce((t, c) => t + [0, 5, 15, 40, 100][c.level], 0) + (right.length === s.countries.length ? 25 : 0);
     await page.waitForSelector(".fact");
-    await onScreen(".pot", ".fact", ".info", ".next");
+    await onScreen(".plate", ".fact", ".info", ".next");
     assert.ok(await page.evaluate(() => document.activeElement.matches(".next")), "Enter moves on");
     if (i === 0) {
       await page.focus(".info");
@@ -75,7 +71,7 @@ async function play(browser, viewport, calm) {
   }
   await page.waitForSelector(".end");
   assert.equal(Number(await page.textContent(".end h1")), expected);
-  await onScreen(".end h1", ".card", ".end .bank");
+  await onScreen(".end h1", ".card", ".end .share");
   assert.deepEqual(await page.$$eval("img", (l) => l.filter((i) => !i.naturalWidth).map((i) => i.src)), []);
   assert.deepEqual(errors, []);
   return `${where}: ${expected} points`;

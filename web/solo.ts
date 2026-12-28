@@ -1,5 +1,5 @@
 /** Plays entirely in the browser, for trying out the pilot. Answers are inside this build, so never deploy it as the game. */
-import { bank, guess, newRound, view, type GuessKind, type Round } from "../shared/engine";
+import { guess, newRound, view, type GuessKind, type Round } from "../shared/engine";
 import type { Specimen } from "../shared/schema";
 import type { Api, DayView } from "./api";
 
@@ -48,7 +48,6 @@ function move(id: string, act: (s: Specimen, r: Round) => { round: Round; kind?:
 export const soloApi: Api = {
   today: async () => show(),
   guess: async (_day, id, code) => move(id, (s, r) => guess(s, r, code)),
-  bank: async (_day, id) => move(id, (s, r) => ({ round: bank(s, r) })),
   solo: {
     label: () => `Set ${store.read().set + 1}`,
     other: () => ((store.read().set + 1) % SETS.length) + 1,

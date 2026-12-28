@@ -11,7 +11,7 @@ export function CountryInput({ used, busy, onPick }: { used: string[]; busy: boo
   const input = useRef<HTMLInputElement>(null);
   const list = (t: string) => suggest(t, 3);
   const options = useMemo(() => list(text), [text]);
-  /** A guess can cost the pot, so a letter or two is not enough to light a country. */
+  /** A wrong guess costs a try, so a letter or two is not enough to light a country. */
   const sure = (t: string, l: Choice[]) => l.length === 1 || t.trim().length >= 3 || !!matchExact(t);
   const lit = chosen ?? (sure(text, options) ? 0 : -1);
 

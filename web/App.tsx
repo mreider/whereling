@@ -1,10 +1,10 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import { countryName, type Choice } from "../shared/countries";
-import { found, LEVELS, pot, RULES, type Reveal, type Round, type RoundView } from "../shared/engine";
+import { found, LEVELS, RULES, spent, type Reveal, type Round, type RoundView } from "../shared/engine";
 import type { Wing } from "../shared/schema";
 import type { Api, DayView } from "./api";
 import { CountryInput } from "./CountryInput";
-import { Picture } from "./Picture";
+import { Picture, type Beat } from "./Picture";
 import { WorldMap, type Box, type Mark } from "./WorldMap";
 
 const WING: Record<Wing, { name: string; emoji: string }> = {
@@ -46,12 +46,13 @@ function useStage() {
   return s;
 }
 
-function Whereling({ wing, state, score = 0 }: { wing: Wing; state: "waiting" | "playing" | "banked" | "lost"; score?: number }) {
-  const file = state === "waiting" ? `${wing}-waiting` : state === "lost" ? `${wing}-lost` : wing;
-  const shine = state === "banked" ? (score >= 100 ? "gold" : score >= 40 ? "bright" : "") : "";
-  return <img class={`whereling ${state} ${shine}`} src={`${import.meta.env.BASE_URL}pets/${file}.png`} alt="" width="18" height="18" />;
+type Mood = "waiting" | "playing" | "done" | "sad";
+function Whereling({ wing, mood, score = 0 }: { wing: Wing; mood: Mood; score?: number }) {
+  const file = mood === "waiting" ? `${wing}-waiting` : mood === "sad" ? `${wing}-lost` : wing;
+  const shine = mood === "done" ? (score >= 100 ? "gold" : score >= 40 ? "bright" : "") : "";
+  return <img class={`whereling ${mood} ${shine}`} src={`${import.meta.env.BASE_URL}pets/${file}.png`} alt="" width="18" height="18" />;
 }
-const stateOf = (r: Round, current: boolean) => (r.status === "banked" ? "banked" : r.status === "lost" ? "lost" : current ? "playing" : "waiting");
+const moodOf = (r: Round, current: boolean): Mood => (r.status !== "open" ? (r.score ? "done" : "sad") : current ? "playing" : "waiting");
 
 export function App({ api }: { api: Api }) {
   const stage = useStage();
@@ -78,22 +79,26 @@ export function App({ api }: { api: Api }) {
     setAt(i < 0 ? day.rounds.length : i);
   };
   return (
-    <main class={`stage ${size} ${stage.h < 430 ? "tight" : size === "desk" && stage.h < 620 ? "short" : ""}`} style={style}>
-      <nav class="hud" aria-label="Today's five">
-        {day.rounds.map((r, i) => {
-          const state = stateOf(r.round, i === at);
-          return (
-            <button
-              disabled={state === "waiting"} aria-current={i === at ? "step" : undefined} onClick={() => setAt(i)}
-              aria-label={`${WING[r.question.wing].name}: ${state === "banked" ? `banked ${r.round.score}` : state}`}
-            >
-              <Whereling wing={r.question.wing} state={state} score={r.round.score} />
-            </button>
-          );
-        })}
-      </nav>
+    <main class={`stage ${size} ${view?.question.wing ?? "final"} ${stage.h < 430 ? "tight" : size === "desk" && stage.h < 620 ? "short" : ""}`} style={style}>
+      <header class="top">
+        <p class="logo">Whereling</p>
+        <nav class="hud" aria-label="Today's five">
+          {day.rounds.map((r, i) => {
+            const mood = moodOf(r.round, i === at);
+            return (
+              <button
+                disabled={mood === "waiting"} aria-current={i === at ? "step" : undefined} onClick={() => setAt(i)}
+                aria-label={`${WING[r.question.wing].name}: ${r.round.status !== "open" ? `${r.round.score} points` : mood}`}
+              >
+                <Whereling wing={r.question.wing} mood={mood} score={r.round.score} />
+              </button>
+            );
+          })}
+        </nav>
+        <p class="total"><span class="unseen">Points today:</span>{day.score}</p>
+      </header>
       {view ? (
-        <Play key={view.question.id} view={view} day={day} api={api} stage={stage} size={size} onDay={setDay} onNext={next} upNext={day.rounds.find((r) => r.round.status === "open")?.question.wing} />
+        <Play key={view.question.id} view={view} at={at} day={day} api={api} stage={stage} size={size} onDay={setDay} onNext={next} upNext={day.rounds.find((r) => r.round.status === "open")?.question.wing} />
       ) : (
         <End day={day} api={api} stage={stage} onReload={start} />
       )}
@@ -102,6 +107,7 @@ export function App({ api }: { api: Api }) {
 }
 
 interface PlayProps {
+  at: number;
   view: RoundView;
   day: DayView;
   api: Api;
@@ -111,21 +117,20 @@ interface PlayProps {
   onDay: (d: DayView) => void;
   onNext: () => void;
 }
-function Play({ view, day, api, stage, size, upNext, onDay, onNext }: PlayProps) {
+function Play({ view, at, day, api, stage, size, upNext, onDay, onNext }: PlayProps) {
   const { question: q, round, reveal } = view;
   const isOpen = round.status === "open";
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [said, setSaid] = useState("");
-  const [gain, setGain] = useState<{ points: number; n: number }>();
-  const [shrug, setShrug] = useState(false);
+  const [beat, setBeat] = useState<Beat>();
   const [rule, setRule] = useState(false);
   const [more, setMore] = useState(false);
-  /** The moment of banking or losing plays out before the answers light up. */
+  /** The last answer plays out before the answers light up. */
   const [settled, setSettled] = useState(!isOpen);
   useEffect(() => {
     if (isOpen || settled) return;
-    const t = setTimeout(() => setSettled(true), round.status === "lost" ? 1500 : 900);
+    const t = setTimeout(() => setSettled(true), 1200);
     return () => clearTimeout(t);
   }, [isOpen, settled]);
   const showing = !isOpen && settled;
@@ -151,19 +156,17 @@ function Play({ view, day, api, stage, size, upNext, onDay, onNext }: PlayProps)
       const name = countryName(c.code);
       const via = c.place ? `${c.place} counts for ${name}. ` : "";
       const g = r.guesses.find((x) => x.code === c.code)!;
-      setShrug(d.kind === "disputed" || d.kind === "repeat");
-      if (d.kind === "found") setGain({ points: g.points!, n: r.guesses.length });
+      setBeat((b) => ({ kind: d.kind === "found" || d.kind === "miss" ? d.kind : "same", points: g.points ?? 0, n: (b?.n ?? 0) + 1 }));
+      const left = RULES.tries - spent(r).length;
+      const after = r.status === "open" ? `${left} ${left === 1 ? "try" : "tries"} left.` : `The round is over with ${r.score} points.`;
       setSaid(
         via +
           (d.kind === "repeat" ? `You already named ${name}.`
-          : d.kind === "disputed" ? `${name} is disputed, so nothing changes. Go again.`
-          : d.kind === "miss" ? `${name} is wrong. The pot is gone.`
-          : `Yes, ${name}. ${LEVELS[g.level!]}, plus ${g.points}. ${r.status === "banked" ? `Banked ${r.score}.` : `${pot(r)} in the pot.`}`),
+          : d.kind === "disputed" ? `${name} is disputed, so it uses no try.`
+          : d.kind === "miss" ? `Not ${name}. ${after}`
+          : `Yes, ${name}. ${LEVELS[g.level!]}, plus ${g.points}. ${after}`),
       );
     });
-  const bankIt = () => run(() => api.bank(day.day, q.id), (_, r) => { setShrug(false); setSaid(`Banked ${r.score}.`); });
-
-  const stake = round.status === "banked" ? round.score : pot(round);
   const marks = useMemo<Mark[]>(() => {
     const mine: Mark[] = round.guesses.map((g) => ({ code: g.code, look: lookOf(g), mine: true }));
     const named = new Set(mine.map((m) => m.code));
@@ -188,27 +191,28 @@ function Play({ view, day, api, stage, size, upNext, onDay, onNext }: PlayProps)
 
   return (
     <>
-      <WorldMap marks={marks} focus={marks.map((m) => m.code)} stage={stage} view={box} wide={showing} />
-      <article class={`play ${showing ? "showing" : round.status}`}>
-        <header class="ask">
-          <h1 id="question">{q.question}</h1>
-          <button class="tag" aria-expanded={rule} onClick={() => setRule(!rule)}>{q.tag}</button>
-          <p id="rule" class={rule ? "rule" : "unseen"}>{q.rule}</p>
+      <WorldMap wing={q.wing} marks={marks} stage={stage} view={box} wide={showing} />
+      <article class={`play ${showing ? "showing" : ""}`}>
+        <header class="bubble" key={showing ? "fact" : "ask"} style={{ "--at": at - 2 }}>
+          <h1 id="question" class={showing ? "unseen" : ""}>{q.question}</h1>
+          {showing ? <p class="fact">{reveal!.fact.text}</p> : <button class="tag" aria-expanded={rule} onClick={() => setRule(!rule)}>{q.tag}</button>}
+          {!showing && <p id="rule" class={rule ? "rule" : "unseen"}>{q.rule}</p>}
         </header>
-        <Picture file={q.image.file} alt={q.image.alt} stake={stake} status={round.status} gain={gain} shrug={shrug} />
+        <Picture file={q.image.file} alt={q.image.alt} score={round.score} right={found(round).length} done={!isOpen} beat={beat} />
         <div class="gap" ref={gap} />
-        <ul class="chips" aria-label="Named so far">
-          {round.guesses.map((g) => <li key={g.code} class={lookOf(g)}><Shape look={lookOf(g)} />{countryName(g.code)}<span class="unseen">{g.kind === "found" ? LEVELS[g.level!] : g.kind === "miss" ? "wrong" : "disputed"}</span></li>)}
+        <ul class="slots" aria-label="Your answers">
+          {round.guesses.map((g) => (
+            <li key={g.code} class={lookOf(g)}><Shape look={lookOf(g)} />{countryName(g.code)}<span class="unseen">{g.kind === "found" ? `${LEVELS[g.level!]}, ${g.points} points` : g.kind === "miss" ? "wrong" : "disputed"}</span></li>
+          ))}
+          {isOpen && Array.from({ length: RULES.tries - spent(round).length }, () => <li class="free"><span class="unseen">Free try</span></li>)}
         </ul>
-        {isOpen && <CountryInput used={round.guesses.map((g) => g.code)} busy={busy} onPick={pick} />}
-        {isOpen && <button class="bank" disabled={!found(round).length || busy} onClick={bankIt}>Bank</button>}
-        {showing && <p class="fact">{reveal!.fact.text}</p>}
+        {!showing && <CountryInput used={round.guesses.map((g) => g.code)} busy={busy || !isOpen} onPick={pick} />}
         {showing && (
           <div class="onward">
             <button class="info" aria-label="Every country, sources and picture credit" onClick={() => setMore(true)}>i</button>
             <button class="go next" ref={nextButton} aria-label={upNext ? `Next: ${WING[upNext].name}` : "See your score"} onClick={onNext}>
               <svg width="28" height="28" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1h2v1h2v1h2v1h1v2H8v1H6v1H4v1H2z" /></svg>
-              {upNext && <Whereling wing={upNext} state="banked" />}
+              {upNext && <Whereling wing={upNext} mood="done" />}
             </button>
           </div>
         )}
@@ -226,16 +230,15 @@ function More({ view, reveal, onClose }: { view: RoundView; reveal: Reveal; onCl
   const box = useRef<HTMLDialogElement>(null);
   useEffect(() => box.current!.showModal(), []);
   const mine = new Set(found(round).map((g) => g.code));
-  const missed = round.guesses.find((g) => g.kind === "miss");
-  const why = missed && reveal.ruledOut.find((c) => c.code === missed.code);
+  const missed = round.guesses.filter((g) => g.kind === "miss");
   const pic = reveal.image;
   return (
     <dialog ref={box} class="more" aria-labelledby="more-title" onClose={onClose} onClick={(e) => e.target === box.current && box.current!.close()}>
       <div>
         <button class="info close" aria-label="Close" onClick={() => box.current!.close()}>×</button>
         <h2 id="more-title">{q.name}{q.scientific && <i>{q.scientific}</i>}</h2>
-        {missed && <p><b>Why not {countryName(missed.code)}?</b> {why ? why.why : "We found no record of it there."}</p>}
         <p>{reveal.story}</p>
+        {missed.map((g) => <p><b>Why not {countryName(g.code)}?</b> {reveal.ruledOut.find((c) => c.code === g.code)?.why ?? "We found no record of it there."}</p>)}
         {[4, 3, 2, 1].map((level) => {
           const list = reveal.countries.filter((c) => c.level === level);
           if (!list.length) return null;
@@ -274,7 +277,7 @@ function End({ day, api, stage, onReload }: { day: DayView; api: Api; stage: { w
   const [copied, setCopied] = useState("");
   const date = api.solo ? api.solo.label() : new Date(`${day.day}T00:00Z`).toLocaleDateString("en", { day: "numeric", month: "short", timeZone: "UTC" });
   const share = async () => {
-    const rows = day.rounds.map((r) => WING[r.question.wing].emoji + (r.round.status === "lost" ? "💥" : found(r.round).map((g) => SQUARE[g.level!]).join("")));
+    const rows = day.rounds.map((r) => WING[r.question.wing].emoji + spent(r.round).map((g) => (g.level ? SQUARE[g.level] : "⬛")).join(""));
     const text = [`Whereling, ${date}: ${day.score}`, ...rows, ...(api.solo ? [] : [location.origin])].join("\n");
     try {
       if (navigator.share && matchMedia("(pointer: coarse)").matches && !api.solo) await navigator.share({ text });
@@ -288,22 +291,22 @@ function End({ day, api, stage, onReload }: { day: DayView; api: Api; stage: { w
   };
   return (
     <>
-      <WorldMap marks={[]} focus={[]} stage={stage} view={{ x: 0, y: 0, w: stage.w, h: stage.h }} wide={false} />
+      <WorldMap wing="gone" marks={[]} stage={stage} view={{ x: 0, y: 0, w: stage.w, h: stage.h }} wide={false} />
       <section class="end">
-        <div class="troupe">{day.rounds.map((r, i) => <span style={{ animationDelay: `${i * 0.16}s` }} class={r.round.status}><Whereling wing={r.question.wing} state={stateOf(r.round, false)} score={r.round.score} /></span>)}</div>
+        <div class="troupe">{day.rounds.map((r, i) => <span style={{ animationDelay: `${i * 0.16}s` }} class={moodOf(r.round, false)}><Whereling wing={r.question.wing} mood={moodOf(r.round, false)} score={r.round.score} /></span>)}</div>
         <h1 aria-label={`${day.score} points`}>{day.score}</h1>
         <div class="card">
           <p>Whereling · {date}</p>
           <ul>
             {day.rounds.map((r) => (
               <li aria-label={`${WING[r.question.wing].name}: ${r.round.score}`}>
-                <Whereling wing={r.question.wing} state={stateOf(r.round, false)} />
-                {r.round.status === "lost" ? <Shape look="miss" /> : found(r.round).map((g) => <Shape look={`level${g.level}`} />)}
+                <Whereling wing={r.question.wing} mood={moodOf(r.round, false)} />
+                {spent(r.round).map((g) => <Shape look={lookOf(g)} />)}
               </li>
             ))}
           </ul>
         </div>
-        <button class="bank" onClick={share}>{copied || "Share"}</button>
+        <button class="go share" onClick={share}>{copied || "Share"}</button>
         {api.solo && <button class="go" onClick={() => { api.solo!.next(); onReload(); }}>Play set {api.solo.other()}</button>}
       </section>
     </>
