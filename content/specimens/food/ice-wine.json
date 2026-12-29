@@ -1,0 +1,222 @@
+{
+  "id": "ice-wine",
+  "specimen": "wine",
+  "wing": "food",
+  "name": "Ice wine",
+  "question": "Which countries make wine from frozen grapes?",
+  "tag": "Only makers count",
+  "rule": "Countries the source names as makers of ice wine.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "why": "It makes more than anyone else.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "It has winters that are cold enough in some years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has winters that are cold enough in some years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It has winters that are cold enough in some years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Its cold northeast now makes some of the most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It has winters that are cold enough in some years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "It has winters that are cold enough in some years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 4,
+      "why": "It has winters that are cold enough in some years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 4,
+      "why": "It has winters that are cold enough in some years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 4,
+      "why": "Few would guess it has vineyards at all.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "It has winters that are cold enough in some years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 4,
+      "why": "It has winters that are cold enough in some years.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "A little is made there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Pickers wait for a night at eight below zero, then hurry before the sun is up. Only drops come out.",
+  "fact": {
+    "text": "The Roman writer Pliny said that some grapes were not picked until after the first frost.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ice wine",
+      "url": "https://en.wikipedia.org/wiki/Ice_wine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ice-wine",
+    "alt": "Dark grapes on the vine",
+    "credit": "Barb Ignatius, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/44235769@N03/5050137402"
+  },
+  "review": "draft"
+}

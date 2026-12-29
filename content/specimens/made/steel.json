@@ -1,0 +1,142 @@
+{
+  "id": "steel",
+  "specimen": "steel",
+  "wing": "made",
+  "name": "Steel",
+  "question": "Who makes the most steel?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that make the most steel, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It makes 17 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It makes 32 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 4,
+      "why": "It makes 25 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "It makes 19 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China makes more than half of the world's steel.",
+  "fact": {
+    "text": "The Eiffel Tower is iron, not steel. It grows by up to 15 centimeters in summer heat.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by steel production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_steel_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Eiffel Tower",
+      "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "steel",
+    "alt": "White-hot metal in a furnace",
+    "credit": "Dave Hogg, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/davehogg/1145169549"
+  },
+  "review": "draft"
+}

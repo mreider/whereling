@@ -1,0 +1,164 @@
+{
+  "id": "arabic-letters",
+  "specimen": "arabic-letters",
+  "wing": "language",
+  "name": "Arabic letters, other languages",
+  "question": "Outside the Arab world, where is Arabic script used for a local language?",
+  "tag": "Arab countries don't count",
+  "rule": "Countries outside the Arab League the source names as places where the script is used today.",
+  "countries": [
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "Urdu and Kashmiri are written with it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Uyghur, spoken in Xinjiang, is written with it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "There it is called Jawi. You can see it on street signs in some states.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "There it is called Jawi, and is on all street signs.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TR",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "It was used there in the past, or only for religious texts.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Persian and Urdu have added letters of their own, because Arabic has no p and no ch.",
+  "fact": {
+    "text": "After the Latin alphabet, the Arabic one is the most widely used in the world.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Arabic script",
+      "url": "https://en.wikipedia.org/wiki/Arabic_script",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "arabic-letters",
+    "alt": "A speech bubble that says \"كتاب\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

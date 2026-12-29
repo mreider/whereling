@@ -1,0 +1,163 @@
+{
+  "id": "tour-winners",
+  "specimen": "tour-winners",
+  "wing": "culture",
+  "name": "Tour de France winners",
+  "question": "Which countries have had a winner of the Tour de France?",
+  "tag": "Only winners count",
+  "rule": "Countries the source lists as home of a winner of the Tour de France.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "why": "Greg LeMond won three times.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "It has had four winners, and is smaller than most stages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "One of its riders wore the yellow jersey in Paris.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "One of its riders wore the yellow jersey in Paris.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "One of its riders wore the yellow jersey in Paris.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "One of its riders wore the yellow jersey in Paris.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "One of its riders wore the yellow jersey in Paris.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Egan Bernal grew up high in the Andes, where the air is thin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "Tadej Pogačar comes from there, a land of two million people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "One of its riders wore the yellow jersey in Paris.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NO",
+      "why": "A race result was changed there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In the first race, in 1903, riders set off in the dark and rode through the night.",
+  "fact": {
+    "text": "No French man has won since Bernard Hinault in 1985.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of Tour de France general classification winners",
+      "url": "https://en.wikipedia.org/wiki/List_of_Tour_de_France_general_classification_winners",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Bernard Hinault",
+      "url": "https://en.wikipedia.org/wiki/Bernard_Hinault",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tour-winners",
+    "alt": "A cyclist racing through a town",
+    "credit": "Floris Oosterveld, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/floris-oosterveld/2784964324"
+  },
+  "review": "draft"
+}

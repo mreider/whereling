@@ -1,0 +1,267 @@
+{
+  "id": "falconry",
+  "specimen": "falconry",
+  "wing": "culture",
+  "name": "Falconry",
+  "question": "Where is hunting with falcons or eagles a living tradition?",
+  "tag": "Only UNESCO-listed lands count",
+  "rule": "Countries the source names as sharing the UNESCO listing for falconry.",
+  "countries": [
+    {
+      "code": "AE",
+      "level": 1,
+      "why": "A falcon there can have its own passport.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "why": "In the far west, Kazakhs hunt foxes on horseback with golden eagles.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It has been done there for thousands of years, with goshawks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It is part of the shared UNESCO list there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "People do it there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The bird is never tame. It comes back because the hunter is the easier dinner.",
+  "fact": {
+    "text": "Falcons also work at airports. They keep other birds away from the planes.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Falconry",
+      "url": "https://en.wikipedia.org/wiki/Falconry",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "falconry",
+    "alt": "A bird of prey on a perch",
+    "credit": "Iain A Wanless, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/reemul/6018780316"
+  },
+  "review": "draft"
+}

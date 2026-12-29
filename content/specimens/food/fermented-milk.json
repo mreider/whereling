@@ -1,0 +1,107 @@
+{
+  "id": "fermented-milk",
+  "specimen": "milk",
+  "wing": "food",
+  "name": "Kumis",
+  "question": "Where do people drink kumis, a sour horse milk?",
+  "tag": "Shops abroad don't count",
+  "rule": "Countries the source names as places where kumis is made and drunk.",
+  "countries": [
+    {
+      "code": "MN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It is made in the north and west of the country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Bashkirs and other people of the southern plains make it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UZ",
+      "why": "It was drunk there once, or only by a few.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "It was drunk there once, or only by a few.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "It was drunk there once, or only by a few.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It was drunk there once, or only by a few.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It was drunk there once, or only by a few.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Horse milk is sweeter than cow's milk, so it turns slightly fizzy and a little alcoholic as it sours.",
+  "fact": {
+    "text": "The writer Leo Tolstoy dreamed of running away from his troubles to drink kumis on the plains.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kumis",
+      "url": "https://en.wikipedia.org/wiki/Kumis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fermented-milk",
+    "alt": "A mare with her foal on the grass",
+    "credit": "Animals&#x27; Angels Inc., Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/86609901@N04/7933152640"
+  },
+  "review": "draft"
+}

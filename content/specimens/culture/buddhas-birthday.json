@@ -1,0 +1,217 @@
+{
+  "id": "buddhas-birthday",
+  "specimen": "buddhas-birthday",
+  "wing": "culture",
+  "name": "Buddha's birthday",
+  "question": "Where is the Buddha's birthday a public holiday?",
+  "tag": "Only official holidays count",
+  "rule": "Countries the source names as having the day as a public holiday.",
+  "countries": [
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "why": "Lotus lanterns fill the streets of Seoul.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "why": "He was born there, in Lumbini.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Thousands of lanterns rise from the great temple of Borobudur.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Temples there glow with lamps and candles.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "Temples there glow with lamps and candles.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Temples there glow with lamps and candles.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Temples there glow with lamps and candles.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "Temples there glow with lamps and candles.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "Temples there glow with lamps and candles.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "Temples there glow with lamps and candles.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "People go to temples there, but the source is not clear on a day off.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "People go to temples there, but the source is not clear on a day off.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "People go to temples there, but the source is not clear on a day off.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "People go to temples there, but the source is not clear on a day off.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "People go to temples there, but the source is not clear on a day off.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "People go to temples there, but the source is not clear on a day off.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Most countries set it by the full moon in May. The Buddha was born about 2,500 years ago.",
+  "fact": {
+    "text": "The Buddha was born in Lumbini, in what is now Nepal.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Buddha's Birthday",
+      "url": "https://en.wikipedia.org/wiki/Buddha's_Birthday",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Vesak",
+      "url": "https://en.wikipedia.org/wiki/Vesak",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Lumbini",
+      "url": "https://en.wikipedia.org/wiki/Lumbini",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "buddhas-birthday",
+    "alt": "A white Buddha among ferns",
+    "credit": "Elliott Brown, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ell-r-brown/4848774529"
+  },
+  "review": "draft"
+}

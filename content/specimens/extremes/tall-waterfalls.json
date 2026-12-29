@@ -1,0 +1,136 @@
+{
+  "id": "tall-waterfalls",
+  "specimen": "tall-waterfalls",
+  "wing": "extremes",
+  "name": "Tallest waterfalls",
+  "question": "Where are the tallest waterfalls in the world?",
+  "tag": "Only the tallest falls count",
+  "rule": "Countries with a waterfall on Wikipedia's lists of the tallest.",
+  "countries": [
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "It has one of the tallest waterfalls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It has one of the tallest waterfalls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "It has one of the tallest waterfalls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "It has one of the tallest waterfalls.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "It has one of the tallest waterfalls.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Niagara is nowhere near this list. It is wide, but only about 50 meters high.",
+  "fact": {
+    "text": "Angel Falls in Venezuela is named after Jimmie Angel, a pilot who crash-landed on top of the mountain.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of waterfalls by height",
+      "url": "https://en.wikipedia.org/wiki/List_of_waterfalls_by_height",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Angel Falls",
+      "url": "https://en.wikipedia.org/wiki/Angel_Falls",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tall-waterfalls",
+    "alt": "A tall thin waterfall",
+    "credit": "ashleigh290, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ashleigh290/3631131945"
+  },
+  "review": "draft"
+}

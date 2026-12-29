@@ -1,0 +1,116 @@
+{
+  "id": "bananas",
+  "specimen": "banana",
+  "wing": "made",
+  "name": "Bananas",
+  "question": "Who grows the most bananas?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that grow the most bananas, without plantains, in the source's latest table.",
+  "countries": [
+    {
+      "code": "EC",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "India grows the most and eats nearly all of them. Ecuador sells the most abroad.",
+  "fact": {
+    "text": "Bananas are slightly radioactive, because they hold potassium. The amount is far too small to hurt.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Banana",
+      "url": "https://en.wikipedia.org/wiki/Banana",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Banana equivalent dose",
+      "url": "https://en.wikipedia.org/wiki/Banana_equivalent_dose",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bananas",
+    "alt": "Bunches of green bananas",
+    "credit": "Gail Frederick, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/galfred/449110074"
+  },
+  "review": "draft"
+}

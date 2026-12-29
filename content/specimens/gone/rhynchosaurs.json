@@ -1,0 +1,129 @@
+{
+  "id": "rhynchosaurs",
+  "specimen": "rhynchosaurs",
+  "wing": "gone",
+  "name": "Rhynchosaurs",
+  "scientific": "Rhynchosauria",
+  "question": "Where have rhynchosaurs been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any rhynchosaur found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "They were found here, but are rare.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "They were found here, but are rare.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "They were common in the south of the old supercontinent.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "They were common in the south of the old supercontinent.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "They were common in the south of the old supercontinent.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "They were common in the south of the old supercontinent.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "At some places, half of all the fossils are rhynchosaurs.",
+  "fact": {
+    "text": "They had a beak in front and rows of grinding teeth behind it.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhynchosauria",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rhynchosauria",
+      "url": "https://en.wikipedia.org/wiki/Rhynchosauria",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rhynchosaurs",
+    "alt": "A drawing of a skull with a beak that curves down and rows of small teeth",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

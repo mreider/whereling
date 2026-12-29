@@ -1,0 +1,170 @@
+{
+  "id": "star-moon",
+  "specimen": "star-moon",
+  "wing": "people",
+  "name": "Moon on the flag",
+  "question": "Whose flag shows a crescent moon?",
+  "tag": "Only a crescent counts",
+  "rule": "Countries whose national flag shows a crescent moon.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "Its flag shows a crescent.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "Its flag shows a crescent.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "Its flag shows a crescent.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "Its flag shows a crescent.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "Its flag shows a crescent.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "Its flag shows a crescent.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 4,
+      "why": "Its flag shows a crescent.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "The white shape at the top of its flag is a moon.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "A crescent sits under the sun and the flame in its old symbol.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "A crescent with its points up holds its emblem.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "HR",
+      "why": "A small crescent hides in the shields at the top of its coat of arms.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Singapore says its crescent stands for a young nation, not for a faith.",
+  "fact": {
+    "text": "Nepal's flag is the only national flag that is not a rectangle with four sides.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Star and crescent",
+      "url": "https://en.wikipedia.org/wiki/Star_and_crescent",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Flag of Nepal",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "star-moon",
+    "alt": "A flag with a crescent moon",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

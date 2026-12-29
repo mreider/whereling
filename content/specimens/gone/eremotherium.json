@@ -1,0 +1,190 @@
+{
+  "id": "eremotherium",
+  "specimen": "eremotherium",
+  "wing": "gone",
+  "name": "Eremotherium",
+  "scientific": "Eremotherium",
+  "question": "Where has the giant sloth Eremotherium been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Eremotherium found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "It lived in the warm lowlands here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It lived in the warm lowlands here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It lived in the warm lowlands here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "It lived here too, on the bridge between the two Americas.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "It lived here too, on the bridge between the two Americas.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "It lived here too, on the bridge between the two Americas.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "It lived here too, on the bridge between the two Americas.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "It lived here too, on the bridge between the two Americas.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "It lived here too, on the bridge between the two Americas.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 4,
+      "why": "A thigh bone was found high up in the mountains.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CO",
+      "why": "It must have lived here, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "why": "It must have lived here, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "Its close cousin Megatherium lived here instead.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "Its close cousin Megatherium lived here instead.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "Its close cousin Megatherium lived here instead.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This ground sloth was as heavy as an elephant. It could stand on its back legs to reach leaves high up.",
+  "fact": {
+    "text": "It was about 6 meters long.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eremotherium",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Eremotherium",
+      "url": "https://en.wikipedia.org/wiki/Eremotherium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "eremotherium",
+    "alt": "A huge, heavy skeleton with long claws",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/30e01e107-f08a-4acf-b84e-128b2f4d0dde"
+  },
+  "review": "draft"
+}

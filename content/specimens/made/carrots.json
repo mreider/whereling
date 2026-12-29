@@ -1,0 +1,86 @@
+{
+  "id": "carrots",
+  "specimen": "carrots",
+  "wing": "made",
+  "name": "Carrots",
+  "question": "Who grows the most carrots and turnips?",
+  "tag": "Only the top 7 count",
+  "rule": "The 7 countries that grow the most carrots and turnips, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Carrots are the heart of plov, the rice dish of Uzbekistan. Yellow ones are best.",
+  "fact": {
+    "text": "Britain spread a story in the Second World War that its pilots saw well at night because they ate carrots.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Carrot",
+      "url": "https://en.wikipedia.org/wiki/Carrot",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "carrots",
+    "alt": "A bunch of orange carrots",
+    "credit": "Ari Helminen, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/picsoflife/4778284666"
+  },
+  "review": "draft"
+}

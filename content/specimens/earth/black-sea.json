@@ -1,0 +1,105 @@
+{
+  "id": "black-sea",
+  "specimen": "black-sea",
+  "wing": "earth",
+  "name": "The Black Sea",
+  "question": "Which countries are on the Black Sea?",
+  "tag": "Rivers don't count",
+  "rule": "Countries with a shore on the Black Sea.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "MD",
+      "why": "It is only a few kilometers from the sea, but has no shore.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "It has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "It has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Deep down, its water has no oxygen, so almost nothing lives there.",
+  "fact": {
+    "text": "Old wooden ships hardly rot down there. One is over a thousand years old, and in great shape.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Black Sea",
+      "url": "https://en.wikipedia.org/wiki/Black_Sea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "black-sea",
+    "alt": "A map drawing of a wide, almost closed sea",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,222 @@
+{
+  "id": "azhdarchids",
+  "specimen": "azhdarchids",
+  "wing": "gone",
+  "name": "Azhdarchid pterosaurs",
+  "scientific": "Azhdarchidae",
+  "question": "Where have the giant azhdarchid pterosaurs been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any azhdarchid, the family of the largest flying animals, found inside today's borders.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "They were found with the last great dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "They were found with the last great dinosaurs.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "They were found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "The first kind to give the family its name comes from this region.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "The first kind to give the family its name comes from this region.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "The first kind to give the family its name comes from this region.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "They flew here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "They flew here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "They flew here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 4,
+      "why": "A find was made here, in rock from an old sea.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "A find was made here, in rock from an old sea.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "A find was made here, in rock from an old sea.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SN",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "These were the largest animals that ever flew. Some had wings 10 to 12 meters across.",
+  "fact": {
+    "text": "The family is named after a dragon from Persian myths.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Azhdarchidae",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Azhdarchidae",
+      "url": "https://en.wikipedia.org/wiki/Azhdarchidae",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "azhdarchids",
+    "alt": "A drawing of a giant pterosaur, taller than the big dinosaur and the person beside it",
+    "credit": "Witton and Naish",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/13281792"
+  },
+  "review": "draft"
+}

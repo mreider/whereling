@@ -1,0 +1,199 @@
+{
+  "id": "most-people",
+  "specimen": "most-people",
+  "wing": "people",
+  "name": "Most people",
+  "question": "Which countries have the most people?",
+  "tag": "Only the top 20 count",
+  "rule": "The 20 countries with the most people, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "About 112 million people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "About 87 million people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "About 70 million people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 4,
+      "why": "About 116 million people live there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TZ",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "India passed China in 2023. Nigeria may pass the United States around the middle of this century.",
+  "fact": {
+    "text": "Most of the people on Earth live in a circle drawn around the South China Sea.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries and dependencies by population",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Valeriepieris circle",
+      "url": "https://en.wikipedia.org/wiki/Valeriepieris_circle",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-people",
+    "alt": "A street full of people",
+    "credit": "manuelsvay, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/manuelsvay/4447267727"
+  },
+  "review": "draft"
+}

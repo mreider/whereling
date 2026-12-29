@@ -1,0 +1,121 @@
+{
+  "id": "most-neighbors",
+  "specimen": "most-neighbors",
+  "wing": "extremes",
+  "name": "Most neighbors",
+  "question": "Which countries touch at least eight others by land?",
+  "tag": "Only 8 or more counts",
+  "rule": "Countries with at least eight neighbors by land. Islands and lands overseas are not counted.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It touches at least eight countries by land.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It touches at least eight countries by land.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "It touches at least eight countries by land.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "It touches at least eight countries by land.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China and Russia both touch 14 countries, the most of all.",
+  "fact": {
+    "text": "Four countries nearly meet at one point near Kazungula: Zambia, Zimbabwe, Botswana and Namibia.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries and territories by number of land borders",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_number_of_land_borders",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Kazungula",
+      "url": "https://en.wikipedia.org/wiki/Kazungula",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-neighbors",
+    "alt": "A signpost with five signs",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

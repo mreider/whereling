@@ -1,0 +1,149 @@
+{
+  "id": "coal-new",
+  "specimen": "coal-new",
+  "wing": "power",
+  "name": "New to coal power",
+  "question": "Who began making power from coal after 2000?",
+  "tag": "Only new coal users count",
+  "rule": "Countries that made no power from coal in 2000, but did in 2023.",
+  "countries": [
+    {
+      "code": "BD",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "It made 7.7 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "It made 2.1 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "It made 1.0 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It made 0.6 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "It made 0.5 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "It made 0.5 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "It made 12.2 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "It made 1.1 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 4,
+      "why": "It made 0.2 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "It made 0.1 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 4,
+      "why": "It made 0.1 terawatt hours from coal in 2023, and none in 2000.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "While some countries closed their coal plants, others built their first.",
+  "fact": {
+    "text": "Rwanda digs peat, which is halfway to coal, and burns it for power.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Energy in Rwanda",
+      "url": "https://en.wikipedia.org/wiki/Energy_in_Rwanda",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "coal-new",
+    "alt": "A coal power station",
+    "credit": "David Jones, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/davidcjones/3816362659"
+  },
+  "review": "draft"
+}

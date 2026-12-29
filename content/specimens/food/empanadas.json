@@ -1,0 +1,213 @@
+{
+  "id": "empanadas",
+  "specimen": "empanadas",
+  "wing": "food",
+  "name": "Empanadas",
+  "question": "Where are empanadas a traditional food?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as having their own empanadas.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "Spanish settlers brought the recipe, and local cooks made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "Spanish settlers brought the recipe, and local cooks made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Spanish settlers brought the recipe, and local cooks made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "Spanish settlers brought the recipe, and local cooks made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "Spanish settlers brought the recipe, and local cooks made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Spanish settlers brought the recipe, and local cooks made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "Spanish settlers brought the recipe, and local cooks made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "Spanish settlers brought the recipe, and local cooks made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 4,
+      "why": "Spain ruled there for over 300 years. A famous kind is filled with egg and green papaya.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "In Sulawesi, a pie called panada is filled with tuna.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PT",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A folded pie with almost anything inside. The name comes from the Spanish for wrapped in bread.",
+  "fact": {
+    "text": "A cookbook in Catalan already spoke of empanadas filled with seafood in 1520.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Empanada",
+      "url": "https://en.wikipedia.org/wiki/Empanada",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "empanadas",
+    "alt": "Half-moon pastries on a baking sheet",
+    "credit": "Juan Pablo Olmo, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/juanpol/9533189840"
+  },
+  "review": "draft"
+}

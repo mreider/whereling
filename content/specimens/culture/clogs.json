@@ -1,0 +1,213 @@
+{
+  "id": "clogs",
+  "specimen": "clogs",
+  "wing": "culture",
+  "name": "Wooden shoes",
+  "question": "Where are wooden shoes a tradition?",
+  "tag": "Souvenirs don't count",
+  "rule": "Countries the source names as having a tradition of wooden shoes.",
+  "countries": [
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "why": "There they are called geta, and stand on two wooden teeth.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "Mill workers in Lancashire danced in them to keep warm.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Farmers and workers there needed dry, hard shoes.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "There they are called sabots.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "In the wet north, some stand on three pegs above the mud.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Farmers and workers there needed dry, hard shoes.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IT",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "They are known there, but the source says little about them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They keep out nails, water and cow feet. Some Dutch farmers still wear them.",
+  "fact": {
+    "text": "Dutch clogs are strong enough to count as safety shoes.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Clog",
+      "url": "https://en.wikipedia.org/wiki/Clog",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Geta (footwear)",
+      "url": "https://en.wikipedia.org/wiki/Geta_(footwear)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Klomp",
+      "url": "https://en.wikipedia.org/wiki/Klomp",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "clogs",
+    "alt": "A boat shaped like a big yellow wooden shoe",
+    "credit": "NOLA Focal, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/74218910@N00/6241258223"
+  },
+  "review": "draft"
+}

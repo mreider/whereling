@@ -1,0 +1,130 @@
+{
+  "id": "lion-dance",
+  "specimen": "lion-dance",
+  "wing": "culture",
+  "name": "Lion dance",
+  "question": "Where is the lion dance part of the new year?",
+  "tag": "Only Asia counts",
+  "rule": "Countries in Asia the source names as having their own lion dance.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "There it is called shishimai, and a bite on the head brings luck.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "Its lions have their own faces and steps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "On Bali, the lion is called Barong.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 3,
+      "why": "The lion mask dance of Pukchong comes from there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "The source does not name an old lion dance there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "The source does not name an old lion dance there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "The source does not name an old lion dance there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "The source does not name an old lion dance there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Two dancers share one lion. It wakes, winks, and eats a head of lettuce for luck.",
+  "fact": {
+    "text": "In the Chinese dance, the lion plucks lettuce, because the word sounds like making a fortune.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lion dance",
+      "url": "https://en.wikipedia.org/wiki/Lion_dance",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lion-dance",
+    "alt": "The yellow head of a lion costume",
+    "credit": "Francis Chung, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/fchungcw/4885209142"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "xiphactinus",
+  "specimen": "xiphactinus",
+  "wing": "gone",
+  "name": "Xiphactinus",
+  "scientific": "Xiphactinus",
+  "question": "Where has the giant fish Xiphactinus been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Xiphactinus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "It was found here too, far to the south.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "It was found here too, far to the south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "It lived in the sea over Europe, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It lived in the sea over Europe, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It lived in the sea over Europe, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It lived in the sea over Europe, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It lived in the sea over Europe, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It lived in the sea over Europe, but our sources do not name this country.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "One swallowed a fish almost 2 meters long, and died. Both turned to stone, one inside the other.",
+  "fact": {
+    "text": "That fossil is on show in Kansas.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Xiphactinus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Xiphactinus",
+      "url": "https://en.wikipedia.org/wiki/Xiphactinus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "xiphactinus",
+    "alt": "The skeleton of a very big fish",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3cfa5e8bd-366e-477b-98f6-e678864cb876"
+  },
+  "review": "draft"
+}

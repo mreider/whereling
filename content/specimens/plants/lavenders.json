@@ -1,0 +1,348 @@
+{
+  "id": "lavenders",
+  "specimen": "lavenders",
+  "wing": "plants",
+  "name": "Lavenders",
+  "scientific": "Lavandula",
+  "question": "Where does lavender grow wild?",
+  "tag": "Farms don't count",
+  "rule": "Any wild kind of lavender, as listed by Kew.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "Some kinds grow in the dry hills here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "Some kinds grow in the dry hills here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Some kinds grow in the dry hills here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "Some kinds grow in the dry hills here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Some kinds grow in the dry hills here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "Some kinds grow in the dry hills here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "Kinds that love the heat grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "Kinds that love the heat grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "Kinds that love the heat grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "Kinds that love the heat grow here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "It grows as far east as this.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "It grows as far east as this.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CV",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "Few would guess that a kind of lavender grows here.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SD",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "QA",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BH",
+      "why": "Kew lists the Gulf States as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "It is grown here, but it came from the south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It is grown here, but it came from the south.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "People think of the south of France. But lavender grows wild from Spain and Portugal all the way to India.",
+  "fact": {
+    "text": "There are 47 kinds of lavender.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lavandula",
+      "url": "https://en.wikipedia.org/wiki/Lavandula",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lavenders",
+    "alt": "Purple lavender flowers",
+    "credit": "peresol",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/78922616"
+  },
+  "review": "draft"
+}

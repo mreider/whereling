@@ -1,0 +1,137 @@
+{
+  "id": "fish-farms",
+  "specimen": "fish-farms",
+  "wing": "made",
+  "name": "Fish farms",
+  "question": "Who farms the most fish?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that farm the most fish and shellfish, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "It is one of the 12 biggest.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PH",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "More of the fish people eat now comes from farms than from the wild.",
+  "fact": {
+    "text": "People in China were farming carp in ponds in ancient times.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fishing industry by country",
+      "url": "https://en.wikipedia.org/wiki/Fishing_industry_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Aquaculture",
+      "url": "https://en.wikipedia.org/wiki/Aquaculture",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fish-farms",
+    "alt": "Four round fish pens in a bay",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

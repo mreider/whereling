@@ -1,0 +1,71 @@
+{
+  "id": "peanuts-top",
+  "specimen": "wild-peanuts",
+  "wing": "made",
+  "name": "Peanuts",
+  "question": "Who grows the most peanuts?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most peanuts, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Peanuts are not nuts. They are beans that ripen under the ground.",
+  "fact": {
+    "text": "After its flower fades, a peanut plant pushes a stalk into the soil, and the nut grows there.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Peanut",
+      "url": "https://en.wikipedia.org/wiki/Peanut",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "peanuts-top",
+    "alt": "Peanuts in their shells",
+    "credit": "cbertel, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/cbertel/2811571854"
+  },
+  "review": "draft"
+}

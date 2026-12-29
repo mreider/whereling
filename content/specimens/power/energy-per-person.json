@@ -1,0 +1,129 @@
+{
+  "id": "energy-per-person",
+  "specimen": "energy-per-person",
+  "wing": "power",
+  "name": "Biggest energy users",
+  "question": "Who uses the most energy for each person?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that used the most energy per person, counting all fuel, in the latest data for 2023.",
+  "countries": [
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It uses about 171 megawatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "It uses about 165 megawatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "It uses about 118 megawatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "It uses about 86 megawatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "It uses about 109 megawatt hours for each person in a year.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Heat, cold and heavy industry all push the number up. Singapore fuels many of the world's ships.",
+  "fact": {
+    "text": "The first modern air conditioner was built in 1902 to keep paper flat in a printing plant.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Air conditioning",
+      "url": "https://en.wikipedia.org/wiki/Air_conditioning",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "energy-per-person",
+    "alt": "A red neon letter R",
+    "credit": "Paris on Ponce &amp; Le Maison Rouge, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/parisonponce/7410463872"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "gerenuk",
+  "specimen": "gerenuk",
+  "wing": "animals",
+  "name": "Gerenuk",
+  "scientific": "Litocranius walleri",
+  "question": "Where do gerenuks live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 3,
+      "why": "It lives in the dry bush of this small country.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It stands up on its back legs to reach leaves more than 2 meters above the ground.",
+  "fact": {
+    "text": "Its name comes from Somali.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Gerenuk",
+      "url": "https://en.wikipedia.org/wiki/Gerenuk",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gerenuk",
+    "alt": "A slender antelope with a very long neck",
+    "credit": "Sri Srikumar",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/679420186"
+  },
+  "review": "draft"
+}

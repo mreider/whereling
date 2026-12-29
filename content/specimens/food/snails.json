@@ -1,0 +1,236 @@
+{
+  "id": "snails",
+  "specimen": "snails",
+  "wing": "food",
+  "name": "Eating snails",
+  "question": "Where are snails a traditional food?",
+  "tag": "Modern imports don't count",
+  "rule": "Countries the source names as places where people have long eaten snails.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "why": "There they come hot in broth, from carts on the street.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "There the giant ones are a treat, as big as a hand.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "Snails are on the menu there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Snails are on the menu there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Snails are on the menu there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "Snails are on the menu there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Snails are on the menu there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "In the hills of the northeast, snails are home cooking.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 4,
+      "why": "There they are cooked with tomato and mint.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "Snails are on the menu there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 4,
+      "why": "Snails are on the menu there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 4,
+      "why": "Snails are on the menu there too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "They are eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Heaps of old shells in caves show that people were eating snails before they had farms.",
+  "fact": {
+    "text": "In a cave in Greece, people left piles of snail shells more than 12,000 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Snails as food",
+      "url": "https://en.wikipedia.org/wiki/Snails_as_food",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "snails",
+    "alt": "A snail on a leaf",
+    "credit": "Michael Hodge, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mhodge/1262146165"
+  },
+  "review": "draft"
+}

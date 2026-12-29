@@ -1,0 +1,153 @@
+{
+  "id": "papayas",
+  "specimen": "papaya",
+  "wing": "made",
+  "name": "Papayas",
+  "question": "Who grows the most papayas?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most papayas, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "It grew 877009000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It grew 176931000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It grew 156533000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 4,
+      "why": "It grew 209416000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It grew 199030000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 4,
+      "why": "It grew 147350000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 4,
+      "why": "It grew 138333000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CO",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Unripe papaya makes meat tender. Its juice breaks down tough fibers.",
+  "fact": {
+    "text": "A virus halved papaya farming in Hawaii, until a kind that resists it was planted in 1998.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by papaya production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_papaya_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Papaya ringspot virus",
+      "url": "https://en.wikipedia.org/wiki/Papaya_ringspot_virus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "papayas",
+    "alt": "A cut papaya full of black seeds",
+    "credit": "Roberto Verzo, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/verzo/9266905178"
+  },
+  "review": "draft"
+}

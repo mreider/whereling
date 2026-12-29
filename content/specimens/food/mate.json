@@ -1,0 +1,123 @@
+{
+  "id": "mate",
+  "specimen": "yerba-mate",
+  "wing": "food",
+  "name": "Mate",
+  "question": "Where do people sip mate through a metal straw?",
+  "tag": "Shops abroad don't count",
+  "rule": "Countries the source names as places where mate is a habit.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "Its south drinks mate, as its neighbors do.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "Its south drinks mate, as its neighbors do.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 4,
+      "why": "Syria buys more yerba mate than any land outside South America. People who came home from Argentina brought it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 4,
+      "why": "People who came home from Argentina brought it, above all to the mountains.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PE",
+      "why": "Some people drink it there, but the source does not say it is common.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "Some people drink it there, but the source does not say it is common.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Some people drink it there, but the source does not say it is common.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "Some people drink it there, but the source does not say it is common.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "One cup and one straw go around the circle. It is rude to wipe the straw.",
+  "fact": {
+    "text": "The Guaraní and Tupi drank mate long before the Spanish arrived.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mate (drink)",
+      "url": "https://en.wikipedia.org/wiki/Mate_(drink)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mate",
+    "alt": "A gourd of mate with a metal straw",
+    "credit": "Sérgio H. Berlotto Jr, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/berlotto/14857517769"
+  },
+  "review": "draft"
+}

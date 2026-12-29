@@ -1,9 +1,9 @@
 # Whereling
-A daily game about where things on Earth are found: animals, plants, minerals and fossils, things that are gone, and invaders.
+A daily game about where things on Earth are found: animals, plants, minerals and fossils, things that are gone, invaders, and the extremes, products, power, people, food, culture and languages of the world.
 
-Each day has five specimens. You name three countries where each one is found, and can change them until you submit. Surprising answers score more.
+Each day has five questions. You name three countries for each one, and can change them until you submit. Surprising answers score more.
 
-**Status: pilot.** 450 draft records. No collection or boards yet.
+**Status: pilot.** 1,160 draft records (900 in play), daily high scores, and wherelings to buy and send with the wherebucks you earn. No private boards yet.
 
 Deployed at [wherel.ing](https://wherel.ing), marked so search engines do not list it.
 
@@ -19,7 +19,7 @@ npm run dev
 | Command | What it does |
 |---|---|
 | `npm run check` | Types, content rules and tests |
-| `npm run test:browser` | Plays a full set in a real browser (needs Playwright) |
+| `npm run test:browser` | Plays full days in a real browser at six sizes, checks the layout of every screen, clicks every country and copies and pastes a wherecode (needs Playwright) |
 | `npm run build:solo` | Playtest build with no server. It contains the answers, so never deploy it as the game |
 | `python3 tools/art.py` | Remakes the game's pictures from the plates (needs Pillow and numpy) |
 | `npm run simulate` | Tests the points against players of different skill |

@@ -1,0 +1,164 @@
+{
+  "id": "slavic",
+  "specimen": "slavic",
+  "wing": "language",
+  "name": "Slavic languages",
+  "question": "Where is the main language Slavic, like Russian?",
+  "tag": "Only national languages count",
+  "rule": "Countries whose national language belongs to the Slavic family.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "Slavic people settled there about 1,400 years ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "Slavic people settled there about 1,400 years ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "Slavic people settled there about 1,400 years ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 3,
+      "why": "Slavic people settled there about 1,400 years ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "Slavic people settled there about 1,400 years ago.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MD",
+      "why": "A minority there speaks one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "A minority there speaks one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "A minority there speaks one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "A minority there speaks one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Water is voda from Prague to Vladivostok. The word vodka means little water.",
+  "fact": {
+    "text": "The word robot comes from a Czech word for forced work.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Slavic languages",
+      "url": "https://en.wikipedia.org/wiki/Slavic_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Robot",
+      "url": "https://en.wikipedia.org/wiki/Robot",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "slavic",
+    "alt": "A speech bubble with the word for water",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "guarani",
+  "specimen": "guarani",
+  "wing": "language",
+  "name": "Guaraní",
+  "question": "Where is Guaraní an official language, at least in one region?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Guaraní is official.",
+  "countries": [
+    {
+      "code": "PY",
+      "level": 1,
+      "why": "Most people speak it, and not only those with native roots.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "why": "It is official in the province of Corrientes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UY",
+      "why": "It was spoken there once.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In Paraguay people do business in Spanish and tell jokes in Guaraní.",
+  "fact": {
+    "text": "The word piranha comes from the Tupi and Guaraní languages.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Guarani language",
+      "url": "https://en.wikipedia.org/wiki/Guarani_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Piranha",
+      "url": "https://en.wikipedia.org/wiki/Piranha",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "guarani",
+    "alt": "A speech bubble that says \"Mba'éichapa\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,255 @@
+{
+  "id": "betel",
+  "specimen": "betel",
+  "wing": "food",
+  "name": "Betel nut",
+  "question": "Where do people chew betel nut, which turns the mouth red?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source names as places with an old habit of chewing betel.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 1,
+      "why": "Young women sell it from bright glass booths by the road.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "why": "Betel and areca are still wedding gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "On Palau, most grown-ups chew it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "There guests are greeted with it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 4,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "The red smile is an old tradition there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "It is chewed there by some, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MV",
+      "why": "It is chewed there by some, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "It is chewed there by some, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KM",
+      "why": "It is chewed there by some, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "It is chewed there by some, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "It is chewed there by some, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is chewed there by some, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It gives a warm buzz and red spit. It also causes cancer, so many cities try to stop it.",
+  "fact": {
+    "text": "Old skeletons in the Philippines show that people chewed betel over 4,000 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Betel nut chewing",
+      "url": "https://en.wikipedia.org/wiki/Betel_nut_chewing",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Areca nut",
+      "url": "https://en.wikipedia.org/wiki/Areca_nut",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "betel",
+    "alt": "Orange areca nuts on a palm",
+    "credit": "Miran  Rijavec, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/miran/6393686923"
+  },
+  "review": "draft"
+}

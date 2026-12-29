@@ -1,0 +1,96 @@
+{
+  "id": "wisterias",
+  "specimen": "wisterias",
+  "wing": "plants",
+  "name": "Wisterias",
+  "scientific": "Wisteria",
+  "question": "Where do wisterias grow wild?",
+  "tag": "Garden ones don't count",
+  "rule": "Any wild kind of wisteria, as listed by Kew.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "why": "Two kinds grow in the east.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KR",
+      "why": "It grows here, but people may have brought it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "It covers old houses here, but people brought it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It covers old houses here, but people brought it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It covers old houses here, but people brought it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Wild ones live in China, Japan and the eastern US, and nowhere else.",
+  "fact": {
+    "text": "Seen from above, the Japanese kind climbs clockwise and the Chinese kind the other way.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Wisteria",
+      "url": "https://en.wikipedia.org/wiki/Wisteria",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wisterias",
+    "alt": "Long, hanging bunches of purple flowers",
+    "credit": "Adam Kranz",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/185969119"
+  },
+  "review": "draft"
+}

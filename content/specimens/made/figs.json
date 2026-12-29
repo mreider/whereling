@@ -1,0 +1,116 @@
+{
+  "id": "figs",
+  "specimen": "figs",
+  "wing": "made",
+  "name": "Figs",
+  "question": "Who grows the most figs?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that grow the most figs, in the source's latest table.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "A fig is not really one fruit. It is a bag of tiny flowers turned inside out.",
+  "fact": {
+    "text": "Many figs need a tiny wasp that crawls inside to pollinate the flowers.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fig",
+      "url": "https://en.wikipedia.org/wiki/Fig",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Fig wasp",
+      "url": "https://en.wikipedia.org/wiki/Fig_wasp",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "figs",
+    "alt": "Ripe purple figs",
+    "credit": "Lablascovegmenu, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/lablasco/7765719872"
+  },
+  "review": "draft"
+}

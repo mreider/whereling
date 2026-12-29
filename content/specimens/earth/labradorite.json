@@ -1,0 +1,181 @@
+{
+  "id": "labradorite",
+  "specimen": "labradorite",
+  "wing": "earth",
+  "name": "Labradorite",
+  "question": "Where is labradorite found, the stone that flashes blue?",
+  "tag": "Shops don't count",
+  "rule": "Countries where labradorite is found, according to our sources.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It is found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It is found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It is found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "It is found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It is found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 4,
+      "why": "Few would guess that it is found here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UA",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It may be found here too. Our source says that there are more places.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It looks like a plain gray stone. Turn it in the light, and it flashes blue and gold.",
+  "fact": {
+    "text": "It is named after Labrador in Canada.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Labradorite",
+      "url": "https://en.wikipedia.org/wiki/Labradorite",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "labradorite",
+    "alt": "A drawing of a dark gray stone with a bright blue and gold flash",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

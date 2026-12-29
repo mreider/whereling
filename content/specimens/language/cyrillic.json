@@ -1,0 +1,139 @@
+{
+  "id": "cyrillic",
+  "specimen": "cyrillic",
+  "wing": "language",
+  "name": "Cyrillic letters",
+  "question": "Which countries write with the Cyrillic alphabet?",
+  "tag": "Only official use counts",
+  "rule": "Countries where Cyrillic is an official or everyday national alphabet.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "It writes with Cyrillic letters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It writes with Cyrillic letters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "It writes with Cyrillic letters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 4,
+      "why": "It writes with Cyrillic letters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "It writes with Cyrillic letters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "It uses both alphabets.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 4,
+      "why": "It uses both alphabets.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UZ",
+      "why": "It is moving to Latin letters, but Cyrillic is still common.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Mongolia changed from its own tall script to Cyrillic in the 1940s.",
+  "fact": {
+    "text": "The alphabet is named after Saint Cyril, a monk born over 1,100 years ago in Thessaloniki.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cyrillic script",
+      "url": "https://en.wikipedia.org/wiki/Cyrillic_script",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Saints Cyril and Methodius",
+      "url": "https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cyrillic",
+    "alt": "A speech bubble with a greeting in Cyrillic letters",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

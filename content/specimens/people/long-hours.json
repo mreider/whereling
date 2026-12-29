@@ -1,0 +1,160 @@
+{
+  "id": "long-hours",
+  "specimen": "long-hours",
+  "wing": "people",
+  "name": "Long hours",
+  "question": "Where do workers work the most hours in a year?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the longest working year, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "Workers there put in about 2,483 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 3,
+      "why": "Workers there put in about 2,412 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Workers there put in about 2,369 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 4,
+      "why": "Workers there put in about 2,658 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 4,
+      "why": "Workers there put in about 2,471 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 4,
+      "why": "Workers there put in about 2,356 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "Workers there put in about 2,335 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Japan and South Korea are famous for long hours, but their numbers have dropped a lot.",
+  "fact": {
+    "text": "Henry Ford gave his factory workers a five-day week in 1926.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by average annual labor hours",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_average_annual_labor_hours",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Workweek and weekend",
+      "url": "https://en.wikipedia.org/wiki/Workweek_and_weekend",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "long-hours",
+    "alt": "A small wooden clock",
+    "credit": "Asja Boroš, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/asjaboros/3038247070"
+  },
+  "review": "draft"
+}

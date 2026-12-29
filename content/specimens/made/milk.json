@@ -1,0 +1,159 @@
+{
+  "id": "milk",
+  "specimen": "milk",
+  "wing": "made",
+  "name": "Milk",
+  "question": "Who makes the most milk?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that make the most milk, from all animals, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It makes 33 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It makes 22 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "It makes 16 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It makes 15 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "It makes 14 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "It makes 63 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MX",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In India and Pakistan, much of it comes from water buffalo.",
+  "fact": {
+    "text": "About two thirds of adults around the world have trouble digesting milk.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by milk production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_milk_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Lactose intolerance",
+      "url": "https://en.wikipedia.org/wiki/Lactose_intolerance",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "milk",
+    "alt": "A bottle and a glass of milk",
+    "credit": "thedabblist, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/64636759@N07/8512269530"
+  },
+  "review": "draft"
+}

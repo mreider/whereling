@@ -1,0 +1,122 @@
+{
+  "id": "birds-nest",
+  "specimen": "birds-nest",
+  "wing": "food",
+  "name": "Bird's nest soup",
+  "question": "Which countries gather swift nests for bird's nest soup?",
+  "tag": "Only suppliers count",
+  "rule": "Countries the source names as places where the nests come from.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Swifts build in caves or empty houses there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "Swifts build in caves or empty houses there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 4,
+      "why": "Swifts build in caves or empty houses there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "The soup is eaten there, but the source does not name it as a supplier.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "The soup is eaten there, but the source does not name it as a supplier.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "The soup is eaten there, but the source does not name it as a supplier.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "The soup is eaten there, but the source does not name it as a supplier.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "The soup is eaten there, but the source does not name it as a supplier.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The nests are made of nothing but bird spit. The best ones cost more than silver.",
+  "fact": {
+    "text": "People build whole concrete houses just for the birds, and collect the nests inside.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Edible bird's nest",
+      "url": "https://en.wikipedia.org/wiki/Edible_bird's_nest",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "birds-nest",
+    "alt": "A bird on a nest made of mud",
+    "credit": "PsJeremy, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/psjeremy/7317827290"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "without-power",
+  "specimen": "without-power",
+  "wing": "power",
+  "name": "Homes without power",
+  "question": "Where do the fewest people have electricity at home?",
+  "tag": "Only the bottom 13 count",
+  "rule": "The 13 countries where the smallest share of people have electricity.",
+  "countries": [
+    {
+      "code": "SS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Only about 16 percent of people have electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Only about 34 percent of people have electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "Only about 35 percent of people have electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "Only about 37 percent of people have electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "Only about 39 percent of people have electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "Only about 42 percent of people have electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "Only about 43 percent of people have electricity.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Small solar kits are changing this quickly, one roof at a time.",
+  "fact": {
+    "text": "In Malawi, William Kamkwamba built a windmill from scrap as a teenager after reading library books.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by electrification rate",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_electrification_rate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: William Kamkwamba",
+      "url": "https://en.wikipedia.org/wiki/William_Kamkwamba",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "without-power",
+    "alt": "Two candles burning in the dark",
+    "credit": "Randy Landicho, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/randylandicho/4468017705"
+  },
+  "review": "draft"
+}

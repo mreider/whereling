@@ -1,0 +1,802 @@
+# tango | Tango | Where is tango a local passion, and not just a dance class? | Dance classes don't count
+= P("Tango;Finnish tango")
+L 1=AR 2=UY 4=FI ?=CL BR ES FR US CO JP PL DE
+w It has a tango world of its own.
+! UY = Montevideo and Buenos Aires both say tango was born with them.
+! FI = Finns sing it slow and sad, and crown a tango king and queen each summer.
+d It is danced there, but the source does not count it as a home.
+r Countries the source names as homes of a tango tradition.
+s It grew up in the port bars of the River Plate, among sailors, workers and people just off the boat.
+f Finland has held a tango festival in the town of Seinäjoki since 1985. | Finnish tango | Seinäjoki
+p tango dance,tango,dance | Two people dancing tango
+# salsa | Salsa | Where is salsa music and dance a local tradition? | Only the Americas count
+= P("Salsa (dance);Salsa music")
+L 1=CU US 2=CO DO 3=VE PA MX PE ?=ES JP FR EC
+w It has its own bands and its own way to dance it.
+! US = Cubans and Puerto Ricans in New York gave it its name.
+! CO = Cali calls itself the world capital of salsa, and dances it very fast.
+d It is danced there, but the source does not count it as a home.
+r Countries in the Americas the source names as having their own salsa scene.
+s The name means sauce. The rhythm came from Cuba, and the name from New York.
+f The word salsa simply means sauce in Spanish. | Salsa (sauce) | sauce
+p salsa dance,dance | Two people dancing salsa
+# polka | Polka | Where is polka a folk dance tradition? | Dance classes don't count
+= P("Polka")
+L 1=CZ PL 2=US DE AT 3=MX SI IE FI HU SE 4=PY PE BR ?=PH NO DK FR IS NL AR BE BY RU
+w It traveled with settlers and soldiers, and people made it their own.
+! MX = German and Czech settlers brought the accordion. Norteño music still beats like a polka.
+! PE = There it became a song for soccer teams and for the country itself.
+! PY = There it is the national music, in its own rhythm.
+! IE = In County Kerry, sets are danced to fast polkas.
+d It is danced there, but the source says little about it.
+r Countries the source names as having a polka of their own.
+s It swept out of Bohemia in the 1830s and 1840s. All of Europe caught polka fever.
+f Polka is not from Poland. It comes from what is now Czechia. | Polka | Bohemia
+p accordion | An old accordion
+# belly-dance | Belly dance | Where is belly dance an old tradition? | Modern imports don't count
+= P("Belly dance")
+L 1=EG TR 2=LB 3=SY GR ?=US AU GB FR DE JP MA TN
+w It has its own name and its own stars there.
+! GR = There it is called tsifteteli, and people dance it at weddings.
+d It is taught there, but it is no old tradition.
+r Countries the source names as old homes of belly dance.
+s In Egypt it is first of all a party dance. Aunts, brothers and children all do it at weddings.
+f In Egypt it is called raqs sharqi, dance of the East. | Belly dance | raq[sṣ] ?sharq
+p belly dance,dancer | A dancer in a bright costume
+# lion-dance | Lion dance | Where is the lion dance part of the new year? | Only Asia counts
+= P("Lion dance")
+L 1=CN 2=TW VN SG MY 3=JP KR ID KP ?=IN BT NP TH
+w Its lions have their own faces and steps.
+! JP = There it is called shishimai, and a bite on the head brings luck.
+! ID = On Bali, the lion is called Barong.
+! KP = The lion mask dance of Pukchong comes from there.
+d The source does not name an old lion dance there.
+r Countries in Asia the source names as having their own lion dance.
+s Two dancers share one lion. It wakes, winks, and eats a head of lettuce for luck.
+f In the Chinese dance, the lion plucks lettuce, because the word sounds like making a fortune. | Lion dance | lettuce
+p lion dance | A lion dance costume in red and gold
+# shadow-puppets | Shadow puppets | Where is shadow puppet theater an old tradition? | Modern imports don't count
+= P("Shadow play")
+L 1=ID CN 2=TR IN 3=KH TH MY GR TW EG SY ?=FR DE IT US AU IR
+w Leather figures have danced behind a lit cloth there for centuries.
+! TR = Its heroes are Karagöz and Hacivat, who never stop arguing.
+! GR = There Karagiozis is always hungry and always has a plan.
+! KH = Some of its puppets are taller than a man.
+d It came there later, as a show.
+r Countries the source names as having an old shadow theater of their own.
+s A lamp, a sheet and a voice. On Java, one show lasts all night.
+f The Javanese puppets, wayang kulit, are cut from the skin of water buffalo. | Wayang kulit | buffalo
+p wayang,puppet,shadow play | A shadow puppet with long arms
+# yodel | Yodeling | Where is yodeling an old folk tradition? | Modern imports don't count
+= P("Yodeling")
+L 1=CH AT 2=DE US 3=IT SI GE RO 4=ZW IR ?=CD AU CA ZA NO SE JP FR GA CM CF
+w People there call from hill to hill with a voice that jumps.
+! US = Cowboy singers made it their own in the 1920s.
+! GE = Some men's songs there have a high yodel on top.
+d It came there as show music, or the source says little.
+r Countries the source names as having a yodeling tradition.
+s The voice flips from low to high and back. In the mountains, it carries far.
+f Tarzan's famous yell is a kind of yodel. | Yodeling | Tarzan
+p alps,mountain,cow | A cow in front of high mountains
+# bagpipes | Bagpipes | Where are bagpipes an old folk instrument? | Modern imports don't count
+= P("List of bagpipes;Bagpipes")
+L 1=GB IE 2=FR ES IT DE 3=GR BG RO PL TR PT HU HR RS MK SE CZ EE LT LV BY UA RU SK AL AT BE NL 4=TN IR MT AZ AM GE IN LY EG BH OM DZ KW ?=CA AU NZ US PK UG CH SI BA ME DK FI NO SG IL MD
+w Shepherds there made pipes from a goat or sheep skin.
+! TN = There they are called mezwed, and are loved at parties.
+! IR = On the Gulf coast they are called ney-anban, and drive the dancing.
+! BG = In the Rhodope mountains, a hundred deep pipes play together.
+! ES = In Galicia and Asturias, they lead every parade.
+! IT = Around Christmas, shepherds come down to the towns to play.
+d They came there with armies or settlers, or the source says little.
+r Countries the source names as having bagpipes of their own.
+s A bag, a few pipes and strong lungs. Scotland made them famous, but half of Europe had them.
+f The Roman emperor Nero was said to play the bagpipes. | Bagpipes | Nero
+p bagpipes | A piper with bagpipes
+# nowruz | Nowruz | Where is Nowruz, the new year on the first day of spring, a public holiday? | Only official holidays count
+= P("Nowruz")
+L 1=IR 2=AF AZ KZ TJ UZ 3=TM KG IQ AL GE 4=MN XK ?=TR IN SY CA PK CN BD RU
+w People there clean the house and jump over the last fires of winter.
+! AL = There it honors the Bektashi, a gentle branch of Islam.
+! MN = In the far west, the Kazakhs keep it.
+! GE = Azeris in the southeast celebrate it.
+! IQ = For the Kurds, it is also a day of freedom.
+d It is celebrated there by some, but the source is not clear on a day off.
+r Countries the source names as having Nowruz as a public holiday, at least in a region.
+s It is over 3,000 years old, and older than Islam. A table is set with seven things that start with S.
+f Families in Iran set a table with seven things that begin with the letter S. | Nowruz | [Hh]aft
+p hyacinth,goldfish,wheatgrass | Fresh green sprouts with a red ribbon
+# lunar-new-year | Lunar New Year | Where is the Lunar New Year a big public holiday? | Only Asia counts
+= P("Lunar New Year;Chinese New Year")
+L 1=CN VN KR 2=TW SG MY 3=ID MN PH BN KP ?=JP TH KH MM LK
+w Families there travel home and eat together.
+! MN = There it is called Tsagaan Sar, White Moon, and has mountains of dumplings.
+! ID = Chinese New Year was banned there for over 30 years. Now it is a day off.
+! KR = There it is called Seollal. Eat rice cake soup and you are one year older.
+d The day is not a national holiday there, or falls at another time.
+r Countries in Asia the source names as celebrating the Lunar New Year with a public holiday.
+s It starts with a new moon in January or February. In China, it sets hundreds of millions of people moving.
+f In Vietnam the holiday is called Tết. | Lunar New Year | Tết
+p chinese lantern,red envelope,lantern | Red lanterns for the new year
+# diwali | Diwali | Where is Diwali, the Hindu festival of lights, a public holiday? | Only official holidays count
+= P("Diwali")
+L 1=IN NP 2=SG MY LK 3=MU TT GY SR FJ PK 4=MM ?=GB US CA ID AU
+w People from India settled there long ago and lit their lamps.
+! TT = Villages bend bamboo into tall arches and hang thousands of lamps on them.
+! PK = Its Hindus get the day off.
+! NP = One day of it is for dogs. They get flowers and a good meal.
+d It is celebrated there, but it is no national holiday.
+r Countries the source lists as having Diwali as an official holiday.
+s Small clay lamps burn on every step and wall. Light wins over darkness.
+f In Nepal, one day of the festival is for thanking dogs. | Tihar (festival) | dogs
+p diwali,oil lamp,diya | Small clay oil lamps
+# water-new-year | New year with water | Where do people throw water at each other for new year in April? | Only Asia counts
+= P("Songkran;Water festival;Thingyan;South and Southeast Asian solar New Year")
+L 1=TH 2=MM LA KH 3=CN LK BD ?=IN NP VN MY SG
+w It is the hottest time of the year, and nobody stays dry.
+! CN = The Dai people of Yunnan do it.
+! BD = Hill people in the southeast do it.
+! LK = It is the new year there too, but with quiet games more than with water.
+d People there greet the new year then, but not with a water fight.
+r Countries in Asia the source names as having a water festival or this new year in April.
+s It began with a few drops, poured over the hands of the old. Now it is water guns and fire trucks.
+f In Thailand, people also wash the statues of the Buddha at Songkran. | Songkran | Buddha image|Buddha statue|bath
+p water gun,water splash,splash | A big splash of water
+# carnival | Carnival | Where is carnival a famous street party before Lent? | Only big carnivals count
+= P("Carnival")
+L 1=BR IT 2=ES DE TT CO UY 3=BO BE CH HR AR EC PT GR HT PA CV DO CU MT HU 4=IN NA MK SI ?=US FR GB NL AG BS PE MX VE AT AO CY
+w People there dance in masks before the 40 quiet days.
+! BO = In Oruro, thousands dance as devils to thank the mother of the mines.
+! IN = Goa was Portuguese for 450 years.
+! NA = German settlers brought it to Windhoek.
+! HU = Men in woolly suits with horns scare the winter away in Mohács.
+! MK = In the town of Strumica, girls wear masks and jokers are out.
+! SI = In Ptuj, furry Kurents with bells chase the winter.
+! BE = In Binche, men in tall feather hats throw oranges.
+! CO = Barranquilla has the second biggest one in the world, people there say.
+d It is held there, but in fewer places or at another time.
+r Countries the source names as having a carnival tradition of note.
+s Eat, drink and be loud, because Lent is coming. Rio has the biggest, Venice the oldest masks.
+f One old idea is that the word carnival comes from Latin for taking away the meat. | Carnival | meat
+p carnival,mask,carnival mask | A bright carnival mask with feathers
+# day-of-the-dead | Day of the Dead | Where do families bring food to the graves of their dead in early November? | Only Latin America counts
+= P("Day of the Dead")
+L 1=MX 2=GT BO 3=EC PE BZ BR ?=HN CO CR NI SV PH
+w Families there visit the graves with flowers and food.
+! GT = Giant round kites fly over the graves.
+! EC = There people share a purple drink and bread babies.
+! BO = Families dress up skulls and give them flowers and cigarettes.
+d People go to church or the graves there, but the source says little about it.
+r Countries in Latin America the source names as having these customs.
+s It is not a sad day. The dead come back for one night, and nobody should visit hungry.
+f People leave the dead their favorite food and drink, with marigold flowers. | Day of the Dead | favorite foods
+p day of the dead,skull,marigold | A painted sugar skull
+# midsummer | Midsummer | Where is Midsummer a big night of fires and flowers? | Only Europe counts
+= P("Midsummer;Ivan Kupala")
+L 1=SE FI 2=LV EE LT DK NO 3=PL UA BY PT ES RU ?=GB IE FR AT IT HU RO BG DE GR
+w People there light fires and stay up through the shortest night.
+! LV = There everyone wears oak leaves and looks for a fern flower that does not exist.
+! PT = In Porto, people hit each other on the head with plastic hammers.
+! SE = People dance around a pole and hop like frogs.
+! UA = Girls float wreaths with candles down the river.
+d There are fires in some places there.
+r European countries the source names as keeping Midsummer as a large feast.
+s The sun hardly sets, so why sleep? Put seven flowers under your pillow and dream of who you will marry.
+f In Finland and Sweden, Midsummer is an official holiday. | Midsummer | holiday
+p bonfire,wreath,flower crown | A big fire by a lake at night
+# buddhas-birthday | Buddha's birthday | Where is the Buddha's birthday a public holiday? | Only official holidays count
+= P("Buddha's Birthday;Vesak")
+L 1=TH LK 2=KR KH MM NP 3=ID MY SG BD LA BT IN 4=MN ?=CN JP VN TW KP PH
+w Temples there glow with lamps and candles.
+! ID = Thousands of lanterns rise from the great temple of Borobudur.
+! KR = Lotus lanterns fill the streets of Seoul.
+! NP = He was born there, in Lumbini.
+d People go to temples there, but the source is not clear on a day off.
+r Countries the source names as having the day as a public holiday.
+s Most countries set it by the full moon in May. The Buddha was born about 2,500 years ago.
+f The Buddha was born in Lumbini, in what is now Nepal. | Lumbini | birth
+p buddha,buddha statue,lotus | A calm stone Buddha
+# saint-nicholas | Saint Nicholas brings gifts | Where does Saint Nicholas bring gifts to children in early December? | Only Europe counts
+= P("Saint Nicholas Day;Sinterklaas")
+L 1=NL BE 2=DE AT CZ 3=PL SK HU LU CH HR SI UA RO FR BG ?=IT GB GR LT RS AL PT MT ES RU
+w Children there put out a shoe or a boot the night before.
+! FR = Only in the northeast, in Alsace and Lorraine.
+! NL = He comes by boat from Spain, with a white horse that walks on roofs.
+! CZ = He comes with an angel and a devil on a chain.
+! UA = Saint Mykolai puts gifts under the pillow.
+d He is honored there, but the source does not say he brings gifts.
+r European countries the source names as places where children get gifts on his day.
+s He was a bishop in what is now Turkey. Dutch children made him famous, and America turned him into Santa.
+f Santa Claus got his name from the Dutch Sinterklaas. | Sinterklaas | Santa Claus
+p saint nicholas,boot,gingerbread | A polished boot with sweets inside
+# krampus | Krampus | Where does the horned Krampus scare children in December? | Only the Alps and nearby count
+= P("Krampus")
+L 1=AT 2=DE IT SI 3=HU HR CZ SK ?=CH RO BA US
+w Men in fur and horns run through the streets with bells.
+d The source does not name it there.
+r Countries the source names as homes of the Krampus.
+s He is the bad half of Saint Nicholas. Good children get nuts. The others get him.
+f The Krampus carries a bundle of birch branches. | Krampus | birch
+p krampus,mask,goat | A wooden mask with horns
+# january-christmas | Christmas in January | Where do most churches celebrate Christmas on January 7? | Only main churches count
+= P("Christmas;Christmas in Serbia;Christmas in Ethiopia")
+L 1=RU RS 2=ET BY GE 3=ER MK ME EG ?=UA AM KZ IL PS MD BA
+k EG=Copt|Alexandria
+w The church there still follows Julius Caesar's calendar.
+! ET = There it is called Genna, and is played with a kind of hockey.
+! EG = The Copts are the largest group of Christians in the Middle East.
+! RS = Families burn an oak branch the night before.
+! UA = It moved its Christmas to December 25 in 2023.
+d Only some churches there do, or they use another day.
+r Countries the source names where the main church celebrates on January 7.
+s The old calendar runs 13 days late. By 2101 it will be 14 days, and Christmas will move to January 8.
+f Ukraine moved Christmas from January 7 to December 25 in 2023. | Christmas in Ukraine | 2023
+p church,snow,orthodox church | A church with onion domes in snow
+# boxing-day | Boxing Day | Where is December 26 a holiday called Boxing Day? | Only that name counts
+= P("Boxing Day")
+L 1=GB CA AU 2=NZ 3=TT NG GH ?=ZA IE SG US DE KE IT JM BS ZM UG TZ MW GY
+w British rule left the day off behind.
+d The day has another name there, or the source says little.
+r Countries the source names as calling the day Boxing Day.
+s It has nothing to do with boxing. Servants got a box of gifts the day after they had worked for others.
+f The name comes from the Christmas box, a gift for servants and workers. | Boxing Day | Christmas[- ]box
+p gift box,gift,box | A box tied with a ribbon
+# walpurgis | Walpurgis Night | Where do people light big fires on the last night of April? | Only Europe counts
+= P("Walpurgis Night")
+L 1=DE 2=SE CZ FI 3=EE NL ?=LV LT DK FR SK SI NO
+w People there chase the winter away.
+! FI = There it is called Vappu. Students wear white caps and drink mead.
+! CZ = There people burn a witch made of straw.
+! SE = Choirs sing for spring beside the fire.
+d The source says little about it there.
+r European countries the source names as keeping this night.
+s Old tales say that witches fly to a mountain in Germany that night to dance.
+f Witches were said to meet on the Brocken, a mountain in Germany. | Walpurgis Night | Brocken
+p bonfire,fire,witch | A tall fire against the night sky
+# ded-moroz | Grandfather Frost | Where does Grandfather Frost bring the gifts at New Year? | Past customs don't count
+= P("Ded Moroz")
+L 1=RU BY 2=KZ UA 3=AM KG UZ 4=SI BA MK RS TJ AZ MN ?=RO BG HR GE MD PL TM
+w He came with the Soviet years, or with socialism, and stayed.
+! SI = There Dedek Mraz comes from the mountain Triglav and wears a hat of dormouse fur.
+! TJ = There he is called Boboi Barfi, Grandfather Snow.
+! MN = There he is dressed as a herder and carries a whip.
+! AZ = There he is called Şaxta Baba.
+d He was known there once, or the source says little.
+r Countries the source names as places where he brings gifts.
+s He looks like Santa but wears a long coat and walks with a staff. His granddaughter, the Snow Maiden, helps.
+f He has a helper, his granddaughter Snegurochka, the Snow Maiden. | Ded Moroz | Snegurochka
+p snowman,snow forest,winter | A snowy forest at night
+# holi | Holi | Where do people throw bright powder for Holi? | Modern color runs don't count
+= P("Holi;Phagwah")
+L 1=IN NP 2=PK BD 3=FJ MU TT GY SR ?=US GB ZA AE JM
+w Workers from India brought it 150 years ago.
+! GY = There it is called Phagwah, and is a day off for everyone.
+! PK = Its Hindus celebrate it, mostly in the south.
+d It is held there by newer arrivals or as a party.
+r Countries the source names as having an old Holi tradition.
+s For one day nobody cares who is rich or old. By noon, everyone is pink.
+f The night before, people light a fire to remember a demon called Holika. | Holi | Holika
+p holi,colorful powder,pigment | Heaps of bright colored powder
+# quinceanera | A girl's fifteenth birthday | Where is a girl's 15th birthday a huge party? | Only Latin America counts
+= P("Quinceañera")
+L 1=MX 2=CU 3=AR CO BR ?=PE EC VE SV GT HN US FR ES CL DO PY UY
+w She dances a waltz with her father, in a gown like a bride's.
+! BR = There it is called festa de debutantes.
+! CU = Families save for years for the dress and the photos.
+d It is held there too, but the source says little.
+r Countries in Latin America the source describes as having this party.
+s A big dress, a waltz and 14 friends. Some families spend as much as on a wedding.
+f In many parties, the father changes the girl's flat shoes for high heels. | Quinceañera | heel
+p ball gown,birthday cake,tiara | A tall pink cake
+# name-days | Name days | Where do people celebrate their name day as well as their birthday? | Only Europe counts
+= P("Name day")
+L 1=GR PL 2=SE HU CZ BG 3=FI LV SK HR RO CY DK MK UA ?=LT RU DE AT ES IT FR EE SI NO RS MT IE
+w Every day in the calendar there belongs to a few names.
+! GR = It can matter more than a birthday. Friends just turn up, and you feed them.
+! LV = Every day has a few names, and there is a day for people who are on no page.
+! SE = Even the king and queen have an official flag day for theirs.
+d It is known there, but the source does not say it is widely kept.
+r European countries the source names as places where name days are kept.
+s Look at the calendar: today may be Anna. If you know an Anna, call her.
+f May 22 is one of the days for people whose name is not in the calendar. | Name day | 22 May
+p calendar,cake,flower bouquet | Flowers and a calendar page
+# tooth-mouse | The tooth mouse | Where does a mouse, not a fairy, take a child's lost tooth? | Only a mouse counts
+= P("Tooth fairy;Ratoncito Pérez")
+L 1=ES FR 2=MX BE 3=AR CO VE CL PE UY 4=IT ZA ?=GT EC CU PH LU MA GB
+w Children there write to a mouse.
+! ZA = In families that speak Afrikaans, children leave the tooth in a shoe.
+! IT = A mouse called Topolino often stands in for the fairy.
+! ES = Ratoncito Pérez was made up in 1894 for a boy king who had lost a tooth.
+d The source does not say who comes there.
+r Countries the source names as places where a mouse takes the tooth.
+s Mice have teeth that never stop growing. That is what you want for a child.
+f The story of the Spanish mouse was written in 1894 for King Alfonso, who was eight. | Tooth fairy | 1894
+p mouse | A small brown mouse
+# number-four | The unlucky number four | Where do many people avoid the number four? | Only East Asia counts
+= P("Tetraphobia")
+L 1=CN 2=JP KR TW 3=VN SG MY ?=KP ID TH
+w Lifts there may jump from the third floor to the fifth.
+! SG = Car plates and trains were numbered around it.
+! VN = It sounds bad only in the old Chinese reading of the word.
+d The source says little about it there.
+r Countries in East and Southeast Asia the source names as places where four is unlucky.
+s In Chinese, four sounds almost like death. Some buildings leave out every floor with a four.
+f In Chinese, the word for four sounds like the word for death. | Tetraphobia | death
+p elevator,button,number | Lift buttons with no four
+# ring-right-hand | Wedding ring on the right | Where do people wear the wedding ring on the right hand? | Only the usual hand counts
+= P("Wedding ring;Ring finger")
+L 1=DE RU 2=PL GR AT NO 3=UA BG RS DK HU LV GE CO ?=IN NL BE ES BR TR PT US VE LT HR SI CY SE FI
+w The left hand was thought unlucky there.
+! GR = So do most people in Orthodox lands.
+! CO = Many couples there follow the old Spanish way.
+d Some do and some do not, by region or church.
+r Countries the source names as places where most people wear it on the right hand.
+s Old Rome believed in a vein of love in the left ring finger. Half of Europe wears the ring on the right all the same.
+f People once believed that a vein ran from the left ring finger straight to the heart. | Ring finger | vein ran directly
+p wedding ring,ring | Two gold rings
+# sauna | Sauna | Where is the sauna or steam hut an old tradition? | Hotel spas don't count
+= P("Sauna;Sweat lodge;Jjimjilbang;Banya (sauna)")
+L 1=FI RU 2=EE SE 3=LV LT NO KR MX ?=DE US CA JP HU TR IS UA BY
+w People there sweat, jump into cold water and sweat again.
+! KR = There whole families stay the night, in cotton suits, and eat eggs.
+! MX = There a stone dome called temazcal has been used since the Aztecs.
+! EE = UNESCO lists the smoke sauna of the south.
+! LT = There people beat each other softly with oak leaves.
+d Many like it there, but it came later.
+r Countries the source names as having their own old sauna or steam hut.
+s Finland has about three million saunas for five and a half million people. Babies were once born in them.
+f The first Finnish saunas were smoke saunas, with a pile of hot rocks and no chimney. | Sauna | savusauna
+p sauna,bucket,birch | A wooden bucket on a hot stove
+# hammam | Hammam | Where are steam baths, or hammams, an old tradition? | Hotel spas don't count
+= P("Turkish bath;Hammam")
+L 1=TR MA 2=EG SY IR 3=TN DZ JO GR HU CY MK ES 4=IN BG BA ?=PK GB IL PS IQ YE AZ FR IE XK LB AL RO
+w Domes with small round windows still stand there.
+! HU = The Ottomans built them 450 years ago over the hot springs of Budapest. People still bathe in them.
+! ES = The Moors built hundreds. The one in Girona still stands.
+! IN = The Mughals built them inside their palaces.
+! MK = In Skopje, one is now an art gallery.
+d The source says little about it there.
+r Countries the source names as having old hammams.
+s They grew from Roman baths. For women it was the place to talk, eat and look for a bride for a son.
+f For women, the hammam was one of the few public places to meet friends. | Turkish bath | one of the few public spaces
+p hammam,turkish bath,dome | A dome with small round windows
+# yurt | Yurts | Where are yurts traditional homes? | Camping yurts don't count
+= P("Yurt")
+L 1=MN KZ 2=KG 3=UZ TM CN RU ?=US CA TR AF TJ HU IR
+w Herders there move with their animals.
+! KG = The wooden ring from the top of the tent is on its flag.
+! CN = Mongols and Kazakhs live in them in the north and west.
+! TM = It has a carpet for every wall.
+d They were known there once, or are holiday homes now.
+r Countries the source names as old homes of the yurt.
+s Felt, sticks and rope. A family can put one up in an hour or two.
+f The top ring of the yurt is on the flag of Kyrgyzstan. | Yurt | flag of Kyrgyzstan|Kyrgyz flag|flag
+p yurt,ger | A round white tent on the grass
+# stilt-houses | Houses on stilts | Where do people live in houses on stilts? | Holiday homes don't count
+= P("Stilt house")
+L 1=TH ID VN 2=PH MY KH BR 3=MM PG CO VE CL ?=LA BJ US JP CN AU SG TW IN GN SB MV AT CH DE IT FR SI PW FM KR MZ GB
+w Water or wet ground lies under the floor.
+! VE = Sailors saw such houses and called the land little Venice.
+! CL = On Chiloé, bright wooden houses stand above the tide.
+! BR = In the Amazon, the river can rise by ten meters.
+d They were built there long ago, or the source says little.
+r Countries the source names as places where stilt houses are a living tradition.
+s They stay dry, cool and free of snakes. The space below is for boats, pigs and naps.
+f Venezuela means little Venice. | List of country-name etymologies | [Ll]ittle Venice
+p stilt house,hut,boat | A wooden house on stilts over water
+# sari | Sari | Where is the sari everyday or festive dress? | Recent migrants don't count
+= P("Sari")
+L 1=IN BD 2=LK NP 3=PK ?=MU MM MY SG FJ GB US TH LA ID
+w Women there wear it to weddings and to work.
+! LK = There is a second way to fold it, called Kandyan.
+! PK = It was common before 1947, and some women still love it.
+d Families from India wear it there.
+r Countries the source names as homes of the sari.
+s One piece of cloth, five to eight meters long, with no buttons. There are over 80 ways to wear it.
+f There are more than 80 recorded ways to wear a sari. | Sari | more than 80
+p sari | A folded silk sari with a gold edge
+# sarong | Sarong | Where do men and women wear a sarong, a cloth wrapped at the waist? | Beach wear doesn't count
+= P("Sarong")
+L 1=ID LK 2=MY IN MM BD 3=TH PH YE SO KH MV ?=SG BN LA OM SA DJ KE TZ FJ WS TO US BR
+k KH=Cambodia|Khmer
+w It is the coolest thing to wear in the heat.
+! YE = There it is called futa, and men wear it with a dagger.
+! SO = There it is called macawis, and men put it on after work.
+! MM = There it is called longyi. Everyone from student to minister wears it.
+! IN = In the south it is called lungi or mundu.
+d Something like it is worn there, or the source says little.
+r Countries the source names as places where it is everyday wear.
+s It is a skirt, a blanket, a bag and a baby's bed.
+f The word sarong comes from Malay. | Sarong | Malay
+p sarong,batik,fabric | A folded cloth with a leaf pattern
+# poncho | Poncho | Where is the poncho traditional dress? | Only the Americas count
+= P("Poncho")
+L 1=PE MX 2=AR CL CO EC 3=BO VE UY BR ?=US GT PA CR
+w It keeps out wind and rain high in the hills.
+! CO = There it is called ruana.
+! MX = Its cousin there is the sarape.
+! BR = In the far south, cowboys wear it in the rain.
+d It is worn there, but it is no old tradition.
+r Countries in the Americas the source names as homes of the poncho.
+s A blanket with a hole for the head. It is over 2,000 years old, and nobody has made it better.
+f The American army first used ponchos in the 1850s, on the western plains. | Poncho | 1850s
+p poncho,wool,llama | A striped wool poncho
+# cone-hat | The cone hat | Where do farmers wear a cone-shaped hat of leaf or bamboo? | Only Asia counts
+= P("Asian conical hat")
+L 1=VN CN 2=JP PH TH 3=ID KH LA MY KR TW BD IN MM ?=NP BT KP
+k KH=Cambodia|Khmer
+w It works for the sun and the rain.
+! VN = There it is called nón lá, leaf hat. Some hide a poem inside.
+! IN = In Assam it is called japi, and is given to guests.
+! KR = There it is called satgat.
+d The source says little about it there.
+r Countries in Asia the source names as places where such hats are worn.
+s Dip it in water, and it cools your head as it dries. It is also a basket and a fan.
+f It has other names all over Asia, such as jaapi in Assam in India and salakót in the Philippines. | Asian conical hat | jaapi
+p conical hat,rice farmer,straw hat | A cone hat made of leaves
+# clogs | Wooden shoes | Where are wooden shoes a tradition? | Souvenirs don't count
+= P("Clog;Geta (footwear)")
+L 1=NL 2=SE JP BE 3=GB DK FR ES DE ?=IT KR CN IN TR TW PL LT CH PT NO
+w Farmers and workers there needed dry, hard shoes.
+! JP = There they are called geta, and stand on two wooden teeth.
+! GB = Mill workers in Lancashire danced in them to keep warm.
+! ES = In the wet north, some stand on three pegs above the mud.
+! FR = There they are called sabots.
+d They are known there, but the source says little about them.
+r Countries the source names as having a tradition of wooden shoes.
+s They keep out nails, water and cow feet. Some Dutch farmers still wear them.
+f Dutch clogs are strong enough to count as safety shoes. | Klomp | safety
+p clog,wooden shoe | A pair of yellow wooden shoes
+# fez | Fez | Where was the fez, the red hat with a tassel, a common sight? | Costumes don't count
+= P("Fez (hat)")
+L 1=TR MA EG 2=TN GR 3=BA ID RS SY AL LB JO PS IQ LY ?=IN GB US PK MY LK PH IT AT CY SN ZA
+w The Ottoman Empire took it there.
+! TR = Atatürk banned it in 1925. A man could go to jail for wearing one.
+! GR = Guards in Athens still wear a red cap with a long tassel.
+! ID = There a black kind became the peci, the hat of presidents.
+! TN = There it is called chechia, and is still made by hand.
+d Soldiers or clubs wore it there, or the source says little.
+r Countries the source names as places where the fez was common wear.
+s It is named after the city of Fez, where people made the red dye.
+f Turkey banned the fez in 1925. | Fez (hat) | 1925
+p fez,hat | A red hat with a black tassel
+# batik | Batik | Where is batik, cloth patterned with wax, an old craft? | Factory prints don't count
+= P("Batik")
+L 1=ID 2=MY IN 3=LK CN ?=SG NG SN NL TH JP TG GH AU EG PH
+w Artists there draw with hot wax before the cloth is dyed.
+! CN = The Miao people of Guizhou have done it for centuries, in blue and white.
+! LK = The Dutch brought it from Java.
+d It is made or worn there, but the source says little of an old craft.
+r Countries the source names as homes of batik.
+s Where the wax goes, the dye cannot. Dye, melt, wax again, and one cloth takes months.
+f October 2 is National Batik Day in Indonesia, and people wear it that day. | Batik Day | Wearing batik
+p batik | Brown and blue batik cloth
+# falconry | Falconry | Where is hunting with falcons or eagles a living tradition? | Only UNESCO-listed lands count
+= P("Falconry")
+L 1=AE SA QA 2=MN MA 3=KZ KG SY ES DE FR AT HU CZ BE KR PK IT ?=GB US JP CN IN TN IE NL PL PT SK HR IQ
+w It is part of the shared UNESCO list there.
+! MN = In the far west, Kazakhs hunt foxes on horseback with golden eagles.
+! KR = It has been done there for thousands of years, with goshawks.
+! AE = A falcon there can have its own passport.
+d People do it there too, but the source says little.
+r Countries the source names as sharing the UNESCO listing for falconry.
+s The bird is never tame. It comes back because the hunter is the easier dinner.
+f Falcons also work at airports. They keep other birds away from the planes. | Falconry | airports
+p falcon,peregrine falcon,hawk | A falcon on a glove
+# bullfighting | Bullfighting | Where are there still bullfights? | Only fights with people count
+= P("Bullfighting")
+L 1=ES MX 2=PT FR PE 3=CO EC CR 4=TZ IN ?=PH VE US BO CL UY CU AR PA HN JP KR TR IR OM HR GR
+w Spain took it along to its colonies.
+! PT = There the bull is not killed in the ring.
+! CR = There the bull may not be hurt. The people who jump in often are.
+! IN = In Tamil Nadu, men try to hold on to a bull's hump.
+! TZ = On Pemba island, Portuguese sailors left a gentle kind behind.
+! FR = In the south, men in white snatch ribbons from the horns.
+! CO = It passed a law in 2024 to end it.
+d It is banned there, or bulls fight only each other.
+r Countries the source names as places with fights between people and bulls today or until lately.
+s Some call it art, and others call it cruelty. Each year, more places ban it.
+f The bull does not see red. It charges because the cloth moves. | Bullfighting | color|colour
+p bull | A black bull
+# goat-polo | Goat polo | Where do riders fight over a goat in a game called buzkashi or kokpar? | Only Central Asia counts
+= P("Buzkashi")
+L 1=AF KG 2=KZ TJ 3=UZ PK CN TM ?=MN IR
+w Teams of riders there drag a goat to the goal.
+! AF = It is the national sport. Rich men own the best horses.
+! CN = Kazakhs and Tajiks play it in the far west.
+d The source does not name it there.
+r Countries in Central Asia and nearby the source names as places where the game is played.
+s The goat weighs as much as a child. Riders hold their whip in the teeth to free both hands.
+f Buzkashi means goat pulling in Persian. | Buzkashi | goat-pulling
+p horse rider,horse racing,horse | Riders in a cloud of dust
+# camel-racing | Camel racing | Where are camels raced? | Camel rides don't count
+= P("Camel racing")
+L 1=AE QA 2=EG AU OM 3=KE MN ?=SA JO BH SD US IN PK IR DE KW TN
+k SA=Saudi; JO=Jordan
+w The animals there can run 40 kilometers an hour or more.
+! AU = Camels came there to carry goods, and some went wild. Now they race in the outback.
+! MN = There the camels have two humps, and the race is on snow.
+! KE = The town of Maralal holds one, and tourists may ride too.
+d Camels race there too, but the source says little about it.
+r Countries the source names as places with camel races.
+s On the Gulf, small robots ride the camels. The owners drive beside them and shout by radio.
+f Robots have replaced child jockeys in Gulf races since the early 2000s. | Camel racing | [Rr]obot
+p camel | A racing camel
+# mancala | Mancala | Where are counting games with seeds and holes an old tradition? | Modern board games don't count
+= P("Mancala;Oware")
+L 1=GH KE 2=NG ET UG TZ ID 3=IN PH KZ KG ML CI MY EG ER 4=AG ?=SN LK BB US DE CV MN CN ZA ZW MW MZ GA CM
+w You pick up the seeds, drop one in each hole, and try to take more.
+! KZ = There it is called togyzkumalak, nine balls, and has a world championship.
+! KG = There it is called toguz korgool, and herders played it in the pastures.
+! AG = Enslaved Africans brought it, and it is the national game.
+! GH = There it is called oware.
+d The source says little about it there.
+r Countries the source names as homes of a mancala game.
+s Two rows of holes in the dirt and some beans are enough. Children learn to count with it.
+f The name comes from an Arabic word that means to move. | Mancala | naqala|move
+p mancala,board game,seed | A wooden board with holes and seeds
+# kick-volleyball | Volleyball with the feet | Where do people play sepak takraw, volleyball with the feet? | Only Southeast Asia counts
+= P("Sepak takraw")
+L 1=MY TH 2=PH ID 3=MM LA VN SG KH BN ?=TL
+k KH=Cambodia|Khmer
+w Its old game was to keep the ball up in a circle.
+! MM = There it is called chinlone. Nobody wins. It is about grace.
+! PH = There it was called sipa, and was the national sport.
+! LA = There it is called kataw.
+d The source does not name it there.
+r Countries in Southeast Asia the source names as places where it is played.
+s Players flip upside down and kick the ball over a net. Then they try to land on their feet.
+f The name mixes two languages. Sepak is Malay for kick, and takraw is Thai for ball. | Sepak takraw | [Ss]epak is|kick
+p sepak takraw,rattan ball,volleyball | A woven rattan ball
+# dragon-boats | Dragon boats | Where are dragon boat races an old tradition? | Modern clubs don't count
+= P("Dragon boat;Dragon Boat Festival;Boun Suang Huea")
+L 1=CN 2=TW SG MY VN 3=TH KH LA JP ID ?=MM PH KP KR US CA DE
+k KH=Cambodia|Khmer; LA=Lao; MM=Myanmar|Burm
+w Long rowing boats race there at a festival.
+! JP = Nagasaki and Okinawa learned it from Chinese sailors.
+! KH = Millions come to Phnom Penh when the river turns around.
+d It is a modern sport there, or the source says little.
+r Countries in Asia the source names as having an old tradition of such races.
+s Twenty people paddle and one beats a drum. The story says they race to save a drowning poet.
+f A Daoist priest dots the eyes of the carved dragon to wake it up. | Dragon boat | dotting the bulging eyes
+p dragon boat,rowing | A long boat with a dragon's head
+# hindu-share | Hindus | In which countries is at least one person in ten Hindu? | Fewer than 10% doesn't count
+= P("Hinduism by country")
+L 1=IN NP 2=MU FJ 3=GY SR BT TT LK 4=AE QA KW ?=BD MY
+w More than one in ten people there is Hindu.
+! AE = Millions of workers from India and Nepal live there.
+! QA = Many workers from India and Nepal live there.
+! KW = Many workers from India live there.
+! MU = It is the largest group, almost half of the island.
+r Countries where the source counts more than 10 in 100 people as Hindu.
+s Nine out of ten Hindus live in India. British ships took workers to sugar islands around the world.
+f Nepal has the largest share of Hindus in the world, ahead of India. | Hinduism by country | Nepal has the largest percentage
+p hindu temple,ganesha,temple | A temple tower full of painted figures
+# buddhist-lands | Buddhist lands | In which countries are most people Buddhist? | Only a majority counts
+= P("Buddhism by country")
+L 1=TH 2=KH MM LK BT 3=LA MN ?=JP VN TW SG CN KR
+w Orange robes and golden roofs are everywhere there.
+! MN = Its Buddhism came from Tibet, and so did the title Dalai Lama's name.
+! BT = Prayer flags blow on every pass.
+d Many people there mix it with other beliefs, so counts differ widely.
+r Countries where the source counts more than half of the people as Buddhist.
+s It began in India, where fewer than one in 100 people are Buddhist today.
+f Less than one in 100 people in India, where it began, are Buddhist. | Buddhism by country | India
+p buddhist temple,monk,pagoda | A golden pagoda
+# orthodox-lands | Orthodox lands | In which countries are most people Orthodox Christians? | Only a majority counts
+= P("Eastern Orthodoxy by country;Oriental Orthodox Churches")
+L 1=GR RU 2=UA RO RS BG 3=MD GE CY BY ME AM ?=MK ET ER BA
+w Its churches have domes, icons and a lot of gold there.
+! GE = It became Christian in the 300s, one of the first countries to do so.
+! AM = It was the first country to become Christian, in the year 301.
+d About half of the people are, or counts differ.
+r Countries where the source counts more than half of the people as Orthodox, or names the Orthodox church as that of the nation.
+s In 1054, the church split in two: Rome in the west, Constantinople in the east.
+f Russia alone has about half of all the Eastern Orthodox Christians in the world. | Eastern Orthodoxy by country | roughly half
+p orthodox church,icon,church | Golden onion domes
+# friday-weekend | Weekend on Friday | Where is the weekend Friday and Saturday? | Only the usual weekend counts
+= P("Workweek and weekend")
+L 1=SA EG 2=IL JO QA KW 3=DZ AF BH BD IQ MV OM PS SD SY YE ?=LY IR MY AE DJ BN SO
+w Friday is the day of the main prayer.
+! IL = Shabbat starts on Friday evening.
+d Only part of the country has it, or the days differ.
+r Countries the source lists as having a Friday and Saturday weekend.
+s Sunday is a normal work day there. That can make it hard to phone Europe.
+f The United Arab Emirates moved its weekend to Saturday and Sunday in 2022. | Workweek and weekend | 2022
+p calendar,mosque,hammock | A page of a calendar
+# womens-day | Women's Day off | Where is March 8, Women's Day, an official holiday? | Only official holidays count
+= P("International Women's Day")
+L 1=RU UA 2=CN CU BY KZ GE 3=AM AZ KG MD MN TJ TM UZ KH LA NP ME 4=AO BF ER GW MG UG ZM ?=VN DE CM CL IT RO BG BA HR GH
+w Flowers sell out there before breakfast.
+! CN = Women there get half a day off.
+! MG = There only women get the day off.
+! UG = Presidents and villages all hold a feast.
+! ZM = Women march in matching printed cloth.
+! BF = Its leader Thomas Sankara once sent men to the market that day.
+d It is celebrated there, but it is not a day off for the whole country.
+r Countries the source names as having March 8 as an official holiday.
+s Women in Russia went on strike for bread that day in 1917. A week later, the tsar was gone.
+f In Italy, women get yellow mimosa flowers on that day. | International Women's Day | mimosa
+p mimosa,tulip,flower bouquet | A bunch of yellow mimosa
+# best-foreign-film | Oscar for best foreign film | Which countries have won the Oscar for best foreign film? | Nominations don't count
+= P("List of countries by number of Academy Awards for Best International Feature Film")
+L 1=IT FR 2=JP ES DE SE KR MX DK 3=NL CH AT HU AR IR PL RU CZ BR CL NO GB CA 4=DZ CI BA ZA TW ?=SK UA RS IL BE UY
+w One film from there took it home.
+! IT = It has won more often than any other country.
+! DZ = Its film Z won in 1970, though it was shot in French.
+! CI = Black and White in Color won in 1977.
+! BA = No Man's Land won in 2002.
+! ZA = Tsotsi won in 2006.
+! TW = Crouching Tiger, Hidden Dragon won in 2001.
+! IR = It won twice, both times with the director Asghar Farhadi.
+d It came close, or shared a country that won.
+r Countries the source counts as winners, up to the 2026 awards.
+s Films in English cannot win it. South Korea's Parasite took it in 2020, and best picture too.
+f Italy has won the prize 14 times. | List of countries by number of Academy Awards for Best International Feature Film | 14
+p film reel,movie camera,movie theater | An old film camera
+# nobel-books | Nobel Prize for books | Which countries have had a writer win the Nobel Prize? | Only literature counts
+= P("List of Nobel laureates in Literature")
+L 1=FR GB US DE SE 2=ES IT RU PL JP IE CL CO MX CN 3=NO DK GR ZA IN EG TR PT PE HU AT CH FI BE AU KR 4=IS GT NG IL BY TZ LC ?=CZ RS BA RO UA CA HR BG MU TT
+w One of its writers has won it.
+! IS = Halldór Laxness won in 1955. Few places read as much.
+! GT = Miguel Ángel Asturias won in 1967.
+! NG = Wole Soyinka won in 1986, the first from Africa.
+! LC = Derek Walcott won in 1992. The island has two Nobel winners and fewer than 200,000 people.
+! BY = Svetlana Alexievich won in 2015 with the voices of ordinary people.
+! TZ = Abdulrazak Gurnah, born on Zanzibar, won in 2021.
+! KR = Han Kang won in 2024.
+! EG = Naguib Mahfouz won in 1988.
+d The winner was born there but wrote for another country, or the source does not count it.
+r Countries the source lists as the country of a winner of the literature prize.
+s Bob Dylan won it for his songs. He did not come to the ceremony.
+f Winston Churchill won it too, in 1953, for his books and speeches. | List of Nobel laureates in Literature | Churchill
+p book,typewriter,library | An old typewriter
+# world-cup-winners | World Cup winners | Which countries have won the men's soccer World Cup? | Only winners count
+= P("FIFA World Cup")
+L 1=BR DE AR 2=IT FR ES GB 3=UY
+w It has won twice, with fewer than four million people.
+! GB = England won once, at home in 1966.
+! UY = It won the very first one, in 1930, and again in 1950.
+r Countries whose men's team has won the World Cup.
+s Only eight countries have ever won it. The Netherlands lost three finals.
+f In 1966, the cup was stolen in London. A dog named Pickles found it under a hedge. | FIFA World Cup Trophy | Pickles
+p football trophy,football,stadium | A golden cup
+# f1-champions | Racing champions | Which countries have had a Formula One world champion? | Only champions count
+= P("List of Formula One World Drivers' Champions")
+L 1=GB DE BR 2=FI IT FR ES NL AT 3=AR AU US CA NZ ZA ?=PL MX BE SE MC
+w One of its drivers won it all.
+! FI = Three champions come from there. Children learn to drive on ice.
+! AR = Juan Manuel Fangio won five times in the 1950s.
+! NZ = Denny Hulme won in 1967.
+! ZA = Jody Scheckter won in 1979, for Ferrari.
+! CA = Jacques Villeneuve won in 1997.
+! NL = Max Verstappen won four times in a row.
+d It has had fast drivers, but no champion.
+r Countries the source lists as having a Formula One world champion.
+s Drivers lose up to three kilos of sweat in one hot race.
+f The youngest champion was 20 years old. | List of Formula One World Drivers' Champions | 20 years
+p race car,formula one car | A fast red race car
+# tour-winners | Tour de France winners | Which countries have had a winner of the Tour de France? | Only winners count
+= P("List of Tour de France general classification winners")
+L 1=FR BE ES 2=IT GB US 3=LU NL CH DK IE DE CO SI AU ?=NO
+w One of its riders wore the yellow jersey in Paris.
+! SI = Tadej Pogačar comes from there, a land of two million people.
+! LU = It has had four winners, and is smaller than most stages.
+! CO = Egan Bernal grew up high in the Andes, where the air is thin.
+! US = Greg LeMond won three times.
+d A race result was changed there.
+r Countries the source lists as home of a winner of the Tour de France.
+s In the first race, in 1903, riders set off in the dark and rode through the night.
+f No French man has won since Bernard Hinault in 1985. | Bernard Hinault | 1985
+p bicycle,cycling | A racing bike on a road
+# disney-parks | Disney parks | Which countries have a Disneyland or Disney World? | Parks not yet open don't count
+= P("Disney Experiences;Disneyland")
+L 1=US FR 2=JP CN ?=AE
+w It is run by another company, under Disney's rules.
+! CN = There is one in Shanghai and one in Hong Kong.
+! JP = Tokyo's was the first one outside America, in 1983.
+d One is planned there.
+r Countries with a Disney theme park that is open.
+s Four countries are enough for all of them. A new one is planned in Abu Dhabi.
+f Tokyo Disneyland was the first Disney park outside the United States. | Tokyo Disneyland | first
+p castle,ferris wheel,carousel | A fairy tale castle
+# legoland | Legoland | Which countries have a Legoland park? | Parks not yet open don't count
+= P("Legoland")
+L 1=DK 2=GB DE US JP 3=MY AE IT KR CN ?=BE
+w Whole cities there are built from small bricks.
+! MY = It was the first one in Asia, in 2012.
+! AE = Dubai's has the world's tallest building again, in bricks.
+! KR = It stands on an island in a lake.
+d One is planned there.
+r Countries the source lists as having a Legoland park.
+s The first one opened next to the factory. The name comes from Danish words for play well.
+f The name Lego comes from two Danish words that mean play well. | Lego | play well
+p lego,toy block | A pile of bright toy bricks
+# miss-universe | Miss Universe | Which countries have won Miss Universe more than once? | Only two wins or more count
+= P("List of Miss Universe countries")
+L 1=US VE 2=MX IN PH SE 3=TH JP AU FI BR CA ZA TT FR CO
+w It has won the crown at least twice.
+! VE = It has won seven times. There are schools just for contests like this.
+! PH = On the night of the show, streets there are empty.
+! TT = Two winners come from there, and it has only 1.5 million people.
+! FI = It won the first contest, in 1952, and one more in 1975.
+d It is not a country of its own.
+r Countries the source counts as having won Miss Universe at least twice.
+s In 2015, the host read out the wrong winner. He had to take the crown back on live television.
+f In 2015, Miss Colombia was crowned by mistake and had to give the crown back. | Miss Universe 2015 | Colombia
+p tiara,crown | A sparkling crown
+# chess-kings | Chess champions | Which countries have had a world chess champion? | Only champions count
+= P("World Chess Championship")
+L 1=RU US IN 2=NO CN DE UZ 3=NL CU BG FR UA ?=LV AM AZ CZ AT GE ES GB
+w One of its players was the best in the world.
+! CU = José Raúl Capablanca learned the game at four, by watching his father.
+! NO = Magnus Carlsen was number one for over ten years, and then gave up the title.
+! UZ = Javokhir Sindarov beat Gukesh in 2026 to take the title.
+! NL = Max Euwe, a math teacher, won in 1935.
+! BG = Veselin Topalov won in 2005.
+! IN = In 2024, Gukesh won at 18. He is the youngest ever.
+d It gave the Soviet Union a champion or a great player, but the source does not name it as a home.
+r Countries the source names as home of a world chess champion, in any of the lines of the title.
+s The Soviet Union treated chess as a second army. From 1948 to 1972, every champion was Soviet.
+f In 2024, Gukesh Dommaraju of India became champion at the age of 18. | World Chess Championship | Gukesh
+p chess,chess piece | Chess pieces on a board
+# baseball-lands | Baseball countries | Where is baseball one of the most loved sports? | Small leagues don't count
+= P("Baseball;World Baseball Classic")
+L 1=US JP CU 2=DO KR VE 3=PA NI TW MX ?=CA NL AU IT CO CN PH IL
+w Every town there has a field, and children dream of the big leagues.
+! DO = One town, San Pedro de Macorís, has sent over 100 players to America.
+! TW = Its players are on the 500 dollar note.
+! NI = American soldiers left the game there over 100 years ago.
+! PA = American canal workers played it there.
+d It is played there, but other sports come first.
+r Countries the source names as places where baseball is among the top sports.
+s American sailors, teachers and soldiers took it along. Japan has played since the 1870s.
+f Baseball came to Japan in 1872, with an American teacher. | Baseball in Japan | 1872
+p baseball,baseball glove | A baseball in a glove
+# eurovision | Eurovision winners | Which countries have won the Eurovision Song Contest? | Only winners count
+= M("^Eurovision Song Contest winners",2)
+L 1=SE IT 2=GB UA IE FR DE ES NO CH IL AT 3=GR TR DK FI PT NL RU 4=AZ LV EE MC BG LU BE RS
+w It has won at least once.
+r Countries that have won the Eurovision Song Contest, in the source's latest list. Yugoslavia also won once.
+s Australia takes part, but has never won.
+f In 1969 four countries won Eurovision together, because nobody had made a rule for ties. | Eurovision Song Contest 1969 | four
+p Microphone;Eurovision Song Contest | A microphone in stage lights
+# test-cricket | Five-day cricket | Whose team plays Test cricket, the game that lasts five days? | Only full Test teams count
+= H("AU GB IN PK NZ ZA LK BD ZW IE AF","Test cricket")
+L 1=IN AU GB 2=PK NZ ZA LK 3=BD 4=ZW IE AF ?=JM BB TT GY
+! JM=Its players join the West Indies, one team for many countries.
+! BB=Its players join the West Indies, one team for many countries.
+! TT=Its players join the West Indies, one team for many countries.
+! GY=Its players join the West Indies, one team for many countries.
+w It has a full Test team.
+r Countries with their own full Test cricket team. The West Indies is one team for many countries.
+s A game can last five days and still end with no winner.
+f One Test in 1939 went on for nine days of play, until England had to catch its ship home. | Timeless Test | 1939
+p Cricket ball;Cricket | A red cricket ball
+# rugby | Rugby's best eight | Whose team has reached the last eight of the Rugby World Cup? | Only the last eight count
+= M("Rugby World Cup",2)
+L 1=NZ ZA 2=AU FR IE AR 3=FJ WS 4=CA JP +=JP GB 2=GB
+! GB=England, Wales and Scotland have all done it.
+! JP=It did so at home in 2019.
+w Its team got that far.
+r Countries whose men's team has reached the quarter-finals of the Rugby World Cup, in the source's latest table.
+s Fiji's players are famous for wild running and flying passes.
+f The game is said to have begun in 1823, when a schoolboy at Rugby picked up the ball and ran. | William Webb Ellis | 1823
+p Rugby ball;Rugby union | A rugby ball on grass
+# world-cup-hosts | World Cup hosts | Which countries have hosted, or are due to host, the men's soccer World Cup? | Only chosen hosts count
+= M("^FIFA World Cup hosts",0)
+L 1=BR QA 2=US MX DE FR IT ES ZA RU KR AR 3=UY 4=CH SE CL CA MA SA +=JP GB 2=JP GB
+! JP=It shared the 2002 cup with South Korea.
+! GB=England hosted in 1966.
+w It has hosted, or was picked to.
+r Countries that have hosted the men's World Cup, or were picked to host one, in the source's latest list. Portugal and Paraguay share 2030.
+s The first one was in Uruguay in 1930, and Uruguay won it.
+f A dog named Pickles found the stolen World Cup trophy in 1966, wrapped in newspaper under a hedge. | Pickles (dog) | 1966
+p Football (ball);Stadium | A soccer ball on grass
+# olympics | Olympic hosts | Which countries have hosted, or are due to host, the Olympics? | Only chosen hosts count
+= M("^Olympic Games host cities",2)
+L 1=US GB FR GR 2=CN JP AU IT BR CA ES RU DE KR 3=NO MX CH AT 4=FI BE NL SE BA
+w It has hosted the Games.
+r Countries that have hosted the Summer or Winter Olympics, or have been picked to, in the source's latest list.
+s Sarajevo held the Winter Games in 1984. Its bobsled track still winds through the forest.
+f The 1956 horse riding events were held in Sweden, because Australia would not let foreign horses in. | 1956 Summer Olympics | Stockholm
+p Olympic flame;Sarajevo Olympic Bobsleigh and Luge Track | A burning torch

@@ -1,0 +1,115 @@
+{
+  "id": "mustard",
+  "specimen": "mustard",
+  "wing": "made",
+  "name": "Mustard seed",
+  "question": "Who grows the most mustard seed?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that grow the most mustard seed, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Mustard is sold hot or mild, but the heat only wakes up when the crushed seed gets wet.",
+  "fact": {
+    "text": "Mustard from Dijon in France was served at the table of King Philip VI in 1336.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mustard seed",
+      "url": "https://en.wikipedia.org/wiki/Mustard_seed",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Dijon mustard",
+      "url": "https://en.wikipedia.org/wiki/Dijon_mustard",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mustard",
+    "alt": "Yellow mustard flowers",
+    "credit": "Tadashi Okoshi, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/tadashiokoshi/3411683498"
+  },
+  "review": "draft"
+}

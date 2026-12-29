@@ -1,0 +1,733 @@
+{
+  "id": "begonias",
+  "specimen": "begonias",
+  "wing": "plants",
+  "name": "Begonias",
+  "scientific": "Begonia",
+  "question": "Where do begonias grow wild?",
+  "tag": "Garden ones don't count",
+  "rule": "Any wild kind of begonia, as listed by Kew.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "They grow in the wet forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "They grow in the wet forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "They grow in the wet forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "They grow in the hills of Asia.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "They grow in the hills of Asia.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "Some kinds grow in the wet places of west and central Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "Some kinds grow in the mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "Some kinds grow in the mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "Some kinds grow in the mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "Some kinds grow in the mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Some kinds grow in the mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "Some kinds grow in the mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Some kinds grow in the mountain forests here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "Some kinds grow in southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "Some kinds grow in southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "Some kinds grow in southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "Some kinds grow in southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 3,
+      "why": "Some kinds grow in southern Africa.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 3,
+      "why": "Some kinds grow on these islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 3,
+      "why": "Some kinds grow on these islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 3,
+      "why": "Some kinds grow on these islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 3,
+      "why": "Some kinds grow on these islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 3,
+      "why": "Some kinds grow on these islands.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "They grow in the forests in the east.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "They grow in French Guiana and on Réunion, not in Europe.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "They grow only on the warm islands in the south.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 4,
+      "why": "They grow on Puerto Rico, but not on the mainland.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "One kind grows on an island far off the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Kew lists this country together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "Kew lists this country together with a neighbor, so we cannot tell.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Kew lists Sudan and South Sudan as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DM",
+      "why": "Kew lists these islands together, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LC",
+      "why": "Kew lists these islands together, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "VC",
+      "why": "Kew lists these islands together, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GD",
+      "why": "Kew lists these islands together, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AG",
+      "why": "Kew lists these islands together, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "KN",
+      "why": "Kew lists these islands together, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ST",
+      "why": "Kew lists this island together with others.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "AU",
+      "why": "Begonias grow in New Guinea next door, but none grow wild here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Begonias probably began in Africa. From there they crossed to America at least twice, all on their own.",
+  "fact": {
+    "text": "Each leaf is lopsided. One half is bigger than the other.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Begonia",
+      "url": "https://en.wikipedia.org/wiki/Begonia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "begonias",
+    "alt": "Two pale pink begonia flowers",
+    "credit": "drtimk",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/620114048"
+  },
+  "review": "draft"
+}

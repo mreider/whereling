@@ -1,0 +1,159 @@
+{
+  "id": "persian",
+  "specimen": "persian",
+  "wing": "language",
+  "name": "Persian",
+  "question": "Where is Persian, also called Dari or Tajik, a home language?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source lists as places where Persian is native.",
+  "countries": [
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "In the old cities of Samarkand and Bukhara, many speak Tajik at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "Old communities there speak it at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "Old communities there speak it at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "Old communities there speak it at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "In Dagestan, a small people called the Tats speak a kind of Persian.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 4,
+      "why": "Old communities there speak it at home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 4,
+      "why": "Old communities there speak it at home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "It was once a language of poets and rulers there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It was once a language of poets and rulers there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It was once a language of poets and rulers there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "It was once a language of poets and rulers there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It was once a language of poets and rulers there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "It was once a language of poets and rulers there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was the language of poets and kings from Turkey to India for centuries.",
+  "fact": {
+    "text": "The word paradise goes back to an old Iranian word for a walled garden.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Persian language",
+      "url": "https://en.wikipedia.org/wiki/Persian_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Paradise",
+      "url": "https://en.wikipedia.org/wiki/Paradise",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "persian",
+    "alt": "A speech bubble that says \"سلام\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

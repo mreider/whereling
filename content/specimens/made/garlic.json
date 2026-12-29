@@ -1,0 +1,152 @@
+{
+  "id": "garlic",
+  "specimen": "garlic",
+  "wing": "made",
+  "name": "Garlic",
+  "question": "Who grows the most garlic?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most garlic, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It grew 526819000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It grew 154685000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "It grew 218807000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It grew 210348000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "It grew 203292000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "It grew 202060000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RU",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "South Korea eats more garlic for each person than almost anywhere.",
+  "fact": {
+    "text": "Garlic was found in the tomb of Tutankhamun.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by garlic production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_garlic_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Garlic",
+      "url": "https://en.wikipedia.org/wiki/Garlic",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "garlic",
+    "alt": "Bulbs of garlic",
+    "credit": "Dèsirèe Tonus, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/interno2/4547472175"
+  },
+  "review": "draft"
+}

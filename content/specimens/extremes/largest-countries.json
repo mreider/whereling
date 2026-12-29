@@ -1,0 +1,134 @@
+{
+  "id": "largest-countries",
+  "specimen": "largest-countries",
+  "wing": "extremes",
+  "name": "Largest countries",
+  "question": "Which countries have the most land?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 largest countries by total area.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "It is one of the 12 largest countries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "It is one of the 12 largest countries.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DK",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Algeria became the largest in Africa when Sudan split in 2011.",
+  "fact": {
+    "text": "Kazakhstan is the largest country with no coast on the ocean.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by area",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_area",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Kazakhstan",
+      "url": "https://en.wikipedia.org/wiki/Kazakhstan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "largest-countries",
+    "alt": "Dry grassland to the horizon",
+    "credit": "Dick Mansfield, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dickmfield/15168898063"
+  },
+  "review": "draft"
+}

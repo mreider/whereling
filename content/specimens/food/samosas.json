@@ -1,0 +1,190 @@
+{
+  "id": "samosas",
+  "specimen": "samosas",
+  "wing": "food",
+  "name": "Samosas",
+  "question": "Where are samosas or sambusas a common snack?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as having samosas, by that name or a close one.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "The snack traveled there with traders, and never left.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "The snack traveled there with traders, and never left.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "There sambusas are part of every Ramadan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "The snack traveled there with traders, and never left.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "There they are baked, with meat inside.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "The snack traveled there with traders, and never left.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "The snack traveled there with traders, and never left.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "Goa was once Portuguese. There and in Lisbon they are called chamuças.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AO",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It seems so Indian, but the samosa was born in Persia or Central Asia. Traders carried it east.",
+  "fact": {
+    "text": "The Moroccan traveler Ibn Battuta was served a sambusak filled with minced meat in Delhi in the 1300s.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Samosa",
+      "url": "https://en.wikipedia.org/wiki/Samosa",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "samosas",
+    "alt": "Golden samosas on a plate",
+    "credit": "Farhan Chawla, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/farhan/6923229209/"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "tallest-people",
+  "specimen": "tallest-people",
+  "wing": "people",
+  "name": "Tall people",
+  "question": "Where are young men tallest, on average?",
+  "tag": "Only the top 14 count",
+  "rule": "Countries where young men are around 180 centimeters or more, in published studies.",
+  "countries": [
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 4,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 4,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "Men there are over 180 centimeters tall, on average.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The Dutch were short 200 years ago. Milk, cheese and good health care may explain the change.",
+  "fact": {
+    "text": "The Dutch are the tallest people in the world on average.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Average human height by country",
+      "url": "https://en.wikipedia.org/wiki/Average_human_height_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Human height",
+      "url": "https://en.wikipedia.org/wiki/Human_height",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tallest-people",
+    "alt": "A measuring tape",
+    "credit": "Rosmarie Voegtli, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/rvoegtli/4834654539"
+  },
+  "review": "draft"
+}

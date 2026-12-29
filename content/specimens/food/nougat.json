@@ -1,0 +1,175 @@
+{
+  "id": "nougat",
+  "specimen": "nougat",
+  "wing": "food",
+  "name": "Nougat",
+  "question": "Which countries have a traditional nougat?",
+  "tag": "Shops abroad don't count",
+  "rule": "Countries the source names as having a nougat of their own.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "why": "There it is called gaz, and comes from Isfahan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Honey, nuts and egg white are an old sweet there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "It is sold at every village feast.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "There it is called mann al-sama, sent from the sky.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Honey, nuts and egg white are an old sweet there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 4,
+      "why": "There it is soft, with milk and peanuts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 4,
+      "why": "Honey, nuts and egg white are an old sweet there too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "It is made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It is made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It is made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It is made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It is made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It is made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It is made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Montélimar in France, Alicante in Spain and Cremona in Italy all live from it.",
+  "fact": {
+    "text": "Cookbooks from Baghdad and Syria had recipes for white nougat hundreds of years before France made it famous.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nougat",
+      "url": "https://en.wikipedia.org/wiki/Nougat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nougat",
+    "alt": "A block of white nougat on a board",
+    "credit": "Randalfino, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/randalfino/7232379366"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "day-of-the-dead",
+  "specimen": "day-of-the-dead",
+  "wing": "culture",
+  "name": "Day of the Dead",
+  "question": "Where do families bring food to the graves of their dead in early November?",
+  "tag": "Only Latin America counts",
+  "rule": "Countries in Latin America the source names as having these customs.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "why": "Giant round kites fly over the graves.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "why": "Families dress up skulls and give them flowers and cigarettes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "There people share a purple drink and bread babies.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Families there visit the graves with flowers and food.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "Families there visit the graves with flowers and food.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "Families there visit the graves with flowers and food.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "HN",
+      "why": "People go to church or the graves there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "People go to church or the graves there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "People go to church or the graves there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "why": "People go to church or the graves there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "why": "People go to church or the graves there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "People go to church or the graves there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is not a sad day. The dead come back for one night, and nobody should visit hungry.",
+  "fact": {
+    "text": "People leave the dead their favorite food and drink, with marigold flowers.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Day of the Dead",
+      "url": "https://en.wikipedia.org/wiki/Day_of_the_Dead",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "day-of-the-dead",
+    "alt": "A huge painted skull",
+    "credit": "Cidades para Pessoas, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/natigarcia/8159831972"
+  },
+  "review": "draft"
+}

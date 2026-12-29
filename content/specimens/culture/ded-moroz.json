@@ -1,0 +1,192 @@
+{
+  "id": "ded-moroz",
+  "specimen": "ded-moroz",
+  "wing": "culture",
+  "name": "Grandfather Frost",
+  "question": "Where does Grandfather Frost bring the gifts at New Year?",
+  "tag": "Past customs don't count",
+  "rule": "Countries the source names as places where he brings gifts.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "He came with the Soviet years, or with socialism, and stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "He came with the Soviet years, or with socialism, and stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "He came with the Soviet years, or with socialism, and stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 4,
+      "why": "There Dedek Mraz comes from the mountain Triglav and wears a hat of dormouse fur.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "He came with the Soviet years, or with socialism, and stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 4,
+      "why": "He came with the Soviet years, or with socialism, and stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "He came with the Soviet years, or with socialism, and stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "There he is called Boboi Barfi, Grandfather Snow.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "There he is called Şaxta Baba.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "There he is dressed as a herder and carries a whip.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RO",
+      "why": "He was known there once, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "He was known there once, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "He was known there once, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "He was known there once, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "He was known there once, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "He was known there once, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "He was known there once, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "He looks like Santa but wears a long coat and walks with a staff. His granddaughter, the Snow Maiden, helps.",
+  "fact": {
+    "text": "He has a helper, his granddaughter Snegurochka, the Snow Maiden.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ded Moroz",
+      "url": "https://en.wikipedia.org/wiki/Ded_Moroz",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ded-moroz",
+    "alt": "A snowman with a blue scarf",
+    "credit": "chrismetcalfTV, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/laffy4k/67828483"
+  },
+  "review": "draft"
+}

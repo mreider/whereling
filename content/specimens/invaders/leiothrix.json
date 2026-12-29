@@ -1,0 +1,200 @@
+{
+  "id": "leiothrix",
+  "specimen": "leiothrix",
+  "wing": "invaders",
+  "name": "Red-billed leiothrix",
+  "scientific": "Leiothrix lutea",
+  "question": "Where has the red-billed leiothrix escaped and settled?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside South and East Asia's mountains where it now lives wild.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "why": "It lives in Hawaii.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Escaped cage birds have settled here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "Some live here, but it is not certain that they will stay.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "A few have escaped here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "A few have escaped here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "A few have escaped here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "A few have escaped here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "A few have escaped here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "A few have escaped here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "CN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is a common cage bird. In Spain some escaped near Barcelona, and they are still spreading.",
+  "fact": {
+    "text": "The males sing long, complex songs to win a mate.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Leiothrix%20lutea",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Red-billed leiothrix",
+      "url": "https://en.wikipedia.org/wiki/Red-billed_leiothrix",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "leiothrix",
+    "alt": "A small gray and olive bird with a red beak and a yellow throat",
+    "credit": "Dan Fitzgerald (Fitz)",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/532071092"
+  },
+  "review": "draft"
+}

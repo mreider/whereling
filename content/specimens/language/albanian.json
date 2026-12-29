@@ -1,0 +1,145 @@
+{
+  "id": "albanian",
+  "specimen": "albanian",
+  "wing": "language",
+  "name": "Albanian",
+  "question": "Where is Albanian official, or spoken at home for generations?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source lists as places where Albanian is native, official or protected.",
+  "countries": [
+    {
+      "code": "AL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "XK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "Albanian villages there are centuries old.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Albanian villages there are centuries old.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "Albanians fled there from the Ottomans 500 years ago. Some villages still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "Albanian villages there are centuries old.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 4,
+      "why": "One village near Zadar was settled by Albanians in the 1700s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "Albanian villages there are centuries old.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TR",
+      "why": "Many Albanians moved there, or a few still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "Many Albanians moved there, or a few still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "Many Albanians moved there, or a few still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "Many Albanians moved there, or a few still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Many Albanians moved there, or a few still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Many Albanians moved there, or a few still speak it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is a branch of its own, with no close relatives in Europe.",
+  "fact": {
+    "text": "Albanians call their own language Shqip.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Albanian language",
+      "url": "https://en.wikipedia.org/wiki/Albanian_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "albanian",
+    "alt": "A speech bubble that says \"Tungjatjeta\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

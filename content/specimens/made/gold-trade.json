@@ -1,0 +1,136 @@
+{
+  "id": "gold-trade",
+  "specimen": "gold",
+  "wing": "made",
+  "name": "Gold for sale",
+  "question": "Who sells the most gold abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling gold, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It sold 14 billion dollars of it in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It sold 10 billion dollars of it in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "It sold 18 billion dollars of it in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It sold 11 billion dollars of it in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Switzerland has no big gold mine. It melts and cleans gold from everywhere else.",
+  "fact": {
+    "text": "All the gold ever mined would fit in a cube about 22 meters wide.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by gold exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_gold_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Gold",
+      "url": "https://en.wikipedia.org/wiki/Gold",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gold-trade",
+    "alt": "A heap of gold coins",
+    "credit": "Jeremy Schultz, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/tao_zhyn/442965594"
+  },
+  "review": "draft"
+}

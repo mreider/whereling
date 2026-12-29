@@ -1,0 +1,337 @@
+{
+  "id": "plug-e",
+  "specimen": "plug-e",
+  "wing": "power",
+  "name": "Socket with a pin",
+  "question": "Where does the wall socket itself have a pin sticking out?",
+  "tag": "Only common sockets count",
+  "rule": "Countries where the type E socket, with an earth pin sticking out of the wall, is in use.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 4,
+      "why": "Its sockets have the pin.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "This is the French socket. It went with France to much of Africa, and to its friends in eastern Europe.",
+  "fact": {
+    "text": "The pin connects to the ground, which carries a fault away safely.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mains electricity by country",
+      "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: AC power plugs and sockets",
+      "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "plug-e",
+    "alt": "A round wall socket with two holes and a pin",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

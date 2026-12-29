@@ -1,0 +1,160 @@
+{
+  "id": "home-owners",
+  "specimen": "home-owners",
+  "wing": "people",
+  "name": "Home owners",
+  "question": "Where do the most people own their home?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the largest share of homes owned by the people in them, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "87 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "81 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "81 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "96 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "96 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "83 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 4,
+      "why": "82 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PH",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "When communism fell in eastern Europe, families could buy their state flat for very little.",
+  "fact": {
+    "text": "In Singapore, about four in five people live in flats built by the government.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by home ownership rate",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_home_ownership_rate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Public housing in Singapore",
+      "url": "https://en.wikipedia.org/wiki/Public_housing_in_Singapore",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "home-owners",
+    "alt": "A golden key",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

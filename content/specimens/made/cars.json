@@ -1,0 +1,149 @@
+{
+  "id": "cars",
+  "specimen": "cars",
+  "wing": "made",
+  "name": "Cars",
+  "question": "Who makes the most cars and trucks?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that make the most motor vehicles, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "It makes 1.5 million a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It makes 1.4 million a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 4,
+      "why": "It makes 1.5 million a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Thailand is known as the Detroit of Asia, for all its pickup trucks.",
+  "fact": {
+    "text": "Ford's moving assembly line cut the time to build a car from 12 hours to about 93 minutes.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by motor vehicle production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_motor_vehicle_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Ford Model T",
+      "url": "https://en.wikipedia.org/wiki/Ford_Model_T",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cars",
+    "alt": "Robots building cars",
+    "credit": "Steve Jurvetson, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jurvetson/7408451314"
+  },
+  "review": "draft"
+}

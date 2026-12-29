@@ -1,0 +1,175 @@
+{
+  "id": "flattest-top",
+  "specimen": "flattest",
+  "wing": "extremes",
+  "name": "No high ground",
+  "question": "Where is the highest point under 300 meters?",
+  "tag": "Only under 300 meters counts",
+  "rule": "Countries where the highest natural point is below 300 meters.",
+  "countries": [
+    {
+      "code": "MV",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 3,
+      "why": "Its highest point is only 10 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 3,
+      "why": "Its highest point is only 65 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 3,
+      "why": "Its highest point is only 81 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Its highest point is only 171 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "Its highest point is only 294 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 4,
+      "why": "Its highest point is only 51 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 4,
+      "why": "Its highest point is only 75 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "Its highest point is only 242 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "Its highest point is only 266 meters.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Lithuania's three highest hills are within about a meter of each other. For years nobody knew which was tallest.",
+  "fact": {
+    "text": "Lithuania's highest hill, Aukštojas, was only confirmed as the tallest in 2004.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of elevation extremes by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_elevation_extremes_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Aukštojas Hill",
+      "url": "https://en.wikipedia.org/wiki/Auk%C5%A1tojas_Hill",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "flattest-top",
+    "alt": "Flat fields with hay bales",
+    "credit": "gripped, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/gripped/340312882"
+  },
+  "review": "draft"
+}

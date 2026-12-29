@@ -1,0 +1,293 @@
+{
+  "id": "best-foreign-film",
+  "specimen": "movies",
+  "wing": "culture",
+  "name": "Oscar for best foreign film",
+  "question": "Which countries have won the Oscar for best foreign film?",
+  "tag": "Nominations don't count",
+  "rule": "Countries the source counts as winners, up to the 2026 awards.",
+  "countries": [
+    {
+      "code": "IT",
+      "level": 1,
+      "why": "It has won more often than any other country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It won twice, both times with the director Asghar Farhadi.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "One film from there took it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "Its film Z won in 1970, though it was shot in French.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 4,
+      "why": "Black and White in Color won in 1977.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "No Man's Land won in 2002.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "Tsotsi won in 2006.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 4,
+      "why": "Crouching Tiger, Hidden Dragon won in 2001.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SK",
+      "why": "It came close, or shared a country that won.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It came close, or shared a country that won.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It came close, or shared a country that won.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "It came close, or shared a country that won.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It came close, or shared a country that won.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "It came close, or shared a country that won.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Films in English cannot win it. South Korea's Parasite took it in 2020, and best picture too.",
+  "fact": {
+    "text": "Italy has won the prize 14 times.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by number of Academy Awards for Best International Feature Film",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_Academy_Awards_for_Best_International_Feature_Film",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "best-foreign-film",
+    "alt": "An empty cinema with a white screen",
+    "credit": "Peter_Peter, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/peter_peter/440891815"
+  },
+  "review": "draft"
+}

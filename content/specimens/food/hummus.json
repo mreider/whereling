@@ -1,0 +1,131 @@
+{
+  "id": "hummus",
+  "specimen": "chickpeas",
+  "wing": "food",
+  "name": "Hummus",
+  "question": "Which countries say hummus is their own?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as places where hummus is a local food.",
+  "countries": [
+    {
+      "code": "LB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "why": "The oldest known recipes come from Cairo cookbooks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 3,
+      "why": "It is on the table there every day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It is on the table there every day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 4,
+      "why": "There it has its own name, humoi.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 4,
+      "why": "It is on the table there every day.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GR",
+      "why": "It is loved there, but the source says little of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "It is loved there, but the source says little of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is loved there, but the source says little of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is loved there, but the source says little of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It is loved there, but the source says little of it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Chickpeas, sesame, lemon and garlic. Lebanon and Israel have fought over it with bigger and bigger record plates.",
+  "fact": {
+    "text": "The word simply means chickpeas in Arabic.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hummus",
+      "url": "https://en.wikipedia.org/wiki/Hummus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hummus",
+    "alt": "A pile of chickpeas",
+    "credit": "adil113, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/64884898@N04/5963818428"
+  },
+  "review": "draft"
+}

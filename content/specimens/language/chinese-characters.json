@@ -1,0 +1,109 @@
+{
+  "id": "chinese-characters",
+  "specimen": "chinese-characters",
+  "wing": "language",
+  "name": "Chinese characters",
+  "question": "Where do people write, or did they once write, in Chinese characters?",
+  "tag": "Only Asia counts",
+  "rule": "Countries in Asia the source names as users of Chinese characters, today or in the past.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "why": "They are still seen in newspapers and on some signs.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "why": "Until about 1900. Today only calligraphers and temples use them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 3,
+      "why": "It dropped them after 1945.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "Scholars there used them for over a thousand years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "Scholars there used them for over a thousand years.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TH",
+      "why": "The source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "The source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "There are tens of thousands of them. Knowing about 3,000 lets you read a newspaper.",
+  "fact": {
+    "text": "The oldest ones known were scratched on bones and turtle shells over 3,000 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Chinese characters",
+      "url": "https://en.wikipedia.org/wiki/Chinese_characters",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chinese-characters",
+    "alt": "A speech bubble that says \"你好\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

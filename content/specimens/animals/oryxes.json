@@ -1,0 +1,244 @@
+{
+  "id": "oryxes",
+  "specimen": "oryxes",
+  "wing": "animals",
+  "name": "Oryxes",
+  "scientific": "Oryx",
+  "question": "Where do oryxes live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Any of the four kinds of oryx, living wild today in its natural range. Herds brought back to their old home count.",
+  "countries": [
+    {
+      "code": "NA",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 1,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w2"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "The southern kind lives here too.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "The southern kind lives here too.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "The Arabian kind was brought back to the desert here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "One of the largest herds lives on an island here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "The white, desert kind was brought back here after dying out in the wild.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "The white, desert kind was brought back here after dying out in the wild.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 4,
+      "why": "The white, desert kind was brought back here after dying out in the wild.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SY",
+      "why": "Herds were brought back, but it is not clear that they live truly wild.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Herds were brought back, but it is not clear that they live truly wild.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BH",
+      "why": "Herds were brought back, but it is not clear that they live truly wild.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "QA",
+      "why": "Herds were brought back, but it is not clear that they live truly wild.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "A herd lives wild in New Mexico, but people brought it from Africa.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The Arabian oryx died out in the wild in the 1970s. It came back because zoos had saved some.",
+  "fact": {
+    "text": "Its name comes from the Greek word for a pickaxe, because of its pointed horns.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Oryx",
+      "url": "https://en.wikipedia.org/wiki/Oryx",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Arabian oryx",
+      "url": "https://en.wikipedia.org/wiki/Arabian_oryx",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oryxes",
+    "alt": "An oryx with long, straight horns",
+    "credit": "Darren Obbard",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/563200754"
+  },
+  "review": "draft"
+}

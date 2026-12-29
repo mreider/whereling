@@ -1,0 +1,314 @@
+{
+  "id": "deadly-quakes",
+  "specimen": "deadly-quakes",
+  "wing": "extremes",
+  "name": "Great earthquakes",
+  "question": "Where have the largest or worst earthquakes struck?",
+  "tag": "Only the listed quakes count",
+  "rule": "Countries with a quake on Wikipedia's lists of the largest or deadliest.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 4,
+      "why": "It has one on the lists.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The strongest quakes happen where one plate of crust slides under another.",
+  "fact": {
+    "text": "The strongest quake ever measured hit Chile in 1960, at magnitude 9.4 to 9.6.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lists of earthquakes",
+      "url": "https://en.wikipedia.org/wiki/Lists_of_earthquakes",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: 1960 Valdivia earthquake",
+      "url": "https://en.wikipedia.org/wiki/1960_Valdivia_earthquake",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "deadly-quakes",
+    "alt": "The red line of an earthquake on paper",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "trucks",
+  "specimen": "trucks",
+  "wing": "made",
+  "name": "Trucks",
+  "question": "Who sells the most trucks abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling trucks, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It sold 13.2 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "It sold 7.0 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "It sold 6.7 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "It sold 6.1 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Many pickup trucks sold in the United States are built across the border in Mexico.",
+  "fact": {
+    "text": "In Pakistan, truck drivers cover their trucks in bright paintings, mirrors and poems.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by truck exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_truck_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Truck art in South Asia",
+      "url": "https://en.wikipedia.org/wiki/Truck_art_in_South_Asia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "trucks",
+    "alt": "A truck on the road",
+    "credit": "dierk schaefer, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dierkschaefer/3998984462"
+  },
+  "review": "draft"
+}

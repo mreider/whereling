@@ -1,0 +1,153 @@
+{
+  "id": "tomatoes",
+  "specimen": "tomato",
+  "wing": "made",
+  "name": "Tomatoes",
+  "question": "Who grows the most tomatoes?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most tomatoes, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It grew 20.7 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It grew 3.8 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It grew 3.4 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It grew 2.6 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "It grew 3.7 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It grew 2.2 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "It grew 1.7 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MZ",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Italy is famous for tomatoes, but China grows ten times as many.",
+  "fact": {
+    "text": "In 1893 the top court in the United States ruled that a tomato is a vegetable, for taxes.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by tomato production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_tomato_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Nix v. Hedden",
+      "url": "https://en.wikipedia.org/wiki/Nix_v._Hedden",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tomatoes",
+    "alt": "Ripe tomatoes on the vine",
+    "credit": "www.bluewaikiki.com, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/lfl/3606304866"
+  },
+  "review": "draft"
+}

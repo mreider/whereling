@@ -1,0 +1,128 @@
+{
+  "id": "belly-dance",
+  "specimen": "belly-dance",
+  "wing": "culture",
+  "name": "Belly dance",
+  "question": "Where is belly dance an old tradition?",
+  "tag": "Modern imports don't count",
+  "rule": "Countries the source names as old homes of belly dance.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It has its own name and its own stars there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "There it is called tsifteteli, and people dance it at weddings.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "It is taught there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It is taught there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is taught there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is taught there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It is taught there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It is taught there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "It is taught there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "why": "It is taught there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In Egypt it is first of all a party dance. Aunts, brothers and children all do it at weddings.",
+  "fact": {
+    "text": "In Egypt it is called raqs sharqi, dance of the East.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Belly dance",
+      "url": "https://en.wikipedia.org/wiki/Belly_dance",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "belly-dance",
+    "alt": "Dancers in bright costumes",
+    "credit": "Chris_Parfitt, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/chr1sp/8127201961"
+  },
+  "review": "draft"
+}

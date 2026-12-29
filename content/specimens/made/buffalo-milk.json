@@ -1,0 +1,124 @@
+{
+  "id": "buffalo-milk",
+  "specimen": "buffalo-milk",
+  "wing": "made",
+  "name": "Water buffalo",
+  "question": "Where do farmers raise the most water buffalo for milk?",
+  "tag": "Only the listed 11 count",
+  "rule": "The 11 countries listed as the top makers of buffalo milk in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Buffaloes give richer milk than cows, with almost twice the fat.",
+  "fact": {
+    "text": "True mozzarella from Campania in Italy is made with the milk of water buffalo.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Water buffalo",
+      "url": "https://en.wikipedia.org/wiki/Water_buffalo",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Buffalo mozzarella",
+      "url": "https://en.wikipedia.org/wiki/Buffalo_mozzarella",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "buffalo-milk",
+    "alt": "Water buffalo in a pond",
+    "credit": "Steve Shattuck, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/steve_shattuck/3886049231"
+  },
+  "review": "draft"
+}

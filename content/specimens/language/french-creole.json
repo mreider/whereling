@@ -1,0 +1,148 @@
+{
+  "id": "french-creole",
+  "specimen": "french-creole",
+  "wing": "language",
+  "name": "French creole",
+  "question": "Where do many people speak a creole that grew from French?",
+  "tag": "Only full countries count",
+  "rule": "Independent countries the source names as homes of a creole based on French.",
+  "countries": [
+    {
+      "code": "HT",
+      "level": 1,
+      "why": "Nearly everyone speaks it, and it is official.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 2,
+      "why": "There it is called Seselwa, and is official.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 3,
+      "why": "Enslaved people there made it from French and African words.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 3,
+      "why": "Enslaved people there made it from French and African words.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "A few old people still speak it. Carnival is full of its words.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 4,
+      "why": "A few old people still speak it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "It is spoken on French islands or by small groups.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is spoken on French islands or by small groups.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It is spoken on French islands or by small groups.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VC",
+      "why": "It is spoken on French islands or by small groups.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It is spoken on French islands or by small groups.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Take French words, drop the hard grammar and mix. Children turned it into a full language.",
+  "fact": {
+    "text": "Haiti has more speakers of a French creole than all other places together.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: French-based creole languages",
+      "url": "https://en.wikipedia.org/wiki/French-based_creole_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Antillean Creole",
+      "url": "https://en.wikipedia.org/wiki/Antillean_Creole",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Haitian Creole",
+      "url": "https://en.wikipedia.org/wiki/Haitian_Creole",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "french-creole",
+    "alt": "A speech bubble that says \"Bonjou\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

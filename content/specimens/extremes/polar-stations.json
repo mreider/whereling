@@ -1,0 +1,188 @@
+{
+  "id": "polar-stations",
+  "specimen": "polar-stations",
+  "wing": "extremes",
+  "name": "Living in Antarctica",
+  "question": "Who runs a station in Antarctica all year round?",
+  "tag": "Only all year stations count",
+  "rule": "Countries on Wikipedia's list of Antarctic stations that are open all year.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It has a station with a crew through the dark winter.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It has a station with a crew through the dark winter.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It has a station with a crew through the dark winter.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It has a station with a crew through the dark winter.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It has a station with a crew through the dark winter.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "It has a station with a crew through the dark winter.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "One Czech station there is private, and very small.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "It has a station with a crew through the dark winter.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "About a thousand people stay for the winter. In some months no plane can reach them.",
+  "fact": {
+    "text": "Russia's Vostok Station had the coldest air ever measured on the ground, 89.2 degrees below zero.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Research stations in Antarctica",
+      "url": "https://en.wikipedia.org/wiki/Research_stations_in_Antarctica",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Vostok Station",
+      "url": "https://en.wikipedia.org/wiki/Vostok_Station",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "polar-stations",
+    "alt": "A penguin",
+    "credit": "KSI Photography, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/kbear65/12705678183"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "wheat-top",
+  "specimen": "wheat",
+  "wing": "made",
+  "name": "Wheat",
+  "question": "Who grows the most wheat?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most wheat, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Norman Borlaug bred short, strong wheat that no longer fell over. It fed hundreds of millions more people.",
+  "fact": {
+    "text": "Norman Borlaug won the Nobel Peace Prize in 1970 for his work on wheat.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by wheat production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_wheat_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Norman Borlaug",
+      "url": "https://en.wikipedia.org/wiki/Norman_Borlaug",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wheat-top",
+    "alt": "A field of ripe wheat",
+    "credit": "SuSanA Secretariat, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/gtzecosan/4864231334"
+  },
+  "review": "draft"
+}

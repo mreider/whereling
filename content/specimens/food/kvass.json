@@ -1,0 +1,172 @@
+{
+  "id": "kvass",
+  "specimen": "kvass",
+  "wing": "food",
+  "name": "Kvass",
+  "question": "Where is kvass, a drink made from old bread, a tradition?",
+  "tag": "Shops abroad don't count",
+  "rule": "Countries the source names as places with their own kvass tradition.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "why": "It sold so well that Coca-Cola bought a local brand.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "It was the cheap drink of every farm there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "It was the cheap drink of every farm there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "It was the cheap drink of every farm there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "Russians who built the railway to Harbin brought it. It is still sold there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FI",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It is drunk there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Stale rye bread, water and yeast. In summer it was sold from yellow tanks on wheels.",
+  "fact": {
+    "text": "Kvass was first written about in an old chronicle, in the story of Prince Vladimir's baptism in 988.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kvass",
+      "url": "https://en.wikipedia.org/wiki/Kvass",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kvass",
+    "alt": "A jug and a glass of brown drink",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

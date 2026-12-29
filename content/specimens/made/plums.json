@@ -1,0 +1,144 @@
+{
+  "id": "plums",
+  "specimen": "plums",
+  "wing": "made",
+  "name": "Plums",
+  "question": "Who grows the most plums?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most plums, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "It grew 488593000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It grew 332231000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It grew 212300000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "It grew 306880000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "It grew 178865000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It grew 177602000 tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Serbia's national drink, slivovitz, is made from plums.",
+  "fact": {
+    "text": "Slivovitz, a plum brandy, is made in much of central and eastern Europe.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by plum production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_plum_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Slivovitz",
+      "url": "https://en.wikipedia.org/wiki/Slivovitz",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "plums",
+    "alt": "Purple plums",
+    "credit": "Andrew, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/polandeze/1268619989"
+  },
+  "review": "draft"
+}

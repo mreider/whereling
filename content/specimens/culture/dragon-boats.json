@@ -1,0 +1,205 @@
+{
+  "id": "dragon-boats",
+  "specimen": "dragon-boats",
+  "wing": "culture",
+  "name": "Dragon boats",
+  "question": "Where are dragon boat races an old tradition?",
+  "tag": "Modern clubs don't count",
+  "rule": "Countries in Asia the source names as having an old tradition of such races.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Long rowing boats race there at a festival.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "Millions come to Phnom Penh when the river turns around.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Long rowing boats race there at a festival.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "Nagasaki and Okinawa learned it from Chinese sailors.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Long rowing boats race there at a festival.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MM",
+      "why": "It is a modern sport there, or the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "It is a modern sport there, or the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "It is a modern sport there, or the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It is a modern sport there, or the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is a modern sport there, or the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It is a modern sport there, or the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It is a modern sport there, or the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Twenty people paddle and one beats a drum. The story says they race to save a drowning poet.",
+  "fact": {
+    "text": "A Daoist priest dots the eyes of the carved dragon to wake it up.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dragon boat",
+      "url": "https://en.wikipedia.org/wiki/Dragon_boat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Dragon Boat Festival",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Boat_Festival",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Boun Suang Huea",
+      "url": "https://en.wikipedia.org/wiki/Boun_Suang_Huea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dragon-boats",
+    "alt": "Two long boats with a dragon's head",
+    "credit": "Ruth Hartnup, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ruthanddave/4727743787"
+  },
+  "review": "draft"
+}

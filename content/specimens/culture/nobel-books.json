@@ -1,0 +1,394 @@
+{
+  "id": "nobel-books",
+  "specimen": "nobel",
+  "wing": "culture",
+  "name": "Nobel Prize for books",
+  "question": "Which countries have had a writer win the Nobel Prize?",
+  "tag": "Only literature counts",
+  "rule": "Countries the source lists as the country of a winner of the literature prize.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Naguib Mahfouz won in 1988.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "Han Kang won in 2024.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 4,
+      "why": "Halldór Laxness won in 1955. Few places read as much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 4,
+      "why": "Miguel Ángel Asturias won in 1967.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "Wole Soyinka won in 1986, the first from Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "One of its writers has won it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 4,
+      "why": "Svetlana Alexievich won in 2015 with the voices of ordinary people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 4,
+      "why": "Abdulrazak Gurnah, born on Zanzibar, won in 2021.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 4,
+      "why": "Derek Walcott won in 1992. The island has two Nobel winners and fewer than 200,000 people.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CZ",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "why": "The winner was born there but wrote for another country, or the source does not count it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Bob Dylan won it for his songs. He did not come to the ceremony.",
+  "fact": {
+    "text": "Winston Churchill won it too, in 1953, for his books and speeches.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of Nobel laureates in Literature",
+      "url": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Literature",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nobel-books",
+    "alt": "A blue typewriter",
+    "credit": "mpclemens, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mpclemens/7263213640"
+  },
+  "review": "draft"
+}

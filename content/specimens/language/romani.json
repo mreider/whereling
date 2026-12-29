@@ -1,0 +1,236 @@
+{
+  "id": "romani",
+  "specimen": "romani",
+  "wing": "language",
+  "name": "Romani",
+  "question": "Where does the law protect Romani, the language of the Roma?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Romani is a recognized minority language.",
+  "countries": [
+    {
+      "code": "RO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 3,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "XK",
+      "level": 3,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 4,
+      "why": "Roma came by ship, and in 2010 a law gave their language rights.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 4,
+      "why": "Roma have lived there for about 500 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 4,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 4,
+      "why": "Roma have lived there for hundreds of years.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BG",
+      "why": "Roma live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "Roma live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "Roma live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "Roma live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "Roma live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "Roma live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "Roma live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Roma live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Roma live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The Roma left India about 1,000 years ago. Their language still counts almost like Hindi.",
+  "fact": {
+    "text": "Romani comes from India, and is related to Hindi and Punjabi.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Romani language",
+      "url": "https://en.wikipedia.org/wiki/Romani_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "romani",
+    "alt": "A speech bubble that says \"Lačho dives\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

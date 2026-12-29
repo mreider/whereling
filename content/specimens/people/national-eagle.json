@@ -1,0 +1,207 @@
+{
+  "id": "national-eagle",
+  "specimen": "national-eagle",
+  "wing": "people",
+  "name": "Eagles",
+  "question": "Which countries have an eagle as the national bird?",
+  "tag": "Only eagles count",
+  "rule": "Countries with an eagle as the national bird, in the source's latest list.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 4,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 4,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 4,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 4,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "An eagle is its national bird.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NG",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Four countries in Africa share one, the fish eagle with a white head.",
+  "fact": {
+    "text": "The bald eagle became the national bird of the United States by law only in December 2024.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of national birds",
+      "url": "https://en.wikipedia.org/wiki/List_of_national_birds",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Bald eagle",
+      "url": "https://en.wikipedia.org/wiki/Bald_eagle",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "national-eagle",
+    "alt": "An eagle in flight",
+    "credit": "USFWS - Pacific Region, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/usfwspacific/5699633088"
+  },
+  "review": "draft"
+}

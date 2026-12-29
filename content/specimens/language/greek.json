@@ -1,0 +1,191 @@
+{
+  "id": "greek",
+  "specimen": "greek",
+  "wing": "language",
+  "name": "Greek",
+  "question": "Where is Greek an official or protected language?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Greek is official or a recognized minority language.",
+  "countries": [
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "why": "In the far south, some villages have spoken a kind of Greek since ancient times.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Greek families settled there long ago, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Greek families settled there long ago, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Greek families settled there long ago, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Greek families settled there long ago, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Greek families settled there long ago, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "Greek families settled there long ago, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "Greek families settled there long ago, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "It is named in the constitution.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "Greek families settled there long ago, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 4,
+      "why": "Greek families settled there long ago, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EG",
+      "why": "Greeks live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "Greeks live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Greeks live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Greeks live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "Greeks live there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It has been written for over 3,000 years, longer than any other language of Europe.",
+  "fact": {
+    "text": "The word alphabet comes from alpha and beta, the first two Greek letters.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Greek language",
+      "url": "https://en.wikipedia.org/wiki/Greek_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Alphabet",
+      "url": "https://en.wikipedia.org/wiki/Alphabet",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "greek",
+    "alt": "A speech bubble that says \"Γειά σου\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

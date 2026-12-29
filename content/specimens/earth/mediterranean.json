@@ -1,0 +1,224 @@
+{
+  "id": "mediterranean",
+  "specimen": "mediterranean",
+  "wing": "earth",
+  "name": "The Mediterranean",
+  "question": "Which countries are on the Mediterranean?",
+  "tag": "Its side seas count",
+  "rule": "Countries with a shore on the Mediterranean or its side seas, like the Adriatic. The Black Sea does not count.",
+  "countries": [
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 3,
+      "why": "It has a short coast on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It has a short coast on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 3,
+      "why": "It has a short coast on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "It has a coast on the Adriatic.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "It has a coast on the Adriatic.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "Its coast is only about 20 kilometers long.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 4,
+      "why": "Gibraltar is here, and so are two bases on Cyprus.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "PT",
+      "why": "It has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "It has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It has no shore on this sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The Roman Empire was the only state that ever held all of its coasts.",
+  "fact": {
+    "text": "About six million years ago, it was cut off from the ocean, and almost dried up.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mediterranean Sea",
+      "url": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mediterranean",
+    "alt": "A map drawing of a long sea with many islands",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

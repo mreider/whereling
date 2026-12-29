@@ -1,0 +1,1020 @@
+{
+  "id": "common-carp",
+  "specimen": "common-carp",
+  "wing": "invaders",
+  "name": "Common carp",
+  "scientific": "Cyprinus carpio",
+  "question": "Where has the common carp been brought and gone wild?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places where people brought it and it now lives in rivers and lakes.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It lives in rivers and lakes here now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "It lives in rivers and lakes here now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 3,
+      "why": "It lives in rivers and lakes here now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It lives in rivers and lakes here now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It lives in rivers and lakes here now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "It lives in rivers and lakes here now.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 4,
+      "why": "Few would guess that it lives here.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AT",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It may be at home here, or have come so long ago that no one is sure.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "It has been seen here, but it may have been a lost or escaped one.",
+      "sources": [
+        "gbif"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "People have farmed it for food since Roman times. In Australia, one strain escaped in the 1960s and spread fast.",
+  "fact": {
+    "text": "One wild carp in North America lived to be 64 years old.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "gbif",
+      "title": "GBIF sightings with an open license",
+      "url": "https://www.gbif.org/species/search?q=Cyprinus%20carpio",
+      "license": "CC0 and CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Common carp",
+      "url": "https://en.wikipedia.org/wiki/Common_carp",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "common-carp",
+    "alt": "A thick, brown fish with big scales in clear water",
+    "credit": "John Williams",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/636810800"
+  },
+  "review": "draft"
+}

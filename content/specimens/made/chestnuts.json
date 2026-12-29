@@ -1,0 +1,84 @@
+{
+  "id": "chestnuts",
+  "specimen": "sweet-chestnut",
+  "wing": "made",
+  "name": "Roast chestnuts",
+  "question": "Who grows the most chestnuts?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most chestnuts, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China grows about three quarters of them. In Corsica, people baked bread from chestnut flour.",
+  "fact": {
+    "text": "A chestnut on the slopes of Mount Etna is one of the oldest and widest trees known.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Chestnut",
+      "url": "https://en.wikipedia.org/wiki/Chestnut",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Hundred Horse Chestnut",
+      "url": "https://en.wikipedia.org/wiki/Hundred_Horse_Chestnut",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chestnuts",
+    "alt": "Shiny brown chestnuts",
+    "credit": "Tristan Schmurr, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/kewl/6508254257"
+  },
+  "review": "draft"
+}

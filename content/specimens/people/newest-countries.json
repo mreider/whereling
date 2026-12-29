@@ -1,0 +1,292 @@
+{
+  "id": "newest-countries",
+  "specimen": "newest-countries",
+  "wing": "people",
+  "name": "New countries",
+  "question": "Which countries became independent after 1989?",
+  "tag": "Only after 1989 counts",
+  "rule": "Countries that became independent in 1990 or later.",
+  "countries": [
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "XK",
+      "level": 3,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 4,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 4,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 4,
+      "why": "It became independent in 1990 or later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 4,
+      "why": "The United Nations ended its trust status in 1990.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "The United Nations ended its trust status in 1990.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RU",
+      "why": "It went on as the main heir of the Soviet Union.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "Two countries became one in 1990.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Two countries became one in 1990.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Fifteen came out of the Soviet Union and seven out of Yugoslavia.",
+  "fact": {
+    "text": "South Sudan became independent on 9 July 2011.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of sovereign states by date of formation",
+      "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_by_date_of_formation",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: South Sudan",
+      "url": "https://en.wikipedia.org/wiki/South_Sudan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "newest-countries",
+    "alt": "Red fireworks at night",
+    "credit": "David Carroll, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/david_carroll/2274077113"
+  },
+  "review": "draft"
+}

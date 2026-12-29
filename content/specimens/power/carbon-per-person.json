@@ -1,0 +1,152 @@
+{
+  "id": "carbon-per-person",
+  "specimen": "carbon-per-person",
+  "wing": "power",
+  "name": "Most carbon per person",
+  "question": "Who gives off the most carbon dioxide for each person?",
+  "tag": "Only the top 12 count",
+  "rule": "The countries that give off the most carbon dioxide per person, from burning fuel and making cement.",
+  "countries": [
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "It gives off about 27 tonnes for each person in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "It gives off about 20 tonnes for each person in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "It gives off about 13 tonnes for each person in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "It gives off about 111 tonnes for each person in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "It gives off about 18 tonnes for each person in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "It gives off about 15 tonnes for each person in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EE",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Palau is tiny, but ships and planes fuel up there, which counts against it.",
+  "fact": {
+    "text": "Trees and other plants take in carbon dioxide and give off oxygen.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by carbon dioxide emissions per capita",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_carbon_dioxide_emissions_per_capita",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Photosynthesis",
+      "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "carbon-per-person",
+    "alt": "A brick chimney",
+    "credit": "Tom Orr, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/44681630@N02/6262773393"
+  },
+  "review": "draft"
+}

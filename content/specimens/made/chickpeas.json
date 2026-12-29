@@ -1,0 +1,85 @@
+{
+  "id": "chickpeas",
+  "specimen": "chickpeas",
+  "wing": "made",
+  "name": "Chickpeas",
+  "question": "Who grows the most chickpeas?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most chickpeas, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "India grows about three of every four.",
+  "fact": {
+    "text": "Lebanon and Israel took turns setting the record for the largest dish of hummus.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Chickpea",
+      "url": "https://en.wikipedia.org/wiki/Chickpea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Hummus",
+      "url": "https://en.wikipedia.org/wiki/Hummus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chickpeas",
+    "alt": "Chickpeas",
+    "credit": "adil113, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/64884898@N04/5963818428"
+  },
+  "review": "draft"
+}

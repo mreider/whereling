@@ -1,0 +1,246 @@
+{
+  "id": "sauerkraut",
+  "specimen": "sauerkraut",
+  "wing": "food",
+  "name": "Sauerkraut",
+  "question": "Where is sauerkraut or sour cabbage a traditional food?",
+  "tag": "Only Europe counts",
+  "rule": "European countries the source names as places with a tradition of sour cabbage.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "why": "In Alsace it is called choucroute.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "Whole heads are pickled there, to be stuffed later.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "There it is mashed with potatoes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 4,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 4,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 4,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 4,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 4,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 4,
+      "why": "Cabbage in salt kept families fed through the winter there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IT",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Only cabbage and salt. Bacteria do the rest, and the jar keeps for months.",
+  "fact": {
+    "text": "Captain James Cook took sauerkraut to sea, to keep his crew safe from scurvy.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sauerkraut",
+      "url": "https://en.wikipedia.org/wiki/Sauerkraut",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sauerkraut",
+    "alt": "A heap of pale sour cabbage",
+    "credit": "John Ong, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/puck777/19273235399"
+  },
+  "review": "draft"
+}

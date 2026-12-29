@@ -1,0 +1,79 @@
+{
+  "id": "yams",
+  "specimen": "yams",
+  "wing": "made",
+  "name": "Yams",
+  "question": "Who grows the most yams?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most yams, in the source's latest table.",
+  "countries": [
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "All six stand in a row on one coast, called the yam belt. New yam festivals mark the harvest.",
+  "fact": {
+    "text": "One yam plant usually grows a single huge root, often 5 to 10 kilograms.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Yam (vegetable)",
+      "url": "https://en.wikipedia.org/wiki/Yam_(vegetable)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "yams",
+    "alt": "A hand holding small yams",
+    "credit": "Ahmad Fuad Morad, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/adaduitokla/6288529908"
+  },
+  "review": "draft"
+}

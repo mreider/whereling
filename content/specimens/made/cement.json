@@ -1,0 +1,143 @@
+{
+  "id": "cement",
+  "specimen": "cement",
+  "wing": "made",
+  "name": "Cement",
+  "question": "Who makes the most cement?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that make the most cement, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "It makes 50 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It makes 50 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It makes 50 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 4,
+      "why": "It makes 110 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It makes 65 million tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Concrete is the most used stuff on Earth after water.",
+  "fact": {
+    "text": "The dome of the Pantheon in Rome is still the largest one of plain concrete, after 1,900 years.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by cement production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_cement_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Pantheon, Rome",
+      "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cement",
+    "alt": "A blue concrete mixer truck",
+    "credit": "Payton Chung, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/paytonc/13894784648"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,239 @@
+{
+  "id": "sauna",
+  "specimen": "sauna",
+  "wing": "culture",
+  "name": "Sauna",
+  "question": "Where is the sauna or steam hut an old tradition?",
+  "tag": "Hotel spas don't count",
+  "rule": "Countries the source names as having their own old sauna or steam hut.",
+  "countries": [
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "why": "UNESCO lists the smoke sauna of the south.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "People there sweat, jump into cold water and sweat again.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "There people beat each other softly with oak leaves.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "People there sweat, jump into cold water and sweat again.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "There whole families stay the night, in cotton suits, and eat eggs.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "There a stone dome called temazcal has been used since the Aztecs.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "Many like it there, but it came later.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Many like it there, but it came later.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "Many like it there, but it came later.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "Many like it there, but it came later.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "Many like it there, but it came later.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Many like it there, but it came later.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "Many like it there, but it came later.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "Many like it there, but it came later.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "BY",
+      "why": "Many like it there, but it came later.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Finland has about three million saunas for five and a half million people. Babies were once born in them.",
+  "fact": {
+    "text": "The first Finnish saunas were smoke saunas, with a pile of hot rocks and no chimney.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sauna",
+      "url": "https://en.wikipedia.org/wiki/Sauna",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Sweat lodge",
+      "url": "https://en.wikipedia.org/wiki/Sweat_lodge",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Jjimjilbang",
+      "url": "https://en.wikipedia.org/wiki/Jjimjilbang",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: Banya (sauna)",
+      "url": "https://en.wikipedia.org/wiki/Banya_(sauna)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sauna",
+    "alt": "Wooden benches and a hot stove",
+    "credit": "Hotel Arthur, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/hotelarthur/9311294243"
+  },
+  "review": "draft"
+}

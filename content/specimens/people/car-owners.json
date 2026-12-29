@@ -1,0 +1,160 @@
+{
+  "id": "car-owners",
+  "specimen": "car-owners",
+  "wing": "people",
+  "name": "Cars per person",
+  "question": "Where are there the most cars and trucks per person?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most motor vehicles per person, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It has 1102 for every 1,000 people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It has 1009 for every 1,000 people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 3,
+      "why": "It has 767 for every 1,000 people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 4,
+      "why": "It has 1606 for every 1,000 people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 4,
+      "why": "It has 1214 for every 1,000 people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "It has 1040 for every 1,000 people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 4,
+      "why": "It has 740 for every 1,000 people.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "San Marino has more cars than people.",
+  "fact": {
+    "text": "The first drive-in restaurant opened in Dallas, Texas, in 1921.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by vehicles per capita",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_vehicles_per_capita",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Drive-in",
+      "url": "https://en.wikipedia.org/wiki/Drive-in",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "car-owners",
+    "alt": "Rows of parked cars",
+    "credit": "oatsy40, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/oatsy40/8839560613"
+  },
+  "review": "draft"
+}

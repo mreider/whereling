@@ -1,0 +1,441 @@
+{
+  "id": "space-people",
+  "specimen": "space-people",
+  "wing": "people",
+  "name": "People in space",
+  "question": "Which countries have had a citizen go to space?",
+  "tag": "Only real spaceflight counts",
+  "rule": "Countries with a citizen who has flown to the edge of space or beyond, in the source's latest list. Short tourist flights are counted.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "One of its people has been to space.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Cuba, Mongolia and Vietnam all sent someone around 1980, as guests of the Soviet Union.",
+  "fact": {
+    "text": "Syria's Muhammed Faris took a jar of soil from Damascus to space in 1987.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Timeline of space travel by nationality",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_space_travel_by_nationality",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Muhammed Faris",
+      "url": "https://en.wikipedia.org/wiki/Muhammed_Faris",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "space-people",
+    "alt": "An astronaut on the Moon",
+    "credit": "Derek K. Miller, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/penmachine/3738748098"
+  },
+  "review": "draft"
+}

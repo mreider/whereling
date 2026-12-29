@@ -1,0 +1,156 @@
+{
+  "id": "chopsticks",
+  "specimen": "chopsticks",
+  "wing": "food",
+  "name": "Chopsticks",
+  "question": "Where are chopsticks an everyday tool?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as places where chopsticks are in use.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 1,
+      "why": "There they are made of metal.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "People use them for noodles, and for some other dishes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "People use them for noodles, and for some other dishes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Only noodles are eaten with them. For the rest, it is a spoon and a fork.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "In the past, men carried a pair together with a knife on the belt.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 4,
+      "why": "People use them for noodles, and for some other dishes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "People use them for noodles, and for some other dishes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "People use them for noodles, and for some other dishes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "People in the mountains and Tibetans use them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "They are used there by some, mostly people with Chinese roots.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "They are used there by some, mostly people with Chinese roots.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They were first for cooking, not for eating. China used them over 3,000 years ago.",
+  "fact": {
+    "text": "The oldest known bronze pair was found in the ruins of Yin, China's capital over 3,000 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Chopsticks",
+      "url": "https://en.wikipedia.org/wiki/Chopsticks",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chopsticks",
+    "alt": "A pair of chopsticks beside a plate",
+    "credit": "Peter Alfred Hess, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/peterhess/7703973166"
+  },
+  "review": "draft"
+}

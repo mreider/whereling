@@ -1,0 +1,107 @@
+{
+  "id": "two-oceans",
+  "specimen": "two-oceans",
+  "wing": "extremes",
+  "name": "Two oceans",
+  "question": "Which American countries touch both the Atlantic and the Pacific?",
+  "tag": "Only both coasts count",
+  "rule": "Countries on the American mainland with a coast on both the Atlantic, with the Caribbean, and the Pacific.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 4,
+      "why": "It touches both oceans.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 4,
+      "why": "It touches both oceans.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CL",
+      "why": "Its far south touches the Strait of Magellan, where the oceans meet.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In Panama, the Caribbean end of the canal lies farther west than the Pacific end.",
+  "fact": {
+    "text": "Before the Panama Canal, ships from New York to California had to go around South America.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Panama Canal",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "two-oceans",
+    "alt": "A ship in a lock of a canal",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

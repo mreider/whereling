@@ -1,0 +1,92 @@
+{
+  "id": "trams",
+  "specimen": "trams",
+  "wing": "power",
+  "name": "Trams",
+  "question": "Which countries in Africa have trams or light rail?",
+  "tag": "Only African countries count",
+  "rule": "African countries with a tram or light rail system running, in the source's latest list.",
+  "countries": [
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "It has a tram or light rail line in service.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "It has a tram or light rail line in service.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NG",
+      "why": "Its city trains count as light rail for some, and as a metro for others.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Algeria has built trams in seven cities since 2011.",
+  "fact": {
+    "text": "Alexandria in Egypt had the first trams in Africa. They began in 1863.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of tram and light rail transit systems",
+      "url": "https://en.wikipedia.org/wiki/List_of_tram_and_light_rail_transit_systems",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Trams in Alexandria",
+      "url": "https://en.wikipedia.org/wiki/Trams_in_Alexandria",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "trams",
+    "alt": "A tram in a city street",
+    "credit": "ilovebutter, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jdickert/3031573660/"
+  },
+  "review": "draft"
+}

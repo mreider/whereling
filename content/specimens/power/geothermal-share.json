@@ -1,0 +1,109 @@
+{
+  "id": "geothermal-share",
+  "specimen": "geothermal",
+  "wing": "power",
+  "name": "Heat from below",
+  "question": "Who gets the biggest share of its electricity from underground heat?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries with the largest share of power from underground heat.",
+  "countries": [
+    {
+      "code": "IS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "Underground heat made 24 percent of its electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Underground heat made 13 percent of its electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Underground heat made 3 percent of its electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 4,
+      "why": "Underground heat made 17 percent of its electricity.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "Underground heat made 8 percent of its electricity.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Kenya's steam comes from the Rift Valley, where the ground is pulling apart.",
+  "fact": {
+    "text": "The first power from underground heat lit four bulbs in Larderello, Italy, in 1904.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Geothermal power",
+      "url": "https://en.wikipedia.org/wiki/Geothermal_power",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "geothermal-share",
+    "alt": "Steam rising from hot ground",
+    "credit": "Sebastian Werner, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/blackwing_de/19099896586"
+  },
+  "review": "draft"
+}

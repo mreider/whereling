@@ -1,0 +1,442 @@
+{
+  "id": "no-railways",
+  "specimen": "no-railways",
+  "wing": "extremes",
+  "name": "No railways",
+  "question": "Which countries have no railway at all?",
+  "tag": "Only no trains counts",
+  "rule": "Countries listed as having no railway in use today.",
+  "countries": [
+    {
+      "code": "IS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CV",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ST",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 3,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 4,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 4,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 4,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 4,
+      "why": "It has no working railway.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Some of these once had trains and closed them. Cyprus shut its line in 1951.",
+  "fact": {
+    "text": "Vatican City does have a railway, about 300 meters of track with its own station.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by rail transport network size",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rail_transport_network_size",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Vatican Railway",
+      "url": "https://en.wikipedia.org/wiki/Vatican_Railway",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "no-railways",
+    "alt": "Railway tracks side by side",
+    "credit": "patrick janicek, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/marsupilami92/7764391122"
+  },
+  "review": "draft"
+}

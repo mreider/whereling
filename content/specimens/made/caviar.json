@@ -1,0 +1,162 @@
+{
+  "id": "caviar",
+  "specimen": "caviar",
+  "wing": "made",
+  "name": "Caviar",
+  "question": "Who makes the most caviar?",
+  "tag": "Only the listed 16 count",
+  "rule": "The 16 countries that make the most caviar, in the source's latest table.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "It is on the list of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Most sturgeon now live on farms. China makes more caviar than all others.",
+  "fact": {
+    "text": "Wild sturgeon can live for over 100 years.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Caviar",
+      "url": "https://en.wikipedia.org/wiki/Caviar",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Sturgeon",
+      "url": "https://en.wikipedia.org/wiki/Sturgeon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "caviar",
+    "alt": "Bright orange fish eggs",
+    "credit": "sumiisan, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sumiisan/141237166"
+  },
+  "review": "draft"
+}

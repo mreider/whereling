@@ -1,0 +1,126 @@
+{
+  "id": "most-hydro",
+  "specimen": "most-hydro",
+  "wing": "power",
+  "name": "Most dam power",
+  "question": "Who makes the most electricity with dams?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that made the most hydropower in 2023.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Its dams made 81 terawatt hours in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "Its dams made 65 terawatt hours in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China's dams make more power than those of Brazil, Canada and the United States together.",
+  "fact": {
+    "text": "The Three Gorges Dam in China is the largest power station in the world.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Three Gorges Dam",
+      "url": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-hydro",
+    "alt": "Water pouring through a long dam",
+    "credit": "theNerdPatrol, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/30793552@N04/7896777250"
+  },
+  "review": "draft"
+}

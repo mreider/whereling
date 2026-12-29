@@ -1,0 +1,122 @@
+{
+  "id": "wheat-export",
+  "specimen": "wheat",
+  "wing": "made",
+  "name": "Wheat for the world",
+  "question": "Who sells the most wheat abroad?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that sell the most wheat abroad, in the source's latest table.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It sold 7.2 million tonnes abroad.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It sold 7.0 million tonnes abroad.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It sold 6.8 million tonnes abroad.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "It sold 8.2 million tonnes abroad.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BG",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "China and India grow the most, but eat nearly all of it at home.",
+  "fact": {
+    "text": "The ancient Egyptians stored grain in good years, for the bad years ahead.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by wheat exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_wheat_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Granary",
+      "url": "https://en.wikipedia.org/wiki/Granary",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "wheat-export",
+    "alt": "A tall grain store",
+    "credit": "Benjamin Hollis, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dalangalma/34165422"
+  },
+  "review": "draft"
+}

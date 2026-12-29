@@ -1,0 +1,199 @@
+{
+  "id": "below-sea",
+  "specimen": "below-sea",
+  "wing": "extremes",
+  "name": "Below the sea",
+  "question": "Where is there dry land more than 20 meters below sea level?",
+  "tag": "Only 20 meters or more counts",
+  "rule": "Countries whose lowest natural point is more than 20 meters below sea level.",
+  "countries": [
+    {
+      "code": "IL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "Its lowest point is 214 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Its lowest point is 154 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "Its lowest point is 105 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "Its lowest point is 47 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "Its lowest point is 40 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "Its lowest point is 28 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "Its lowest point is 28 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "Its lowest point is 134 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 4,
+      "why": "Its lowest point is 81 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 4,
+      "why": "Its lowest point is 75 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 4,
+      "why": "Its lowest point is 45 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "Its lowest point is 34 meters below the sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The Netherlands is famous for low land, but its lowest spot is only about 7 meters down.",
+  "fact": {
+    "text": "Lake Assal in Djibouti, 155 meters below the sea, is the lowest point in Africa.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of elevation extremes by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_elevation_extremes_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Lake Assal (Djibouti)",
+      "url": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "below-sea",
+    "alt": "A wide white plain of salt",
+    "credit": "jphilipg, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/15708236@N07/16418624131"
+  },
+  "review": "draft"
+}

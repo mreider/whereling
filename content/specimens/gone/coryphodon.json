@@ -1,0 +1,105 @@
+{
+  "id": "coryphodon",
+  "specimen": "coryphodon",
+  "wing": "gone",
+  "name": "Coryphodon",
+  "scientific": "Coryphodon",
+  "question": "Where has the early mammal Coryphodon been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Coryphodon found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "A few finds were made here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "It lived on Ellesmere Island, when the Arctic was a warm swamp.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "Only a few finds were made here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "It lived close by, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It lived in swamps like a hippo, and pulled up plants with its short tusks.",
+  "fact": {
+    "text": "It weighed about 500 kilograms, but its brain weighed only 90 grams.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Coryphodon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Coryphodon",
+      "url": "https://en.wikipedia.org/wiki/Coryphodon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "coryphodon",
+    "alt": "A heavy skull seen from below, with wide cheek bones",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3aa0a72d9-69c2-46af-aab3-4716fc4fd388"
+  },
+  "review": "draft"
+}

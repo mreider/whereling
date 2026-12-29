@@ -1,0 +1,649 @@
+{
+  "id": "decimal-comma",
+  "specimen": "decimal-comma",
+  "wing": "language",
+  "name": "A comma in numbers",
+  "question": "Where is two and a half written 2,5 and not 2.5?",
+  "tag": "Only the main way counts",
+  "rule": "Countries the source lists as using a comma to separate decimals.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CV",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 4,
+      "why": "Portugal brought it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "It is the official way, though many people use a point.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 4,
+      "why": "France brought it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 4,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 4,
+      "why": "The habit came with a European power or a neighbor.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "Both ways are used there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "Both ways are used there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "Both ways are used there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "Both ways are used there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "Both ways are used there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "Both ways are used there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A price of 1.000 can mean one, or one thousand. It depends on where you stand.",
+  "fact": {
+    "text": "Space scientists have to agree too. World standards allow both the comma and the point.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Decimal separator",
+      "url": "https://en.wikipedia.org/wiki/Decimal_separator",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "decimal-comma",
+    "alt": "A price tag that says 2,50",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "poncho",
+  "specimen": "poncho",
+  "wing": "culture",
+  "name": "Poncho",
+  "question": "Where is the poncho traditional dress?",
+  "tag": "Only the Americas count",
+  "rule": "Countries in the Americas the source names as homes of the poncho.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "why": "Its cousin there is the sarape.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "why": "There it is called ruana.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It keeps out wind and rain high in the hills.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It keeps out wind and rain high in the hills.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "It keeps out wind and rain high in the hills.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "In the far south, cowboys wear it in the rain.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "It is worn there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It is worn there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "It is worn there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It is worn there, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A blanket with a hole for the head. It is over 2,000 years old, and nobody has made it better.",
+  "fact": {
+    "text": "The American army first used ponchos in the 1850s, on the western plains.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Poncho",
+      "url": "https://en.wikipedia.org/wiki/Poncho",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "poncho",
+    "alt": "A striped wool poncho",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

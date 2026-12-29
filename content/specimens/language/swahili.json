@@ -1,0 +1,161 @@
+{
+  "id": "swahili",
+  "specimen": "swahili",
+  "wing": "language",
+  "name": "Swahili",
+  "question": "Where is Swahili spoken as a home or shared language?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source lists as places where Swahili is native or official.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "People along the old trade roads speak it too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "People along the old trade roads speak it too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "People along the old trade roads speak it too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "People along the old trade roads speak it too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 3,
+      "why": "The islanders speak a close cousin of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 4,
+      "why": "People along the old trade roads speak it too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 4,
+      "why": "People along the old trade roads speak it too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "Sultans from Oman once ruled Zanzibar, and families brought the language back.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SS",
+      "why": "It is spoken there by some, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "It is spoken there by some, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "It is spoken there by some, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "It is spoken there by some, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "why": "It is spoken there by some, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It grew up in the port towns of East Africa, where African and Arab traders met. Hakuna matata is Swahili.",
+  "fact": {
+    "text": "The name comes from an Arabic word that means of the coast.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Swahili language",
+      "url": "https://en.wikipedia.org/wiki/Swahili_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "swahili",
+    "alt": "A speech bubble that says \"Habari\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

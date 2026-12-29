@@ -1,0 +1,241 @@
+{
+  "id": "sigillaria",
+  "specimen": "sigillaria",
+  "wing": "gone",
+  "name": "Sigillaria",
+  "scientific": "Sigillaria",
+  "question": "Where has the coal forest tree Sigillaria been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Sigillaria found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It was found in or near the coal fields here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It was found in or near the coal fields here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It was found in or near the coal fields here.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 4,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 4,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 4,
+      "why": "It was found here, far from the big coal forests.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 4,
+      "why": "It was found here, far from the big coal forests.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 4,
+      "why": "Few would guess that this swamp tree was found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "Few would guess that this swamp tree was found here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "The great coal forests grew here too, but our sources do not list a find.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its trunk was probably green. Its leaves looked like grass.",
+  "fact": {
+    "text": "It was no kin to today's trees. Its nearest living relatives are small water plants called quillworts.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sigillaria",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sigillaria",
+      "url": "https://en.wikipedia.org/wiki/Sigillaria",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sigillaria",
+    "alt": "A stone with rows of small, neat leaf marks",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3a4fbf434-5283-4efa-90e8-70cd9b6cc723"
+  },
+  "review": "draft"
+}

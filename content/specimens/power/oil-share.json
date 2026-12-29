@@ -1,0 +1,259 @@
+{
+  "id": "oil-share",
+  "specimen": "oil",
+  "wing": "power",
+  "name": "Oil-powered grids",
+  "question": "Where does oil make at least 80 percent of the electricity?",
+  "tag": "Only 80 percent or more counts",
+  "rule": "Oil or diesel made at least 80 percent of the country's electricity in 2023.",
+  "countries": [
+    {
+      "code": "BS",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 3,
+      "why": "Oil made 100 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 3,
+      "why": "Oil made 100 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 3,
+      "why": "Oil made 100 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "Oil made 98 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 3,
+      "why": "Oil made 98 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "Oil made 96 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 3,
+      "why": "Oil made 95 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 3,
+      "why": "Oil made 94 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "Oil made 94 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 3,
+      "why": "Oil made 91 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "Oil made 89 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 3,
+      "why": "Oil made 87 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 3,
+      "why": "Oil made 87 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "Oil made 86 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Oil made 84 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "Oil made 82 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "Oil made 81 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "Oil made 80 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 4,
+      "why": "Oil made 100 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "Oil made 100 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 4,
+      "why": "Oil made 100 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 4,
+      "why": "Oil made 90 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ST",
+      "level": 4,
+      "why": "Oil made 89 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Small islands often burn diesel because one ship can bring months of fuel. It is one of the dearest ways to make power.",
+  "fact": {
+    "text": "At the 1900 World's Fair in Paris, a diesel engine ran on peanut oil.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Biodiesel",
+      "url": "https://en.wikipedia.org/wiki/Biodiesel",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oil-share",
+    "alt": "A red oil can with dark drops",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

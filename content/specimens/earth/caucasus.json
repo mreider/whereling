@@ -1,0 +1,106 @@
+{
+  "id": "caucasus",
+  "specimen": "caucasus",
+  "wing": "earth",
+  "name": "The Caucasus",
+  "question": "Which countries share the Caucasus Mountains?",
+  "tag": "Greater and Lesser count",
+  "rule": "Countries with part of the Greater or the Lesser Caucasus.",
+  "countries": [
+    {
+      "code": "GE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 2,
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 2,
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "The Lesser Caucasus starts in its northeast.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "The Lesser Caucasus just reaches its north.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "UA",
+      "why": "It is close, but the mountains do not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "It is close, but the mountains do not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "It is close, but the mountains do not reach it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "These mountains run from the Black Sea to the Caspian Sea, where Europe and Asia meet.",
+  "fact": {
+    "text": "Mount Elbrus, the highest peak in Europe, is a sleeping volcano here.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Caucasus Mountains",
+      "url": "https://en.wikipedia.org/wiki/Caucasus_Mountains",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Lesser Caucasus",
+      "url": "https://en.wikipedia.org/wiki/Lesser_Caucasus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "caucasus",
+    "alt": "A drawing of sharp, snowy peaks over green hills with old stone towers",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

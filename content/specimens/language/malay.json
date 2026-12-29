@@ -1,0 +1,128 @@
+{
+  "id": "malay",
+  "specimen": "malay",
+  "wing": "language",
+  "name": "Malay",
+  "question": "Where is Malay, or Indonesian, an official or home language?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source lists as places where Malay is native, official or protected.",
+  "countries": [
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Malay families have lived there for centuries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Malay families have lived there for centuries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 4,
+      "why": "Indonesian is still a working language there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 4,
+      "why": "Soldiers and exiles from Java and the Malay lands settled there under the Dutch.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AU",
+      "why": "A few people speak it there, but the source does not list it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "A few people speak it there, but the source does not list it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "A few people speak it there, but the source does not list it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "A few people speak it there, but the source does not list it as a home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Sailors carried it from island to island. Indonesian and Malaysian are two forms of one language.",
+  "fact": {
+    "text": "The word orangutan is Malay for person of the forest.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Orangutan",
+      "url": "https://en.wikipedia.org/wiki/Orangutan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "malay",
+    "alt": "A speech bubble that says \"Selamat\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

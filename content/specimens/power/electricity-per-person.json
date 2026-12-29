@@ -1,0 +1,143 @@
+{
+  "id": "electricity-per-person",
+  "specimen": "electricity-per-person",
+  "wing": "power",
+  "name": "Power per person",
+  "question": "Who makes the most electricity for each person?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that made the most electricity per person in 2023.",
+  "countries": [
+    {
+      "code": "IS",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "It made 24 megawatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "It made 16 megawatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It made 15 megawatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "It made 14 megawatt hours for each person in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Metal smelters need huge amounts of power, so they move to where it is cheap, such as Iceland.",
+  "fact": {
+    "text": "Making aluminum takes so much power that smelters are often built next to cheap electricity.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Aluminium smelting",
+      "url": "https://en.wikipedia.org/wiki/Aluminium_smelting",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "electricity-per-person",
+    "alt": "Northern lights over dark mountains",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

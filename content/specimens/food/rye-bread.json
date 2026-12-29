@@ -1,0 +1,206 @@
+{
+  "id": "rye-bread",
+  "specimen": "rye",
+  "wing": "food",
+  "name": "Dark rye bread",
+  "question": "Where is rye bread the traditional loaf?",
+  "tag": "Only Europe counts",
+  "rule": "European countries the source names as rye bread lands.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 1,
+      "why": "It was voted the national food in 2017.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "Rye grows where winters are too cold for wheat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "Rye grows where winters are too cold for wheat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "Rye grows where winters are too cold for wheat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "Rye grows where winters are too cold for wheat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Rye grows where winters are too cold for wheat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "Rye grows where winters are too cold for wheat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 4,
+      "why": "Some is baked in the ground, by the heat of hot springs.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "There a dense black loaf comes with pea soup.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 4,
+      "why": "Rye grows where winters are too cold for wheat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "Rye grows where winters are too cold for wheat.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IE",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Rye grows in poor, cold soil. Finns dry the loaves and keep them for months.",
+  "fact": {
+    "text": "In Iceland, one kind of rye bread is nicknamed thunder bread, because eating too much gives you gas.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rye bread",
+      "url": "https://en.wikipedia.org/wiki/Rye_bread",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Rúgbrauð",
+      "url": "https://en.wikipedia.org/wiki/R%C3%BAgbrau%C3%B0",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rye-bread",
+    "alt": "A dark loaf dusted with flour",
+    "credit": "Alan Levine, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/cogdog/3544028525"
+  },
+  "review": "draft"
+}

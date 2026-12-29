@@ -1,0 +1,161 @@
+{
+  "id": "nuclear-share",
+  "specimen": "nuclear",
+  "wing": "power",
+  "name": "Atom-powered grids",
+  "question": "Who gets the biggest share of its electricity from nuclear power?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the largest share of nuclear power in 2023.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Reactors made 62 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Reactors made 45 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Reactors made 40 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Reactors made 40 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "Reactors made 36 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "Reactors made 29 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 4,
+      "why": "Reactors made 28 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 4,
+      "why": "Reactors made 21 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ES",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Several small countries lean on just one or two plants. That is enough to supply a third of the grid.",
+  "fact": {
+    "text": "The clouds above a cooling tower are only water vapor.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Cooling tower",
+      "url": "https://en.wikipedia.org/wiki/Cooling_tower",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nuclear-share",
+    "alt": "Cooling towers with white clouds above them",
+    "credit": "Ben Sutherland, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/bensutherland/4636729434"
+  },
+  "review": "draft"
+}

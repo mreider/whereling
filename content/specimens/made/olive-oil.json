@@ -1,0 +1,108 @@
+{
+  "id": "olive-oil",
+  "specimen": "olive",
+  "wing": "made",
+  "name": "Olive oil",
+  "question": "Who makes the most olive oil?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that make the most olive oil, in the source's latest table.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "It is one of the 10 biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 4,
+      "why": "It is one of the 10 biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "It is one of the 10 biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It is one of the 10 biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Spain often makes as much as all the others together.",
+  "fact": {
+    "text": "Olive oil once burned in the lamps of homes and temples around the Mediterranean.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Olive oil",
+      "url": "https://en.wikipedia.org/wiki/Olive_oil",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "olive-oil",
+    "alt": "Black olives on a branch",
+    "credit": "Gabriele Cantini, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/letorri/5216892099"
+  },
+  "review": "draft"
+}

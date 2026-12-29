@@ -1,0 +1,143 @@
+{
+  "id": "few-holidays",
+  "specimen": "few-holidays",
+  "wing": "people",
+  "name": "Fewest days off",
+  "question": "Where are there the fewest public holidays?",
+  "tag": "Only the bottom 12 count",
+  "rule": "The 12 countries with the fewest public holidays, in the source's latest table. Extra local days are not counted.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It has only about 6 public holidays that all people get.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It has only about 7 public holidays that all people get.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 4,
+      "why": "It has only about 9 public holidays that all people get.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "It has only about 9 public holidays that all people get.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DK",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Dates on a weekend are simply lost in some of these countries. Others move them to Monday.",
+  "fact": {
+    "text": "In Mexico, families build small altars with flowers and food for their dead each November.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by number of public holidays",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_public_holidays",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Day of the Dead",
+      "url": "https://en.wikipedia.org/wiki/Day_of_the_Dead",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "few-holidays",
+    "alt": "A wall calendar",
+    "credit": "Robin Hutton, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/robinhutton/66692993"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,145 @@
+{
+  "id": "hottest-average",
+  "specimen": "hottest-average",
+  "wing": "extremes",
+  "name": "Hottest all year",
+  "question": "Where is it hottest, averaged over the whole year?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the highest average temperature over a year.",
+  "countries": [
+    {
+      "code": "ML",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "The average for the year is 30 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "The average for the year is 29 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 3,
+      "why": "The average for the year is 28 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "The average for the year is 28 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "The average for the year is 28 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 4,
+      "why": "The average for the year is 29 degrees Celsius.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MH",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Deserts have hotter days but cold nights. Places that stay warm all night win this one.",
+  "fact": {
+    "text": "Dallol in Ethiopia may be the hottest lived-in place ever recorded, at about 34 degrees on average.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by average yearly temperature",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Dallol, Ethiopia",
+      "url": "https://en.wikipedia.org/wiki/Dallol,_Ethiopia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hottest-average",
+    "alt": "A person walking on hot red sand",
+    "credit": "Heiter Boness, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/heiterboness/15791269327"
+  },
+  "review": "draft"
+}

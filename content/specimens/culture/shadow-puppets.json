@@ -1,0 +1,168 @@
+{
+  "id": "shadow-puppets",
+  "specimen": "shadow-puppets",
+  "wing": "culture",
+  "name": "Shadow puppets",
+  "question": "Where is shadow puppet theater an old tradition?",
+  "tag": "Modern imports don't count",
+  "rule": "Countries the source names as having an old shadow theater of their own.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "why": "Its heroes are Karagöz and Hacivat, who never stop arguing.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "Some of its puppets are taller than a man.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Leather figures have danced behind a lit cloth there for centuries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Leather figures have danced behind a lit cloth there for centuries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "There Karagiozis is always hungry and always has a plan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "Leather figures have danced behind a lit cloth there for centuries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Leather figures have danced behind a lit cloth there for centuries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "Leather figures have danced behind a lit cloth there for centuries.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "It came there later, as a show.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It came there later, as a show.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It came there later, as a show.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It came there later, as a show.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It came there later, as a show.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It came there later, as a show.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A lamp, a sheet and a voice. On Java, one show lasts all night.",
+  "fact": {
+    "text": "The Javanese puppets, wayang kulit, are cut from the skin of water buffalo.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Shadow play",
+      "url": "https://en.wikipedia.org/wiki/Shadow_play",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Wayang kulit",
+      "url": "https://en.wikipedia.org/wiki/Wayang_kulit",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "shadow-puppets",
+    "alt": "Dark puppet shapes on a lit screen",
+    "credit": "Chadica, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/chadica/2935452458"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "walpurgis",
+  "specimen": "walpurgis",
+  "wing": "culture",
+  "name": "Walpurgis Night",
+  "question": "Where do people light big fires on the last night of April?",
+  "tag": "Only Europe counts",
+  "rule": "European countries the source names as keeping this night.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "why": "Choirs sing for spring beside the fire.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "why": "There people burn a witch made of straw.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "why": "There it is called Vappu. Students wear white caps and drink mead.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "People there chase the winter away.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "People there chase the winter away.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LV",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Old tales say that witches fly to a mountain in Germany that night to dance.",
+  "fact": {
+    "text": "Witches were said to meet on the Brocken, a mountain in Germany.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Walpurgis Night",
+      "url": "https://en.wikipedia.org/wiki/Walpurgis_Night",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "walpurgis",
+    "alt": "A fire in the woods",
+    "credit": "David J, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sebilden/15329747289"
+  },
+  "review": "draft"
+}

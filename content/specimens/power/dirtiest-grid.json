@@ -1,0 +1,146 @@
+{
+  "id": "dirtiest-grid",
+  "specimen": "dirtiest-grid",
+  "wing": "power",
+  "name": "Dirtiest electricity",
+  "question": "Whose electricity gives off the most carbon per unit?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries whose electricity gave off the most carbon dioxide per unit in 2023.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "Each unit gave off 1306 grams of carbon dioxide in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "Each unit gave off 903 grams of carbon dioxide in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "Each unit gave off 854 grams of carbon dioxide in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "Each unit gave off 705 grams of carbon dioxide in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "Each unit gave off 1113 grams of carbon dioxide in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "Each unit gave off 895 grams of carbon dioxide in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 4,
+      "why": "Each unit gave off 750 grams of carbon dioxide in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SA",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CG",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Old gas plants and leaking pipes can make gas as bad for the climate as coal.",
+  "fact": {
+    "text": "Before coal, people knew carbon dioxide as \"wild gas\", a name from the 1600s.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Carbon dioxide",
+      "url": "https://en.wikipedia.org/wiki/Carbon_dioxide",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dirtiest-grid",
+    "alt": "Smoke rising from factory chimneys",
+    "credit": "Michael Caven, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mcaven/3131621474"
+  },
+  "review": "draft"
+}

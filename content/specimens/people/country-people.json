@@ -1,0 +1,159 @@
+{
+  "id": "country-people",
+  "specimen": "country-people",
+  "wing": "people",
+  "name": "Village people",
+  "question": "Where do most people live outside cities?",
+  "tag": "Only the bottom 14 count",
+  "rule": "The 14 countries with the smallest share of people in cities, in the source's latest table.",
+  "countries": [
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 3,
+      "why": "Only 18 percent of its people live in cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "Only 21 percent of its people live in cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "Only 23 percent of its people live in cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "Only 23 percent of its people live in cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 4,
+      "why": "Only 15 percent of its people live in cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 4,
+      "why": "Only 19 percent of its people live in cities.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AG",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Rich Liechtenstein is here too. It has only small towns, with cows between them.",
+  "fact": {
+    "text": "The Hadza of Tanzania still live by hunting and gathering.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by urban population",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_urban_population",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Hadza people",
+      "url": "https://en.wikipedia.org/wiki/Hadza_people",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "country-people",
+    "alt": "A house with a thatched roof",
+    "credit": "Christopher John  SSF, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/friarsbalsam/3357915209"
+  },
+  "review": "draft"
+}

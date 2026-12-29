@@ -1,0 +1,77 @@
+{
+  "id": "watermelons",
+  "specimen": "watermelons",
+  "wing": "made",
+  "name": "Watermelons",
+  "question": "Who grows the most watermelons?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most watermelons, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China grows more than half of the world's watermelons.",
+  "fact": {
+    "text": "Some Japanese farmers grow square watermelons by raising them in boxes.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Watermelon",
+      "url": "https://en.wikipedia.org/wiki/Watermelon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Square watermelon",
+      "url": "https://en.wikipedia.org/wiki/Square_watermelon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "watermelons",
+    "alt": "A whole watermelon and a knife",
+    "credit": "Henrique Yasuda, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/henriquetyds/12854773935/"
+  },
+  "review": "draft"
+}

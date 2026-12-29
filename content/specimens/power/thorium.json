@@ -1,0 +1,128 @@
+{
+  "id": "thorium",
+  "specimen": "thorium",
+  "wing": "power",
+  "name": "Thorium",
+  "question": "Where is the most thorium in the ground?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the most thorium in the ground.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It has one of the largest stores of thorium.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 4,
+      "why": "It has one of the largest stores of thorium.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It has one of the largest stores of thorium.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "It has one of the largest stores of thorium.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Thorium could fuel reactors, though no country runs on it yet. India has plans, because its beaches are full of it.",
+  "fact": {
+    "text": "Thorium is named after Thor, the Norse god of thunder.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by thorium resources",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_thorium_resources",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Thorium",
+      "url": "https://en.wikipedia.org/wiki/Thorium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "thorium",
+    "alt": "Granite, a rock with a little thorium in it",
+    "credit": "ㇹヮィㇳ, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/shirokazan/6284154628"
+  },
+  "review": "draft"
+}

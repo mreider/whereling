@@ -1,0 +1,83 @@
+{
+  "id": "dates",
+  "specimen": "date-palm",
+  "wing": "made",
+  "name": "Dates",
+  "question": "Who grows the most dates?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most dates, in the source's latest table.",
+  "countries": [
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Date palms like their feet in water and their heads in fire, as an Arab saying goes.",
+  "fact": {
+    "text": "A date seed about 2,000 years old, found near the Dead Sea, was planted in 2005 and grew.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Date palm",
+      "url": "https://en.wikipedia.org/wiki/Date_palm",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Judean date palm",
+      "url": "https://en.wikipedia.org/wiki/Judean_date_palm",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dates",
+    "alt": "Brown dried dates",
+    "credit": "Kathy McGraw, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/4blogs/6282206735"
+  },
+  "review": "draft"
+}

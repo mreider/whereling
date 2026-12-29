@@ -1,0 +1,368 @@
+{
+  "id": "monarchs",
+  "specimen": "monarchs",
+  "wing": "people",
+  "name": "Kings and queens",
+  "question": "Which countries have a king, queen or other monarch?",
+  "tag": "Only current monarchs count",
+  "rule": "Countries with a monarch as head of state, in the source's latest list. Britain's king is also king of 14 others.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 4,
+      "why": "It has a monarch.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Malaysia's nine sultans take turns as king, five years each.",
+  "fact": {
+    "text": "Andorra has two princes at once: the president of France and a bishop in Spain.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of current monarchs of sovereign states",
+      "url": "https://en.wikipedia.org/wiki/List_of_current_monarchs_of_sovereign_states",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Co-princes of Andorra",
+      "url": "https://en.wikipedia.org/wiki/Co-princes_of_Andorra",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "monarchs",
+    "alt": "A golden crown with jewels",
+    "credit": "Get Bullish, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/110005915@N06/11230669786"
+  },
+  "review": "draft"
+}

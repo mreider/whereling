@@ -1,0 +1,126 @@
+{
+  "id": "coal-producers",
+  "specimen": "coal-producers",
+  "wing": "power",
+  "name": "Coal diggers",
+  "question": "Who digs the most coal?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that dug the most coal in 2024.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 4,
+      "why": "It dug about 83 million tonnes in 2024.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 4,
+      "why": "It dug about 79 million tonnes in 2024.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China digs about half of all the coal in the world.",
+  "fact": {
+    "text": "Canaries were kept in coal mines to warn of poison gas. If the bird fell, the miners ran.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by coal production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_coal_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Domestic canary",
+      "url": "https://en.wikipedia.org/wiki/Domestic_canary",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "coal-producers",
+    "alt": "A mine tunnel held up by wood",
+    "credit": "Les Chatfield, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/elsie/20408781709"
+  },
+  "review": "draft"
+}

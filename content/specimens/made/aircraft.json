@@ -1,0 +1,136 @@
+{
+  "id": "aircraft",
+  "specimen": "aircraft",
+  "wing": "made",
+  "name": "Aircraft and rockets",
+  "question": "Who sells the most aircraft and spacecraft abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling aircraft and spacecraft, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "It sold 1.9 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "It sold 1.5 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 4,
+      "why": "It sold 4.7 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "It sold 1.4 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SA",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Brazil's Embraer is the third largest maker of passenger jets. Ireland rents planes to half the world.",
+  "fact": {
+    "text": "Parts of Airbus jets fly to the factory inside a whale-shaped plane called the Beluga.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by aircraft and spacecraft exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_aircraft_and_spacecraft_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Airbus Beluga",
+      "url": "https://en.wikipedia.org/wiki/Airbus_Beluga",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "aircraft",
+    "alt": "Two new airliners in the air",
+    "credit": "pinboke_planet, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/pinboke/6877462314"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,256 @@
+{
+  "id": "horse-meat",
+  "specimen": "horse-meat",
+  "wing": "food",
+  "name": "Horse meat",
+  "question": "Where is horse meat a normal food?",
+  "tag": "Rare treats don't count",
+  "rule": "Countries the source names as places where horse meat is eaten or produced in number.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "Horses outnumber people in some valleys, and some are kept for meat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "There it is served raw and cold, and called sakura, for cherry blossom.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "Shops and restaurants there sell it openly.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "There horse steak and even horse burgers are common.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Shops and restaurants there sell it openly.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "Shops and restaurants there sell it openly.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 4,
+      "why": "There horse is eaten in stews and from the earth oven.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "Shops and restaurants there sell it openly.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "Shops and restaurants there sell it openly.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "It raises and sells much of it, but few people there eat it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "Shops and restaurants there sell it openly.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ES",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "Some is eaten there, but not much.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In some lands it is a treat, and in others unthinkable. A pope banned it in the year 732.",
+  "fact": {
+    "text": "In 732, Pope Gregory the Third called for an end to eating horses.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Horse meat",
+      "url": "https://en.wikipedia.org/wiki/Horse_meat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "horse-meat",
+    "alt": "A brown horse with a pale mane",
+    "credit": "isamiga76, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/33852840@N06/3707787778"
+  },
+  "review": "draft"
+}

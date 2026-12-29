@@ -1,0 +1,160 @@
+{
+  "id": "growing-fast",
+  "specimen": "growing-fast",
+  "wing": "people",
+  "name": "Growing fast",
+  "question": "Where is the number of people growing fastest?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries where the number of people grows fastest, in the source's latest table.",
+  "countries": [
+    {
+      "code": "NE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 3,
+      "why": "It grew by 4.7 percent in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "It grew by 3.3 percent in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "It grew by 2.9 percent in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "It grew by 2.8 percent in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It grew by 2.8 percent in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "It grew by 3.4 percent in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 4,
+      "why": "It grew by 2.8 percent in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CM",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Syria is on the list because millions of people are going home after a long war.",
+  "fact": {
+    "text": "At 3 percent a year, a population doubles in about 23 years.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by population growth rate",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_population_growth_rate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Rule of 72",
+      "url": "https://en.wikipedia.org/wiki/Rule_of_72",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "growing-fast",
+    "alt": "A busy market street",
+    "credit": "Ben Sutherland, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/bensutherland/70577182"
+  },
+  "review": "draft"
+}

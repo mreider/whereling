@@ -1,0 +1,234 @@
+{
+  "id": "low-towns",
+  "specimen": "low-towns",
+  "wing": "extremes",
+  "name": "No tall buildings",
+  "question": "Where is the tallest building under 40 meters?",
+  "tag": "Only under 40 meters counts",
+  "rule": "Countries where the tallest building is less than 40 meters, about ten floors.",
+  "countries": [
+    {
+      "code": "TV",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 3,
+      "why": "Its tallest building is only 15 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "Its tallest building is only 15 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 3,
+      "why": "Its tallest building is only 17 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 3,
+      "why": "Its tallest building is only 23 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "Its tallest building is only 25 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 3,
+      "why": "Its tallest building is only 26 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 3,
+      "why": "Its tallest building is only 26 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 3,
+      "why": "Its tallest building is only 30 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 3,
+      "why": "Its tallest building is only 31 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "Its tallest building is only 39 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 3,
+      "why": "Its tallest building is only 39 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "Its tallest building is only 39 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 3,
+      "why": "Its tallest building is only 39 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 3,
+      "why": "Its tallest building is only 39 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "Its tallest building is only 40 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ST",
+      "level": 4,
+      "why": "Its tallest building is only 21 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "Its tallest building is only 30 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KM",
+      "level": 4,
+      "why": "Its tallest building is only 36 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 4,
+      "why": "Its tallest building is only 39 meters.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Storms, quakes and small towns keep buildings low.",
+  "fact": {
+    "text": "Tuvalu may be the first country to vanish under the sea. Its highest point is under 5 meters.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of tallest buildings by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Tuvalu",
+      "url": "https://en.wikipedia.org/wiki/Tuvalu",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "low-towns",
+    "alt": "A tiny sandy island with palm trees",
+    "credit": "yepitropoulos, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/61817230@N03/11203483123"
+  },
+  "review": "draft"
+}

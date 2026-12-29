@@ -1,0 +1,354 @@
+{
+  "id": "cave-hyena",
+  "specimen": "cave-hyena",
+  "wing": "gone",
+  "name": "Cave hyena",
+  "scientific": "Crocuta spelaea",
+  "question": "Where did the cave hyena live?",
+  "tag": "Living hyenas don't count",
+  "rule": "Countries where bones of the cave hyenas of Europe and Asia have been found, or where our sources say they lived.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It lived on the plains of Central Asia.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "It lived on the plains of Central Asia.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "It lived on the plains of Central Asia.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "It lived in the Caucasus.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 3,
+      "why": "It lived this far east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 4,
+      "why": "It lived even here, in the warm south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 4,
+      "why": "It lived even here, in the warm south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "It lived even here, in the warm south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 4,
+      "why": "It lived here when the island was joined to China.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IL",
+      "why": "Hyenas lived here in the Ice Age, but not everyone counts them as cave hyenas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "Hyenas lived here in the Ice Age, but not everyone counts them as cave hyenas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "Hyenas lived here in the Ice Age, but not everyone counts them as cave hyenas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "One find is on record, but those in Africa were spotted hyenas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It lived in this part of the world, but our sources name no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It hunted wild horses and bison, and shared Europe with Neanderthals and people like us.",
+  "fact": {
+    "text": "It did not always live in caves. Some of its dens were out in the open.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Crocuta%20crocuta%20spelaea",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cave hyena",
+      "url": "https://en.wikipedia.org/wiki/Cave_hyena",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cave-hyena",
+    "alt": "An old drawing of a large hyena skull with strong teeth",
+    "credit": "Diedrich",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/5445638"
+  },
+  "review": "draft"
+}

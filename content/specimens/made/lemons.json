@@ -1,0 +1,84 @@
+{
+  "id": "lemons",
+  "specimen": "lemons",
+  "wing": "made",
+  "name": "Lemons and limes",
+  "question": "Who grows the most lemons and limes?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most lemons and limes, in the source's latest table.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Argentina presses most of its lemons for juice and oil.",
+  "fact": {
+    "text": "In 1747 James Lind showed that lemons and oranges cure scurvy, a disease of sailors.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lemon",
+      "url": "https://en.wikipedia.org/wiki/Lemon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: James Lind",
+      "url": "https://en.wikipedia.org/wiki/James_Lind",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lemons",
+    "alt": "Yellow lemons",
+    "credit": "Ray Bouknight, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/raybouk/8107577740"
+  },
+  "review": "draft"
+}

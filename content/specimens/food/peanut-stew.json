@@ -1,0 +1,153 @@
+{
+  "id": "peanut-stew",
+  "specimen": "wild-peanuts",
+  "wing": "food",
+  "name": "Peanut stew",
+  "question": "Where is stew with a peanut sauce a tradition?",
+  "tag": "Only West Africa counts",
+  "rule": "Countries the source names as homes of maafe or peanut stew.",
+  "countries": [
+    {
+      "code": "SN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "why": "The Mandinka people of Mali may have made it first.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "A thick peanut sauce goes over the rice there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "A thick peanut sauce goes over the rice there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 4,
+      "why": "A thick peanut sauce goes over the rice there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "A thick peanut sauce goes over the rice there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 4,
+      "why": "A thick peanut sauce goes over the rice there too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GN",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Peanuts came from South America with the Portuguese. West Africa took to them at once.",
+  "fact": {
+    "text": "In Mali it has another name, tigadèguèna, and comes with a soft millet porridge.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Maafe",
+      "url": "https://en.wikipedia.org/wiki/Maafe",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "peanut-stew",
+    "alt": "A pile of peanuts",
+    "credit": "Peter Zoon, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/peterzen/7661797436/"
+  },
+  "review": "draft"
+}

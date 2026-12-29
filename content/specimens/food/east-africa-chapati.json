@@ -1,0 +1,167 @@
+{
+  "id": "east-africa-chapati",
+  "specimen": "east-africa-chapati",
+  "wing": "food",
+  "name": "Chapati",
+  "question": "Where is chapati an everyday bread?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as places where chapati is an everyday bread.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "why": "It is a treat for guests and holidays.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "Rolled around an egg, it is a street snack called a Rolex.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Indian traders took it there long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "Indian traders took it there long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 4,
+      "why": "There it is called roshi, and comes with tuna at breakfast.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "Indian traders took it there long ago.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NP",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Flour, water, and hands. The word comes from slapping the dough flat between the palms.",
+  "fact": {
+    "text": "The name comes from a Hindi word for a slap, because of how the dough is made flat.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Chapati",
+      "url": "https://en.wikipedia.org/wiki/Chapati",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "east-africa-chapati",
+    "alt": "Round flatbreads with small bowls",
+    "credit": "sahua d, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sahua/4545415107"
+  },
+  "review": "draft"
+}

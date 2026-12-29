@@ -1,0 +1,138 @@
+{
+  "id": "yurt",
+  "specimen": "yurt",
+  "wing": "culture",
+  "name": "Yurts",
+  "question": "Where are yurts traditional homes?",
+  "tag": "Camping yurts don't count",
+  "rule": "Countries the source names as old homes of the yurt.",
+  "countries": [
+    {
+      "code": "MN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 2,
+      "why": "The wooden ring from the top of the tent is on its flag.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "Herders there move with their animals.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It has a carpet for every wall.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Mongols and Kazakhs live in them in the north and west.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Herders there move with their animals.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "They were known there once, or are holiday homes now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "They were known there once, or are holiday homes now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "They were known there once, or are holiday homes now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "They were known there once, or are holiday homes now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "They were known there once, or are holiday homes now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "They were known there once, or are holiday homes now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "They were known there once, or are holiday homes now.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Felt, sticks and rope. A family can put one up in an hour or two.",
+  "fact": {
+    "text": "The top ring of the yurt is on the flag of Kyrgyzstan.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Yurt",
+      "url": "https://en.wikipedia.org/wiki/Yurt",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "yurt",
+    "alt": "A round tent on an empty plain",
+    "credit": "Revolution_Ferg, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/11795120@N06/4084887953"
+  },
+  "review": "draft"
+}

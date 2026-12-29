@@ -1,0 +1,153 @@
+{
+  "id": "cherries",
+  "specimen": "cherries",
+  "wing": "made",
+  "name": "Cherries",
+  "question": "Who grows the most cherries?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most cherries, sweet and sour together, in the source's latest table.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "It is one of the top growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SY",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Chile picks its cherries in December and ships them to China for New Year presents.",
+  "fact": {
+    "text": "Japan gave Washington, D.C., 3,020 cherry trees in 1912.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by cherry production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_cherry_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: National Cherry Blossom Festival",
+      "url": "https://en.wikipedia.org/wiki/National_Cherry_Blossom_Festival",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cherries",
+    "alt": "Dark red cherries",
+    "credit": "Brad Greenlee, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/bgreenlee/932101821"
+  },
+  "review": "draft"
+}

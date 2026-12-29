@@ -1,0 +1,615 @@
+{
+  "id": "meteor-craters",
+  "specimen": "meteor-craters",
+  "wing": "earth",
+  "name": "Meteorite craters",
+  "question": "Which countries have a crater made by a rock from space?",
+  "tag": "Only proven ones count",
+  "rule": "Countries with a proven crater, named in our source. Old, worn, and buried ones count too.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It has more than one, or a famous one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "It has more than one, or a famous one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It has more than one, or a famous one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "It has more than one, or a famous one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "It has one or more, but most are hard to see.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "It has one or more, but most are hard to see.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "It has one or more, but most are hard to see.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "It has one or more, but most are hard to see.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "It has one or more, but most are hard to see.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It has one or more.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "It has one or more.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "It has one or more.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It has one or more.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "One here holds a round lake.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "It has one or more in the desert.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "It has one or more in the desert.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "It has one or more in the desert.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "It has one or more in the desert.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "One lies under the ice of Greenland.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 4,
+      "why": "It has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 4,
+      "why": "It has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 4,
+      "why": "It has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "It has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 4,
+      "why": "Few would guess that it has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 4,
+      "why": "Few would guess that it has one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "Few would guess that it has one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BE",
+      "why": "Our source names only small glass beads, and no crater.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "Our source does not name a proven one here, but its list is not whole.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The one in Mexico is linked to the end of the dinosaurs.",
+  "fact": {
+    "text": "Craters are rare on Earth. Wind, water and moving land wipe them away.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of impact structures on Earth",
+      "url": "https://en.wikipedia.org/wiki/List_of_impact_structures_on_Earth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Impact crater",
+      "url": "https://en.wikipedia.org/wiki/Impact_crater",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "meteor-craters",
+    "alt": "A drawing of a huge, round hole in dry land",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

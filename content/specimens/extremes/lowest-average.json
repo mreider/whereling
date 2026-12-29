@@ -1,0 +1,159 @@
+{
+  "id": "lowest-average",
+  "specimen": "lowest-average",
+  "wing": "extremes",
+  "name": "Lowest on average",
+  "question": "Which countries are lowest, averaged over all their land?",
+  "tag": "Only the bottom 14 count",
+  "rule": "The countries with the lowest land, averaged over the whole country.",
+  "countries": [
+    {
+      "code": "MV",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Its land is only 34 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "Its land is only 83 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 4,
+      "why": "Its land is only 34 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 4,
+      "why": "Its land is only 61 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 4,
+      "why": "Its land is only 69 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "Its land is only 70 meters above the sea on average.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LV",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Coral islands are only as high as the waves can pile up sand.",
+  "fact": {
+    "text": "No natural ground in the Maldives is higher than about 2.4 meters.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by average elevation",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_average_elevation",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Maldives",
+      "url": "https://en.wikipedia.org/wiki/Maldives",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lowest-average",
+    "alt": "A flat coral island seen from the air",
+    "credit": "USFWSmidwest, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/usfwsmidwest/7071158397"
+  },
+  "review": "draft"
+}

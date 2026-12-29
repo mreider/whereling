@@ -1,0 +1,199 @@
+{
+  "id": "megantereon",
+  "specimen": "megantereon",
+  "wing": "gone",
+  "name": "Megantereon",
+  "scientific": "Megantereon",
+  "question": "Where has the saber-toothed cat Megantereon been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Megantereon found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "It lived here next to early humans.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Only a few finds were made here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Only a few finds were made here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Only a few finds were made here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 4,
+      "why": "One tooth or bone here could be 7 million years old.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "It was found in the mountains of Central Asia.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "It was found on the island of Java.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "Finds from Florida may be another cat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "A tooth from here turned out to be from another cat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It hid, jumped, and drove its long teeth into the neck of its prey.",
+  "fact": {
+    "text": "It was about as big as a jaguar. The famous Smilodon may have come from it.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megantereon",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Megantereon",
+      "url": "https://en.wikipedia.org/wiki/Megantereon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "megantereon",
+    "alt": "A cat skull with two very long teeth",
+    "credit": "The Trustees of the Natural History Museum, London",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/1919878541"
+  },
+  "review": "draft"
+}

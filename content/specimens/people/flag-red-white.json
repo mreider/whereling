@@ -1,0 +1,176 @@
+{
+  "id": "flag-red-white",
+  "specimen": "flag-red-white",
+  "wing": "people",
+  "name": "Only red and white",
+  "question": "Whose flag has only red and white?",
+  "tag": "Only those two colors count",
+  "rule": "Countries whose national flag has only red and white.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Its flag has only red and white.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Its flag has only red and white.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "Its flag has only red and white.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 3,
+      "why": "Its flag has only red and white.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "Its flag has only red and white.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "Its flag has only red and white.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 4,
+      "why": "Its flag has only red and white.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 4,
+      "why": "Its flag has only red and white.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 4,
+      "why": "The red is very dark, like wine.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "QA",
+      "why": "Its dark color is a maroon, almost purple.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "why": "The cross in its corner is gray, with a thin red edge.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Monaco and Indonesia have the same flag. Only the shape is a little different.",
+  "fact": {
+    "text": "Chad's flag is almost the same as Romania's. In 2004 Chad asked the United Nations to look into it.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of national flags of sovereign states",
+      "url": "https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Flag of Chad",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Chad",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "flag-red-white",
+    "alt": "A flag with red and white bands",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

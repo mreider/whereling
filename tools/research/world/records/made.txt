@@ -1,0 +1,850 @@
+# apples | Apples | Who grows the most apples? | Only the top 14 count
+= T("~apple production",[0,1,2],2,14)
+L 1=CN US 2=TR PL ZA 3=IR CL UA 4=UZ
+w It grew {m:.1f} million tonnes.
+r The 14 countries that grow the most apples, in the source's latest table.
+s Every apple you eat came from a cutting. An apple grown from seed tastes nothing like its parent.
+f Farm apples go back to a wild tree that still grows in the mountains of Kazakhstan. | Malus sieversii | Kazakhstan
+p Apple | Red apples on a branch
+# apricots | Apricots | Who grows the most apricots? | Only the top 14 count
+= T("~apricot production",[0,1],2,14)
+L 1=TR 2=UZ IR GR AF 3=DZ PK AM 4=JP
+w It grew {k:.0f} tonnes.
+r The 14 countries that grow the most apricots, in the source's latest table.
+s Most dried apricots in the world come from one part of Turkey, around the city of Malatya.
+f The scientific name of the apricot means "Armenian plum". | Apricot | armeniaca
+p Apricot | Ripe apricots
+# artichokes | Artichokes | Who grows the most artichokes? | Only the top 14 count
+= T("~artichoke production",0,1,14)
+L 1=IT 2=EG ES FR 3=MA TN CL TR 4=PE IR DZ
+w It is one of the top growers.
+r The 14 countries that grow the most artichokes, in the source's latest table.
+s An artichoke is a thistle bud, picked before it opens.
+f If you leave an artichoke on the plant, it opens into a big purple flower. | Artichoke | bloom
+p Artichoke | A green artichoke
+# avocados | Avocados | Who grows the most avocados? | Only the top 14 count
+= T("~avocado production",0,1,14)
+L 1=MX 2=CO PE DO CL KE ID IL 4=HT VN ET VE CN
+w It is one of the top growers.
+r The 14 countries that grow the most avocados, in the source's latest table.
+s Most are eaten at home. Indonesia grows a huge crop, and likes it in a sweet drink with chocolate.
+f Every Hass avocado tree goes back to one tree planted by Rudolph Hass in California. | Hass avocado | mother tree|single
+p Avocado | A cut avocado with its stone
+# barley | Barley | Who grows the most barley? | Only the top 14 count
+= T("~barley production",[0,1],2,14)
+L 1=RU DE 2=UA DK 3=TR AR KZ 4=IR
+w It grew {m:.0f} million tonnes.
+r The 14 countries that grow the most barley, in the source's latest table.
+s Barley grows where wheat gives up: in cold, dry and salty ground. Most of it feeds animals.
+f In Tibet, roasted barley flour called tsampa is a daily food. | Tsampa | barley
+p Barley | Ears of golden barley
+# cherries | Cherries | Who grows the most cherries? | Only the top 14 count
+= T("~cherry production",0,1,14)
+L 1=TR US 2=CL PL IT ES GR 3=UA IR HU RO RU 4=UZ RS
+w It is one of the top growers.
+r The 14 countries that grow the most cherries, sweet and sour together, in the source's latest table.
+s Chile picks its cherries in December and ships them to China for New Year presents.
+f Japan gave Washington, D.C., 3,020 cherry trees in 1912. | National Cherry Blossom Festival | 3,020 ++ 1912
+p Cherry | Dark red cherries
+# coconuts | Coconuts | Who grows the most coconuts? | Only the top 14 count
+= T("~coconut production",0,1,14)
+L 1=ID PH 2=LK TH VN 3=PG MY MX 4=MM GH TZ DO
+w It is one of the top growers.
+r The 14 countries that grow the most coconuts, in the source's latest table.
+s One tree can drop 75 nuts a year, on good soil.
+f Wild coconuts float well, so the sea carried them from island to island. | Coconut | buoyant
+p Coconut | A coconut split in half
+# coffee-top | Coffee | Who grows the most coffee? | Only the top 14 count
+= T("~coffee production",0,1,14)
+L 1=BR CO 2=VN ET ID IN MX 3=HN PE UG GT 4=CF GN LA
+w It is one of the top growers.
+r The 14 countries that grow the most coffee, in the source's latest table.
+s Vietnam went from almost no coffee to second place in about 20 years.
+f Coffee "beans" are the seeds of a small red fruit called a cherry. | Coffee bean | cherry
+p Coffee bean;Coffee production | Red coffee cherries on a branch
+# corn | Corn | Who grows the most corn? | Only the top 14 count
+= T("~corn production",0,1,14)
+L 1=US BR 2=AR UA ID ZA 3=NG RU 4=ET
+w It is one of the top growers.
+r The 14 countries that grow the most corn, in the source's latest table.
+s Most of it feeds pigs, cows and cars. Only a little is the kind you eat off the cob.
+f One ear of corn has about 800 kernels in 16 rows. | Corn kernel | 800 kernels in 16 rows
+p Maize | Yellow ears of corn
+# cucumbers | Cucumbers | Who grows the most cucumbers? | Only the top 14 count
+= T("~cucumber production",[0,1],2,14)
+L 1=CN TR 2=UA PL EG IR ID 3=RU MX 4=UZ KZ JP
+w It grew {k:.0f} tonnes.
+r The 14 countries that grow the most cucumbers, in the source's latest table.
+s China grows about four of every five.
+f A cucumber is about 95 percent water. | Cucumber | 95%
+p Cucumber | Green cucumbers
+# eggplants | Eggplants | Who grows the most eggplants? | Only the top 14 count
+= T("~eggplant production",0,1,14)
+L 1=IN TR 2=EG IR IT JP ES 3=ID BD PH 4=UZ IQ DZ
+w It is one of the top growers.
+r The 14 countries that grow the most eggplants, in the source's latest table.
+s Early kinds were small and white, just like eggs. That is where the name comes from.
+f An eggplant is a berry, and it is in the same family as the potato. | Eggplant | berry
+p Eggplant | Shiny purple eggplants
+# garlic | Garlic | Who grows the most garlic? | Only the top 14 count
+= T("~garlic production",[0,1],2,14)
+L 1=CN IN 2=KR EG ES UA 3=BD AR 4=ET UZ MM DZ
+w It grew {k:.0f} tonnes.
+r The 14 countries that grow the most garlic, in the source's latest table.
+s South Korea eats more garlic for each person than almost anywhere.
+f Garlic was found in the tomb of Tutankhamun. | Garlic | Tutankhamun
+p Garlic | Bulbs of garlic
+# grapes | Grapes | Who grows the most grapes? | Only the top 14 count
+= T("~grape production",[0,1],2,14)
+L 1=IT FR ES 2=TR CL ZA AR 3=CN IN EG IR BR 4=UZ
+w It grew {m:.1f} million tonnes.
+r The 14 countries that grow the most grapes, in the source's latest table.
+s Not all grapes become wine. India, Egypt and Uzbekistan mostly eat them fresh or dried.
+f Ancient Romans had a god of wine, Bacchus. The Greeks called him Dionysus. | Dionysus | Bacchus
+p Grape | A bunch of purple grapes
+# papayas | Papayas | Who grows the most papayas? | Only the top 14 count
+= T("~papaya production",[0,1],2,14)
+L 1=IN MX 2=BR DO ID TH PH 3=NG PE VE 4=CD TW BD CN
+w It grew {k:.0f} tonnes.
+r The 14 countries that grow the most papayas, in the source's latest table.
+s Unripe papaya makes meat tender. Its juice breaks down tough fibers.
+f A virus halved papaya farming in Hawaii, until a kind that resists it was planted in 1998. | Papaya ringspot virus | 1998 ++ halved
+p Papaya | A cut papaya full of black seeds
+# pears | Pears | Who grows the most pears? | Only the top 14 count
+= T("~pear production",0,1,14)
+L 1=CN US 2=IT AR ZA BE NL ES 3=TR KR CL JP IN 4=BY
+w It is one of the top growers.
+r The 14 countries that grow the most pears, in the source's latest table.
+s Belgium and the Netherlands are small, but their pears fill shops all over Europe.
+f There are about 3,000 known kinds of pear. | Pear | 3,?000
+p Pear | Green pears on a table
+# pineapples | Pineapples | Who grows the most pineapples? | Only the top 14 count
+= T("~pineapple production",[0,1],2,14)
+L 1=CR PH 2=ID BR TH 3=NG CN IN MX CO VN 4=AO GH PE
+w It grew {m:.1f} million tonnes.
+r The 14 countries that grow the most pineapples, in the source's latest table.
+s Costa Rica sells more pineapples abroad than any other country.
+f In the 1700s a pineapple was so dear in Europe that people showed the same one at party after party. | Pineapple | party|parties|display
+p Pineapple | A ripe pineapple
+# plums | Plums | Who grows the most plums? | Only the top 14 count
+= T("~plum production",[0,1],2,14)
+L 1=CN US 2=RO CL TR IT ES UA 3=RS IR RU 4=BA MA UZ
+w It grew {k:.0f} tonnes.
+r The 14 countries that grow the most plums, in the source's latest table.
+s Serbia's national drink, slivovitz, is made from plums.
+f Slivovitz, a plum brandy, is made in much of central and eastern Europe. | Slivovitz | plum
+p Plum | Purple plums on a tree
+# potatoes | Potatoes | Who grows the most potatoes? | Only the top 14 count
+= T("~potato production",0,1,14)
+L 1=US RU DE 2=CN IN UA PL NL PE FR 3=CA 4=BD PK EG
+w It is one of the top growers.
+r The 14 countries that grow the most potatoes, in the source's latest table.
+s Bangladesh grows more than Peru, where the potato comes from.
+f People in the Andes began to farm potatoes over 7,000 years ago. | Potato | 7,000
+p Potato | Potatoes in many colors
+# rice-top | Rice | Who grows the most rice? | Only the top 14 count
+= T("~rice production",0,2,14)
+L 1=CN IN 2=ID VN TH JP PH BD 3=MM KH PK 4=BR NG US
+w It grew {m:.0f} million tonnes.
+r The 14 countries that grow the most rice, in the source's latest table.
+s Not all rice grows in Asia. Brazil and Nigeria both make the top 14.
+f Rice terraces in the Philippines have been farmed for hundreds of years on steep mountains. | Banaue Rice Terraces | terraces
+p Banaue Rice Terraces;Paddy field | Green rice terraces
+# soybeans | Soybeans | Who grows the most soybeans? | Only the top 14 count
+= T("~soybean production",0,1,14)
+L 1=US BR CN 2=AR IN PY 3=CA BO UA RU 4=ZA NG IT UY
+w It is one of the top growers.
+r The 14 countries that grow the most soybeans, in the source's latest table.
+s Soy comes from China, but the Americas now grow most of it.
+f Henry Ford had a car with plastic body panels shown in 1941. It was said to be made with soybeans. | Soybean car | 1941
+p Soybean | Dry soybeans in a bowl
+# tomatoes | Tomatoes | Who grows the most tomatoes? | Only the top 14 count
+= T("~tomato production",[0,1],2,14)
+L 1=IT ES 2=CN TR US MX EG 3=IN IR BR RU 4=NG UZ DZ
+w It grew {m:.1f} million tonnes.
+r The 14 countries that grow the most tomatoes, in the source's latest table.
+s Italy is famous for tomatoes, but China grows ten times as many.
+f In 1893 the top court in the United States ruled that a tomato is a vegetable, for taxes. | Nix v. Hedden | 1893
+p Tomato | Ripe tomatoes on the vine
+# wheat-top | Wheat | Who grows the most wheat? | Only the top 14 count
+= T("~wheat production",0,1,14)
+L 1=RU US CN 2=UA CA AU FR IN 3=AR KZ TR DE 4=PK
+w It is one of the top growers.
+r The 14 countries that grow the most wheat, in the source's latest table.
+s Norman Borlaug bred short, strong wheat that no longer fell over. It fed hundreds of millions more people.
+f Norman Borlaug won the Nobel Peace Prize in 1970 for his work on wheat. | Norman Borlaug | 1970
+p Wheat | A field of ripe wheat
+# wheat-export | Wheat for the world | Who sells the most wheat abroad? | Only the top 10 count
+= T("~wheat exports",3,1,10)
+L 1=RU US 2=UA CA AU FR 3=KZ PL DE 4=RO
+w It sold {m:.1f} million tonnes abroad.
+r The 10 countries that sell the most wheat abroad, in the source's latest table.
+s China and India grow the most, but eat nearly all of it at home.
+f The ancient Egyptians stored grain in good years, for the bad years ahead. | Granary | years of plenty
+p Granary;Grain elevator | Tall grain towers by a railway
+# rice-export | Rice for the world | Who sells the most rice abroad? | Only the top 10 count
+= T("~wheat exports",2,1,10)
+L 1=IN TH VN 2=PK KH US 3=MM CN 4=BR UY
+w It sold {m:.1f} million tonnes abroad.
+r The 10 countries that sell the most rice abroad, in the source's latest table.
+s Uruguay has more cows than people, and is also a big seller of rice.
+f The name basmati goes back to a Sanskrit word for fragrance. | Basmati | meaning fragrance
+p Rice | Grains of white rice
+# corn-export | Corn for the world | Who sells the most corn abroad? | Only the top 10 count
+= T("~wheat exports",1,1,10)
+L 1=US BR 2=AR UA FR 3=RO ZA PL IN 4=PY
+w It is one of the top sellers.
+r The 10 countries that sell the most corn abroad, in the source's latest table.
+s Farmers in Brazil can plant two crops a year in the same field, soy first and then corn.
+f Each strand of silk on an ear of corn leads to one kernel. | Corn silk | kernel
+p Corn silk;Maize | Corn in the husk with silky threads
+# tea-top | Tea | Who grows the most tea? | Only the top 10 count
+= M("Tea",0)
+L 1=CN IN 2=LK KE 3=TR VN ID BD 4=AR UG
+w It is one of the 10 biggest growers.
+r The 10 countries that grow the most tea, in the source's latest table.
+s Argentina grows a lot of tea but drinks yerba mate. Most of its tea goes into American iced tea.
+f Tea bags were first sold in the early 1900s. | Tea bag | 190\d
+p Tea | A tea garden on green hills
+# cocoa-top | Cocoa | Who grows the most cocoa? | Only the top 7 count
+= M("Cocoa bean",0)
+L 1=CI GH 2=EC BR NG 3=ID CM
+w It is one of the biggest growers.
+r The 7 countries that grow the most cocoa, in the source's latest table.
+s Many of the farmers who grow it rarely taste chocolate. It melts in the heat.
+f The Aztecs used cocoa beans as money. | Cocoa bean | currency|money
+p Cocoa bean | Cocoa pods cut open
+# hazelnuts | Hazelnuts | Who grows the most hazelnuts? | Only the top 6 count
+= M("Hazelnut",0)
+L 1=TR IT 2=US 3=AZ GE 4=CL
+w It is one of the biggest growers.
+r The 6 countries that grow the most hazelnuts, in the source's latest table.
+s Chile planted millions of trees so that chocolate spread makers have fresh nuts all year.
+f Turkey grows more than half of the world's hazelnuts. | Hazelnut | Turkey|Türkiye
+p Hazelnut | Hazelnuts in their shells
+# pistachio-top | Pistachios | Who grows the most pistachios? | Only the top 5 count
+= M("Pistachio",0)
+L 1=IR US 2=TR 3=SY 4=CN
+w It is one of the biggest growers.
+r The 5 countries that grow the most pistachios, in the source's latest table.
+s The United States grew almost none until the 1970s. Now it is first.
+f A heap of pistachios can heat up and catch fire by itself. | Pistachio | self-heating|combust
+p Pistachio | Pistachios in split shells
+# almonds | Almonds | Who grows the most almonds? | Only the top 5 count
+= M("Almond",0)
+L 1=US ES 2=AU 3=MA TR
+w It is one of the biggest growers.
+r The 5 countries that grow the most almonds, in the source's latest table.
+s Every February, trucks bring over a million beehives to California to pollinate the almond trees.
+f Wild bitter almonds are poisonous. Farmers long ago picked trees with sweet ones. | Almond | cyanide
+p Almond | Pink almond blossom
+# figs | Figs | Who grows the most figs? | Only the top 10 count
+= T("Fig",0,1,10)
+L 1=TR 2=EG MA ES 3=DZ IR US 4=AF SA SY
+w It is one of the 10 biggest growers.
+r The 10 countries that grow the most figs, in the source's latest table.
+s A fig is not really one fruit. It is a bag of tiny flowers turned inside out.
+f Many figs need a tiny wasp that crawls inside to pollinate the flowers. | Fig wasp | pollinat
+p Fig;Common fig | A ripe fig cut open
+# kiwifruit | Kiwi fruit | Who grows the most kiwi fruit? | Only the top 6 count
+= M("Kiwifruit",0)
+L 1=NZ 2=CN IT 3=GR CL 4=IR
+w It is one of the biggest growers.
+r The 6 countries that grow the most kiwi fruit, in the source's latest table.
+s It comes from China. New Zealand gave it a new name in 1959, after its bird.
+f In China, one name for it means macaque peach, because monkeys like it. | Kiwifruit | macaque
+p Kiwifruit | Sliced green kiwi fruit
+# bananas | Bananas | Who grows the most bananas? | Only the top 10 count
+= T("Banana",0,1,10)
+L 1=EC 2=IN PH BR 3=CN ID 4=AO TZ GT NG
+w It is one of the 10 biggest growers.
+r The 10 countries that grow the most bananas, without plantains, in the source's latest table.
+s India grows the most and eats nearly all of them. Ecuador sells the most abroad.
+f Bananas are slightly radioactive, because they hold potassium. The amount is far too small to hurt. | Banana equivalent dose | potassium
+p Banana | A bunch of bananas on the plant
+# watermelons | Watermelons | Who grows the most watermelons? | Only the top 5 count
+= M("Watermelon",0)
+L 1=CN 2=TR BR 3=IN 4=DZ
+w It is one of the biggest growers.
+r The 5 countries that grow the most watermelons, in the source's latest table.
+s China grows more than half of the world's watermelons.
+f Some Japanese farmers grow square watermelons by raising them in boxes. | Square watermelon | square
+p Watermelon | A slice of watermelon
+# strawberries | Strawberries | Who grows the most strawberries? | Only the top 6 count
+= M("Strawberry",0)
+L 1=US ES 2=CN MX 3=TR 4=EG
+w It is one of the biggest growers.
+r The 6 countries that grow the most strawberries, in the source's latest table.
+s Egypt sells strawberries to Europe in winter, when nobody else has them.
+f The garden strawberry came from a chance mix of two American kinds in France in the 1750s. | Strawberry | 1750s
+p Strawberry | Ripe strawberries
+# raspberries | Raspberries | Who grows the most raspberries? | Only the top 5 count
+= M("Raspberry",0)
+L 1=US PL 2=RU 3=MX 4=RS
+w It is one of the biggest growers.
+r The 5 countries that grow the most raspberries, in the source's latest table.
+s Little Serbia freezes most of its crop and sells it to jam and yogurt makers.
+f Raspberries can be red, black, purple or golden. | Raspberry | golden|yellow
+p Raspberry | Red raspberries
+# blueberries | Blueberries | Who grows the most blueberries? | Only the top 6 count
+= M("Blueberry",0)
+L 1=US CA 2=MX 3=PL CL 4=PE
+w It is one of the biggest growers.
+r The 6 countries that grow the most blueberries, in the source's latest table.
+s Peru had almost none in 2010. It now sells more abroad than anyone, from watered desert.
+f Farm blueberries were first bred in New Jersey, from wild bushes, over 100 years ago. | Elizabeth Coleman White | blueberr
+p Blueberry | Blueberries on a bush
+# lemons | Lemons and limes | Who grows the most lemons and limes? | Only the top 6 count
+= M("Lemon",0)
+L 1=MX 2=IN CN BR 3=TR 4=AR
+w It is one of the biggest growers.
+r The 6 countries that grow the most lemons and limes, in the source's latest table.
+s Argentina presses most of its lemons for juice and oil.
+f In 1747 James Lind showed that lemons and oranges cure scurvy, a disease of sailors. | James Lind | 1747
+p Lemon | Lemons on a tree
+# oranges | Oranges | Who grows the most oranges? | Only the top 6 count
+= M("Orange (fruit)",0)
+L 1=BR ES 2=MX CN 3=IN 4=EG
+w It is one of the biggest growers.
+r The 6 countries that grow the most oranges, in the source's latest table.
+s The United States fell off this list after a disease killed many trees in Florida.
+f The color was named after the fruit. Before that, English speakers said "yellow-red". | Orange (colour) | yellow-red
+p Orange (fruit) | Oranges on a tree
+# dates | Dates | Who grows the most dates? | Only the top 6 count
+= M("Date palm",0)
+L 1=SA EG 2=IQ IR DZ 4=PK
+w It is one of the biggest growers.
+r The 6 countries that grow the most dates, in the source's latest table.
+s Date palms like their feet in water and their heads in fire, as an Arab saying goes.
+f A date seed about 2,000 years old, found near the Dead Sea, was planted in 2005 and grew. | Judean date palm | 2005
+p Date palm;Date (fruit) | Dates hanging from a palm
+# olive-oil | Olive oil | Who makes the most olive oil? | Only the top 10 count
+= T("Olive oil",0,1,10)
+L 1=ES IT GR 2=TR PT MA 3=TN 4=SY DZ EG
+w It is one of the 10 biggest makers.
+r The 10 countries that make the most olive oil, in the source's latest table.
+s Spain often makes as much as all the others together.
+f Olive oil once burned in the lamps of homes and temples around the Mediterranean. | Olive oil | lamp
+p Olive oil | Olive oil in a glass bottle
+# sunflower-oil | Sunflower oil | Who makes the most sunflower oil? | Only the top 6 count
+= M("Sunflower oil",0)
+L 1=UA RU 2=AR TR 3=HU 4=BG
+w It is one of the biggest makers.
+r The 6 countries that make the most sunflower oil, in the source's latest table.
+s Sunflowers come from North America, but Russia turned them into an oil crop.
+f A sunflower head is not one flower. It is made of hundreds of tiny ones. | Common sunflower | florets
+p Common sunflower;Sunflower oil | A field of sunflowers
+# rapeseed | Canola | Who grows the most rapeseed, also called canola? | Only the top 14 count
+= T("Rapeseed",0,7,14)
+L 1=CA 2=CN IN DE FR PL UA AU GB 3=RU US CZ RO 4=LT
+w It is one of the top growers.
+r The 14 countries that grow the most rapeseed, in the source's latest table.
+s It paints whole hills yellow in spring.
+f Rapeseed oil also goes into candles, lipstick and newspaper ink. | Rapeseed oil | lipsticks
+p Rapeseed | A bright yellow field
+# sugar-beet | Sugar beet | Who grows the most sugar beet? | Only the top 6 count
+= M("Sugar beet",0)
+L 1=RU DE 2=FR US 3=PL TR
+w It is one of the biggest growers.
+r The 6 countries that grow the most sugar beet, in the source's latest table.
+s A white root gives the same sugar as cane, and it grows where winters are cold.
+f Napoleon pushed farmers to grow sugar beet when Britain's navy blocked cane sugar. | Sugar beet | Napoleon
+p Sugar beet | White sugar beets
+# rye | Rye | Who grows the most rye? | Only the top 6 count
+= M("Rye",0)
+L 1=DE RU 2=PL 3=DK BY 4=CN
+w It is one of the biggest growers.
+r The 6 countries that grow the most rye, in the source's latest table.
+s Rye grows in poor, cold, sandy soil. That is why dark bread belongs to the north.
+f German pumpernickel bread is baked slowly for up to 24 hours. | Pumpernickel | 24 hours
+p Rye bread;Rye | Dark rye bread
+# oats | Oats | Who grows the most oats? | Only the top 6 count
+= M("Oat",0)
+L 1=CA RU 2=AU PL 3=FI 4=BR
+w It is one of the biggest growers.
+r The 6 countries that grow the most oats, in the source's latest table.
+s Scotland is famous for porridge, but the oats often come from colder, bigger fields.
+f The world porridge making contest, the Golden Spurtle, is held in the Scottish Highlands. | World Porridge Making Championship | Spurtle
+p Oat | Oats in a field
+# buckwheat | Buckwheat | Who grows the most buckwheat? | Only the top 6 count
+= M("Buckwheat",0)
+L 1=RU 2=CN UA 3=US 4=KZ BR
+w It is one of the biggest growers.
+r The 6 countries that grow the most buckwheat, in the source's latest table.
+s It is not a wheat at all. It is closer to rhubarb.
+f Japanese soba noodles are made from buckwheat. | Soba | buckwheat
+p Buckwheat | White buckwheat flowers
+# cassava | Cassava | Who grows the most cassava? | Only the top 6 count
+= M("Cassava",0)
+L 1=NG BR 2=TH CD 3=GH 4=KH
+w It is one of the biggest growers.
+r The 6 countries that grow the most cassava, in the source's latest table.
+s This root feeds about half a billion people. Some kinds are poisonous until they are soaked and cooked.
+f Tapioca pearls in bubble tea are made from cassava starch. | Tapioca | cassava
+p Cassava | Long brown cassava roots
+# sweet-potatoes | Sweet potatoes | Who grows the most sweet potatoes? | Only the top 5 count
+= M("Sweet potato",0)
+L 1=CN 2=TZ ET 4=MW AO
+w It is one of the biggest growers.
+r The 5 countries that grow the most sweet potatoes, in the source's latest table.
+s Small Malawi grows more than any country but China.
+f Sweet potatoes reached Polynesia from South America long before Columbus sailed. | Sweet potato | Polynesia
+p Sweet potato | Orange sweet potatoes
+# yams | Yams | Who grows the most yams? | Only the top 6 count
+= M("Yam (vegetable)",0)
+L 1=NG 2=GH CI 3=CM 4=BJ TG
+w It is one of the biggest growers.
+r The 6 countries that grow the most yams, in the source's latest table.
+s All six stand in a row on one coast, called the yam belt. New yam festivals mark the harvest.
+f One yam plant usually grows a single huge root, often 5 to 10 kilograms. | Yam (vegetable) | 5 to 10 kilograms
+p Yam (vegetable) | Big brown yams at a market
+# lentils | Lentils | Who grows the most lentils? | Only the top 6 count
+= M("Lentil",0)
+L 1=IN 2=CA TR 3=US AU 4=NP
+w It is one of the biggest growers.
+r The 6 countries that grow the most lentils, in the source's latest table.
+s Canada grows them on the prairie and sells them to India and Turkey.
+f Lenses are named after lentils, because of their shape. | Lens | lentil
+p Lentil | Red, green and brown lentils
+# chickpeas | Chickpeas | Who grows the most chickpeas? | Only the top 6 count
+= M("Chickpea",0)
+L 1=IN TR 2=AU 3=ET RU 4=MM
+w It is one of the biggest growers.
+r The 6 countries that grow the most chickpeas, in the source's latest table.
+s India grows about three of every four.
+f Lebanon and Israel took turns setting the record for the largest dish of hummus. | Hummus | largest dish of hummus
+p Chickpea | Chickpeas in a bowl
+# peanuts-top | Peanuts | Who grows the most peanuts? | Only the top 5 count
+= M("Peanut",0)
+L 1=US CN 2=IN 3=NG 4=SD
+w It is one of the biggest growers.
+r The 5 countries that grow the most peanuts, in the source's latest table.
+s Peanuts are not nuts. They are beans that ripen under the ground.
+f After its flower fades, a peanut plant pushes a stalk into the soil, and the nut grows there. | Peanut | peg
+p Peanut | Peanuts in their shells
+# cashews-top | Cashews | Who grows the most cashews? | Only the top 5 count
+= M("Cashew",0)
+L 1=IN VN 2=CI 3=TZ GH
+w It is one of the biggest growers.
+r The 5 countries that grow the most cashews, in the source's latest table.
+s Many are grown in Africa, shelled in Vietnam and eaten in America.
+f The shell of a cashew holds an oil that burns the skin, so cashews are never sold in the shell. | Cashew | irritant|dermatitis
+p Cashew | A cashew nut below its red fruit
+# vanilla-top | Vanilla | Who grows the most vanilla? | Only the top 5 count
+= M("Vanilla",0)
+L 1=MG 2=MX 3=ID 4=PG CN
+w It is one of the biggest growers.
+r The 5 countries that grow the most vanilla, in the source's latest table.
+s Every flower must be pollinated by hand, on the one day it opens.
+f Edmond Albius, a 12-year-old enslaved boy on Réunion, found the quick way to pollinate vanilla in 1841. | Edmond Albius | 1841
+p Vanilla;Vanilla planifolia | Dark vanilla pods
+# cinnamon | Cinnamon | Who makes the most cinnamon? | Only the top 4 count
+= M("Cinnamon",0)
+L 1=LK 2=ID 3=VN CN
+w It is one of the biggest makers.
+r The 4 countries that make the most cinnamon, in the source's latest table.
+s It is the inner bark of a tree. It curls into sticks as it dries.
+f Cinnamon was once so dear that sellers told tales of giant birds guarding it. | Cinnamon | bird
+p Cinnamon | Rolled cinnamon sticks
+# pepper | Black pepper | Who grows the most black pepper? | Only the top 6 count
+= M("Black pepper",0)
+L 1=IN VN 2=ID 3=MY CN 4=BR
+w It is one of the biggest growers.
+r The 6 countries that grow the most black pepper, in the source's latest table.
+s Black, white and green pepper are all the same berry, picked or dried in different ways.
+f Peppercorns were found in the nose of the mummy of Ramesses II. | Black pepper | Ramesses
+p Black pepper | Black peppercorns
+# ginger | Ginger | Who grows the most ginger? | Only the top 6 count
+= M("Ginger",0)
+L 1=IN CN 2=ID TH 3=NG 4=NP
+w It is one of the biggest growers.
+r The 6 countries that grow the most ginger, in the source's latest table.
+s Ginger is not a root but a stem that grows sideways under the ground.
+f Queen Elizabeth I of England is said to have had gingerbread people made to look like her guests. | Gingerbread man | Elizabeth
+p Ginger | Knobbly fresh ginger
+# sesame | Sesame | Who grows the most sesame? | Only the top 6 count
+= M("Sesame",0)
+L 1=IN 2=SD ET MM 3=NG 4=BF
+w It is one of the biggest growers.
+r The 6 countries that grow the most sesame, in the source's latest table.
+s The pods burst open when they are ripe, so farmers cut the plants just before.
+f The words "Open sesame" come from the tale of Ali Baba. | Open sesame | Ali Baba
+p Sesame | Sesame seeds
+# cardamom | Cardamom | Who grows the most cardamom? | Only the top 3 count
+= M("Cardamom",0)
+L 1=IN 2=ID 4=GT
+! GT=A German farmer brought it there, and now it sells more than anyone.
+w It is one of the biggest growers.
+r The 3 countries that grow the most cardamom, in the source's latest table.
+s It is one of the dearest spices, after saffron and vanilla.
+f Nordic bakers put cardamom in sweet buns, thousands of kilometers from where it grows. | Cardamom | Nordic|Sweden|Scandinavia
+p Cardamom | Green cardamom pods
+# honey | Honey | Who makes the most honey? | Only the top 6 count
+= M("Honey",0)
+L 1=CN TR 2=US AR 3=IR 4=ET
+w It is one of the biggest makers.
+r The 6 countries that make the most honey, in the source's latest table.
+s Ethiopians hang long hives high in trees, and brew a honey wine called tej.
+f Bees tell each other where flowers are with a dance. | Waggle dance | direction
+p Honey | Golden honey in a comb
+# cheese | Cheese | Who makes the most cheese? | Only the top 5 count
+= M("Cheese",0)
+L 1=FR US 2=IT 3=DE NL
+w It is one of the biggest makers.
+r The 5 countries that make the most cheese, in the source's latest table.
+s The United States makes more than twice as much as Germany or France.
+f People in England chase a rolling cheese down a steep hill each spring. | Cooper's Hill Cheese-Rolling and Wake | hill
+p Cheese | Wheels of cheese on a shelf
+# milk | Milk | Who makes the most milk? | Only the top 14 count
+= T("~milk production",0,1,14)
+L 1=IN US 2=NZ FR DE NL CN BR 3=TR PL RU GB IT 4=PK
+w It makes {m:.0f} million tonnes.
+r The 14 countries that make the most milk, from all animals, in the source's latest table.
+s In India and Pakistan, much of it comes from water buffalo.
+f About two thirds of adults around the world have trouble digesting milk. | Lactose intolerance | 65%|68%|two.thirds
+p Milk | Milk poured into a glass
+# meat | Meat | Who produces the most meat? | Only the top 14 count
+= T("~meat production",0,1,14)
+L 1=US CN BR 2=AR RU IN ES 3=DE MX FR CA PL ID 4=PK
+w It produces {m:.1f} million tonnes.
+r The 14 countries that produce the most meat, in the source's latest table.
+s Half of all the pigs in the world live in China.
+f There are about three chickens on Earth for every person. | Chicken | billion
+p Cattle;Barbecue | Meat on a grill
+# buffalo-milk | Water buffalo | Where do farmers raise the most water buffalo for milk? | Only the listed 11 count
+= M("Water buffalo",0)
+L 1=IN IT 2=PK CN 3=NP EG BD ID 4=IR MM MN
+w It is on the list of the biggest makers.
+r The 11 countries listed as the top makers of buffalo milk in the source's latest table.
+s Buffaloes give richer milk than cows, with almost twice the fat.
+f True mozzarella from Campania in Italy is made with the milk of water buffalo. | Buffalo mozzarella | Campania
+p Water buffalo | A water buffalo in a pond
+# silk | Silk | Who makes the most silk? | Only the top 10 count
+= T("Silk",0,1,10)
+L 1=CN IN 2=TH VN JP 3=UZ IR 4=BR RO KP
+w It is one of the 10 biggest makers.
+r The 10 countries that make the most silk cocoons, in the source's latest table.
+s China kept the secret of silk for over two thousand years. Telling it could mean death.
+f Two monks are said to have smuggled silkworm eggs out of China in hollow canes, around the year 552. | Smuggling of silkworm eggs into the Byzantine Empire | monks
+p Silk;Bombyx mori | White silk cocoons
+# jute | Jute | Who grows the most jute? | Only the top 10 count
+= T("Jute",0,1,10)
+L 1=BD IN 2=CN 3=NP UZ 4=SS ZW EG BR BT
+w It is one of the 10 biggest growers.
+r The 10 countries that grow the most jute, in the source's latest table.
+s Coffee sacks, ropes and carpets are made from it.
+f Jute is called the golden fiber, for its color and its worth. | Jute | golden fib
+p Jute | Bundles of golden jute
+# cotton-top | Cotton | Who grows the most cotton? | Only the top 14 count
+= T("Cotton",0,1,14)
+L 1=IN US CN 2=PK UZ BR TR AU 3=AR MX 4=TM BF BJ ML
+w It is one of the top growers.
+r The 14 countries that grow the most cotton, in the source's latest table.
+s Water for cotton in Central Asia nearly emptied the Aral Sea.
+f The Aral Sea was once the fourth largest lake in the world. Most of it is now desert. | Aral Sea | (third|fourth)
+p Cotton | Fluffy white cotton on the plant
+# live-animals | Animals for sale | Who sells the most live animals abroad? | Only the top 12 count
+= T("~live animal exports",2,1,12)
+L 1=AU FR 2=NL CA US DE 3=DK CN MX ES BE 4=IE
+w It earned {b:.1f} billion dollars from them in a year.
+r The 12 countries that earn the most from selling live animals, in the source's latest table.
+s Denmark sells millions of piglets. Ireland sells racehorses that cost more than houses.
+f A racehorse named Fusaichi Pegasus was bought as a yearling for 4 million dollars, and then won the Kentucky Derby. | Fusaichi Pegasus | 4 million
+p Thoroughbred;Livestock | A racehorse
+# hops-top | Hops | Who grows the most hops for beer? | Only the top 10 count
+= T("Hops",0,1,10)
+L 1=DE US 2=CZ CN 3=PL AU NZ FR 4=SI ES
+w It is one of the 10 biggest growers.
+r The 10 countries that grow the most hops, in the source's latest table.
+s Hops climb strings as high as a house in one summer. They always wind the same way.
+f Hops give beer its bitter taste and help to keep it fresh. | Hops | bitter
+p Hops | Green hop cones
+# wine | Wine | Who makes the most wine? | Only the top 16 count
+= T("List of wine-producing countries",0,1,16)
+L 1=FR IT ES 2=US AU CL AR ZA PT DE 3=GR HU BR RU 4=CN RO
+w It is one of the top makers.
+r The 16 countries that make the most wine, in the source's latest table.
+s Georgia has made wine for 8,000 years, longer than anyone, but it is too small for this list.
+f The oldest signs of wine making, about 8,000 years old, were found in Georgia. | History of wine | Georgia
+p Wine;Vineyard | Rows of vines on a hill
+# champagne-buyers | Champagne | Who buys the most champagne outside France? | Only the top 10 count
+= T("Champagne",0,2,10)
+L 1=US GB 2=JP DE IT ES 3=BE AU NL 4=CH
+w It is one of the 10 biggest buyers.
+r The 10 countries that buy the most champagne from France, in the source's latest table.
+s Belgium is small and close, and drinks more per person than most.
+f The wire cage on a champagne cork was invented in 1844, to stop corks from flying off. | Champagne | 1844
+p Champagne | Bubbles in a champagne glass
+# caviar | Caviar | Who makes the most caviar? | Only the listed 16 count
+= T("Caviar",0,1,16)
+L 1=RU 2=CN FR IT US DE 3=PL BG ES IL SA BE 4=UY AM
+w It is on the list of the biggest makers.
+r The 16 countries that make the most caviar, in the source's latest table.
+s Most sturgeon now live on farms. China makes more caviar than all others.
+f Wild sturgeon can live for over 100 years. | Sturgeon | 100
+p Caviar | Black caviar on a spoon
+# fishing | Biggest fishing fleets | Who catches the most wild fish? | Only the top 12 count
+= T("Fishing industry by country",0,2,12)
+L 1=CN JP 2=ID IN RU US NO 3=PE CL VN 4=BD MX
+w It is one of the 12 biggest.
+r The 12 countries that catch the most wild fish, in the source's latest table.
+s Peru's catch is nearly all one small fish, the anchoveta. Most of it is ground up for animal feed.
+f The Peruvian anchoveta has given bigger catches than any other wild fish in history. | Peruvian anchoveta | history
+p Fishing vessel;Fishing | A fishing boat with nets
+# fish-farms | Fish farms | Who farms the most fish? | Only the top 12 count
+= T("Fishing industry by country",0,1,12)
+L 1=CN NO 2=IN ID VN CL TH 3=BD EC BR 4=EG MM
+w It is one of the 12 biggest.
+r The 12 countries that farm the most fish and shellfish, in the source's latest table.
+s More of the fish people eat now comes from farms than from the wild.
+f People in China were farming carp in ponds in ancient times. | Aquaculture | China.{0,200}carp|carp.{0,200}China
+p Fish farming;Aquaculture | Round fish pens in a fjord
+# organic-share | Organic farms | Where is the biggest share of farmland organic? | Only the top 14 count
+= T("~organic farmland",0,2,14)
+L 1=AT 2=SE CH DK IT FI 3=EE LV CZ SK LI 4=UY ST WS
+w {v:.0f} percent of its farmland is organic.
+r The 14 countries with the largest share of organic farmland, in the source's latest table.
+s Tiny Liechtenstein is first. On São Tomé, organic cocoa made farms worth keeping.
+f One of the first organic movements began with talks by Rudolf Steiner of Austria in 1924. | Biodynamic agriculture | 1924 ++ first of the organic
+p Organic farming | Vegetables in rich soil
+# cars | Cars | Who makes the most cars and trucks? | Only the top 14 count
+= T("~motor vehicle production",0,1,14)
+L 1=JP DE US 2=CN KR IN MX FR BR ES CA 3=CZ TR 4=TH
+w It makes {m:.1f} million a year.
+r The 14 countries that make the most motor vehicles, in the source's latest table.
+s Thailand is known as the Detroit of Asia, for all its pickup trucks.
+f Ford's moving assembly line cut the time to build a car from 12 hours to about 93 minutes. | Ford Model T | 93 minutes
+p Automotive industry;Assembly line | Robots building cars
+# steel | Steel | Who makes the most steel? | Only the top 14 count
+= T("~steel production",0,1,14)
+L 1=CN US 2=IN JP RU KR DE BR IT TR 3=TW 4=VN IR ID
+w It makes {v:.0f} million tonnes a year.
+r The 14 countries that make the most steel, in the source's latest table.
+s China makes more than half of the world's steel.
+f The Eiffel Tower is iron, not steel. It grows by up to 15 centimeters in summer heat. | Eiffel Tower | 15 cm|wrought.iron
+p Steel;Steelmaking | Glowing liquid steel
+# cement | Cement | Who makes the most cement? | Only the top 14 count
+= T("~cement production",0,1,14)
+L 1=CN IN 2=US TR ID RU SA JP BR 3=KR MX EG 4=VN IR
+w It makes {v:.0f} million tonnes a year.
+r The 14 countries that make the most cement, in the source's latest table.
+s Concrete is the most used stuff on Earth after water.
+f The dome of the Pantheon in Rome is still the largest one of plain concrete, after 1,900 years. | Pantheon, Rome | unreinforced
+p Pantheon, Rome;Concrete | A concrete dome with a hole at the top
+# aluminum | Aluminum | Who makes the most aluminum? | Only the top 14 count
+= T("~aluminium production",1,1,14)
+L 1=CN CA 2=RU IN AU US NO AE IS 3=BR SA ZA 4=BH MY
+w It makes {v:.0f} thousand tonnes a year.
+r The 14 countries that make the most aluminum, in the source's latest table.
+s It takes so much power that makers settle where electricity is cheap, like Iceland and Bahrain.
+f The tip of the Washington Monument is a small pyramid of aluminum. It was a rare metal in 1884. | Washington Monument | small aluminum pyramid
+p Aluminium;Aluminium foil | Bars of shiny aluminum
+# computers | Computers | Who sells the most computers abroad? | Only the top 12 count
+= T("~computer exports",1,1,12)
+L 1=CN US 2=TW DE SG MY 3=MX VN TH 4=NL CZ PL
+w It sold {b:.0f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling computers, in the source's latest table.
+s Some build them. The Netherlands mostly unloads and sells them on.
+f The computer "bug" got famous in 1947, when a moth was found in a machine at Harvard. | Software bug | moth
+p Computer;Motherboard | The circuit board of a computer
+# electronics | Electronics | Who sells the most electronics abroad? | Only the top 12 count
+= T("~electronics exports",1,1,12)
+L 1=CN JP KR 2=TW US DE SG 3=VN MY TH 4=MX NL
+w It sold {b:.0f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling electronics, in the source's latest table.
+s Many Samsung phones are now put together in Vietnam.
+f The first mobile phone call was made on a New York street in 1973. | Martin Cooper (inventor) | 1973
+p Consumer electronics;Electronics | A pile of old phones
+# chips | Computer chips | Who sells the most computer chips abroad? | Only the top 12 count
+= T("~integrated circuit exports",1,1,12)
+L 1=TW CN US 2=KR JP SG DE 3=MY VN 4=PH TH IE
+w It sold {b:.0f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling computer chips, in the source's latest table.
+s Chips are often made in one country, then cut, tested and packed in another, such as Malaysia.
+f Engineers hide tiny drawings on computer chips, too small to see without a microscope. | Chip art | microscop
+p Integrated circuit;Wafer (electronics) | A shiny silicon wafer
+# medicines | Medicines | Who sells the most medicines abroad? | Only the top 12 count
+= T("~pharmaceutical exports",1,1,12)
+L 1=US DE CH 2=IN FR GB IT ES 3=BE NL DK 4=IE
+w It sold {b:.0f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling medicines, in the source's latest table.
+s Low taxes drew the big companies to Ireland. A Danish firm's diabetes drug is so big it moves the economy.
+f Penicillin was found in 1928, when mold got into a dish that Alexander Fleming had left out. | Alexander Fleming | 1928
+p Medication;Tablet (pharmacy) | Pills in many colors
+# ships | Ships | Who sells the most ships abroad? | Only the top 12 count
+= T("~ship exports",1,1,12)
+L 1=CN JP KR 2=DE IT GB FR 3=DK AE SG 4=FI CY
+w It sold {b:.1f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling ships, in the source's latest table.
+s Finland builds some of the largest cruise ships in the world.
+f The cruise ship Icon of the Seas was built in Turku, Finland. | Icon of the Seas | Turku
+p Shipyard;Shipbuilding | A huge ship being built
+# aircraft | Aircraft and rockets | Who sells the most aircraft and spacecraft abroad? | Only the top 12 count
+= T("~aircraft and spacecraft exports",2,1,12)
+L 1=US FR 2=DE CA GB CN BR ES 3=CH AE 4=IE IL
+w It sold {b:.1f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling aircraft and spacecraft, in the source's latest table.
+s Brazil's Embraer is the third largest maker of passenger jets. Ireland rents planes to half the world.
+f Parts of Airbus jets fly to the factory inside a whale-shaped plane called the Beluga. | Airbus Beluga | whale
+p Airbus Beluga;Aircraft | A plane shaped like a whale
+# diamonds-trade | Diamonds for sale | Who sells the most diamonds abroad? | Only the top 12 count
+= T("~diamond exports",1,1,12)
+L 1=ZA BW RU 2=BE IN IL US CA 3=AE AO 4=CN CH
+w It sold {b:.1f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling diamonds, rough or cut, in the source's latest table.
+s Nine of every ten diamonds are cut in India, mostly in the city of Surat.
+f The Cullinan, the largest rough diamond ever found of its kind, was sent to London by ordinary post. | Cullinan Diamond | post
+p Diamond (gemstone);Diamond cutting | A sparkling cut diamond
+# gold-trade | Gold for sale | Who sells the most gold abroad? | Only the top 12 count
+= T("~gold exports",1,1,12)
+L 1=ZA CH 2=AE AU US CA RU GB 3=JP SG 4=KZ UZ
+w It sold {b:.0f} billion dollars of it in a year.
+r The 12 countries that earn the most from selling gold, in the source's latest table.
+s Switzerland has no big gold mine. It melts and cleans gold from everywhere else.
+f All the gold ever mined would fit in a cube about 22 meters wide. | Gold | cube
+p Gold bar | Bars of gold
+# phones | Phones | Who sells the most phones and phone gear abroad? | Only the top 12 count
+= T("~telephone exports",1,1,12)
+L 1=CN US KR 2=TW IN DE 3=VN MX AE TH 4=NL CZ
+w It sold {b:.0f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling phones and phone gear, in the source's latest table.
+s Finland's Nokia once made four of every ten phones. Today Finland is not on this list.
+f Phone keypads and calculators count in opposite directions: 1 is at the top on a phone. | Telephone keypad | calculator
+p Telephone;Rotary dial | An old dial phone
+# car-export | Cars for sale | Who earns the most from selling vehicles abroad? | Only the top 12 count
+= T("~vehicle exports",1,1,12)
+L 1=DE JP 2=US KR CN FR IT GB ES 3=MX CA 4=CZ
+w It is one of the 12 biggest sellers.
+r The 12 countries that earn the most from selling vehicles, in the source's latest table.
+s Slovakia, just next door, makes more cars for each person than any other country.
+f Škoda began as a bicycle maker, Laurin & Klement, in 1895. | Škoda Auto | bicycle
+p Roll-on/roll-off;Car | New cars waiting at a port
+# trucks | Trucks | Who sells the most trucks abroad? | Only the top 12 count
+= T("~truck exports",1,1,12)
+L 1=US DE JP 2=MX CN FR ES IT 3=TH CA 4=ZA PL
+w It sold {b:.1f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling trucks, in the source's latest table.
+s Many pickup trucks sold in the United States are built across the border in Mexico.
+f In Pakistan, truck drivers cover their trucks in bright paintings, mirrors and poems. | Truck art in South Asia | Pakistan
+p Truck art in South Asia;Truck | A truck covered in bright paint
+# engines | Jet engines | Who sells the most jet engines and gas turbines abroad? | Only the top 12 count
+= T("~gas turbine exports",1,1,12)
+L 1=US GB 2=FR DE CA JP IT 3=SG CN 4=MX PL IN
+w It sold {b:.1f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling gas turbines, in the source's latest table.
+s Singapore repairs engines for airlines from all over Asia.
+f Frank Whittle in Britain and Hans von Ohain in Germany each invented a jet engine without knowing the other. | Hans von Ohain | Whittle
+p Turbofan;Jet engine | The front of a jet engine
+# clothes | Cloth and clothes | Who sells the most cloth and clothes abroad? | Only the top 12 count
+= T("~textile exports",0,1,12)
+L 1=CN BD 2=IN VN IT TR FR 3=PK DE US ES 4=KH
+w It is one of the 12 biggest sellers.
+r The 12 countries that earn the most from cloth and clothes, in the source's latest table.
+s Clothes make up most of what Bangladesh sells to the world.
+f The pattern cards of the Jacquard loom of 1804 helped inspire the first computers. | Jacquard machine | 1804
+p Loom;Textile | Threads on a loom
+# fuel-export | Petrol and diesel | Who sells the most petrol and other finished fuels abroad? | Only the top 12 count
+= T("~refined petroleum exports",0,1,12)
+L 1=US RU 2=IN AE KW CN 3=KR SG BE DE 4=NL MY
+w It sold {v:.0f} billion dollars of them in a year.
+r The 12 countries that earn the most from selling finished fuels, in the source's latest table.
+s South Korea has no oil, but it buys crude and sells it on as petrol and jet fuel.
+f Bertha Benz filled her car at a pharmacy in 1888. It is called the first petrol station. | Bertha Benz | pharmacy
+p Oil refinery;Gasoline | Pipes and towers of a refinery
+# movies | Movies | Who makes the most movies? | Only the top 14 count
+= M("Film industry",0)
+L 1=IN US 2=CN JP FR GB KR 3=IT ES DE MX BR 4=ID BD
+w It makes more films than most.
+r The 14 countries listed as making the most films in the source's latest table.
+s India makes films in more than 20 languages.
+f A film from Australia in 1906, The Story of the Kelly Gang, was the first to run for over an hour. | The Story of the Kelly Gang | 1906
+p Filmmaking;Movie camera | An old movie camera
+# chestnuts | Roast chestnuts | Who grows the most chestnuts? | Only the top 6 count
+= M("Chestnut",0)
+L 1=IT 2=CN ES PT 3=TR 4=KR
+w It is one of the biggest growers.
+r The 6 countries that grow the most chestnuts, in the source's latest table.
+s China grows about three quarters of them. In Corsica, people baked bread from chestnut flour.
+f A chestnut on the slopes of Mount Etna is one of the oldest and widest trees known. | Hundred Horse Chestnut | oldest
+p Chestnut | Chestnuts in a spiky shell
+# pumpkins | Pumpkins | Who grows the most pumpkins and squash? | Only the top 6 count
+= M("Pumpkin",0)
+L 1=US 2=CN IN 3=RU UA 4=EG
+w It is one of the biggest growers.
+r The 6 countries that grow the most pumpkins, squash and gourds, in the source's latest table.
+s Pumpkin seed is a favorite snack in Egypt, where people crack it while they talk.
+f The first jack-o'-lanterns in Ireland were carved from turnips. | Jack-o'-lantern | turnip
+p Pumpkin | Orange pumpkins in a field
+# chilies | Chili peppers | Who grows the most green chilies and peppers? | Only the top 7 count
+= M("Chili pepper",0)
+L 1=MX IN 2=CN TR 3=ID ES 4=EG
+w It is one of the biggest growers.
+r The 7 countries that grow the most fresh chilies and peppers, in the source's latest table.
+s All of them come from the Americas. Portuguese ships took them to India.
+f Birds cannot feel the heat of a chili, so they eat them and spread the seeds. | Capsaicin | birds
+p Chili pepper | Red chili peppers
+# carrots | Carrots | Who grows the most carrots and turnips? | Only the top 7 count
+= M("Carrot",0)
+L 1=CN US 2=GB RU 3=DE TR 4=UZ
+w It is one of the biggest growers.
+r The 7 countries that grow the most carrots and turnips, in the source's latest table.
+s Carrots are the heart of plov, the rice dish of Uzbekistan. Yellow ones are best.
+f Britain spread a story in the Second World War that its pilots saw well at night because they ate carrots. | Carrot | night
+p Carrot | A bunch of orange carrots
+# asparagus | Asparagus | Who grows the most asparagus? | Only the top 4 count
+= M("Asparagus",0)
+L 1=DE 2=CN 3=MX 4=PE
+w It is one of the biggest growers.
+r The 4 countries that grow the most asparagus, in the source's latest table.
+s Peru grows it in the desert all year. Germans go wild for the white kind each spring.
+f White asparagus is the same plant as green. It is kept under soil, away from light. | Asparagus | light
+p Asparagus | Bundles of green asparagus
+# okra | Okra | Who grows the most okra? | Only the top 5 count
+= M("Okra",0)
+L 1=IN NG 3=PK 4=SD ML
+w It is one of the biggest growers.
+r The 5 countries that grow the most okra, in the source's latest table.
+s The slime inside thickens a stew. The word gumbo comes from an African name for okra.
+f Okra is one of the things that make a Louisiana gumbo thick. | Okra | thickeners
+p Okra | Green okra pods
+# mustard | Mustard seed | Who grows the most mustard seed? | Only the top 10 count
+= T("Mustard seed",0,1,10)
+L 1=CA 2=RU UA US CN 3=MM KZ ET 4=NP RS
+w It is one of the 10 biggest growers.
+r The 10 countries that grow the most mustard seed, in the source's latest table.
+s Mustard is sold hot or mild, but the heat only wakes up when the crushed seed gets wet.
+f Mustard from Dijon in France was served at the table of King Philip VI in 1336. | Dijon mustard | 1336
+p Mustard seed;Mustard plant | Yellow mustard flowers
+# safflower | Safflower | Who grows the most safflower? | Only the top 5 count
+= M("Safflower",0)
+L 1=IN 2=MX RU 3=US 4=KZ
+w It is one of the biggest growers.
+r The 5 countries that grow the most safflower, in the source's latest table.
+s Its petals dye cloth red and yellow, and cheat as saffron in some markets.
+f Garlands of safflower were found in the tomb of Tutankhamun. | Safflower | Tutankhamun
+p Safflower | Orange safflower heads
+# sisal | Sisal | Who grows the most sisal, the rope plant? | Only the top 7 count
+= M("Sisal",0)
+L 1=BR 2=MX TZ KE 3=MG CN 4=HT
+w It is one of the biggest growers.
+r The 7 countries that grow the most sisal, in the source's latest table.
+s Ropes, dartboards and cat scratching posts are made from its stiff leaves.
+f Good dartboards are made from sisal, so the holes close up again. | Darts | sisal
+p Sisal | Rows of spiky sisal plants
+# space-rockets | Rockets of their own | Who has put a satellite in orbit with a rocket of its own? | Only its own rocket counts
+= H("US RU FR JP CN GB IN IL IR KP KR NZ","Timeline of first orbital launches by country")
+L 1=US RU CN 2=IN JP FR GB 3=IL IR KR KP 4=NZ ?=UA IT DE KZ +=UA IT DE KZ
+! UA=It built rockets, but they flew from Russia and Kazakhstan.
+! IT=Its rocket Vega is shared with other European countries.
+! DE=The source lists a private launch in 2026, from Norway.
+! KZ=The first satellite left from here, on a Soviet rocket.
+! GB=It did so once, in 1971, and then stopped.
+! NZ=Rocket Lab, a company with American owners, flies from a small peninsula there.
+! KP=It reached orbit for the first time in 2012.
+! KR=It reached orbit for the first time in 2013.
+! IR=It reached orbit for the first time in 2009.
+! IL=It launches west over the sea, against the turn of the Earth.
+r Countries whose own rocket has carried a satellite into orbit.
+s Britain is the only one that learned how and then gave it up.
+f The oldest object made by people that is still in orbit is Vanguard 1, from 1958. It is the size of a grapefruit. | Vanguard 1 | oldest manmade object ++ grapefruit
+p Rocket;Vanguard 1 | A rocket lifting off

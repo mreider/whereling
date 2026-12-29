@@ -1,0 +1,142 @@
+{
+  "id": "oil-importers",
+  "specimen": "oil-importers",
+  "wing": "power",
+  "name": "Oil buyers",
+  "question": "Who buys the most oil from abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that buy the most crude oil.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It buys about 2.8 million barrels a day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It buys about 1.0 million barrels a day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It buys about 1.0 million barrels a day.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The United States is on this list and on the list of top sellers. Its refineries want heavier oil than it pumps.",
+  "fact": {
+    "text": "Rotterdam in the Netherlands is the largest port in Europe.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by oil imports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_oil_imports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Port of Rotterdam",
+      "url": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oil-importers",
+    "alt": "An oil refinery in the evening",
+    "credit": "The Sierra Club, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sierraclub/8959341082"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "romance",
+  "specimen": "romance",
+  "wing": "language",
+  "name": "Children of Latin",
+  "question": "Where in Europe is a language that grew from Latin official?",
+  "tag": "Only Europe counts",
+  "rule": "European countries the source names as places where a Romance language is official.",
+  "countries": [
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "why": "It has three: French, Italian and Romansh.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "It was once part of Rome, or borders on lands that were.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 3,
+      "why": "It was once part of Rome, or borders on lands that were.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 3,
+      "why": "It was once part of Rome, or borders on lands that were.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 3,
+      "why": "It was once part of Rome, or borders on lands that were.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 3,
+      "why": "It was once part of Rome, or borders on lands that were.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 4,
+      "why": "French is one of its three official languages.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RS",
+      "why": "One is official only in a small region.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "One is official only in a small region.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "One is official only in a small region.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Rome fell, but people went on talking. Slowly, their Latin became French, Spanish and Italian.",
+  "fact": {
+    "text": "The word romance once meant simply in the Roman way of speaking.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Romance languages",
+      "url": "https://en.wikipedia.org/wiki/Romance_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "romance",
+    "alt": "A speech bubble with the word for love",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

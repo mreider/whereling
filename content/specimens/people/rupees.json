@@ -1,0 +1,84 @@
+{
+  "id": "rupees",
+  "specimen": "rupees",
+  "wing": "people",
+  "name": "Rupees",
+  "question": "Whose money is called the rupee?",
+  "tag": "Only money called rupee counts",
+  "rule": "Countries whose own money is called the rupee, in the source's latest list.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 3,
+      "why": "People pay with rupees there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SC",
+      "level": 4,
+      "why": "People pay with rupees there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Indian traders and workers carried it across the ocean to Mauritius and Seychelles.",
+  "fact": {
+    "text": "The word rupee comes from Sanskrit, and has to do with silver.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of circulating currencies",
+      "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Rupee",
+      "url": "https://en.wikipedia.org/wiki/Rupee",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rupees",
+    "alt": "A silver coin with a rupee sign",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

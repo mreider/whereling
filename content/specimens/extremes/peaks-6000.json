@@ -1,0 +1,151 @@
+{
+  "id": "peaks-6000",
+  "specimen": "peaks-6000",
+  "wing": "extremes",
+  "name": "Very high mountains",
+  "question": "Which countries have a mountain over 6,000 meters?",
+  "tag": "Only over 6,000 meters counts",
+  "rule": "Countries whose highest point is more than 6,000 meters above the sea.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "Its highest point is 7,492 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "Its highest point is 6,542 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "Its highest point is 7,495 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 4,
+      "why": "Its highest point is 7,439 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "Its highest point is 7,010 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 4,
+      "why": "Its highest point is 6,263 meters.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "All of them are in Asia or the Americas. Africa's highest mountain, Kilimanjaro, just misses at 5,895 meters.",
+  "fact": {
+    "text": "The top of Chimborazo in Ecuador is the point farthest from the center of the Earth.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of elevation extremes by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_elevation_extremes_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Chimborazo",
+      "url": "https://en.wikipedia.org/wiki/Chimborazo",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "peaks-6000",
+    "alt": "A snowy volcano",
+    "credit": "Global Water Forum, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/globalwaterforum/8119787859"
+  },
+  "review": "draft"
+}

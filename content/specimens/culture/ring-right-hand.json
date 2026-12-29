@@ -1,0 +1,282 @@
+{
+  "id": "ring-right-hand",
+  "specimen": "ring-right-hand",
+  "wing": "culture",
+  "name": "Wedding ring on the right",
+  "question": "Where do people wear the wedding ring on the right hand?",
+  "tag": "Only the usual hand counts",
+  "rule": "Countries the source names as places where most people wear it on the right hand.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "why": "So do most people in Orthodox lands.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "The left hand was thought unlucky there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "The left hand was thought unlucky there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "The left hand was thought unlucky there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "The left hand was thought unlucky there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "The left hand was thought unlucky there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "The left hand was thought unlucky there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "The left hand was thought unlucky there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Many couples there follow the old Spanish way.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "Some do and some do not, by region or church.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Old Rome believed in a vein of love in the left ring finger. Half of Europe wears the ring on the right all the same.",
+  "fact": {
+    "text": "People once believed that a vein ran from the left ring finger straight to the heart.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Wedding ring",
+      "url": "https://en.wikipedia.org/wiki/Wedding_ring",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Ring finger",
+      "url": "https://en.wikipedia.org/wiki/Ring_finger",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ring-right-hand",
+    "alt": "Two gold rings",
+    "credit": "State Farm, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/statefarm/8429981827"
+  },
+  "review": "draft"
+}

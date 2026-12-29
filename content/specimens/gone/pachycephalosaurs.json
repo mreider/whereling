@@ -1,0 +1,116 @@
+{
+  "id": "pachycephalosaurs",
+  "specimen": "pachycephalosaurs",
+  "wing": "gone",
+  "name": "Dome-headed dinosaurs",
+  "scientific": "Pachycephalosauridae",
+  "question": "Where have dome-headed dinosaurs been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any pachycephalosaurid found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Bones were found in Inner Mongolia.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "A piece turned up in the north.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "An odd find here may be an early relative.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "An odd find here may be an early relative.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "An odd find here may be an early relative.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "Bones from here were put in this group, but turned out to be from other dinosaurs.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "Bones from here were put in this group, but turned out to be from other dinosaurs.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Most finds are just the thick top of the skull. People long thought they fought by butting heads.",
+  "fact": {
+    "text": "Their group name comes from the Greek for \"thick headed lizards\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pachycephalosauridae",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pachycephalosauria",
+      "url": "https://en.wikipedia.org/wiki/Pachycephalosauria",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pachycephalosaurs",
+    "alt": "A gray skull with a high, round dome and small bumps, from above",
+    "credit": "Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1499608107"
+  },
+  "review": "draft"
+}

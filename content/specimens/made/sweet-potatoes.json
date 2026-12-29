@@ -1,0 +1,71 @@
+{
+  "id": "sweet-potatoes",
+  "specimen": "sweet-potatoes",
+  "wing": "made",
+  "name": "Sweet potatoes",
+  "question": "Who grows the most sweet potatoes?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most sweet potatoes, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Small Malawi grows more than any country but China.",
+  "fact": {
+    "text": "Sweet potatoes reached Polynesia from South America long before Columbus sailed.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sweet potato",
+      "url": "https://en.wikipedia.org/wiki/Sweet_potato",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sweet-potatoes",
+    "alt": "Pink sweet potatoes",
+    "credit": "Fireside Fortune, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/firesidefortune/6059739959"
+  },
+  "review": "draft"
+}

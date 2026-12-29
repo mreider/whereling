@@ -1,0 +1,78 @@
+{
+  "id": "vanilla-top",
+  "specimen": "vanilla",
+  "wing": "made",
+  "name": "Vanilla",
+  "question": "Who grows the most vanilla?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most vanilla, in the source's latest table.",
+  "countries": [
+    {
+      "code": "MG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Every flower must be pollinated by hand, on the one day it opens.",
+  "fact": {
+    "text": "Edmond Albius, a 12-year-old enslaved boy on Réunion, found the quick way to pollinate vanilla in 1841.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Vanilla",
+      "url": "https://en.wikipedia.org/wiki/Vanilla",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Edmond Albius",
+      "url": "https://en.wikipedia.org/wiki/Edmond_Albius",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "vanilla-top",
+    "alt": "Vanilla pods and a vanilla flower",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

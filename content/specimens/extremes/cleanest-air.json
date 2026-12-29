@@ -1,0 +1,160 @@
+{
+  "id": "cleanest-air",
+  "specimen": "cleanest-air",
+  "wing": "extremes",
+  "name": "Cleanest air",
+  "question": "Where is the air cleanest?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the least fine dust in the air.",
+  "countries": [
+    {
+      "code": "WS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "Its air holds almost no fine dust.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 3,
+      "why": "Its air holds almost no fine dust.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 3,
+      "why": "Its air holds almost no fine dust.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 3,
+      "why": "Its air holds almost no fine dust.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 3,
+      "why": "Its air holds almost no fine dust.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 3,
+      "why": "Its air holds almost no fine dust.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CV",
+      "level": 4,
+      "why": "Its air holds almost no fine dust.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Sea wind blows dust away, and there are few factories upwind.",
+  "fact": {
+    "text": "The highest wind speed not in a tornado, 408 kilometers an hour, blew over Barrow Island in Australia in 1996.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by air pollution",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_air_pollution",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Cyclone Olivia",
+      "url": "https://en.wikipedia.org/wiki/Cyclone_Olivia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cleanest-air",
+    "alt": "Blue sky over a blue sea",
+    "credit": "Regalim, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/regalim/234796644"
+  },
+  "review": "draft"
+}

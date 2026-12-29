@@ -1,0 +1,150 @@
+{
+  "id": "newcomers-total",
+  "specimen": "newcomers-total",
+  "wing": "people",
+  "name": "Newcomers",
+  "question": "Where do the most people born abroad live?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most people who were born abroad, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "7 million people from abroad live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "7 million people from abroad live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "10 million people from abroad live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "5 million people from abroad live there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Egypt took in millions of people who fled the war in Sudan next door.",
+  "fact": {
+    "text": "About 12 million people passed through Ellis Island on their way into the United States.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of sovereign states by immigrant and emigrant population",
+      "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_by_immigrant_and_emigrant_population",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Ellis Island",
+      "url": "https://en.wikipedia.org/wiki/Ellis_Island",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "newcomers-total",
+    "alt": "A passenger ship at sea",
+    "credit": "Leimenide, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/24350382@N07/2867843458"
+  },
+  "review": "draft"
+}

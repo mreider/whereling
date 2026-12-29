@@ -1,0 +1,132 @@
+{
+  "id": "two-capitals",
+  "specimen": "two-capitals",
+  "wing": "people",
+  "name": "Two capitals",
+  "question": "Which countries have more than one capital, or a government in another city?",
+  "tag": "Only split capitals count",
+  "rule": "Countries that Wikipedia lists with more than one capital city.",
+  "countries": [
+    {
+      "code": "BO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "Its government is split between cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Its government is split between cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "Its government is split between cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 4,
+      "why": "Its government is split between cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 4,
+      "why": "Its government is split between cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 4,
+      "why": "Its government is split between cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 4,
+      "why": "Its government is split between cities.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "Its government is split between cities.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "South Africa has three: one each for the president, the parliament and the top judges.",
+  "fact": {
+    "text": "Amsterdam is the capital of the Netherlands, but the government sits in The Hague.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries with multiple capitals",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_with_multiple_capitals",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: The Hague",
+      "url": "https://en.wikipedia.org/wiki/The_Hague",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "two-capitals",
+    "alt": "A long building with many columns",
+    "credit": "Jennifer Boyer, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jenniferboyer/396482856"
+  },
+  "review": "draft"
+}

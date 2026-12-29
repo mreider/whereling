@@ -1,0 +1,146 @@
+{
+  "id": "left-uk",
+  "specimen": "left-uk",
+  "wing": "people",
+  "name": "Once British",
+  "question": "Which countries in the Americas became independent from Britain?",
+  "tag": "Only the Americas count",
+  "rule": "Countries in the Americas that gained independence from Britain.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "It became independent from Britain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "It became independent from Britain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 4,
+      "why": "It became independent from Britain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 4,
+      "why": "It became independent from Britain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 4,
+      "why": "It became independent from Britain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 4,
+      "why": "It became independent from Britain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 4,
+      "why": "It became independent from Britain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 4,
+      "why": "It became independent from Britain.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The newest is Saint Kitts and Nevis, in 1983.",
+  "fact": {
+    "text": "Barbados stopped having the British monarch as head of state in 2021.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries that have gained independence from the United Kingdom",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_that_have_gained_independence_from_the_United_Kingdom",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Republicanism in Barbados",
+      "url": "https://en.wikipedia.org/wiki/Republicanism_in_Barbados",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "left-uk",
+    "alt": "A blue and white teapot",
+    "credit": "Paul Long, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/plong/3317840597"
+  },
+  "review": "draft"
+}

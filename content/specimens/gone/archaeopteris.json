@@ -1,0 +1,181 @@
+{
+  "id": "archaeopteris",
+  "specimen": "archaeopteris",
+  "wing": "gone",
+  "name": "Archaeopteris",
+  "scientific": "Archaeopteris",
+  "question": "Where has the early tree Archaeopteris been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Archaeopteris found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "It was found near the south coast.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "Wood that turned to stone was found in the east.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It grew almost everywhere, but our sources do not settle this country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was one of the first trees, 385 million years ago. For over 100 years, people took it for a fern.",
+  "fact": {
+    "text": "It was the first plant with deep, wide roots, and they changed the soil.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Archaeopteris",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Archaeopteris",
+      "url": "https://en.wikipedia.org/wiki/Archaeopteris",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "archaeopteris",
+    "alt": "A stone with the print of leaves like a fern",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/3efffde32-5f12-44d8-a3d9-f0ff5b46e2c6"
+  },
+  "review": "draft"
+}

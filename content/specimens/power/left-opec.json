@@ -1,0 +1,71 @@
+{
+  "id": "left-opec",
+  "specimen": "left-opec",
+  "wing": "power",
+  "name": "Left the oil club",
+  "question": "Which countries have left OPEC, the club of oil sellers?",
+  "tag": "Only former members count",
+  "rule": "Countries that were once members of OPEC and are not now, in the source's latest list.",
+  "countries": [
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "It left the group.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "It left the group.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Indonesia ran short of oil and began to buy it, which is odd for a club of sellers.",
+  "fact": {
+    "text": "Ecuador joined OPEC in 1973, left in 1992, came back in 2007 and left again in 2020.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: OPEC",
+      "url": "https://en.wikipedia.org/wiki/OPEC",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "left-opec",
+    "alt": "Red and green petrol pumps",
+    "credit": "Pedro Kwezi Images, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/pedrokwezi/3402417523"
+  },
+  "review": "draft"
+}

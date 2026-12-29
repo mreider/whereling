@@ -1,0 +1,82 @@
+{
+  "id": "sea-otter",
+  "specimen": "sea-otter",
+  "wing": "animals",
+  "name": "Sea otter",
+  "scientific": "Enhydra lutris",
+  "question": "Where do sea otters live wild?",
+  "tag": "Aquariums don't count",
+  "rule": "Living wild today along the country's coast.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "A small number live in the cold north.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "A few have been seen by Baja California.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "People hunted it for its fur until only 1,000 to 2,000 were left in the world.",
+  "fact": {
+    "text": "It uses stones as tools, to break open shells.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sea otter",
+      "url": "https://en.wikipedia.org/wiki/Sea_otter",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sea-otter",
+    "alt": "A sea otter floating on its back",
+    "credit": "Guy Babineau",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/694251790"
+  },
+  "review": "draft"
+}

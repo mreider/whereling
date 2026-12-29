@@ -1,0 +1,193 @@
+{
+  "id": "whistled",
+  "specimen": "whistled",
+  "wing": "language",
+  "name": "Whistled languages",
+  "question": "Where do people whistle whole sentences to talk over long distances?",
+  "tag": "Simple signals don't count",
+  "rule": "Countries the source names as homes of a whistled language.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "why": "On the island of La Gomera, children learn it at school.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "why": "In one village in the hills, people call it the bird language.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "In a village on the island of Evia, only a few can still do it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Shepherds in the Pyrenees did it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 4,
+      "why": "Hills or thick forest make shouting useless.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "Hills or thick forest make shouting useless.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 4,
+      "why": "Young Hmong people use it to court.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "Young Hmong people use it to court.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ET",
+      "why": "It is found there too, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It is found there too, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "It is found there too, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "It is found there too, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "It is found there too, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It is found there too, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "It is found there too, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "It is found there too, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CM",
+      "why": "It is found there too, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A whistle goes ten times as far as a shout. You can ask a neighbor across the valley to dinner.",
+  "fact": {
+    "text": "A whistle can be heard up to several kilometers away.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Whistled language",
+      "url": "https://en.wikipedia.org/wiki/Whistled_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Silbo Gomero",
+      "url": "https://en.wikipedia.org/wiki/Silbo_Gomero",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "whistled",
+    "alt": "A goat on a dry hillside",
+    "credit": "Alberto Perdomo, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/cabrito/3156766604"
+  },
+  "review": "draft"
+}

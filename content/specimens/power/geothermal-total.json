@@ -1,0 +1,128 @@
+{
+  "id": "geothermal-total",
+  "specimen": "geothermal-total",
+  "wing": "power",
+  "name": "Most underground power",
+  "question": "Who makes the most electricity from underground heat?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that make the most power from underground heat.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "It made 5.1 terawatt hours from underground heat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "It made 1.6 terawatt hours from underground heat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 4,
+      "why": "It made 10.8 terawatt hours from underground heat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 4,
+      "why": "It made 1.6 terawatt hours from underground heat.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Almost all of these sit where plates of the Earth's crust meet.",
+  "fact": {
+    "text": "The Geysers in California is the largest group of geothermal plants in the world.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Geothermal power",
+      "url": "https://en.wikipedia.org/wiki/Geothermal_power",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: The Geysers",
+      "url": "https://en.wikipedia.org/wiki/The_Geysers",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "geothermal-total",
+    "alt": "A hot spring in bright colors, with steam",
+    "credit": "Domenico Salvagnin, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dominiqs/2816501763"
+  },
+  "review": "draft"
+}

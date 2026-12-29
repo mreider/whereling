@@ -1,0 +1,85 @@
+{
+  "id": "lentils",
+  "specimen": "lentils",
+  "wing": "made",
+  "name": "Lentils",
+  "question": "Who grows the most lentils?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most lentils, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Canada grows them on the prairie and sells them to India and Turkey.",
+  "fact": {
+    "text": "Lenses are named after lentils, because of their shape.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lentil",
+      "url": "https://en.wikipedia.org/wiki/Lentil",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Lens",
+      "url": "https://en.wikipedia.org/wiki/Lens",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lentils",
+    "alt": "Red lentils",
+    "credit": "Amber DeGrace, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ink_mama/8698529925"
+  },
+  "review": "draft"
+}

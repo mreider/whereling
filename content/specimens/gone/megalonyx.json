@@ -1,0 +1,119 @@
+{
+  "id": "megalonyx",
+  "specimen": "megalonyx",
+  "wing": "gone",
+  "name": "Jefferson's ground sloth",
+  "scientific": "Megalonyx",
+  "question": "Where has the ground sloth Megalonyx been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Megalonyx found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "It came this far south.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "It came this far south.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "It came this far south.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NI",
+      "why": "It lived in this region, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It lived in this region, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "BR",
+      "why": "Other giant sloths lived here, but not this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "Other giant sloths lived here, but not this one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Thomas Jefferson studied its bones, and thought they came from a giant lion.",
+  "fact": {
+    "text": "The name means \"great claw\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megalonyx",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Megalonyx",
+      "url": "https://en.wikipedia.org/wiki/Megalonyx",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "megalonyx",
+    "alt": "A large claw bone",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1317053900"
+  },
+  "review": "draft"
+}

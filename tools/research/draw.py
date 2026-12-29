@@ -55,24 +55,29 @@ RIVERS = {
     "danube": (7, 41.2, 30.5, ("Danube",)), "nile": (13, -4.5, 50, ("Nile", "Victoria Nile", "Albert Nile", "Bahr el Jebel", "El Bahr el Abyad", "El Bahr el Azraq", "Abay")),
     "mekong": (88, 8, 114, ("Mekong",)), "rhine": (2.6, 46, 11.6, ("Rhein", "Rhine", "Rhin", "Waal", "Nederrijn")),
     "niger-river": (-13, 1.5, 12, ("Niger",)), "zambezi": (19, -22.5, 38, ("Zambezi",)),
+    "congo-basin": (8, -13.5, 33, ("Congo", "Lualaba", "Ubangi", "Oubangui", "Uele", "Kasai", "Sangha", "Lomami", "Kwango", "Chambeshi", "Luapula")),
+    "tigris-euphrates": (36, 28.6, 50, ("Tigris", "Euphrates", "Al Furat", "Firat", "Dicle", "Karasu", "Murat", "Shatt al Arab")),
+    "jordan-river": (33.9, 30.75, 37.3, ("Jordan",)),
 }
 
 
-def chart(west, south, east, names=(), glow=None):
-    """A square map with no borders. `names` are drawn as the river, `glow` is a sea to light up."""
+def chart(west, south, east, names=(), glow=None, within=None):
+    """A square map with no borders. `names` are drawn as the river, `glow` is a sea to light up,
+    and `within` is a rough outline that stops the glow where the sea meets the ocean."""
     k = math.cos(math.radians(south + (east - west) / 2 * 0.8))
     north = south + (east - west) * k
     at = lambda p: ((p[0] - west) / (east - west) * S, (north - p[1]) / (north - south) * S)
-    land, water = Image.new("L", (S, S)), Image.new("L", (S, S))
+    land, water, ponds = (Image.new("L", (S, S)) for _ in range(3))
     d = ImageDraw.Draw(land)
     for f in shapes("ne_50m_land"):
         for poly in rings(f):
             for i, ring in enumerate(poly):
                 d.polygon([at(p) for p in ring], fill=0 if i else 255)
     for f in shapes("ne_10m_lakes"):
-        if (f["properties"].get("scalerank") or 0) <= 3:
+        if (f["properties"].get("scalerank") or 0) <= (3 if east - west > 6 else 9):
             for poly in rings(f):
                 d.polygon([at(p) for p in poly[0]], fill=0)
+                ImageDraw.Draw(ponds).polygon([at(p) for p in poly[0]], fill=255)
     d = ImageDraw.Draw(water)
     for f in shapes("ne_10m_rivers_lake_centerlines"):
         p = f["properties"]
@@ -89,6 +94,8 @@ def chart(west, south, east, names=(), glow=None):
     sea = blend(rgb("#17517e"), rgb("#1f6a9a"), noise(3, 4))
     if glow:  # light up one enclosed sea, found by filling outward from a point in it
         lit = Image.fromarray((m < 0.5).astype("uint8") * 255).copy()
+        if within:
+            ImageDraw.Draw(lit).polygon([at(q) for q in within], outline=60, width=2)
         ImageDraw.floodfill(lit, tuple(round(v) for v in at(glow)), 128)
         inside = np.asarray(lit) == 128
         sea = np.where(inside[..., None], blend(rgb("#29a9dc"), rgb("#63d0ee"), noise(9, 5)), sea)
@@ -96,11 +103,16 @@ def chart(west, south, east, names=(), glow=None):
     a = np.where(m[..., None] > 0.5, ground, blend(sea, rgb("#a8e0ec"), (shore - 0.12) * 1.1))
     edge = np.asarray(water.filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.GaussianBlur(2))) / 255
     a = blend(a, rgb("#0d3a5c"), edge * m)
-    return picture(blend(a, rgb("#3fd0ff"), np.asarray(water.filter(ImageFilter.GaussianBlur(1))) / 255))
+    a = blend(a, rgb("#3fd0ff"), np.asarray(water.filter(ImageFilter.GaussianBlur(1))) / 255)
+    if names and east - west <= 6:  # on a close map, the lakes sit on top of the river
+        lakes = np.asarray(ponds.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(2))) / 255
+        a = blend(a, rgb("#17517e"), lakes)
+    return picture(a)
 
 
-def equator():
-    lon0, lat0, R = math.radians(-20), math.radians(12), 430
+def globe(lon0, lat0, lats=(), lon=None, ice=False):
+    """The Earth with lines drawn on it: `lats` are parallels, `lon` a meridian."""
+    lon0, lat0, R = math.radians(lon0), math.radians(lat0), 430
     wide = Image.new("L", (3600, 1800))
     d = ImageDraw.Draw(wide)
     for f in shapes("ne_50m_land"):
@@ -112,11 +124,18 @@ def equator():
     on = x * x + y * y < 1
     z = np.sqrt(np.clip(1 - x * x - y * y, 0, 1))
     lat = np.arcsin(np.clip(y * math.cos(lat0) + z * math.sin(lat0), -1, 1))
-    lon = lon0 + np.arctan2(x, z * math.cos(lat0) - y * math.sin(lat0))
-    g = w[np.clip(((90 - np.degrees(lat)) * 10).astype(int), 0, 1799), ((np.degrees(lon) + 180) * 10).astype(int) % 3600]
+    east = lon0 + np.arctan2(x, z * math.cos(lat0) - y * math.sin(lat0))
+    g = w[np.clip(((90 - np.degrees(lat)) * 10).astype(int), 0, 1799), ((np.degrees(east) + 180) * 10).astype(int) % 3600]
     a = np.where(g[..., None], blend(rgb("#5f9e4a"), rgb("#c9b56a"), noise(4, 6)), rgb("#2a86c4"))
+    if ice:  # the frozen sea, and snow on the land around it
+        cold = np.degrees(lat) + (noise(8, 9) - 0.5) * 9
+        a = blend(a, rgb("#f2f8fc"), np.where(g, (cold - 70) / 6, (cold - 78) / 2))
     a = a * (0.45 + 0.65 * np.clip(0.75 * z - 0.35 * x + 0.35 * y + 0.2, 0, 1))[..., None]
-    a = np.where((np.abs(np.degrees(lat)) < 1.9)[..., None], rgb("#ff4b3e"), a)
+    for q in lats:
+        a = np.where((np.abs(np.degrees(lat) - q) < 1.9)[..., None], rgb("#ff4b3e"), a)
+    if lon is not None:
+        off = (np.degrees(east) - lon + 180) % 360 - 180
+        a = np.where((np.abs(off) * np.cos(lat) < 1.9)[..., None], rgb("#ff4b3e"), a)
     r = np.random.default_rng(2)
     space = np.where((r.random((S // 10, S // 10)) > 0.985).repeat(10, 0).repeat(10, 1)[..., None], 235.0, rgb("#120c30"))
     return picture(np.where(on[..., None], a, space))
@@ -162,19 +181,432 @@ def kalahari():
     return im
 
 
-def himalaya():
-    a = sky("#1f5fae", "#bfe0f2")
-    r, crag, rock = np.random.default_rng(4), noise(24, 10), noise(29, 12, 5)
-    for x, y, w, light, dark in (  # from the back to the front: peak, half width, colors
-        (120, 420, 380, "#cfe2f1", "#86a9cc"), (880, 380, 420, "#cfe2f1", "#86a9cc"), (300, 400, 330, "#e6f1f9", "#7499c2"),
-        (740, 330, 380, "#e6f1f9", "#7499c2"), (510, 110, 560, "#ffffff", "#5f86b8"), (180, 610, 330, "#ffffff", "#5578a8"), (850, 590, 360, "#ffffff", "#5578a8")):
+def peaks(rows, sky_colors, stone=("#3a4660", "#6d7488"), snow=0.9, seed=4, spread=0.86):
+    """Rows of mountains from the back to the front: peak x and y, half width, light and dark snow."""
+    a = sky(*sky_colors)
+    r, crag, rock = np.random.default_rng(seed), noise(20 + seed, 10), noise(25 + seed, 12, 5)
+    for x, y, w, light, dark in rows:
         bumps = np.interp(X[0], np.arange(-20, 1050, 38), r.uniform(-26, 26, 29))
         away = np.abs(X[0] - x) / w
-        top = y + 900 * away ** 0.86 * (1 - y / 1400) + bumps * np.clip(away * 6, 0, 1)
+        top = y + 900 * away ** spread * (1 - y / 1400) + bumps * np.clip(away * 6, 0, 1)
         side = X - x + (crag - 0.5) * 190 * np.clip((Y - y) / 160, 0, 1) - (Y - y) * 0.1 > 0
-        stone = rock + (Y - y) / 1700 > 0.9
-        c = np.where(stone[..., None], np.where(side[..., None], rgb("#3a4660"), rgb("#6d7488")), np.where(side[..., None], rgb(dark), rgb(light)))
+        bare = rock + (Y - y) / 1700 > snow
+        c = np.where(bare[..., None], np.where(side[..., None], rgb(stone[0]), rgb(stone[1])), np.where(side[..., None], rgb(dark), rgb(light)))
         a = np.where((Y > top)[..., None], c, a)
+    return a
+
+
+def caucasus():
+    a = peaks(((60, 430, 380, "#dcebf5", "#8fb2d2"), (950, 400, 400, "#dcebf5", "#8fb2d2"), (250, 420, 260, "#eef5fa", "#7d9fc6"), (395, 170, 330, "#ffffff", "#6688b8"),
+               (610, 130, 350, "#ffffff", "#5f82b4"), (800, 430, 300, "#f4f9fc", "#5f82b4")), ("#2f86cf", "#d4ecf6"), ("#4a4f5e", "#7f8390"), 0.8, 7)
+    for i, (base, high, c, e) in enumerate(((720, 70, "#4f8f45", "#2f6a3c"), (820, 60, "#74b04c", "#468a3e"), (930, 40, "#9ccb58", "#6aa544"))):
+        top = base + high * np.sin(X[0] / (150 + 40 * i) + 2.2 * i) - 34 * noise(5 + i, 12, 3, S, 12)[5]
+        a = np.where((Y > top)[..., None], blend(rgb(c), rgb(e), noise(6 + i, 16) * 0.7 + (Y - top) / 500), a)
+    im = picture(a)
+    d, r = ImageDraw.Draw(im), random.Random(6)
+    for _ in range(60):  # summer flowers
+        x, y = r.uniform(0, S), r.uniform(930, 995)
+        d.ellipse((x - 7, y - 7, x + 7, y + 7), fill=r.choice(("#ffffff", "#ffd84a", "#e86a9a")))
+    for x, y in ((700, 800), (742, 812), (300, 838)):  # old stone towers
+        d.rectangle((x, y - 95, x + 30, y), fill="#b9a68a"), d.rectangle((x + 19, y - 95, x + 30, y), fill="#7f6f58"), d.polygon(((x - 5, y - 95), (x + 15, y - 122), (x + 35, y - 95)), fill="#5a4c3c")
+    return im
+
+
+def tianshan():
+    im = picture(peaks(((130, 400, 420, "#d5e6f3", "#8aaccd"), (870, 420, 420, "#d5e6f3", "#8aaccd"), (560, 120, 520, "#ffffff", "#6a8fc0"), (270, 370, 340, "#f2f8fc", "#6488b6"), (820, 360, 360, "#f2f8fc", "#6488b6")),
+                       ("#2a78c4", "#c9e6f5"), ("#4d5a78", "#7a8399"), 0.95, 11))
+    d, r = ImageDraw.Draw(im), random.Random(9)
+    for row, (base, k, c, e) in enumerate(((650, 0.55, "#3f7a5c", "#2c5f49"), (770, 0.85, "#2c6a48", "#1c4a35"), (930, 1.25, "#1f5638", "#123524"))):
+        hill = [(x, base + 26 * math.sin(x / 120 + row * 2)) for x in range(0, S + 20, 20)]
+        for x in range(-10, S + 20, round(44 * k)):  # tall, thin spruces
+            u, y, h = x + r.uniform(-9, 9), base + 26 * math.sin(x / 120 + row * 2) + 20, r.uniform(150, 230) * k
+            for j in range(5):
+                t, w = y - h + j * h / 5.6, (9 + j * 6.5) * k * 1.25
+                d.polygon(((u, t), (u - w, t + h * 0.32), (u + w, t + h * 0.32)), fill=c), d.polygon(((u, t), (u + w * 0.1, t + h * 0.32), (u + w, t + h * 0.32)), fill=e)
+        d.polygon(hill + [(S, S), (0, S)], fill=("#6fa05a", "#4f8a4a", "#2f6a3a")[row])
+    return im
+
+
+def hindukush():
+    a = peaks(((70, 330, 420, "#f0e6dc", "#a99aa0"), (930, 300, 430, "#f0e6dc", "#a99aa0"), (330, 210, 420, "#ffffff", "#9a93a8"), (690, 160, 440, "#ffffff", "#8f8aa4"), (130, 520, 360, "#fff8f0", "#8a7f90"), (880, 540, 380, "#fff8f0", "#8a7f90"), (500, 500, 330, "#fff8f0", "#857a8c")),
+              ("#3a8bd0", "#f0e2cc"), ("#7a5236", "#c08a58"), 0.42, 15)
+    floor = 860 - 26 * np.sin(X[0] / 140) - 24 * noise(3, 12, 3, S, 12)[5]
+    a = np.where((Y > floor)[..., None], blend(rgb("#c99f68"), rgb("#8f6a42"), noise(6, 20)), a)
+    river = np.abs(X - (560 + 190 * np.sin((Y - 860) / 46))) < 12 + (Y - 860) * 0.35
+    return picture(np.where(((Y > floor + 8) & river)[..., None], rgb("#3fa9b8"), a))
+
+
+def arabia():
+    a = sky("#ff9f5a", "#ffe2b0")
+    a = np.where((np.hypot(X - 720, Y - 230) < 74)[..., None], rgb("#fff6d8"), a)
+    for i, (base, high, c, s) in enumerate(((410, 70, "#e58a4a", "#b85a30"), (520, 110, "#e0703a", "#a03f22"), (690, 190, "#e8783a", "#96341c"))):
+        ridge = 500 + 260 * math.sin(i * 2.4 + 0.6)
+        top = base - high * np.exp(-((X[0] - ridge) / 330) ** 2) - high * 0.4 * np.sin(X[0] / 210 + i * 1.7)
+        crest = ridge + (Y - base) * (0.55 - 0.5 * i) + 70 * np.sin(Y / 95 + i)  # a sharp edge winds down each dune
+        ripple = 0.13 * np.sin((Y * 1.3 + X * 0.35 + 20 * np.sin(X / 60)) / 11)
+        dune = np.where((X > crest)[..., None], blend(rgb(s), rgb(c), (Y - top) / 900 + ripple * 0.4), blend(rgb(c), rgb("#ffb066"), 0.5 - (Y - top) / 700 + ripple))
+        a = np.where((Y > top)[..., None], dune, a)
+    return picture(a)
+
+
+def rift():
+    a = sky("#4fa4de", "#eaf4f2")
+    n = noise(8, 10, 5)
+    far = 360 + 24 * np.sin(X[0] / 160)
+    a = np.where((Y > far)[..., None], blend(rgb("#8fa7b8"), rgb("#6f8ba0"), n), a)
+    cone = 400 - 210 * np.clip(1 - np.abs(X[0] - 560) / 190, 0, 1) ** 1.2  # a volcano on the valley floor
+    a = np.where((Y > np.maximum(cone, 232))[..., None], np.where((X > 560)[..., None], rgb("#5b6f86"), rgb("#7f94a6")), a)
+    a = np.where((Y > 430)[..., None], blend(rgb("#c8b663"), rgb("#8fa04a"), n + (Y - 430) / 900), a)
+    lake = ((X - 545) / 215) ** 2 + ((Y - 585) / 62) ** 2 + (n - 0.5) * 0.3 < 1
+    a = np.where(lake[..., None], blend(rgb("#58b7dc"), rgb("#2f86b8"), (Y - 530) / 130), a)
+    for left in (True, False):  # two walls that drop in steps
+        u = X if left else S - X
+        for j, (edge, lip, c, e) in enumerate(((330, 330, "#9a8456", "#6f7a40"), (245, 285, "#a5673c", "#7f8f45"), (150, 235, "#8f4f2e", "#5f8a40"))):
+            wall = edge + (Y - lip) * (0.16 + 0.12 * j) + 26 * np.sin(Y / 60 + j) + (n - 0.5) * 70
+            band = blend(rgb(c), rgb("#4a2a1c"), 0.35 + 0.35 * np.sin((Y + n * 60) / 26) + (0.12 if left else -0.05))
+            a = np.where(((u < wall) & (Y > lip + 14 * np.sin(X / 50)))[..., None], np.where((Y < lip + 34 + 14 * np.sin(X / 50))[..., None], rgb(e), band), a)
+    return picture(a)
+
+
+def fjord():
+    a = sky("#5fa8dc", "#e6f1f4")
+    n = noise(12, 12, 5)
+    for i, (gap, lip, c, e) in enumerate(((60, 330, "#8fa9bd", "#7c97ae"), (120, 260, "#6a8c8a", "#547873"), (215, 170, "#4c7a55", "#36603f"), (330, 60, "#376a3c", "#23492b"))):
+        for left in (True, False):
+            u = 500 - X if left else X - 500
+            top = 660 - (660 - lip) * np.clip((u - gap + 30 * i * (0.5 if left else -0.5)) / (120 + 50 * i), 0, 1) ** 0.62 + (n - 0.5) * 70
+            cliff = blend(rgb(c), rgb(e), n * 0.9 + (0.25 if left else -0.05))
+            cliff = np.where((n + (Y - lip) / 1500 > 0.72)[..., None], rgb("#8b8f92") * (0.8 if left else 1), cliff)
+            cliff = np.where((Y < lip + 60 + 60 * n)[..., None], rgb("#f3f8fb"), cliff)
+            a = np.where(((Y > top) & (u > gap - 40) & (Y < 660))[..., None], cliff, a)
+    fall = (np.abs(X - 800 - 14 * np.sin(Y / 40)) < 9 + (Y - 250) / 60) & (Y > 250) & (Y < 660)
+    a = np.where(fall[..., None], rgb("#ffffff"), a)
+    glass = a[np.clip(1320 - Y, 0, S - 1), np.clip((X + 9 * np.sin(Y / 9)).astype(int), 0, S - 1)]  # the still water mirrors the walls
+    a = np.where((Y >= 660)[..., None], blend(glass, rgb("#1f6f94"), 0.45 + (Y - 660) / 900), a)
+    im = picture(a)
+    d = ImageDraw.Draw(im)
+    d.polygon(((452, 800), (560, 800), (540, 832), (470, 832)), fill="#c8322c"), d.rectangle((478, 768, 528, 800), fill="#ffffff"), d.rectangle((498, 736, 508, 768), fill="#3a3a3a")
+    return im
+
+
+def crater():
+    a = sky("#4a9be0", "#dcecf2")
+    n = noise(3, 14, 5)
+    a = np.where((Y > 330)[..., None], blend(rgb("#d6a468"), rgb("#b07a48"), n), a)
+    q = np.hypot((X - 500) / 440, (Y - 610) / 270) + (n - 0.5) * 0.06
+    lit = np.clip(0.5 + (Y - 610) / 560 + (X - 500) / 1500, 0, 1)
+    a = np.where((q < 1.16)[..., None], blend(rgb("#8f6238"), rgb("#f0cd94"), 1.15 - lit + (n - 0.5) * 0.4), a)  # the raised rim
+    streak = 0.5 + 0.5 * np.sin(np.arctan2((Y - 610) / 270, (X - 500) / 440) * 46 + n * 5)
+    a = np.where((q < 1)[..., None], blend(rgb("#6e4526"), rgb("#dba565"), lit * 1.05 + streak * 0.16 - 0.1), a)
+    f = np.hypot((X - 500) / 190, (Y - 700) / 88) + (n - 0.5) * 0.12
+    a = np.where((f < 1)[..., None], blend(rgb("#e8cf9f"), rgb("#b9925c"), n), a)
+    im = picture(a)
+    d = ImageDraw.Draw(im)
+    d.rectangle((842, 344, 900, 368), fill="#f4f4f0"), d.rectangle((842, 368, 900, 378), fill="#7a5a3c")
+    return im
+
+
+def kaolin():
+    a = sky("#6fb4e2", "#e8f3f5")
+    n = noise(5, 12, 5)
+    a = np.where((Y > 300 + 12 * np.sin(X / 90))[..., None], blend(rgb("#5f8f4a"), rgb("#3f6f3a"), n), a)
+    for i, (top, c, e) in enumerate(((345, "#f4efe6", "#cfc6b8"), (470, "#fbf8f2", "#d9d1c4"), (610, "#ffffff", "#ddd6ca"))):  # the steps of the pit
+        lip = top + 16 * np.sin(X / 130 + i) + 26 * (n - 0.5)
+        face = blend(rgb(e), rgb("#a99f92"), n * 0.8 + 0.25 * np.sin(X / 17 + n * 9))
+        a = np.where((Y > lip)[..., None], np.where((Y < lip + 52)[..., None], rgb(c), face), a)
+    pool = Y > 760 + 22 * np.sin(X / 160) + 40 * (n - 0.5)
+    a = np.where(pool[..., None], blend(rgb("#7fdcd6"), rgb("#39a9b4"), (Y - 760) / 240 + (n - 0.5) * 0.3), a)
+    im = picture(a)
+    d = ImageDraw.Draw(im)
+    d.rectangle((612, 555, 712, 606), fill="#f2b32c"), d.rectangle((690, 520, 736, 584), fill="#d98e1a"), d.rectangle((700, 528, 728, 552), fill="#bfe6f2")
+    d.polygon(((600, 552), (706, 552), (690, 520), (622, 520)), fill="#ffffff")
+    for x in (640, 706):
+        d.ellipse((x - 20, 588, x + 20, 628), fill="#2c2c30"), d.ellipse((x - 8, 600, x + 8, 616), fill="#9a9aa0")
+    return im
+
+
+def leedsichthys():
+    a = blend(rgb("#4fc0dc"), rgb("#06304f"), Y / 1100)
+    rays = np.sin((X + Y * 0.55) / 62) * np.clip(1 - Y / 620, 0, 1)
+    im = picture(blend(a, rgb("#d6f6fb"), rays * 0.3))
+    d, r = ImageDraw.Draw(im), random.Random(5)
+    for _ in range(90):  # plankton
+        x, y, e = r.uniform(0, 330), r.uniform(330, 720), r.uniform(3, 7)
+        d.ellipse((x - e, y - e, x + e, y + e), fill=r.choice(("#ffd9a0", "#ff9f7a", "#e8f8c8")))
+    back = [(90, 470), (150, 400), (270, 340), (430, 318), (600, 350), (740, 420), (850, 470)]
+    belly = [(850, 500), (720, 560), (560, 620), (400, 640), (260, 620), (170, 575)]
+    d.polygon(((830, 480), (975, 270), (940, 480), (985, 700)), fill="#1f4a63")  # tail
+    d.polygon(((470, 330), (560, 215), (590, 350)), fill="#1f4a63"), d.polygon(((640, 585), (700, 670), (720, 555)), fill="#1f4a63")
+    d.polygon(back + belly + [(105, 560)], fill="#33708c")
+    d.polygon([(170, 575), (105, 560), (150, 520), (300, 530), (560, 545), (850, 492)] + belly, fill="#bcd6d8")
+    d.polygon(((90, 470), (196, 505), (172, 578), (105, 560)), fill="#2a1220")  # the open mouth
+    d.line(((90, 470), (196, 505), (172, 578)), fill="#e6f0ee", width=10, joint="curve")
+    for i in range(5):
+        d.arc((250 + i * 22, 400, 330 + i * 22, 590), 100, 250, fill="#1f4a63", width=8)
+    d.ellipse((208, 408, 250, 450), fill="#f4f8f6"), d.ellipse((220, 418, 242, 440), fill="#0c1a24")
+    d.polygon(((370, 560), (470, 760), (450, 570)), fill="#1f4a63")
+    for x, y, k in ((640, 800, 1), (730, 850, 0.8), (800, 780, 0.7), (560, 880, 0.7)):  # small fish, for size
+        d.ellipse((x - 46 * k, y - 15 * k, x + 34 * k, y + 15 * k), fill="#f2c14e"), d.polygon(((x + 24 * k, y), (x + 60 * k, y - 20 * k), (x + 60 * k, y + 20 * k)), fill="#d99a2c")
+        d.ellipse((x - 36 * k, y - 8 * k, x - 26 * k, y + 2 * k), fill="#1a1a1a")
+    return im
+
+
+def claws():
+    """The hand of Therizinosaurus: three finger bones that end in very long, nearly straight claws."""
+    a = blend(rgb("#5a3a2a"), rgb("#2a1710"), np.hypot(X - 480, Y - 480) / 760 + (noise(3, 40, 2) - 0.5) * 0.35)
+    im = picture(a)
+    shade = Image.new("L", (S, S))
+    bone = Image.new("L", (S, S))
+    parts = []
+    for x, y, turn, size in ((250, 330, 0.36, 0.92), (250, 455, 0.1, 1.06), (245, 590, -0.2, 0.9)):
+        at = lambda u, v, x=x, y=y, t=turn, k=size: (x + k * (u * math.cos(t) - v * math.sin(t)), y + k * (u * math.sin(t) * -1 + v * math.cos(t)) + 0.0003 * (k * u) ** 2 * (0.6 if turn < 0 else 1))
+        parts.append([at(u, v) for u, v in ((-108, -30), (-92, -42), (-60, -26), (0, -27), (40, -42), (62, 0), (40, 40), (0, 26), (-60, 26), (-92, 40), (-108, 30))])
+        parts.append([at(u, v) for u, v in [(70, -36)] + [(70 + t * 60, -48 + 34 * (t / 10) ** 1.5) for t in range(1, 11)] + [(690, 4)] + [(70 + t * 60, 52 - 44 * (t / 10) ** 1.2) for t in range(10, 0, -1)] + [(76, 62), (60, 20)]])
+    parts.append([(40, 330), (70, 280), (120, 300), (128, 420), (118, 640), (64, 670), (30, 600)])
+    for q in parts:
+        ImageDraw.Draw(shade).polygon([(x + 16, y + 24) for x, y in q], fill=255), ImageDraw.Draw(bone).polygon(q, fill=255)
+    soft = lambda m, e: np.asarray(m.filter(ImageFilter.GaussianBlur(e))) / 255
+    a = np.asarray(im).astype(float) * (1 - 0.6 * soft(shade, 6))[..., None]
+    gy = np.gradient(soft(bone, 14))[0]
+    tone = blend(rgb("#8a6440"), rgb("#f3e2bd"), 0.55 + gy * 16 + (noise(9, 14, 4) - 0.5) * 0.5)
+    im = picture(blend(a, tone, soft(bone, 1)))
+    d = ImageDraw.Draw(im)
+    for q in parts:
+        d.line(q + q[:1], fill="#4a2f1c", width=6, joint="curve")
+    return im
+
+
+def labradorite():
+    a = blend(rgb("#d8d2c8"), rgb("#a9a297"), np.hypot(X - 480, Y - 460) / 800)
+    r = np.arctan2(Y - 500, X - 500)
+    edge = 375 + 26 * np.sin(r * 3 + 0.6) + 18 * np.sin(r * 5 + 2) + 9 * np.sin(r * 9)
+    q = np.hypot(X - 500, (Y - 500) * 1.18)
+    n, m = noise(5, 7, 4), noise(14, 5, 3)
+    a = np.where((np.hypot(X - 520, (Y - 545) * 1.2) < edge + 10)[..., None], a * 0.6, a)
+    stone = blend(rgb("#5c626b"), rgb("#2c3038"), n + 0.12 * np.sin((X * 0.5 + Y) / 9))
+    glow = np.clip((m + (n - 0.5) * 0.35 - 0.42) * 5, 0, 1) * (0.78 + 0.22 * np.sin((X * 0.5 + Y) / 13))
+    hue = np.clip((X + Y) / 1700 + (n - 0.5) * 0.5, 0, 1)
+    fire = np.where((hue < 0.6)[..., None], blend(rgb("#1f5cff"), rgb("#28c8f0"), hue / 0.6), blend(rgb("#28c8f0"), rgb("#f2c23a"), (hue - 0.6) / 0.35))
+    stone = blend(stone, fire, glow * 0.95)
+    shine = ((X - 380) * 0.8 + (Y - 300)) / 60
+    stone = blend(stone, rgb("#ffffff"), np.exp(-shine ** 2) * 0.32 * (q < edge * 0.8))
+    stone = stone * np.clip(1.25 - (q / edge) ** 6 * 0.65, 0, 1)[..., None]
+    return picture(np.where((q < edge)[..., None], stone, a))
+
+
+def smooth(points, steps=10):
+    """A closed curve through the points."""
+    q, out = np.array(points, float), []
+    for i in range(len(q)):
+        a, b, c, d = q[i - 1], q[i], q[(i + 1) % len(q)], q[(i + 2) % len(q)]
+        for t in np.linspace(0, 1, steps, endpoint=False):
+            out.append(tuple(0.5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t ** 3)))
+    return out
+
+
+def solid(a, points, colors, seed=3, round_=26, grain=0.35, sharp=False):
+    """Adds one rounded shape, lit from above. `colors` run from shadow to light."""
+    m = Image.new("L", (S, S))
+    ImageDraw.Draw(m).polygon(points if sharp else smooth(points), fill=255)
+    soft = lambda e: np.asarray(m.filter(ImageFilter.GaussianBlur(e))) / 255
+    gy, gx = np.gradient(soft(round_))
+    t = 0.5 + (gy * 0.9 + gx * 0.35) * round_ * 0.8 + (noise(seed, 22, 4) - 0.5) * grain
+    dark, mid, light = map(rgb, colors)
+    c = np.where((t < 0.5)[..., None], blend(dark, mid, t * 2), blend(mid, light, t * 2 - 1))
+    return blend(a, c, soft(1.2))
+
+
+def meadow(top, low, ground, far, line=690, seed=6):
+    a = sky(top, low)
+    hills = line - 60 - 70 * noise(seed, 5, 3, S, 5)[2]
+    a = np.where((Y > hills)[..., None], rgb(far), a)
+    return np.where((Y > line + 8 * np.sin(X / 70))[..., None], blend(rgb(ground[0]), rgb(ground[1]), noise(seed + 1, 18) * 0.7 + (Y - line) / 700), a)
+
+
+def brachiosaur():
+    a = meadow("#5fb4e0", "#f3ead0", ("#a7b45a", "#6f8a3c"), "#7fa58a", 760)
+    im = picture(a)
+    d, r = ImageDraw.Draw(im), random.Random(4)
+    for x, k in ((70, 1.0), (175, 0.8), (930, 0.9)):  # tall conifers
+        d.rectangle((x - 9 * k, 300, x + 9 * k, 780), fill="#5a4230")
+        for i in range(7):
+            y, w = 230 + i * 48, (34 + i * 9) * k
+            d.ellipse((x - w, y - 20, x + w, y + 24), fill=r.choice(("#2f6a3f", "#3b7a46", "#28583a")))
+    a = np.asarray(im).astype(float)
+    far, near = ("#4d5a52", "#6d7d70", "#8fa08c"), ("#5d6b58", "#8c9c7c", "#c3cda4")
+    a = solid(a, ((470, 560), (520, 560), (520, 830), (462, 830)), far)
+    a = solid(a, ((705, 620), (762, 620), (756, 832), (704, 832)), far)
+    a = solid(a, ((282, 118), (330, 92), (372, 104), (392, 140), (420, 240), (452, 340), (520, 420), (620, 452), (724, 492), (800, 560), (880, 660), (965, 730), (880, 712), (800, 672), (742, 672), (640, 690), (520, 672), (440, 600), (396, 470), (366, 330), (346, 190), (322, 158), (262, 168), (236, 156)), near, round_=34)
+    a = solid(a, ((424, 560), (506, 570), (498, 720), (492, 850), (426, 850), (430, 720)), near)
+    a = solid(a, ((640, 610), (742, 600), (728, 730), (716, 850), (648, 850), (652, 740)), near)
+    im = picture(a)
+    d = ImageDraw.Draw(im)
+    d.ellipse((318, 112, 336, 130), fill="#1c1c18"), d.line(((240, 158), (300, 150)), fill="#4a5644", width=5)
+    for x in (430, 652):
+        for i in range(3):
+            d.ellipse((x + i * 21, 836, x + 15 + i * 21, 852), fill="#e8e0c0")
+    return im
+
+
+def armored(back, line, colors, spikes, plate, scene, legs, head, eye):
+    """A low, wide reptile with rows of bony plates. `spikes` stick out from the side."""
+    a = solid(scene, legs[0], ("#3f342a", "#5d4c3c", "#7a6650"))
+    for q in legs[1:2]:
+        a = solid(a, q, ("#3f342a", "#5d4c3c", "#7a6650"))
+    a = solid(a, back, colors, round_=36)
+    for q in legs[2:]:
+        a = solid(a, q, colors)
+    a = solid(a, head, colors, round_=20)
+    im = picture(a)
+    d = ImageDraw.Draw(im)
+    for row, (off, size) in enumerate(((0, 1.0), (48, 1.05), (98, 0.95))):  # plates follow the line of the back
+        for i in range(len(line) * 3 - 3):
+            t = i / 3
+            j = int(t)
+            x = line[j][0] + (line[j + 1][0] - line[j][0]) * (t - j) + row * 11
+            y = line[j][1] + (line[j + 1][1] - line[j][1]) * (t - j) + off * line[j][2]
+            w, h = plate[0] * size * line[j][2], plate[1] * size * line[j][2]
+            d.rounded_rectangle((x - w, y - h, x + w, y + h), h * 0.6, fill=plate[2]), d.rounded_rectangle((x - w * 0.8, y - h * 0.8, x + w * 0.35, y), h * 0.4, fill=plate[3])
+    for x, y, u, v, w in spikes:
+        d.polygon(((x - w, y - w * 0.4), (x + u, y + v), (x + w, y + w * 0.6)), fill="#f0e3c0"), d.polygon(((x, y), (x + u, y + v), (x + w, y + w * 0.6)), fill="#b39a72")
+    x, y = eye
+    d.ellipse((x - 13, y - 13, x + 13, y + 13), fill="#f0c33c"), d.ellipse((x - 6, y - 8, x + 6, y + 8), fill="#1b1410")
+    return im
+
+
+def nodosaur():
+    return armored(((190, 560), (300, 430), (470, 370), (640, 400), (780, 500), (880, 610), (970, 700), (860, 690), (760, 700), (600, 735), (400, 735), (250, 690)),
+                   ((255, 505, 0.8), (340, 445, 1), (440, 412, 1), (540, 408, 1), (640, 435, 1), (735, 500, 0.85), (815, 575, 0.55), (880, 635, 0.35)), ("#6a3f26", "#a56a3e", "#dca868"),
+                   ((300, 660, -120, -10, 34), (360, 690, -130, 30, 34), (440, 700, -60, 60, 26), (520, 708, -20, 66, 24), (600, 706, 14, 62, 22), (680, 694, 40, 52, 20)),
+                   (24, 17, "#5c3a26", "#e2bd86"), meadow("#7cc0e4", "#f0ead2", ("#8fae52", "#577f3a"), "#6f9a7c", 720),
+                   (((360, 680), (420, 680), (420, 830), (350, 830)), ((640, 680), (700, 680), (705, 830), (636, 830)), ((290, 660), (380, 680), (370, 780), (376, 860), (292, 860), (300, 770)), ((700, 640), (800, 650), (778, 770), (784, 860), (704, 860), (712, 770))),
+                   ((92, 610), (120, 556), (190, 530), (252, 566), (262, 640), (200, 676), (120, 668), (84, 640)), (158, 590))
+
+
+def aetosaur():
+    return armored(((210, 560), (320, 490), (480, 460), (640, 490), (780, 570), (900, 680), (985, 780), (880, 740), (760, 700), (600, 712), (400, 712), (260, 670)),
+                   ((285, 532, 0.75), (370, 498, 0.95), (460, 484, 1), (550, 486, 1), (640, 512, 1), (730, 560, 0.85), (810, 624, 0.6), (880, 690, 0.4)), ("#3f5038", "#6f8656", "#b6c486"),
+                   ((392, 640, -20, 74, 15), (470, 650, -8, 66, 14), (550, 654, 6, 62, 14), (630, 652, 16, 56, 13)),
+                   (32, 15, "#39482f", "#c9d29a"), meadow("#e9b274", "#fbe8c0", ("#c98a54", "#96583a"), "#b9785a", 720),
+                   (((380, 670), (430, 670), (436, 800), (372, 800)), ((620, 670), (680, 670), (690, 800), (626, 800)), ((300, 640), (376, 660), (360, 750), (350, 832), (268, 832), (300, 744)), ((690, 630), (780, 640), (770, 740), (800, 832), (706, 832), (706, 744))),
+                   ((66, 640), (92, 602), (170, 572), (236, 560), (276, 610), (240, 664), (160, 672), (96, 664)), (190, 598))
+
+
+BONE = ("#7a5533", "#cfae7c", "#fbf0d2")
+
+
+def slab(top="#2f4a58", low="#15242e"):
+    return blend(rgb(top), rgb(low), np.hypot(X - 460, Y - 440) / 760 + (noise(8, 30, 3) - 0.5) * 0.25)
+
+
+def shadow(a, points):
+    m = Image.new("L", (S, S))
+    ImageDraw.Draw(m).polygon([(x + 16, y + 26) for x, y in smooth(points)], fill=255)
+    return a * (1 - 0.6 * np.asarray(m.filter(ImageFilter.GaussianBlur(12)))[..., None] / 255)
+
+
+def holes(im, shapes, fill="#1b2a30"):
+    d = ImageDraw.Draw(im)
+    for q in shapes:
+        d.polygon(smooth(q), fill=fill), d.line(smooth(q) + smooth(q)[:1], fill="#6b4a2c", width=8, joint="curve")
+    return d
+
+
+def rhynchosaur():
+    skull = ((92, 420), (150, 330), (290, 270), (470, 236), (660, 232), (830, 290), (905, 400), (900, 540), (820, 600), (700, 560), (520, 570), (330, 560), (220, 530), (190, 600), (160, 690), (120, 640), (100, 540))
+    jaw = ((190, 700), (250, 640), (400, 626), (600, 640), (760, 640), (850, 600), (890, 660), (820, 752), (640, 800), (430, 800), (270, 770), (180, 780), (140, 830), (150, 750))
+    a = shadow(shadow(slab(), skull), jaw)
+    im = picture(solid(solid(a, jaw, BONE, 4, 30), skull, BONE, 5, 34))
+    d = holes(im, (((330, 360), (400, 320), (470, 350), (480, 430), (420, 470), (345, 440)), ((560, 320), (660, 300), (720, 350), (700, 420), (600, 420), (550, 380)), ((600, 480), (720, 460), (800, 490), (760, 540), (640, 535)), ((180, 390), (212, 372), (226, 402), (198, 424))))
+    for row in range(2):
+        for i in range(15):  # the rows of grinding teeth
+            x, y = 300 + i * 29, 574 + row * 40 + 4 * math.sin(i)
+            d.ellipse((x - 12, y - 14, x + 12, y + 14), fill="#8a6238"), d.ellipse((x - 9, y - 11, x + 6, y + 5), fill="#fff6dc")
+    return im
+
+
+def dinofelis():
+    skull = ((130, 470), (170, 370), (270, 290), (420, 226), (580, 214), (740, 262), (866, 372), (880, 460), (800, 500), (700, 510), (600, 560), (430, 560), (300, 566), (180, 560))
+    jaw = ((200, 700), (260, 660), (420, 690), (600, 660), (690, 560), (760, 500), (800, 560), (790, 690), (700, 780), (520, 826), (330, 830), (220, 790))
+    a = shadow(shadow(slab("#5b4a6e", "#231a33"), skull), jaw)
+    im = picture(solid(solid(a, jaw, BONE, 4, 30), skull, BONE, 5, 34))
+    d = holes(im, (((350, 370), (420, 330), (490, 360), (490, 440), (420, 470), (356, 440)), ((560, 380), (660, 330), (760, 370), (770, 430), (660, 460), (580, 450)), ((176, 420), (220, 380), (252, 420), (220, 460))), "#1d1529")
+    tooth = lambda q: (d.polygon(q, fill="#fff8e2"), d.line(q + q[:1], fill="#8a6238", width=6, joint="curve"), d.line((q[1], q[2]), fill="#d9c08e", width=12))
+    tooth([(222, 552), (300, 552), (268, 726)]), tooth([(300, 694), (352, 700), (336, 584)])  # the long, flat upper tooth, and the lower one
+    for x in (160, 186):
+        tooth([(x - 12, 552), (x + 12, 552), (x, 602)])
+    for x, h in ((410, 46), (472, 62), (548, 70)):
+        tooth([(x - 36, 552), (x + 36, 552), (x, 552 + h)]), tooth([(x - 32, 690), (x + 32, 684), (x + 2, 684 - h)])
+    return im
+
+
+def hippidion():
+    a = meadow("#79bfe6", "#f1efd8", ("#c7b45c", "#8f8a3e"), "#8ba7a6", 700)
+    far, near = ("#5a3b22", "#7d5530", "#98703f"), ("#6d4526", "#b27a42", "#e3b472")
+    leg = lambda x, y, k=1: ((x - 34 * k, y), (x + 38 * k, y), (x + 20 * k, y + 120), (x + 16 * k, y + 235), (x - 16 * k, y + 235), (x - 17 * k, y + 120))
+    a = solid(solid(a, leg(395, 610, 0.9), far), leg(720, 610, 0.9), far)
+    a = solid(a, ((800, 420), (880, 470), (900, 620), (880, 730), (850, 640), (820, 520)), ("#2a1a12", "#4a2e1c", "#6b4528"))
+    body = ((112, 356), (150, 300), (212, 236), (262, 206), (310, 226), (370, 300), (430, 382), (560, 410), (700, 384), (806, 420), (836, 520), (800, 620), (690, 640), (540, 676), (400, 650), (330, 570), (286, 450), (240, 372), (190, 380), (140, 408), (104, 392))
+    a = solid(a, body, near, 5, 34)
+    a = solid(solid(a, leg(362, 600), near), leg(770, 580), near)
+    a = solid(a, ((262, 206), (284, 160), (306, 214)), near, 2, 8, sharp=True)
+    im = picture(a)
+    d = ImageDraw.Draw(im)
+    for i in range(16):  # a short, upright mane
+        x, y = 282 + i * 9.6, 204 + i * 11.8
+        d.polygon(((x - 10, y + 16), (x + 22, y - 30), (x + 16, y + 26)), fill="#3a2416")
+    d.ellipse((214, 270, 238, 294), fill="#1c120c"), d.ellipse((219, 274, 227, 282), fill="#ffffff"), d.ellipse((122, 356, 138, 370), fill="#3a2416")
+    for x, y in ((362, 835), (770, 815), (395, 845), (720, 845)):
+        d.rounded_rectangle((x - 24, y - 12, x + 24, y + 26), 8, fill="#2c1d14")
+    r = random.Random(3)
+    for _ in range(140):
+        x, y = r.uniform(0, S), r.uniform(800, 1000)
+        for _ in range(4):
+            d.line((x, y, x + r.uniform(-14, 14), y - r.uniform(20, 52)), fill=r.choice(("#dcc86a", "#a59a45", "#efe08a")), width=5)
+    return im
+
+
+def ingot():
+    a = blend(rgb("#23586e"), rgb("#0f2c3c"), np.hypot(X - 500, Y - 420) / 760)
+    im = picture(a)
+    d = ImageDraw.Draw(im)
+    d.polygon(((150, 690), (560, 850), (930, 640), (880, 600), (200, 640)), fill="#0a1e29")
+    top, front, side = ((190, 430), (520, 300), (850, 400), (500, 560)), ((190, 430), (500, 560), (470, 790), (140, 640)), ((500, 560), (850, 400), (900, 590), (470, 790))
+    faces = np.asarray(im).astype(float)
+    for q, seed, low, mid, high, cells in ((front, 3, "#6d7a88", "#b3bec9", "#f2f6fa", 4), (side, 9, "#3f4b58", "#76838f", "#c3ccd5", 4), (top, 14, "#a9b4bf", "#dfe6ec", "#ffffff", 5)):
+        m = Image.new("L", (S, S))
+        ImageDraw.Draw(m).polygon(q, fill=255)
+        faces = blend(faces, metal(seed, low, mid, high, cells), np.asarray(m.filter(ImageFilter.GaussianBlur(4))) / 255)
+    im = picture(faces)
+    d = ImageDraw.Draw(im)
+    d.line(((190, 430), (500, 560), (850, 400)), fill="#ffffff", width=9, joint="curve"), d.line(((500, 560), (470, 790)), fill="#eef4f8", width=7)
+    d.arc((400, 360, 600, 490), 20, 200, fill="#8a96a2", width=10)  # a dent, because it is so soft
+    return im
+
+
+def lump(back, colors, seed, flat=9, squash=1.2, gloss=0.0):
+    """A broken stone: flat faces, each at its own angle to the light."""
+    r = np.random.default_rng(seed)
+    px, py, tone = r.uniform(120, 880, flat * 3), r.uniform(150, 850, flat * 3), r.uniform(0, 1, flat * 3)
+    tone = np.clip(0.75 - (px + py - 1000) / 1300 + (tone - 0.5) * 0.5, 0, 1)
+    wob = (noise(seed, 9, 3) - 0.5) * 70
+    face = np.argmin([np.hypot(X + wob - u, (Y - wob) * 1.1 - v * 1.1) for u, v in zip(px, py)], 0)
+    n = noise(seed + 1, 26, 4)
+    t = np.clip(tone[face] + (n - 0.5) * 0.28, 0, 1)
+    dark, mid, light = map(rgb, colors)
+    c = np.where((t < 0.5)[..., None], blend(dark, mid, t * 2), blend(mid, light, t * 2 - 1))
+    g = np.arctan2(Y - 510, X - 500)
+    edge = 370 + 34 * np.sin(g * 3 + seed) + 24 * np.sin(g * 5 + 1) + 12 * np.sin(g * 9 + seed)
+    a = blend(rgb(back[0]), rgb(back[1]), np.hypot(X - 460, Y - 430) / 800)
+    a = np.where((np.hypot(X - 515, (Y - 565) * squash) < edge + 6)[..., None], a * 0.55, a)
+    if gloss:
+        c = blend(c, rgb("#ffffff"), np.exp(-(((X * 0.7 + Y - 640 + (n - 0.5) * 60) / 42) ** 2)) * gloss)
+    return picture(np.where((np.hypot(X - 500, (Y - 510) * squash) < edge)[..., None], c, a))
+
+
+def himalaya():
+    a = peaks(((120, 420, 380, "#cfe2f1", "#86a9cc"), (880, 380, 420, "#cfe2f1", "#86a9cc"), (300, 400, 330, "#e6f1f9", "#7499c2"),
+               (740, 330, 380, "#e6f1f9", "#7499c2"), (510, 110, 560, "#ffffff", "#5f86b8"), (180, 610, 330, "#ffffff", "#5578a8"), (850, 590, 360, "#ffffff", "#5578a8")), ("#1f5fae", "#bfe0f2"))
     hill = 880 - 40 * np.sin(X[0] / 130) - 30 * noise(5, 12, 3, S, 12)[5]
     return picture(np.where((Y > hill)[..., None], blend(rgb("#3f5f45"), rgb("#22392c"), noise(6, 20)), a))
 
@@ -416,10 +848,21 @@ def stupendemys():
 
 
 THINGS = {
-    "equator": equator, "sahara": sahara, "kalahari": kalahari, "himalaya": himalaya, "amazon-rainforest": amazon, "mud-volcanoes": mud,
+    "equator": lambda: globe(-20, 12, (0,)), "sahara": sahara, "kalahari": kalahari, "himalaya": himalaya, "amazon-rainforest": amazon, "mud-volcanoes": mud,
     "soda-ash": soda, "helium": balloon, "bromine": bromine, "gallium": gallium, "rhenium": rhenium, "molybdenum": molybdenum, "peat": peat,
     "gigantopithecus": gigantopithecus, "stupendemys": stupendemys,
+    "caucasus": caucasus, "tian-shan": tianshan, "hindu-kush": hindukush, "arabian-desert": arabia, "east-african-rift": rift, "fjords": fjord,
+    "meteor-craters": crater, "kaolin": kaolin, "leedsichthys": leedsichthys, "therizinosaurs": claws, "labradorite": labradorite,
+    "brachiosaurs": brachiosaur, "nodosaurs": nodosaur, "aetosaurs": aetosaur, "rhynchosaurs": rhynchosaur, "dinofelis": dinofelis, "hippidion": hippidion,
+    "indium": ingot, "magnesite": lambda: lump(("#7a4a5e", "#3a1f33"), ("#a9a297", "#e4ded2", "#ffffff"), 6), "selenium": lambda: lump(("#e2b35a", "#a8702e"), ("#1c1e26", "#4a4e5c", "#a9b0c0"), 17, 11, 1.15, 0.7),
     "caspian-sea": lambda: chart(42.5, 35.6, 58.5, glow=(51, 41)), "baltic-sea": lambda: chart(7, 52.6, 32, glow=(19.5, 57)),
+    "black-sea": lambda: chart(26, 38.6, 43, glow=(34, 43.3), within=((27, 41.6), (28.6, 40.9), (43, 40.6), (43, 45.35), (36.9, 45.35), (36.3, 45.05), (36, 47.4), (27, 47.4))),
+    "mediterranean": lambda: chart(-10, 21.5, 38, glow=(18, 35), within=((-5.5, 34), (-5.5, 37), (5, 46), (14, 46.5), (26.2, 40.4), (28, 38), (37, 38), (37, 30), (20, 29))),
+    "red-sea": lambda: chart(31, 10.5, 50, glow=(38, 20), within=((31.5, 29), (32.3, 30.4), (36, 30), (44, 15), (43.3, 12.6), (40, 12.6), (31.5, 26))),
+    "persian-gulf": lambda: chart(46, 21.5, 60, glow=(51, 27), within=((46.5, 31), (52, 31), (56.4, 27.6), (56.4, 26), (54, 23), (48, 23))),
+    "north-sea": lambda: chart(-7, 48.8, 14.5, glow=(3, 56), within=((-4, 58.7), (-1.2, 61), (5, 62), (8, 59), (8, 57.2), (10.6, 57.7), (10, 52), (4, 51), (1.6, 50.95), (0.6, 51.2), (-4, 54))),
+    "arctic-circle": lambda: globe(-10, 68, (66.56,), ice=True), "tropic-of-cancer": lambda: globe(48, 18, (23.44,)),
+    "tropic-of-capricorn": lambda: globe(82, -26, (-23.44,)), "prime-meridian": lambda: globe(8, 22, lon=0),
     **{k: (lambda v=v: chart(*v)) for k, v in RIVERS.items()},
 }
 

@@ -1,0 +1,168 @@
+{
+  "id": "spider-monkeys",
+  "specimen": "spider-monkeys",
+  "wing": "animals",
+  "name": "Spider monkeys",
+  "scientific": "Ateles",
+  "question": "Where do spider monkeys live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Any kind of spider monkey, living wild today.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 2,
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "At least one kind lives here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "At least one kind lives here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "They live in the great rainforest here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "They live in the great rainforest here.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "French Guiana is part of France.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 4,
+      "why": "A few are left in this small, crowded country.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "They hang from branches by the tail, and look like spiders. The bare tip of the tail has grooves like a fingerprint.",
+  "fact": {
+    "text": "They have almost no thumbs.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Spider monkey",
+      "url": "https://en.wikipedia.org/wiki/Spider_monkey",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "spider-monkeys",
+    "alt": "A thin black monkey with a pale ring around each eye",
+    "credit": "Justin Philbois",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/616520804"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,177 @@
+{
+  "id": "fufu",
+  "specimen": "fufu",
+  "wing": "food",
+  "name": "Fufu",
+  "question": "Where is fufu, a soft pounded dough, everyday food?",
+  "tag": "Only Africa counts",
+  "rule": "African countries the source names as places where fufu is eaten.",
+  "countries": [
+    {
+      "code": "GH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "why": "A 'couscous de Cameroun' is fufu, not couscous.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "It is a daily meal there, often under another name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "It is a daily meal there, often under another name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "It is a daily meal there, often under another name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "It is a daily meal there, often under another name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 3,
+      "why": "It is a daily meal there, often under another name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "There it is called funge.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "level": 4,
+      "why": "It is eaten across much of Central Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 4,
+      "why": "It is eaten across much of Central Africa.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BF",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Cassava, yam or plantain is boiled and pounded until it is smooth. You dip it in soup, and many people do not chew it.",
+  "fact": {
+    "text": "In Cuba and Puerto Rico, fufu turned into mashed plantain dishes. One of them is mofongo.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fufu",
+      "url": "https://en.wikipedia.org/wiki/Fufu",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fufu",
+    "alt": "A smooth ball of dough beside greens",
+    "credit": "Eugene Kim, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/eekim/2631717302"
+  },
+  "review": "draft"
+}

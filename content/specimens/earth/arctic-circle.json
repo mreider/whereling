@@ -1,0 +1,118 @@
+{
+  "id": "arctic-circle",
+  "specimen": "arctic-circle",
+  "wing": "earth",
+  "name": "The Arctic Circle",
+  "question": "Which countries have land in the Arctic Circle?",
+  "tag": "Any land inside it counts",
+  "rule": "Countries with land north of the Arctic Circle.",
+  "countries": [
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "line",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "line",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "line",
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "line",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "line",
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "line",
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 4,
+      "why": "The line crosses only one small island in the north.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "GB",
+      "why": "It is too far south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "It is too far south.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "North of this line, there is at least one day a year when the sun never sets, and one when it never rises.",
+  "fact": {
+    "text": "Salekhard in Russia is the only city that sits right on the line.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "line",
+      "title": "Natural Earth country shapes",
+      "url": "https://www.naturalearthdata.com/",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Arctic Circle",
+      "url": "https://en.wikipedia.org/wiki/Arctic_Circle",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "arctic-circle",
+    "alt": "A globe seen from the top, with a red line around the north",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

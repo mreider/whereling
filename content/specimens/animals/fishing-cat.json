@@ -1,0 +1,138 @@
+{
+  "id": "fishing-cat",
+  "specimen": "fishing-cat",
+  "wing": "animals",
+  "name": "Fishing cat",
+  "scientific": "Prionailurus viverrinus",
+  "question": "Where do fishing cats live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Only a few have been recorded here in recent years.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "Only a few have been recorded here in recent years.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "It lives in the wetlands by the river Indus.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "It may once have lived here, but there is no sure recent record.",
+      "sources": [
+        "mdd"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It may once have lived here, but there is no sure recent record.",
+      "sources": [
+        "mdd"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "LA",
+      "why": "There are no confirmed records here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "There are no confirmed records here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It lives by swamps, rivers and mangroves, and eats mostly fish.",
+  "fact": {
+    "text": "It can swim long distances, even underwater.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fishing cat",
+      "url": "https://en.wikipedia.org/wiki/Fishing_cat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fishing-cat",
+    "alt": "A spotted, gray-brown cat in tall grass",
+    "credit": "Tim",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/692742749"
+  },
+  "review": "draft"
+}

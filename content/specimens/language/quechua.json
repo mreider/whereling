@@ -1,0 +1,87 @@
+{
+  "id": "quechua",
+  "specimen": "quechua",
+  "wing": "language",
+  "name": "Quechua",
+  "question": "Where is Quechua, the language of the Inca, still spoken?",
+  "tag": "Only South America counts",
+  "rule": "Countries in South America the source names as homes of Quechua.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "why": "There it is called Kichwa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Mountain villages there still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "Mountain villages there still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "Mountain villages there still speak it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BR",
+      "why": "The source does not name it as a home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The Inca spread it along their roads. Millions still speak it, high in the Andes.",
+  "fact": {
+    "text": "The words llama, condor and puma came to English from Quechua.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Quechuan languages",
+      "url": "https://en.wikipedia.org/wiki/Quechuan_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "quechua",
+    "alt": "A speech bubble that says \"Rimaykullayki\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

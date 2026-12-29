@@ -1,0 +1,170 @@
+{
+  "id": "lng-plants",
+  "specimen": "lng-plants",
+  "wing": "power",
+  "name": "Frozen gas",
+  "question": "Where is natural gas chilled into a liquid for shipping?",
+  "tag": "Only gas chilling plants count",
+  "rule": "Countries with a plant listed as chilling natural gas for export.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 3,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 4,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "It has at least one plant that chills gas for ships.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Gas is easy to pipe but hard to ship, until it is made cold enough to pour.",
+  "fact": {
+    "text": "A tank of liquid gas must stay near minus 162 degrees Celsius.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Liquefied natural gas",
+      "url": "https://en.wikipedia.org/wiki/Liquefied_natural_gas",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lng-plants",
+    "alt": "White storage tanks by the water",
+    "credit": "Kabacchi, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/kabacchi/5105880453"
+  },
+  "review": "draft"
+}

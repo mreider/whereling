@@ -1,0 +1,122 @@
+{
+  "id": "time-zones",
+  "specimen": "time-zones",
+  "wing": "people",
+  "name": "Most time zones",
+  "question": "Who uses four or more time zones?",
+  "tag": "Only 4 or more counts",
+  "rule": "Countries that use at least four time zones, with lands overseas counted.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It uses 4 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It uses 4 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "It uses 10 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 4,
+      "why": "It uses 5 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "It uses 4 of them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "France has the most of all, because of its islands around the globe.",
+  "fact": {
+    "text": "China is as wide as the United States, but has just one official time.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of time zones by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_time_zones_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Time in China",
+      "url": "https://en.wikipedia.org/wiki/Time_in_China",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "time-zones",
+    "alt": "An old clock",
+    "credit": "Rob and Stephanie Levy, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/robandstephanielevy/3332053536"
+  },
+  "review": "draft"
+}

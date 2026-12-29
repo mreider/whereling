@@ -1,0 +1,304 @@
+{
+  "id": "round-goby",
+  "specimen": "round-goby",
+  "wing": "invaders",
+  "name": "Round goby",
+  "scientific": "Neogobius melanostomus",
+  "question": "Where has the round goby spread?",
+  "tag": "Its native home doesn't count",
+  "rule": "Places outside the Black Sea and Caspian Sea region where it now lives.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has spread through rivers and the Baltic Sea.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It has spread through rivers and the Baltic Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It has spread through rivers and the Baltic Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It has spread through rivers and the Baltic Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "It has spread through rivers and the Baltic Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "It has spread through rivers and the Baltic Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "It has spread through rivers and the Baltic Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It lives in the Scheldt and the Albert Canal.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "It has moved up the Danube.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It has moved up the Danube.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "It has moved up the Danube.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "It has moved up the Danube.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "It has moved up the Danube.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RU",
+      "why": "It is at home nearby, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "It is at home nearby, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "why": "It is at home nearby, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "It is at home nearby, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It is at home nearby, or we could not confirm it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "A register lists it, but this is probably a mistake.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "A register lists it, but this is probably a mistake.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "UA",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "It is at home in or near the seas here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Cargo ships carried it to North America in their water tanks. It was first found there in 1990.",
+  "fact": {
+    "text": "Two of its fins have joined into one disc, shaped like a suction cup.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Round goby",
+      "url": "https://en.wikipedia.org/wiki/Round_goby",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "round-goby",
+    "alt": "A dark fish with a big, round head, seen from above",
+    "credit": "Nicolás Tamargo",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/80847254"
+  },
+  "review": "draft"
+}

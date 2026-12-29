@@ -1,0 +1,147 @@
+{
+  "id": "long-railways",
+  "specimen": "long-railways",
+  "wing": "extremes",
+  "name": "Longest railways",
+  "question": "Who has the most kilometers of railway?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the longest railway networks.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "It has about 19,787 kilometers of track.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PL",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "America's network carries mostly freight. Some of its trains are three kilometers long.",
+  "fact": {
+    "text": "The Trans-Siberian Railway is 9,289 kilometers long and crosses eight time zones.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by rail transport network size",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rail_transport_network_size",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Trans-Siberian Railway",
+      "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "long-railways",
+    "alt": "A railway track through green forest",
+    "credit": "tpholland, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/tpholland/5962067162"
+  },
+  "review": "draft"
+}

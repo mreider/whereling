@@ -1,0 +1,151 @@
+{
+  "id": "billionaires",
+  "specimen": "billionaires",
+  "wing": "people",
+  "name": "Billionaires",
+  "question": "Who has the most billionaires?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most billionaires, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It has 70 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "It has 50 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It has 49 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 4,
+      "why": "It has 66 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 4,
+      "why": "It has 55 of them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AU",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "For its size, Sweden has more billionaires than the United States.",
+  "fact": {
+    "text": "If you spent a dollar every second, a billion dollars would last almost 32 years.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by number of billionaires",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_billionaires",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: 1,000,000,000",
+      "url": "https://en.wikipedia.org/wiki/1,000,000,000",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "billionaires",
+    "alt": "A huge white yacht",
+    "credit": "Kyle West, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/kswest/422363840"
+  },
+  "review": "draft"
+}

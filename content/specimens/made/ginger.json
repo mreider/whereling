@@ -1,0 +1,84 @@
+{
+  "id": "ginger",
+  "specimen": "ginger",
+  "wing": "made",
+  "name": "Ginger",
+  "question": "Who grows the most ginger?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most ginger, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Ginger is not a root but a stem that grows sideways under the ground.",
+  "fact": {
+    "text": "Queen Elizabeth I of England is said to have had gingerbread people made to look like her guests.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ginger",
+      "url": "https://en.wikipedia.org/wiki/Ginger",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Gingerbread man",
+      "url": "https://en.wikipedia.org/wiki/Gingerbread_man",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ginger",
+    "alt": "Knobbly fresh ginger",
+    "credit": "Thomas Won, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/thomaswon9121/2836510402"
+  },
+  "review": "draft"
+}

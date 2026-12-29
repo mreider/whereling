@@ -1,0 +1,152 @@
+{
+  "id": "ukrainian",
+  "specimen": "ukrainian",
+  "wing": "language",
+  "name": "Ukrainian",
+  "question": "Where is Ukrainian an official or protected language?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Ukrainian is official or a recognized minority language.",
+  "countries": [
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Ukrainian villages there are old, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Ukrainian villages there are old, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Ukrainian villages there are old, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Ukrainian villages there are old, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "Ukrainian villages there are old, and the law protects their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 4,
+      "why": "Farmers from western Ukraine settled there under Austria-Hungary.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "Farmers from western Ukraine settled there under Austria-Hungary.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RU",
+      "why": "Many people speak it there, but its rights are weak or not listed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "why": "Many people speak it there, but its rights are weak or not listed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "Many people speak it there, but its rights are weak or not listed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "Many people speak it there, but its rights are weak or not listed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Many people speak it there, but its rights are weak or not listed.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It shares most of its words with Belarusian and Polish, and fewer with Russian than many think.",
+  "fact": {
+    "text": "One letter, ї, is the mark of Ukrainian among the big Slavic languages.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ukrainian language",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Yi (Cyrillic)",
+      "url": "https://en.wikipedia.org/wiki/Yi_(Cyrillic)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ukrainian",
+    "alt": "A speech bubble that says \"Привіт\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

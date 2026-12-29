@@ -1,0 +1,121 @@
+{
+  "id": "mountain-telescopes",
+  "specimen": "mountain-telescopes",
+  "wing": "extremes",
+  "name": "Highest observatories",
+  "question": "Where are the highest star watching stations?",
+  "tag": "Only the highest ones count",
+  "rule": "Countries with an observatory on Wikipedia's list of the highest.",
+  "countries": [
+    {
+      "code": "CL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 4,
+      "why": "It has one of the highest observatories.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 4,
+      "why": "It has one of the highest observatories.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It has one of the highest observatories.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "It has one of the highest observatories.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The higher you go, the less air there is to make the stars twinkle.",
+  "fact": {
+    "text": "Stars twinkle because their light bends as it passes through moving air.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of highest astronomical observatories",
+      "url": "https://en.wikipedia.org/wiki/List_of_highest_astronomical_observatories",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Twinkling",
+      "url": "https://en.wikipedia.org/wiki/Twinkling",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mountain-telescopes",
+    "alt": "The silver dome of a telescope",
+    "credit": "Robert Linsdell, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/boblinsdell/21639393669"
+  },
+  "review": "draft"
+}

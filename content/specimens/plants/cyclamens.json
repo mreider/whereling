@@ -1,0 +1,342 @@
+{
+  "id": "cyclamens",
+  "specimen": "cyclamens",
+  "wing": "plants",
+  "name": "Cyclamens",
+  "scientific": "Cyclamen",
+  "question": "Where do cyclamens grow wild?",
+  "tag": "Pot plants don't count",
+  "rule": "Any wild cyclamen species, as listed by Kew.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 2,
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "One kind grows in the woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "One kind grows in the woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "One kind grows in the woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "One kind grows in the woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "One kind grows in the woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "One kind grows in the woods here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "They grow on the hills near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "They grow on the hills near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "They grow on the hills near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "They grow on the hills near the coast.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "They grow by the Black Sea or the Caspian Sea.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "They grow by the Black Sea or the Caspian Sea.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "They grow by the Black Sea or the Caspian Sea.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "Kew counts it as part of their natural home.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 4,
+      "why": "One kind grows here, far from all the others.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "HR",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "Kew lists the western Balkans as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "Kew lists Czechia and Slovakia as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SK",
+      "why": "Kew lists Czechia and Slovakia as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Kew lists Lebanon and Syria as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Kew lists this region as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "IE",
+      "why": "They grow wild in places here, but people brought them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "They grow wild in places here, but people brought them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Most grow around the Mediterranean Sea. One kind lives far away from the rest, in Somalia.",
+  "fact": {
+    "text": "An old name for it is sowbread. The name cyclamen comes from the Greek word for circle.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cyclamen",
+      "url": "https://en.wikipedia.org/wiki/Cyclamen",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cyclamens",
+    "alt": "Pale pink flowers with petals that point up, over patterned leaves",
+    "credit": "Dan Horowitz",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/249536685"
+  },
+  "review": "draft"
+}

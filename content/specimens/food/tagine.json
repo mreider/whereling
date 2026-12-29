@@ -1,0 +1,100 @@
+{
+  "id": "tagine",
+  "specimen": "tagine",
+  "wing": "food",
+  "name": "Tagine",
+  "question": "Where is stew cooked in a clay tagine a tradition?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries of the Maghreb the source names as homes of the tajine.",
+  "countries": [
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "why": "There a tajine is something else: a baked egg dish.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "The whole Maghreb cooks in clay pots like this.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "It is known there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "It is known there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "It is known there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "why": "It is known there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It is known there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The pot has a tall cone for a lid. Steam rises, cools and runs back down, so little water is needed.",
+  "fact": {
+    "text": "The dish is named after the pot. In Arabic, both are called tajin.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tajine",
+      "url": "https://en.wikipedia.org/wiki/Tajine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tagine",
+    "alt": "A stew in a clay dish",
+    "credit": "Ivy Bean, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/127215024@N06/15031504451"
+  },
+  "review": "draft"
+}

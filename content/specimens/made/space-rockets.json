@@ -1,0 +1,159 @@
+{
+  "id": "space-rockets",
+  "specimen": "space-rockets",
+  "wing": "made",
+  "name": "Rockets of their own",
+  "question": "Who has put a satellite in orbit with a rocket of its own?",
+  "tag": "Only its own rocket counts",
+  "rule": "Countries whose own rocket has carried a satellite into orbit.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "why": "It did so once, in 1971, and then stopped.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "It launches west over the sea, against the turn of the Earth.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It reached orbit for the first time in 2009.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 3,
+      "why": "It reached orbit for the first time in 2012.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It reached orbit for the first time in 2013.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 4,
+      "why": "Rocket Lab, a company with American owners, flies from a small peninsula there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UA",
+      "why": "It built rockets, but they flew from Russia and Kazakhstan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "Its rocket Vega is shared with other European countries.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "The source lists a private launch in 2026, from Norway.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "The first satellite left from here, on a Soviet rocket.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Britain is the only one that learned how and then gave it up.",
+  "fact": {
+    "text": "The oldest object made by people that is still in orbit is Vanguard 1, from 1958. It is the size of a grapefruit.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Timeline of first orbital launches by country",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_first_orbital_launches_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Vanguard 1",
+      "url": "https://en.wikipedia.org/wiki/Vanguard_1",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "space-rockets",
+    "alt": "A rocket lifting off",
+    "credit": "Matthew Simantov, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/msimdottv/4052599625"
+  },
+  "review": "draft"
+}

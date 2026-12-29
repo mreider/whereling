@@ -1,0 +1,137 @@
+{
+  "id": "instant-noodles",
+  "specimen": "instant-noodles",
+  "wing": "food",
+  "name": "Instant noodles",
+  "question": "Which countries eat the most instant noodles?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that ate the most packs in the latest year of the source's table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "People there eat about 0.0 billion packs a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "People there eat about 0.0 billion packs a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "People there eat about 0.0 billion packs a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "People there eat about 0.0 billion packs a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "People there eat about 0.0 billion packs a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Three minutes in hot water. The world eats over 100 billion packs a year.",
+  "fact": {
+    "text": "In 2000, people in Japan voted instant noodles the best Japanese invention of the 20th century.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Instant noodles",
+      "url": "https://en.wikipedia.org/wiki/Instant_noodles",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "instant-noodles",
+    "alt": "A bowl of noodles with steam",
+    "credit": "Rory Finneren, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/roryfinneren/16007832706"
+  },
+  "review": "draft"
+}

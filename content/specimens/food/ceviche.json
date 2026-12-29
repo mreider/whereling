@@ -1,0 +1,153 @@
+{
+  "id": "ceviche",
+  "specimen": "ceviche",
+  "wing": "food",
+  "name": "Ceviche",
+  "question": "Where is ceviche a traditional dish?",
+  "tag": "Only Latin America counts",
+  "rule": "Latin American countries the source names as homes of ceviche.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Cooks along that coast have their own way to make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "There it often comes in little pastry shells.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 3,
+      "why": "Cooks along that coast have their own way to make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 3,
+      "why": "Cooks along that coast have their own way to make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "Cooks along that coast have their own way to make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 4,
+      "why": "The whole coast makes it, from Mexico down to Chile.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ES",
+      "why": "It is eaten there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is eaten there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "It is eaten there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "why": "It is eaten there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "It is eaten there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Raw fish is left in lime juice until it turns firm and white, as if it had been cooked.",
+  "fact": {
+    "text": "Peru has a national day for ceviche, on June 28.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ceviche",
+      "url": "https://en.wikipedia.org/wiki/Ceviche",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ceviche",
+    "alt": "Ceviche with lime and onion",
+    "credit": "Los viajes del Cangrejo, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/viajescangrejo/5803156942"
+  },
+  "review": "draft"
+}

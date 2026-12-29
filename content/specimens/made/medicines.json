@@ -1,0 +1,136 @@
+{
+  "id": "medicines",
+  "specimen": "medicines",
+  "wing": "made",
+  "name": "Medicines",
+  "question": "Who sells the most medicines abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling medicines, in the source's latest table.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "It sold 53 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "It sold 33 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It sold 21 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 4,
+      "why": "It sold 86 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SG",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Low taxes drew the big companies to Ireland. A Danish firm's diabetes drug is so big it moves the economy.",
+  "fact": {
+    "text": "Penicillin was found in 1928, when mold got into a dish that Alexander Fleming had left out.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by pharmaceutical exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_pharmaceutical_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Alexander Fleming",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "medicines",
+    "alt": "Pills in many colors",
+    "credit": "Jamie, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jamiesrabbits/5747870989"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,145 @@
+{
+  "id": "bike-share",
+  "specimen": "bike",
+  "wing": "people",
+  "name": "Shared bikes",
+  "question": "Who has the most cities with shared bikes?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most bike sharing systems on Wikipedia's list.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It has 43 systems on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It has 31 systems on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It has 19 systems on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "It has 18 systems on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 4,
+      "why": "It has 27 systems on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 4,
+      "why": "It has 27 systems on the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 4,
+      "why": "It has 22 systems on the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "In China, failed companies left behind huge piles of shared bikes, like colorful hills.",
+  "fact": {
+    "text": "In 1965 a group in Amsterdam painted 50 bikes white and left them for anyone to use.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of bicycle-sharing systems",
+      "url": "https://en.wikipedia.org/wiki/List_of_bicycle-sharing_systems",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Bicycle-sharing system",
+      "url": "https://en.wikipedia.org/wiki/Bicycle-sharing_system",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bike-share",
+    "alt": "A row of shared bikes",
+    "credit": "Jing Qu, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jingqu/4763265058"
+  },
+  "review": "draft"
+}

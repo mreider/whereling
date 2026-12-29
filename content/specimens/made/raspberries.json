@@ -1,0 +1,71 @@
+{
+  "id": "raspberries",
+  "specimen": "raspberries",
+  "wing": "made",
+  "name": "Raspberries",
+  "question": "Who grows the most raspberries?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most raspberries, in the source's latest table.",
+  "countries": [
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Little Serbia freezes most of its crop and sells it to jam and yogurt makers.",
+  "fact": {
+    "text": "Raspberries can be red, black, purple or golden.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Raspberry",
+      "url": "https://en.wikipedia.org/wiki/Raspberry",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "raspberries",
+    "alt": "Red raspberries",
+    "credit": "Yutaka Seki, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/yutakaseki/12840958105"
+  },
+  "review": "draft"
+}

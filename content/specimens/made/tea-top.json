@@ -1,0 +1,116 @@
+{
+  "id": "tea-top",
+  "specimen": "tea",
+  "wing": "made",
+  "name": "Tea",
+  "question": "Who grows the most tea?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that grow the most tea, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 4,
+      "why": "It is one of the 10 biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Argentina grows a lot of tea but drinks yerba mate. Most of its tea goes into American iced tea.",
+  "fact": {
+    "text": "Tea bags were first sold in the early 1900s.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tea",
+      "url": "https://en.wikipedia.org/wiki/Tea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Tea bag",
+      "url": "https://en.wikipedia.org/wiki/Tea_bag",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tea-top",
+    "alt": "A tea garden on green hills",
+    "credit": "Khairil Yusof, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/57634952@N00/3138295462"
+  },
+  "review": "draft"
+}

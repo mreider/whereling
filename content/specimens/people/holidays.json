@@ -1,0 +1,161 @@
+{
+  "id": "holidays",
+  "specimen": "holidays",
+  "wing": "people",
+  "name": "Most days off",
+  "question": "Where are there the most public holidays?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most public holidays, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It has at least 25 public holidays a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It has at least 22 public holidays a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It has at least 18 public holidays a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 4,
+      "why": "It has at least 20 public holidays a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "It has at least 19 public holidays a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 4,
+      "why": "It has at least 19 public holidays a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 4,
+      "why": "It has at least 19 public holidays a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 4,
+      "why": "It has at least 18 public holidays a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Nepal marks the feasts of Hindus, Buddhists, Muslims, Christians and others.",
+  "fact": {
+    "text": "Sri Lanka has a holiday for every full moon.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by number of public holidays",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_public_holidays",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Poya",
+      "url": "https://en.wikipedia.org/wiki/Poya",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "holidays",
+    "alt": "Sparks of fireworks",
+    "credit": "Sonja Lovas, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sonjalovas/4666272054"
+  },
+  "review": "draft"
+}

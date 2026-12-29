@@ -1,0 +1,144 @@
+{
+  "id": "grapes",
+  "specimen": "grapes",
+  "wing": "made",
+  "name": "Grapes",
+  "question": "Who grows the most grapes?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that grow the most grapes, in the source's latest table.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It grew 5.4 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It grew 3.4 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "It grew 1.6 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It grew 1.5 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It grew 1.4 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It grew 1.8 million tonnes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Not all grapes become wine. India, Egypt and Uzbekistan mostly eat them fresh or dried.",
+  "fact": {
+    "text": "Ancient Romans had a god of wine, Bacchus. The Greeks called him Dionysus.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by grape production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_grape_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Dionysus",
+      "url": "https://en.wikipedia.org/wiki/Dionysus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "grapes",
+    "alt": "Bunches of green grapes",
+    "credit": "agerpoint, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/agerpoint/7336418324"
+  },
+  "review": "draft"
+}

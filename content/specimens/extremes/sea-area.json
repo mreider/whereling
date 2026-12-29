@@ -1,0 +1,176 @@
+{
+  "id": "sea-area",
+  "specimen": "sea-area",
+  "wing": "extremes",
+  "name": "Rulers of the sea",
+  "question": "Which countries control the most sea?",
+  "tag": "Only the top 16 count",
+  "rule": "The 16 countries with the largest sea zones, where only they may fish and drill. Their islands count.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "why": "It is first in the world, thanks to islands in three oceans.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "It controls 4.4 million square kilometers of sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It controls 3.8 million square kilometers of sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "It controls 3.7 million square kilometers of sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It controls 3.3 million square kilometers of sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 4,
+      "why": "It controls 3.4 million square kilometers of sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "It controls 3.0 million square kilometers of sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "Greenland and the Faroe Islands are part of the kingdom.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "It controls 2.4 million square kilometers of sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NO",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Every speck of land adds a circle of sea about 370 kilometers wide on each side.",
+  "fact": {
+    "text": "Kiribati is the only country with land in all four halves of the globe: north, south, east and west.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Exclusive economic zone",
+      "url": "https://en.wikipedia.org/wiki/Exclusive_economic_zone",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Kiribati",
+      "url": "https://en.wikipedia.org/wiki/Kiribati",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sea-area",
+    "alt": "Reefs in a dark blue sea",
+    "credit": "OZNZF06, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/oznzf06/269945157"
+  },
+  "review": "draft"
+}

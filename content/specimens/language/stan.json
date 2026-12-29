@@ -1,0 +1,100 @@
+{
+  "id": "stan",
+  "specimen": "stan",
+  "wing": "language",
+  "name": "Countries that end in -stan",
+  "question": "Which countries' names end in -stan?",
+  "tag": "Regions don't count",
+  "rule": "Countries whose usual English name ends in -stan.",
+  "countries": [
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "Stan is an old Persian word for land or place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "Stan is an old Persian word for land or place.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "Stan is an old Persian word for land or place.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "People there or nearby use a name with stan, but English does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "People there or nearby use a name with stan, but English does not.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Stan is an old word for land. It is a far cousin of the English words stand and state.",
+  "fact": {
+    "text": "Armenians call their own country Hayastan.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: -stan",
+      "url": "https://en.wikipedia.org/wiki/-stan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "stan",
+    "alt": "A road sign that ends in stan",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

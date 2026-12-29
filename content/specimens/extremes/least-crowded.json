@@ -1,0 +1,137 @@
+{
+  "id": "least-crowded",
+  "specimen": "least-crowded",
+  "wing": "extremes",
+  "name": "Emptiest countries",
+  "question": "Where do the fewest people share each square kilometer?",
+  "tag": "Only the bottom 12 count",
+  "rule": "The 12 countries with the fewest people for each square kilometer.",
+  "countries": [
+    {
+      "code": "MN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "Only about 5 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "Only about 6 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Only about 8 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 4,
+      "why": "Only about 4 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 4,
+      "why": "Only about 4 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CF",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "If everyone in Mongolia spread out evenly, each person would have over 60 soccer fields.",
+  "fact": {
+    "text": "About 30 percent of the people of Mongolia are nomads or partly nomads.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries and dependencies by population density",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Mongolia",
+      "url": "https://en.wikipedia.org/wiki/Mongolia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "least-crowded",
+    "alt": "One small house on an empty plain",
+    "credit": "Jim Rosebery, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/99102768@N00/8089891835"
+  },
+  "review": "draft"
+}

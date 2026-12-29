@@ -1,0 +1,234 @@
+{
+  "id": "ugali",
+  "specimen": "ugali",
+  "wing": "food",
+  "name": "Ugali",
+  "question": "Where is stiff corn porridge, such as ugali, eaten daily?",
+  "tag": "Only Africa counts",
+  "rule": "African countries the source names as places where this porridge is a staple.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 1,
+      "why": "There it is called pap.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "why": "There it is called sadza.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "It is on the table there every day, under its own name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 3,
+      "why": "It is on the table there every day, under its own name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 3,
+      "why": "It is on the table there every day, under its own name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "It is on the table there every day, under its own name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 3,
+      "why": "It is on the table there every day, under its own name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "It is on the table there every day, under its own name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 4,
+      "why": "There a sour kind is steamed in corn husks and called kenkey.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 4,
+      "why": "Pap is eaten all over Southern Africa.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 4,
+      "why": "It is on the table there every day, under its own name.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NG",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Ugali, sadza, nsima, pap: one food, many names. Corn came from the Americas and took over.",
+  "fact": {
+    "text": "The word nsima, or nshima, is used for the same porridge in Malawi and Zambia.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Ugali",
+      "url": "https://en.wikipedia.org/wiki/Ugali",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ugali",
+    "alt": "A firm white mound of corn porridge with greens",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,123 @@
+{
+  "id": "krampus",
+  "specimen": "krampus",
+  "wing": "culture",
+  "name": "Krampus",
+  "question": "Where does the horned Krampus scare children in December?",
+  "tag": "Only the Alps and nearby count",
+  "rule": "Countries the source names as homes of the Krampus.",
+  "countries": [
+    {
+      "code": "AT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Men in fur and horns run through the streets with bells.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "Men in fur and horns run through the streets with bells.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Men in fur and horns run through the streets with bells.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Men in fur and horns run through the streets with bells.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CH",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "He is the bad half of Saint Nicholas. Good children get nuts. The others get him.",
+  "fact": {
+    "text": "The Krampus carries a bundle of birch branches.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Krampus",
+      "url": "https://en.wikipedia.org/wiki/Krampus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "krampus",
+    "alt": "A hairy mask with horns",
+    "credit": "tribp, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/82088316@N05/11272309604"
+  },
+  "review": "draft"
+}

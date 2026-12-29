@@ -1,0 +1,92 @@
+{
+  "id": "nepali",
+  "specimen": "nepali",
+  "wing": "language",
+  "name": "Nepali",
+  "question": "Where is Nepali an official or protected language?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Nepali is official or a recognized minority language.",
+  "countries": [
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "why": "It is official in Sikkim, between Nepal and Bhutan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "Nepali hill people settled there long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "The families of Gurkha soldiers settled there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Many Nepalis moved there more lately.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "Many Nepalis moved there more lately.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "Many Nepalis moved there more lately.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is close to Hindi and uses the same letters, which hang from a line like washing.",
+  "fact": {
+    "text": "In Nepali, Mount Everest is called Sagarmatha.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Nepali language",
+      "url": "https://en.wikipedia.org/wiki/Nepali_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Mount Everest",
+      "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "nepali",
+    "alt": "A speech bubble that says \"नमस्कार\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

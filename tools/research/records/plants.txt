@@ -1229,3 +1229,606 @@ wiki: Dracaena draco, Dracaena cinnabari
 story: One kind comes from islands in the Atlantic. The other lives far away on Socotra, an island group of Yemen. {Macaronesia ++ Socotra archipelago, part of Yemen}
 fact: Cut the bark, and red sap comes out. It is known as dragon's blood. {secrete a reddish resin}
 alt: A dragon tree shaped like an umbrella
+
+@ cyclamens | Cyclamens | Cyclamen | Where do cyclamens grow wild? | Pot plants don't count
+rule: Any wild cyclamen species, as listed by Kew.
+data: wcvp genus_Cyclamen
+wiki: Cyclamen
+1: TR GR IT
+2: FR ES CY
+3: BG AL AT CH DE HU = One kind grows in the woods here. {data}
+3: DZ MA TN LY = They grow on the hills near the coast. {data}
+3: UA RU IR = They grow by the Black Sea or the Caspian Sea. {Caucasus and Iran|data}
+4: PL = Kew counts it as part of their natural home. {data}
+4: SO = One kind grows here, far from all the others. {one species in Somalia}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: CZ SK = Kew lists Czechia and Slovakia as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: IL PS JO = Kew lists this region as one area, so we cannot tell which. {data}
+out: IE GB = They grow wild in places here, but people brought them. {naturalised in Ireland}
+story: Most grow around the Mediterranean Sea. One kind lives far away from the rest, in Somalia. {Mediterranean Basin ++ one species in Somalia}
+fact: An old name for it is sowbread. The name cyclamen comes from the Greek word for circle. {known by the common name sowbread ++ "circle"}
+alt: Pale pink flowers with petals that point up, over patterned leaves
+
+@ crocuses | Crocuses | Crocus | Where do crocuses grow wild? | Garden ones don't count
+rule: Any wild crocus species, as listed by Kew.
+data: wcvp genus_Crocus
+wiki: Crocus
+1: TR GR
+2: IT ES FR IR AT CH
+2: DE = Some grow in the mountains in the south. {data}
+3: PT AL BG RO HU PL UA = They grow in the hills here. {data}
+3: MA DZ LY CY = They grow on this side of the Mediterranean too. {North Africa|data}
+3: RU IQ = They grow in the mountains in the south or north. {data}
+4: KZ KG TJ UZ TM AF PK = They grow in the hills of Central Asia. {across Central Asia}
+4: CN = They grow in Xinjiang, in the far west. {Xinjiang in western China}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: IL PS JO = Kew lists this region as one area, so we cannot tell which. {data}
+disputed: CZ SK = Kew lists Czechia and Slovakia as one area, so we cannot tell which. {data}
+out: NL GB = It is famous for them, but people brought them here. {Netherlands, where crocus species were not native}
+story: They grow all the way from the Mediterranean to western China. Some live by the sea and some high in the mountains. {Xinjiang in western China ++ from sea level to alpine tundra}
+fact: Saffron, the spice, comes from the flower of one kind of crocus. {dried stigma of Crocus sativus}
+alt: Purple crocus flowers with orange centers
+
+@ daffodils | Daffodils | Narcissus | Where do daffodils grow wild? | Garden ones don't count
+rule: Any wild kind of daffodil, as listed by Kew.
+data: wcvp genus_Narcissus
+wiki: Narcissus (plant)
+1: ES PT
+2: FR IT GB MA
+3: DE BE CH AT NL = Wild ones grow in the woods and meadows here. {data}
+3: GR AL HU RO UA CY TR = Kinds with small flowers grow here. {data}
+3: DZ TN LY EG = They grow near the coast of North Africa. {data}
+4: IR IQ AF PK TM UZ = One kind grows as far east as this, or people took it here long ago. {data}
+disputed: CN JP = Kew lists one kind here, but others say that people brought it. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: IL PS JO = Kew lists this region as one area, so we cannot tell which. {data}
+story: Spain and Portugal have more kinds than anywhere else. {centre of diversity in the Iberian Peninsula}
+fact: The daffodil is the national flower of Wales. {national flower of Wales}
+alt: Two yellow daffodils
+
+@ lavenders | Lavenders | Lavandula | Where does lavender grow wild? | Farms don't count
+rule: Any wild kind of lavender, as listed by Kew.
+data: wcvp genus_Lavandula
+wiki: Lavandula
+1: FR ES
+2: IT PT MA GR
+3: DZ TN EG LY TR CY = Some kinds grow in the dry hills here. {data}
+3: YE OM SA SO = Kinds that love the heat grow here. {data}
+4: IN MM = It grows as far east as this. {extending to the Indian subcontinent|data}
+4: TD NE ML MR DJ ER ET BD CV IR = Few would guess that a kind of lavender grows here. {data}
+disputed: SD SS = Kew lists Sudan and South Sudan as one area, so we cannot tell which. {data}
+disputed: IL PS JO = Kew lists this region as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: AE QA BH = Kew lists the Gulf States as one area, so we cannot tell which. {data}
+out: GB BG = It is grown here, but it came from the south. {cultivated extensively}
+story: People think of the south of France. But lavender grows wild from Spain and Portugal all the way to India. {Iberian Peninsula ++ Indian subcontinent}
+fact: There are 47 kinds of lavender. {47 known species}
+alt: Purple lavender flowers
+
+@ peonies | Peonies | Paeonia | Where do peonies grow wild? | Garden ones don't count
+rule: Any wild kind of peony, as listed by Kew.
+data: wcvp genus_Paeonia
+wiki: Peony
+1: CN
+2: JP GR IT RU
+2: US = Two kinds grow in the west. {Western North America}
+3: FR ES PT AL BG RO HU CH UA TR CY = Wild ones grow in the woods and hills here. {data}
+3: MN KZ KG TJ UZ = They grow in the hills of this part of Asia. {data}
+3: NP PK IN AF IR IQ = They grow in the mountains here. {data}
+4: MX = One kind crosses the border from California. {data}
+4: MA DZ = They grow in the mountains of North Africa. {Morocco and Spain}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: KR KP = Kew lists Korea as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: IL PS JO = Kew lists this region as one area, so we cannot tell which. {data}
+story: They grow in a wide band from Morocco and Spain to Japan. Two kinds are alone in western North America. {Morocco and Spain to Japan ++ Western North America}
+fact: The big, bright flowers last for only 7 to 10 days. {7–10 days}
+alt: A large pink peony with a yellow center
+
+@ lily-of-the-valley | Lily of the valley | Convallaria majalis | Where does lily of the valley grow wild? | Garden ones don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Convallaria_majalis
+wiki: Lily of the valley
+1: DE FR GB
+2: *
+3: ES IT AL BG GR = It grows in the cool mountains here. {data}
+3: UA BY RU KZ = It grows this far east. {data}
+4: TR = It grows in the north, by the Black Sea. {data}
+disputed: CZ SK = Kew lists Czechia and Slovakia as one area, so we cannot tell which. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: EE LV LT = Kew lists the Baltic states as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: CN JP KR KP MM MN = A close relative grows here. Some count the two as one. {China and Japan}
+disputed: US = A close relative grows in the Appalachian Mountains, but most plants were brought here. {Appalachian|montana}
+out: IE = It grows here, but people brought it. {absent from Ireland as a native species}
+story: It grows across Europe, but keeps away from the warm Mediterranean coast. {largely avoids the Mediterranean|avoids the Mediterranean margin}
+fact: It smells lovely, but every part of it is poisonous. {All parts of the plant are potentially poisonous}
+alt: White flowers shaped like small bells
+
+@ gladioli | Gladioli | Gladiolus | Where do gladioli grow wild? | Garden ones don't count
+rule: Any wild kind of gladiolus, as listed by Kew.
+data: wcvp genus_Gladiolus
+wiki: Gladiolus
+1: ZA
+2: KE TZ ZW IT ES GR FR
+2: LS SZ NA MZ ZM MW AO ET UG
+3: PT MA TR CY DZ TN AL BG RO = Smaller kinds with pink flowers grow in fields here. {data}
+3: DE AT CH HU PL BY = A rare kind grows in wet meadows here. {data}
+3: MG YE = They live here too. {data}
+2: BW SL GN NG CM CD RW BI ER {data}
+3: BJ BF GH GW CI ML SN TG CF TD CG GQ GA GM = Some kinds grow in the grasslands of west and central Africa. {data}
+3: DJ SO = Some kinds grow in the Horn of Africa. {data}
+3: IQ EG LY = A few kinds grow in the dry lands here. {data}
+3: UA LR = It grows wild here too. {data}
+3: *
+4: RU KZ UZ TJ TM IR SA OM = Few would guess that they grow wild here. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: CZ SK = Kew lists Czechia and Slovakia as one area, so we cannot tell which. {data}
+disputed: EE LV LT = Kew lists the Baltic states as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: IL PS JO = Kew lists this region as one area, so we cannot tell which. {data}
+disputed: SD SS = Kew lists Sudan and South Sudan as one area, so we cannot tell which. {data}
+disputed: AE QA BH = Kew lists the Gulf States as one area, so we cannot tell which. {data}
+disputed: ST = Kew lists this island together with others. {data}
+story: Most kinds grow near the southern tip of Africa. But some also grow wild in the fields of Europe. {center of diversity is in the Cape Floristic Region ++ Mediterranean Europe}
+fact: The name means "little sword", because of the shape of its leaves. {gladius, a sword ++ sword-shaped}
+alt: A bright pink gladiolus flower
+
+@ begonias | Begonias | Begonia | Where do begonias grow wild? | Garden ones don't count
+rule: Any wild kind of begonia, as listed by Kew.
+data: wcvp genus_Begonia
+wiki: Begonia
+1: BR
+2: ID MY PH TH VN CN IN MX CO EC PE CR PG
+2: MM LA KH VE BO PA GT CM MG
+2: SV BZ HN NI CU JM TT SR GY DO HT GA CD CG NG CI LR LK NP TZ {data}
+3: AR PY UY = They grow in the wet forests here. {data}
+3: BD TW = They grow in the hills of Asia. {data}
+3: GQ GH CF GN SL TG BF GW ML SN MR = Some kinds grow in the wet places of west and central Africa. {data}
+3: MW RW UG AO KE BI ET = Some kinds grow in the mountain forests here. {data}
+3: ZM MZ ZW SZ LS = Some kinds grow in southern Africa. {data}
+3: KM MU SC FJ VU = Some kinds grow on these islands. {data}
+3: *
+3: ZA = They grow in the forests in the east. {data}
+3: FR = They grow in French Guiana and on Réunion, not in Europe. {data}
+4: JP = They grow only on the warm islands in the south. {data}
+4: US = They grow on Puerto Rico, but not on the mainland. {data}
+4: YE = One kind grows on an island far off the coast. {data}
+disputed: BN BT = Kew lists this country together with a neighbor, so we cannot tell. {data}
+disputed: SD SS = Kew lists Sudan and South Sudan as one area, so we cannot tell which. {data}
+disputed: DM LC VC GD AG KN = Kew lists these islands together, so we cannot tell which. {data}
+disputed: ST = Kew lists this island together with others. {data}
+out: AU = Begonias grow in New Guinea next door, but none grow wild here. {tropical and subtropical regions of Africa, Asia}
+story: Begonias probably began in Africa. From there they crossed to America at least twice, all on their own. {Africa considered the center of origin ++ at least two separate times}
+fact: Each leaf is lopsided. One half is bigger than the other. {usually asymmetric}
+alt: Two pale pink begonia flowers
+
+@ passionflowers | Passionflowers | Passiflora | Where do passionflowers grow wild? | Garden ones don't count
+rule: Any wild kind of passionflower, as listed by Kew.
+data: wcvp genus_Passiflora
+wiki: Passiflora
+1: BR
+2: CO EC PE MX CR VE AR BO PA PY
+3: US = Hardy kinds grow in the south and the middle of the country. {United States and Latin America}
+2: GT HN NI SV BZ GY SR UY CU {data}
+3: BS HT DO JM TT = Some kinds grow on the Caribbean islands. {data}
+3: *
+3: CL = It grows here, west of the high mountains. {data}
+4: AU = A few kinds grow in the east. {three Australian species}
+4: NZ = One kind grows only here. The Maori call it kohia. {data}
+4: ID CN VN IN MM TH MY PH NP LA BD PG = A few kinds grow here, far from all the others. {south and east Asian species}
+4: FJ WS TO VU = One kind has reached these Pacific islands. {data}
+disputed: NL FR GB = Kew counts its islands or lands in the Americas or the Pacific, not Europe. {data}
+disputed: DM LC VC GD AG KN = Kew lists these islands together, so we cannot tell which. {data}
+disputed: BN BT = Kew lists this country together with a neighbor, so we cannot tell. {data}
+story: Most kinds grow in the Americas. But a few live wild in Asia and Australia. {vast majority of Passiflora are found in the United States and Latin America ++ south and east Asian species}
+fact: Some people see the face of a clock in the flower. {face of a clock}
+alt: A round flower with a ring of thin purple threads
+
+@ cashew | Cashew | Anacardium occidentale | Where does the cashew tree come from? | Farms don't count
+rule: Its natural home, as listed by Kew. Countries that only farm it do not count.
+data: wcvp Anacardium_occidentale
+wiki: Cashew
+1: BR
+2: CO VE PE EC
+3: GY SR = It grows wild on the dry grasslands here. {data}
+3: BO = It grows in the warm lowlands here. {data}
+3: TT = It grows wild on these islands. {data}
+disputed: FR = It grows in French Guiana, but Kew does not list it as native there. {tropical South America}
+disputed: PA CR NI HN GT = Some count this as part of its home, but Kew does not. {South America}
+out: IN VN CI TZ NG GH MZ = It is a big crop here, but the tree came from South America. {led by the Ivory Coast and India}
+story: Most cashews now come from Africa and Asia. But the tree is South American. The Portuguese took it to India in the 1500s. {led by the Ivory Coast and India ++ encountered them in the 16th century and spread them to India}
+fact: Each nut hangs under a soft fruit called a cashew apple. People eat that as well. {cashew apple}
+alt: An orange-red fruit with one gray nut on top, held in a hand
+
+@ wild-peanuts | Wild peanuts | Arachis | Where do wild peanuts grow? | Farms don't count
+rule: Any wild kind of peanut, as listed by Kew.
+data: wcvp genus_Arachis
+wiki: Peanut
+1: BR
+2: AR BO
+3: PY = This is where many kinds of wild peanuts meet. {data}
+3: UY = They grow this far south. {data}
+disputed: PE = Very old peanut shells were found here, but Kew lists no wild kinds. {7,600 years old have been found in Peru}
+out: CN IN NG US SN GH = Farmers grow huge amounts here, but the plant is South American. {native to South America}
+story: Peanuts make people think of Africa or the US. But they come from South America. Pods found in Peru are 7,600 years old. {native to South America ++ 7,600 years old}
+fact: Peanuts are not nuts. They belong with peas, and grow under the ground. {commonly known as the pea family ++ underground pods}
+alt: A bright yellow flower over round green leaves
+
+@ brazil-nut | Brazil nut | Bertholletia excelsa | Where does the Brazil nut tree grow wild? | Farms don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Bertholletia_excelsa
+wiki: Brazil nut
+1: BR
+2: BO
+3: CO VE = It grows in the Amazon forest here. {Venezuela, Brazil, eastern Colombia, eastern Peru}
+3: GY SR = It grows in the rainforest here. {native to the Guianas}
+4: FR = It grows in French Guiana, in South America. {data}
+disputed: PE = People collect the nuts here, but Kew does not list it as native. {eastern Colombia, eastern Peru}
+disputed: EC = It grows near here, but our sources do not list it. {Amazon}
+story: Brazil and Bolivia sell most of the nuts. They come from wild trees that need wild bees, so farms do not work well. {Brazil and Bolivia combined ++ production is low and is currently not economically viable}
+fact: A rodent called the agouti buries the nuts, and forgets some. Those grow into new trees. {"planted" by the agoutis}
+alt: A round, open shell with dark nuts packed inside
+
+@ sandalwood | Sandalwood trees | Santalum | Where do sandalwood trees grow wild? | Farms don't count
+rule: Any wild kind of sandalwood, as listed by Kew.
+data: wcvp genus_Santalum
+wiki: Sandalwood, Santalum
+1: AU
+1: ID
+2: PG FJ
+3: US = Four kinds grow only in Hawaii. {endemic to Hawaii}
+3: VU TO = They grow on these Pacific islands. {data}
+4: FR = They grow in New Caledonia and on Tahiti, in the Pacific. {data}
+4: JP = One kind grows on small islands far south of Tokyo. {data}
+disputed: PH = Kew lists one kind here. Others are not sure that it is native. {data}
+disputed: IN LK = It is famous for sandalwood, but people brought the tree here in ancient times. {introduced in ancient times into mainland Asia}
+disputed: TL = It is probably at home here, but Kew lists it with its neighbors. {data|Timor}
+out: CN TW = People brought it here. {southeastern China, and Taiwan}
+story: Hawaii sold so much of its sandalwood that by 1825 the trees had run out. {between 1790 and 1825 before the supply of trees ran out}
+fact: It steals. Its roots tap into other plants, and take their water. {tap the roots of other species for water}
+alt: Small dark red flowers on a green branch
+
+@ henna | Henna | Lawsonia inermis | Where does the henna plant grow wild? | Farms don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Lawsonia_inermis
+wiki: Henna, Lawsonia inermis
+1: IN PK
+2: YE OM SA
+3: ET SO KE TZ = It grows wild in the dry parts of East Africa. {data}
+3: ER DJ = It grows by the Red Sea here. {data}
+4: PA = Kew lists it here, though it is far from the rest. {data}
+disputed: EG MA DZ TN IR SD LY = It has been used here since ancient times, but Kew does not list it as native. {ancient Egypt and the Maghreb}
+disputed: AU = Some count it as native in the north, but Kew does not. {northern Australia}
+disputed: LK AE = It grows here, but our sources do not settle whether it is native. {Asia}
+story: People dry and grind the leaves to make a dye for skin and hair. Egyptians already used it in ancient times. {dried, powdered leaves ++ used in ancient Egypt}
+fact: Its leaves are green, but the dye is reddish. {produce reddish stains}
+alt: Small, pale flowers on a henna bush
+
+@ pomegranate | Pomegranate | Punica granatum | Where does the pomegranate come from? | Farms don't count
+rule: Its natural home, as listed by Kew. Later plantings do not count.
+data: wcvp Punica_granatum
+wiki: Pomegranate
+1: IR
+2: AF TR
+2: PK {down to Pakistan}
+3: IQ TM TJ = It grows wild in the dry hills here. {data}
+3: RU = It grows wild by the warm Caspian coast in the south. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: IN = Some stretch its natural home this far, but Kew does not. {Turkey, and India}
+disputed: UZ SY LB IL = It has been grown here for so long that its home is hard to tell. {all over the Middle East}
+out: ES GR EG MA US = It is grown here, but it came from the east. {introduced into Spanish America}
+story: People in and around Iran began to farm it about 5,000 years ago. {about 5,000 years ago}
+fact: The French word for it, grenade, gave the hand grenade its name. {namesake for the military grenade}
+alt: Red pomegranates on a tree
+
+@ walnut | Walnut tree | Juglans regia | Where does the walnut tree come from? | Farms don't count
+rule: The natural home of the common walnut, as listed by Kew. Later plantings do not count.
+data: wcvp Juglans_regia
+wiki: Juglans regia
+1: IR
+2: TR
+3: AF PK = It grows wild in the mountains here. {data}
+3: IN = It grows in the Himalayas. {data}
+3: IQ = It grows in the hills in the north. {data}
+3: RU = It grows in the Caucasus, in the south. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: KG UZ TJ TM KZ CN = Large walnut woods grow here, but people may have planted them long ago. {these now thought to be of cultivat ++ introduced from Central Asia}
+disputed: GR AL MK BG RS = It has been here so long that nobody is sure. {western and northern Europe}
+out: GB FR US = It is grown here, but it came from the east. {introduced into western and northern Europe}
+story: It is often called the English walnut. But it comes from Asia. The Romans probably took it to western Europe. {English walnut, or Persian walnut ++ probably in Roman times}
+fact: Its Latin name means "nut of Jupiter". {Jupiter, the chief god}
+alt: Green walnuts on a tree
+
+@ sweet-chestnut | Sweet chestnut | Castanea sativa | Where is the sweet chestnut native? | Planted ones don't count
+rule: Its natural home, as listed by Kew. Later plantings do not count.
+data: wcvp Castanea_sativa
+wiki: Castanea sativa
+1: TR GR
+2: AL
+3: RU = It grows in the Caucasus, in the south. {data}
+4: IR = It grows in the damp forests by the Caspian Sea. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: IT FR ES PT CH = It has been here for ages, but people planted so much of it that its home is hard to tell. {Italian peninsula by the Greeks|Roman}
+disputed: BG HU RO = It may have lived here before people planted it, but Kew does not list it. {southeastern Bulgaria}
+out: GB DE NL = It grows here, but people brought it. {Netherlands}
+story: Italy and France are known for chestnuts. But the tree probably comes from farther east. {Italian peninsula ++ Anatolia}
+fact: It can live for 1,000 years. {1,000 years or more}
+alt: Spiny yellow-green balls among long leaves
+
+@ carob | Carob tree | Ceratonia siliqua | Where does the carob tree grow wild? | Farms don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Ceratonia_siliqua
+wiki: Carob
+1: ES IT GR
+2: MA CY TR
+2: DZ TN LY {data}
+3: FR = It grows only on the warm south coast. {data}
+3: AL = It grows near the sea in the south. {data}
+4: EG = Kew counts it as part of its home. {data}
+4: IR = Kew lists it here, far to the east of the rest. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: IL PS JO = Kew lists this region as one area, so we cannot tell which. {data}
+disputed: PT MT = It is common here, but people probably brought it in ancient times. {southern Portugal region of the Algarve ++ Malta}
+disputed: BG = It grows near the coast here, but Kew does not list it. {eastern Bulgaria}
+story: Its sweet, dark pods are ground up and used in place of chocolate. {chocolate alternative}
+fact: The carat, used to weigh gems, is named after its seeds. {The carat, a unit of mass for gemstones}
+alt: Long green pods on a tree
+
+@ scots-pine | Scots pine | Pinus sylvestris | Where does the Scots pine grow wild? | Planted ones don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Pinus_sylvestris
+wiki: Scots pine
+1: GB
+1: SE NO FI
+2: RU DE PL
+2: BE FR AT CH BY UA HU RO {data}
+3: IT AL BG GR = It grows high in the mountains here. {data}
+3: ES = It grows in the mountains, as far south as the Sierra Nevada. {data|Spain}
+3: IE = It was lost here, or nearly so, and then planted again. {present in Ireland over 8,800 years ago}
+3: TR KZ = It grows in the cool north here. {data}
+4: MN CN = Its huge range reaches this far east. {northeastern China|data}
+disputed: CZ SK = Kew lists Czechia and Slovakia as one area, so we cannot tell which. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: EE LV LT = Kew lists the Baltic states as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: DK NL = It grows here, but Kew does not list it as native. {data|Europe}
+disputed: PT KP = It may have a few wild trees here, but Kew does not list it. {Spain}
+story: It is named after Scotland. But it grows all the way across Europe and Siberia. {from Scotland and Spain to central Siberia}
+fact: The oldest known one grows in Lapland, in northern Finland. It is over 760 years old. {over 760 years}
+alt: A tall pine with orange bark
+
+@ tulip-trees | Tulip trees | Liriodendron | Where do tulip trees grow wild? | Planted ones don't count
+rule: Either of the two wild kinds, as listed by Kew.
+data: wcvp genus_Liriodendron
+wiki: Liriodendron
+1: US
+2: CN
+3: CA = The American kind just crosses the border, into Ontario. {data}
+4: VN = The Chinese kind reaches the mountains in the north. {China and Vietnam}
+out: GB FR DE KR JP = It is planted in parks here, but it is not native. {native to eastern North America|horticultur}
+story: There are only two kinds. One lives in eastern North America, and the other on the far side of the world, in China and Vietnam. {eastern North America ++ China and Vietnam}
+fact: A tree has to be around 15 years old before it can flower. {after around 15 years}
+alt: A pale yellow and orange flower shaped like a tulip
+
+@ mandrakes | Mandrakes | Mandragora | Where do mandrakes grow wild? | Garden ones don't count
+rule: Any wild kind of mandrake, as listed by Kew.
+data: wcvp genus_Mandragora
+wiki: Mandrake, Mandragora officinarum
+1: IT GR
+2: ES CY TR
+2: PT MA TN DZ {southern Spain, southern Portugal ++ Tunisia, Algeria and Morocco}
+3: IR TM = A very rare kind grows in the dry hills here. {data}
+4: CN NP IN MM = One kind grows high in the Himalayas. {data}
+disputed: BT = Kew lists it with its neighbors, so we cannot tell. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: IL PS JO = Kew lists this region as one area, so we cannot tell which. {data}
+story: Its root can look like a small person, so people thought it was magic. {often resembles human figures}
+fact: Doctors in ancient times used it to put people to sleep before surgery. {anaesthetic for surgery in ancient times}
+alt: A pale purple flower with five petals among wrinkled leaves
+
+@ oleander | Oleander | Nerium oleander | Where does oleander grow wild? | Garden ones don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Nerium_oleander
+wiki: Nerium
+1: GR IT ES
+2: MA TR PT FR CY
+2: TN DZ LY {data}
+3: AL IQ IR = It grows along streams here. {data}
+3: IN PK AF = It grows this far east. {India and Myanmar|data}
+3: SA OM = It grows in dry valleys here. {data}
+4: MM = This is the far end of its home. {India and Myanmar}
+4: NE = It grows in the mountains of the Sahara. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: IL PS JO = Kew lists this region as one area, so we cannot tell which. {data}
+disputed: AE QA BH = Kew lists the Gulf States as one area, so we cannot tell which. {data}
+disputed: CN = Some count it as native in Yunnan, but Kew does not. {native in Yunnan}
+disputed: TD ML MR YE EG = It may grow wild here, but our sources do not settle it. {data|Africa}
+out: US GB = It is planted here, but it is not native. {Virginia Beach}
+story: In California and Texas, it is planted along miles of road. But it grows wild from Portugal to Myanmar. {miles of oleander shrubs ++ Morocco and Portugal east to India and Myanmar}
+fact: It is very poisonous, but it tastes so bitter that few animals or people eat it. {its bitterness renders it unpalatable}
+alt: Bright pink oleander flowers
+
+@ butterworts | Butterworts | Pinguicula | Where do butterworts grow wild? | Garden ones don't count
+rule: Any wild kind of butterwort, as listed by Kew.
+data: wcvp genus_Pinguicula
+wiki: Pinguicula
+1: MX
+2: US CA CU GB IE
+2: ES FR IT DE NO SE CH AT {13 are native to Europe}
+2: PL RO GR FI PT {data}
+3: RU UA HU AL BG TR DK BE NL BY = It grows on wet ground here. {data}
+3: BO CO EC PE VE = Some kinds grow in the mountains of South America. {data}
+3: CR SV GT HN PA = Some kinds grow in the mountains of Central America. {data}
+3: BS DO = Some kinds grow on Caribbean islands. {data}
+3: *
+3: IS = It grows on wet ground here. {data}
+3: MA DZ = They grow on wet rocks in the mountains here. {data}
+4: CL AR = One kind grows near the southern tip of South America. {data}
+4: JP MN CN = They grow in this part of Asia too. {some to northern Asia|data}
+4: NP IN MM = They grow high in the Himalayas. {data}
+4: CY = One kind grows only in the mountains of this island. {data}
+disputed: CZ SK = Kew lists Czechia and Slovakia as one area, so we cannot tell which. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: EE LV LT = Kew lists the Baltic states as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: KR KP = Kew lists Korea as one area, so we cannot tell which. {data}
+disputed: BT = Kew lists it with its neighbors, so we cannot tell. {data}
+story: Its leaves are sticky. Small insects get stuck, and the leaf slowly digests them. {sticky, glandular leaves to lure, trap, and digest insects}
+fact: Each spot on a leaf can digest a meal only once. {can only function a single time}
+alt: A purple flower beside a flat star of pale leaves
+
+@ marula | Marula tree | Sclerocarya birrea | Where does the marula tree grow wild? | Farms don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Sclerocarya_birrea
+wiki: Sclerocarya birrea
+1: ZA
+2: NA BW ZW MZ
+2: ZM TZ KE AO SZ MW {data}
+3: BJ BF GH GW GN CI ML MR NG NE TG = It grows in the dry parts of west Africa. {data}
+3: CF CM CD TD = It grows in the dry parts of central Africa. {data}
+3: ER ET UG = It grows in the dry parts of east Africa. {data}
+3: *
+3: SN GM = People here call it birr. {Senegal and Gambia}
+4: MG = It crossed the sea to this island. {and Madagascar}
+4: KM = It grows on these small islands. {data}
+disputed: SD SS = Kew lists Sudan and South Sudan as one area, so we cannot tell which. {data}
+disputed: LS SO GA = Our sources do not list it here, but it grows nearby. {Africa}
+story: Many people know it from South Africa. But it grows across the dry parts of Africa, as far west as Senegal. {South Africa ++ Senegal}
+fact: The fruit is made into beer and a creamy drink. {marula beer ++ Amarula cream liqueur}
+alt: A wide tree on dry grassland
+
+@ hops | Hops | Humulus lupulus | Where do hops grow wild? | Farms don't count
+rule: The common hop in its natural home, as listed by Kew.
+data: wcvp Humulus_lupulus
+wiki: Humulus lupulus
+1: DE GB BE
+2: *
+3: ES PT IT GR AL BG TR = It grows in damp woods here. {data}
+3: RU UA BY KZ = It climbs along rivers this far east. {data}
+4: IR MA = This is the southern edge of its home. {data|West Asia}
+disputed: CZ SK = Kew lists Czechia and Slovakia as one area, so we cannot tell which. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: EE LV LT = Kew lists the Baltic states as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: US CA MX = Hops grow wild here too. Some count them as the same kind, and Kew does not. {native to West Asia, Europe and North America}
+disputed: CN JP = Hops grow here too, but some count them as another kind. {data|Asia}
+disputed: IE = It grows here, but people probably brought it. {Europe}
+story: The green cones of the female plants give beer its bitter taste. {female cone-shaped flowers \(hops\) are used to preserve and flavor beer}
+fact: It climbs with small, stiff hairs, and can grow 10 meters tall. {stiff downward facing hairs ++ up to 10 m tall}
+alt: Green, papery hop cones
+
+@ yew | Common yew | Taxus baccata | Where does the common yew grow wild? | Planted ones don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Taxus_baccata
+wiki: Taxus baccata
+1: GB
+2: *
+3: IT ES PT GR AL BG TR = It grows in the cool mountains here. {data}
+3: UA BY RU = It grows in a few places here. {data}
+4: DZ MA = It grows in the mountains of North Africa. {Morocco and Algeria}
+4: IR = It grows in the damp forests by the Caspian Sea. {data}
+disputed: CZ SK = Kew lists Czechia and Slovakia as one area, so we cannot tell which. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: EE LV LT = Kew lists the Baltic states as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+out: IS = It is native all over Europe, but not here. {except Iceland}
+story: Its hard, springy wood was prized for making longbows. {prized for making longbows}
+fact: Almost every part is poisonous. Only the soft red part around the seed is not. {All parts of the plant except the fleshy aril are poisonous}
+alt: A small pink-red berry among flat, dark green needles
+
+@ wild-cotton | Wild cotton | Gossypium | Where does wild cotton grow? | Farms don't count
+rule: Any wild kind of cotton, as listed by Kew.
+data: wcvp genus_Gossypium
+wiki: Gossypium, Cotton
+1: MX
+2: AU
+2: PE EC BR
+2: US = It grows in Arizona, Hawaii and other warm places. {data}
+3: ZA NA AO BW ZW MZ SZ = Wild kinds grow in the dry parts of southern Africa. {data}
+3: SO ET KE ER YE OM = Wild kinds grow in the dry lands here. {data}
+3: IN PK LK = A wild kind grows here. {data}
+3: CO VE CU DO HN GT CR SV NI = Wild kinds grow near the coast. {data}
+3: ML MR NE TD = Wild kinds grow at the dry edge of the Sahara. {data}
+3: *
+4: FJ WS FR = A wild kind grows on islands in the Pacific. {America and Pacific islands}
+4: CV = A wild kind grows on these dry islands. {data}
+disputed: SD SS = Kew lists Sudan and South Sudan as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+disputed: NL ID AF IR IQ CM BF GY SR TZ UG = Kew lists one here, but it may be an old crop that went wild. {data}
+out: EG CN UZ = It is a huge crop here, but it does not come from here. {Egypt}
+story: People on different continents turned wild cotton into a crop, each on their own. {independently domesticated}
+fact: Some wild cottons in Mexico grow into trees. {to trees in Mexico}
+alt: A pale yellow flower under green leaves
+
+@ wisterias | Wisterias | Wisteria | Where do wisterias grow wild? | Garden ones don't count
+rule: Any wild kind of wisteria, as listed by Kew.
+data: wcvp genus_Wisteria
+wiki: Wisteria
+1: JP CN
+2: US = Two kinds grow in the east. {Eastern United States}
+disputed: KR = It grows here, but people may have brought it. {data|Japan}
+out: GB FR IT = It covers old houses here, but people brought it. {introduced to Europe}
+story: Wild ones live in China, Japan and the eastern US, and nowhere else. {native to China, Japan, and the Eastern United States}
+fact: Seen from above, the Japanese kind climbs clockwise and the Chinese kind the other way. {twines clockwise when viewed from above}
+alt: Long, hanging bunches of purple flowers
+
+@ flame-lily | Flame lily | Gloriosa superba | Where does the flame lily grow wild? | Garden ones don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Gloriosa_superba
+wiki: Gloriosa superba
+1: ZW = It is the national flower. {national flower of Zimbabwe}
+2: IN ZA LK KE TZ
+2: ZM MZ BW MW UG NA AO {data}
+2: CD RW BI NG {data}
+3: BJ BF GH GW GN CI LR SN SL TG = It grows wild in west Africa. {data}
+3: CF CM CG GQ GA TD = It grows wild in central Africa. {data}
+3: ET = It grows wild here, next to Kenya. {data}
+3: *
+3: NP BD MM TH VN KH LA MY = It grows wild in Asia too. {South Asia, Southeast Asia}
+3: MV = It grows even on these tiny islands. {data}
+4: CN = It grows in the warm south. {south-central China}
+4: SC MG = It has reached this island country. {data}
+4: ID PK = Few would guess that it grows wild here. {data}
+disputed: SD SS = Kew lists Sudan and South Sudan as one area, so we cannot tell which. {data}
+disputed: BN BT = Kew lists this country together with a neighbor, so we cannot tell. {data}
+disputed: ST = Kew lists this island together with others. {data}
+out: AU = It grows wild here, but people brought it. {Americas, Australia, and the Pacific Islands}
+story: It is the flower of Zimbabwe, and also of Tamil Nadu, a state in India. {national flower of Zimbabwe, and the state flower of Tamil Nadu}
+fact: It climbs by the tips of its leaves. They curl around other plants. {leaf-tip tendrils}
+alt: A red and yellow flower with wavy petals that bend back
+
+@ belladonna | Deadly nightshade | Atropa bella-donna | Where does deadly nightshade grow wild? | Garden ones don't count
+rule: Its natural home, as listed by Kew.
+data: wcvp Atropa_bella-donna
+wiki: Atropa belladonna
+1: GB
+1: DE FR IT
+2: *
+3: ES PT GR AL BG RO UA TR = It grows in shady woods here. {data}
+3: RU = It grows in the Caucasus, in the south. {data}
+4: DZ MA = It grows in the mountains of North Africa. {Morocco and Algeria}
+4: IR = It grows in the forests in the north. {Ira}
+disputed: CZ SK = Kew lists Czechia and Slovakia as one area, so we cannot tell which. {data}
+disputed: HR SI BA RS ME XK MK = Kew lists the western Balkans as one area, so we cannot tell which. {data}
+disputed: GE AM AZ = Kew lists the south Caucasus as one area, so we cannot tell which. {data}
+disputed: LB SY = Kew lists Lebanon and Syria as one area, so we cannot tell which. {data}
+out: IE US CA = It grows wild in places here, but people brought it. {relic of cultivation|naturalised}
+disputed: DK SE = It grows here, but Kew does not list it as native. {data|Europe}
+story: Its Latin name means "beautiful woman". People used it as makeup during the Renaissance. {"beautiful woman" in Italian ++ cosmetic use of the plant}
+fact: The shiny black berries are very poisonous. {foliage and berries are extremely toxic}
+alt: A purple flower and a shiny black berry

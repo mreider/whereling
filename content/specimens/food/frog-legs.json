@@ -1,0 +1,235 @@
+{
+  "id": "frog-legs",
+  "specimen": "frog-legs",
+  "wing": "food",
+  "name": "Frog legs",
+  "question": "Where are frog legs a well-known food?",
+  "tag": "Rare treats don't count",
+  "rule": "Countries the source names as places where frog legs are eaten.",
+  "countries": [
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "why": "There they come from street stalls, in curry or fried.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "They are a local dish there, too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "Ljubljana is known for them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "They are a local dish there, too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "They are a local dish there, too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "They are a favorite in Louisiana and much of the South.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "They are a local dish there, too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 4,
+      "why": "They are a local dish there, too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "They are a local dish there, too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "They are eaten in the Danube Delta.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BE",
+      "why": "They are eaten there by some.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "They are eaten there by some.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "They are eaten there by some.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "They are eaten there by some.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "They are eaten there by some.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "They are eaten there by some.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "They are eaten there by some.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "They are eaten there by some.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LU",
+      "why": "They are eaten there by some.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They taste a bit like chicken. In France they come with butter and garlic, and only the legs are eaten.",
+  "fact": {
+    "text": "Indonesia sells more frog legs abroad than any other country, over 5,000 tons a year.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Frog legs",
+      "url": "https://en.wikipedia.org/wiki/Frog_legs",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Thai cuisine",
+      "url": "https://en.wikipedia.org/wiki/Thai_cuisine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "frog-legs",
+    "alt": "A green frog on a stone",
+    "credit": "Matthias Liffers, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mpfl/5622217744"
+  },
+  "review": "draft"
+}

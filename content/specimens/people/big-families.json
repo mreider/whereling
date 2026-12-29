@@ -1,0 +1,161 @@
+{
+  "id": "big-families",
+  "specimen": "big-families",
+  "wing": "people",
+  "name": "Big families",
+  "question": "Where do women have the most children?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most children per woman, in the source's latest table.",
+  "countries": [
+    {
+      "code": "NE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 3,
+      "why": "Women there have 5.7 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "Women there have 4.6 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 3,
+      "why": "Women there have 4.6 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "Women there have 4.5 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Women there have 4.4 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "Women there have 4.3 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "Women there have 4.5 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "Women there have 4.3 children on average.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NG",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The number falls almost everywhere as more girls stay in school.",
+  "fact": {
+    "text": "A population stays the same size when women have about 2.1 children each.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by total fertility rate",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Total fertility rate",
+      "url": "https://en.wikipedia.org/wiki/Total_fertility_rate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "big-families",
+    "alt": "Shelves full of shoes",
+    "credit": "Daniel X. O&#x27;Neil, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/juggernautco/6933273063/"
+  },
+  "review": "draft"
+}

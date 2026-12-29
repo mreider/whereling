@@ -1,0 +1,784 @@
+# swahili | Swahili | Where is Swahili spoken as a home or shared language? | Recent migrants don't count
+= P("Swahili language")
+L 1=KE TZ 2=UG CD 3=RW BI SO MZ KM 4=ZM MW OM ?=SS MG ZA AE CG
+w People along the old trade roads speak it too.
+! OM = Sultans from Oman once ruled Zanzibar, and families brought the language back.
+! KM = The islanders speak a close cousin of it.
+d It is spoken there by some, but the source does not count it as home.
+r Countries the source lists as places where Swahili is native or official.
+s It grew up in the port towns of East Africa, where African and Arab traders met. Hakuna matata is Swahili.
+f The name comes from an Arabic word that means of the coast. | Swahili language | of the coast
+p @Habari | A speech bubble with a greeting
+# malay | Malay | Where is Malay, or Indonesian, an official or home language? | Recent migrants don't count
+= P("Malay language")
+L 1=MY ID 2=SG BN 3=TH PH 4=TL LK ?=AU PG KH NL
+w Malay families have lived there for centuries.
+! LK = Soldiers and exiles from Java and the Malay lands settled there under the Dutch.
+! TL = Indonesian is still a working language there.
+d A few people speak it there, but the source does not list it as a home.
+r Countries the source lists as places where Malay is native, official or protected.
+s Sailors carried it from island to island. Indonesian and Malaysian are two forms of one language.
+f The word orangutan is Malay for person of the forest. | Orangutan | person
+p @Selamat | A speech bubble with a greeting
+# dutch | Dutch | Where is Dutch official, or spoken at home for generations? | Recent migrants don't count
+= P("Dutch language")
+L 1=NL BE 2=SR 4=FR ?=DE ID ZA US CA AU
+w A small corner of the country has spoken it for centuries.
+! SR = It is the only country in South America where Dutch is official.
+! FR = Around Dunkirk, old people still speak a Flemish kind of Dutch.
+d It was important there once, or a few people still speak it.
+r Countries the source lists as places where Dutch is official or native.
+s It sits between English and German, and sounds a bit like both.
+f Three Caribbean islands use Dutch too: Aruba, Curaçao and Sint Maarten. | Dutch language | Sint Maarten
+p @Hallo | A speech bubble with a greeting
+# italian | Italian | Where is Italian an official or protected language? | Speakers alone don't count
+= P("Italian language")
+L 1=IT 2=CH VA SM 3=HR SI 4=BR MT AR RO BA ?=AL LY ER SO ET FR MC UY AU
+w Old communities there still speak it, and the law protects them.
+! CH = It is one of four national languages, spoken mostly in Ticino.
+! HR = It is official in Istria, by the sea.
+! SI = It is official in a few towns on the coast.
+! BR = Farmers from northern Italy settled in the south.
+d It is spoken there by some, but the source does not list a legal status.
+r Countries the source lists as places where Italian is official or a recognized minority language.
+s When Italy became one country in 1861, few of its people spoke Italian. They spoke dialects.
+f The words piano, opera and solo came to English from Italian. | Musical terminology | Italian
+p @Ciao | A speech bubble with a greeting
+# persian | Persian | Where is Persian, also called Dari or Tajik, a home language? | Recent migrants don't count
+= P("Persian language")
+L 1=IR 2=AF TJ 3=UZ IQ 4=TM AZ RU KW BH ?=IN PK TR AM GE AE
+w Old communities there speak it at home.
+! UZ = In the old cities of Samarkand and Bukhara, many speak Tajik at home.
+! RU = In Dagestan, a small people called the Tats speak a kind of Persian.
+d It was once a language of poets and rulers there.
+r Countries the source lists as places where Persian is native.
+s It was the language of poets and kings from Turkey to India for centuries.
+f The word paradise goes back to an old Iranian word for a walled garden. | Paradise | walled
+p @سلام | A speech bubble with a greeting
+# turkish | Turkish | Where is Turkish official, or spoken at home for generations? | Recent migrants don't count
+= P("Turkish language")
+L 1=TR CY 2=GR BG 3=MK XK RO SY IQ 4=BA LB ?=DE AT NL FR AZ RS US
+w Families stayed there when the Ottoman Empire fell apart.
+! CY = It is official there, next to Greek.
+! BG = Its Turkish minority is one of the largest in Europe.
+d Many people moved there more recently.
+r Countries the source lists as places where Turkish is native or official.
+s In 1928 the country changed from Arabic letters to Latin ones, in a matter of months.
+f Turkish was written in Arabic letters until 1928. | Turkish language | 1928
+p @Merhaba | A speech bubble with a greeting
+# turkic | Cousins of Turkish | Where is the main language a close cousin of Turkish? | Only national languages count
+= P("Turkic languages")
+L 1=TR 2=AZ KZ UZ 3=TM KG ?=RU CN CY IR MN
+w Its people share old roots with the Turks.
+d Some regions speak one, but it is not the main language.
+r Countries whose national language belongs to the Turkic family.
+s Speakers rode out of the grasslands near Mongolia over a thousand years ago.
+f The oldest known Turkic writing is carved on stones in Mongolia. | Turkic languages | Orkhon
+p @Salom | A speech bubble with a greeting
+# tamil | Tamil | Where is Tamil an official or protected language? | Speakers alone don't count
+= P("Tamil language")
+L 1=IN LK 2=SG 3=MY 4=ZA ?=MU MV FJ CA GB MM
+w Workers from South India brought it there long ago.
+! SG = It is one of four official languages, on every sign in the train.
+! ZA = It is protected in the constitution.
+d Tamils live there, but the source does not list a legal status.
+r Countries the source lists as places where Tamil is official or a recognized minority language.
+s It has been written for over 2,000 years, and people still read the old poems.
+f The words curry and catamaran came to English from Tamil. | Tamil language | catamaran
+p @வணக்கம் | A speech bubble with a greeting
+# hindi-urdu | Hindi and Urdu | Where does the law or a court use Hindi or Urdu? | Speakers alone don't count
+= P("Hindustani language;Hindi;Urdu")
+L 1=IN PK 3=ZA AE 4=FJ ?=NP BD MU GB TT GY SR
+w Workers from India took it along.
+! FJ = Indians came to cut sugar cane in the 1800s. Fiji Hindi is spoken by a third of the people.
+! AE = Since 2019, people can use Hindi in the courts of Abu Dhabi.
+! ZA = The constitution protects both.
+d It is spoken there by many, but the source does not list a legal status.
+r Countries the source lists as places where Hindi or Urdu is official or recognized by law.
+s Spoken, they are nearly the same. Written, Hindi goes left to right and Urdu right to left.
+f The words shampoo, jungle and pajamas came to English from Hindi and Urdu. | List of English words of Hindi or Urdu origin | [Ss]hampoo
+p @नमस्ते | A speech bubble with a greeting
+# russian | Russian | Where is Russian an official language? | Speakers alone don't count
+= P("Russian language")
+L 1=RU BY 2=KZ KG 3=TJ 4=MD ?=UA LV EE LT IL AM GE UZ TM MN
+w The Soviet Union left it behind.
+! MD = It is official only in the region of Gagauzia.
+! TJ = The constitution calls it the language for talking between peoples.
+d Many people speak it there, but it is not official.
+r Countries the source lists as places where Russian is official for the country or a region.
+s One alphabet of 33 letters. Astronauts have to learn it before they fly to the space station.
+f Russian is one of the six official languages of the United Nations. | Russian language | six official languages
+p @Привет | A speech bubble with a greeting
+# greek | Greek | Where is Greek an official or protected language? | Speakers alone don't count
+= P("Greek language")
+L 1=GR CY 2=IT AL TR 3=RO UA RU HU PL 4=AM CZ ZA AR AU ?=EG GE US DE BG
+w Greek families settled there long ago, and the law protects their language.
+! IT = In the far south, some villages have spoken a kind of Greek since ancient times.
+! ZA = It is named in the constitution.
+d Greeks live there, but the source does not list a legal status.
+r Countries the source lists as places where Greek is official or a recognized minority language.
+s It has been written for over 3,000 years, longer than any other language of Europe.
+f The word alphabet comes from alpha and beta, the first two Greek letters. | Alphabet | alpha
+p @Γειά σου | A speech bubble with a greeting
+# albanian | Albanian | Where is Albanian official, or spoken at home for generations? | Recent migrants don't count
+= P("Albanian language")
+L 1=AL XK 2=MK 3=ME GR IT RS 4=HR RO ?=TR BG UA CH DE US
+w Albanian villages there are centuries old.
+! IT = Albanians fled there from the Ottomans 500 years ago. Some villages still speak it.
+! HR = One village near Zadar was settled by Albanians in the 1700s.
+d Many Albanians moved there, or a few still speak it.
+r Countries the source lists as places where Albanian is native, official or protected.
+s It is a branch of its own, with no close relatives in Europe.
+f Albanians call their own language Shqip. | Albanian language | shqip
+p @Tungjatjeta | A speech bubble with a greeting
+# romanian | Romanian | Where is Romanian an official or protected language? | Speakers alone don't count
+= P("Romanian language")
+L 1=RO MD 3=RS UA HU ?=BG IT ES GR IL
+w Romanian villages lie across the border.
+! MD = For years it was called Moldovan there. It is the same language.
+! RS = It is official in the region of Vojvodina.
+d Many people speak it there, but the source does not list a legal status.
+r Countries the source lists as places where Romanian is official or a recognized minority language.
+s Roman soldiers and settlers left their Latin there. It is closer to Italian than to any neighbor.
+f Romanian comes from the Latin that Romans spoke by the Danube. | Romanian language | Vulgar Latin
+p @Bună | A speech bubble with a greeting
+# serbo-croatian | Serbian and Croatian | Where is Serbian, Croatian or Bosnian official or protected? | Speakers alone don't count
+= P("Serbo-Croatian")
+L 1=RS HR BA 2=ME 3=XK MK HU 4=IT RO CZ SK ?=AT SI BG DE
+w Small communities there have legal rights to their language.
+! IT = In Molise, three villages have spoken an old kind of Croatian for 500 years.
+! CZ = Croats settled in Moravia in the 1500s.
+d It is spoken there by some, but the source does not list a legal status.
+r Countries the source lists as places where the language is official or a recognized minority language.
+s People from Belgrade, Zagreb and Sarajevo understand each other. The name depends on who you ask.
+f It can be written in two alphabets, Latin and Cyrillic. | Serbo-Croatian | both Latin and Cyrillic|Latin and Cyrillic
+p @Zdravo | A speech bubble with a greeting
+# hausa | Hausa | Where do many people speak Hausa, the market language of West Africa? | Only Africa counts
+= P("Hausa language")
+L 1=NG NE 2=GH 3=CM TD BJ TG 4=SD ?=CI ML BF CF GA SN
+w Traders brought it to the markets there.
+! SD = Pilgrims on the long road to Mecca stopped there and stayed.
+d Some traders speak it there.
+r African countries the source names as places with many speakers of Hausa.
+s Tens of millions learn it as a second language, to buy and sell across West Africa.
+f Hausa has long been written in two ways, with Latin and with Arabic letters. | Hausa language | ajam[iī]
+p @Sannu | A speech bubble with a greeting
+# somali | Somali | Where is Somali an official or home language? | Recent migrants don't count
+= P("Somali language")
+L 1=SO 2=ET KE 3=DJ ?=YE GB US SE
+w Somali people have lived there far longer than the border.
+! ET = A whole region in the east is named for them.
+d Many Somalis live there, but it is not their old home.
+r Countries the source lists as places where Somali is official or native.
+s Somalis love poems. News, love and even quarrels have been carried in verse.
+f Somali only got its official Latin alphabet in 1972. | Somali language | 1972
+p @Salaan | A speech bubble with a greeting
+# quechua | Quechua | Where is Quechua, the language of the Inca, still spoken? | Only South America counts
+= P("Quechuan languages")
+L 1=PE BO 2=EC 3=CO AR CL ?=BR
+w Mountain villages there still speak it.
+! EC = There it is called Kichwa.
+d The source does not name it as a home.
+r Countries in South America the source names as homes of Quechua.
+s The Inca spread it along their roads. Millions still speak it, high in the Andes.
+f The words llama, condor and puma came to English from Quechua. | Quechuan languages | condor
+p @Rimaykullayki | A speech bubble with a greeting
+# guarani | Guaraní | Where is Guaraní an official language, at least in one region? | Speakers alone don't count
+= P("Guarani language")
+L 1=PY 2=BO AR BR ?=UY
+w It is official in part of the country.
+! PY = Most people speak it, and not only those with native roots.
+! AR = It is official in the province of Corrientes.
+d It was spoken there once.
+r Countries the source lists as places where Guaraní is official.
+s In Paraguay people do business in Spanish and tell jokes in Guaraní.
+f The word piranha comes from the Tupi and Guaraní languages. | Piranha | Tupi|Guaran
+p @Mba'éichapa | A speech bubble with a greeting
+# mayan | Mayan languages | Where do people still speak Mayan languages? | Recent migrants don't count
+= P("Mayan languages")
+L 1=MX GT 2=BZ 3=HN ?=SV US
+w Descendants of the Maya live there too.
+d It died out there, or came only lately.
+r Countries the source names as homes of living Mayan languages.
+s The great pyramids stand empty, but millions of Maya still speak about 30 languages.
+f Guatemala officially recognizes over 20 Mayan languages. | Mayan languages | Guatemala formally recognized
+p @Ma'alob k'iin | A speech bubble with a greeting
+# berber | Berber | Where do people speak Berber languages, also called Tamazight? | Only Africa counts
+= P("Berber languages")
+L 1=MA DZ 2=LY TN 3=ML NE 4=EG MR BF ?=SN SD TD
+w Berber speakers lived there long before Arabic arrived.
+! EG = They live in the oasis of Siwa, near Libya.
+! ML = The Tuareg of the Sahara speak one of them.
+! NE = The Tuareg of the Sahara speak one of them.
+! BF = The Tuareg live in the dry north.
+d The source does not name it as a home today.
+r African countries the source names as homes of Berber languages.
+s They have an alphabet of their own, Tifinagh. You can see it on road signs in Morocco.
+f Berber was made an official language of Morocco in 2011. | Berber languages | 2011
+p @ⴰⵣⵓⵍ | A speech bubble with a greeting
+# kurdish | Kurdish | Where has Kurdish been spoken at home for generations? | Recent migrants don't count
+= P("Kurdish language")
+L 1=IQ TR 2=IR SY 3=AM AZ ?=DE LB GE KZ TM
+w Kurdish villages there are very old.
+! IQ = It is official there, next to Arabic.
+d Kurds live there, but the source does not list it as an old home.
+r Countries the source lists as places where Kurdish is native.
+s Tens of millions speak it, in a mountain land divided among several countries.
+f Kurdish is written in Latin letters in Turkey, and mostly in Arabic letters in Iraq and Iran. | Kurdish language | Latin
+p @Silav | A speech bubble with a greeting
+# romani | Romani | Where does the law protect Romani, the language of the Roma? | Speakers alone don't count
+= P("Romani language")
+L 1=RO HU 2=SK RS MK 3=AT BA DE PL XK ME UA RU 4=CO FI NL NO SE ?=BG CZ ES IT GR AL HR SI TR
+w Roma have lived there for hundreds of years.
+! CO = Roma came by ship, and in 2010 a law gave their language rights.
+! FI = Roma have lived there for about 500 years.
+d Roma live there, but the source does not list a legal status.
+r Countries the source lists as places where Romani is a recognized minority language.
+s The Roma left India about 1,000 years ago. Their language still counts almost like Hindi.
+f Romani comes from India, and is related to Hindi and Punjabi. | Romani language | Indo-Aryan
+p @Lačho dives | A speech bubble with a greeting
+# sami | Sámi | Where do people speak Sámi, the language of the reindeer herders? | Recent migrants don't count
+= P("Sámi languages")
+L 1=NO SE FI 3=RU ?=EE
+w A few hundred Sámi live on the cold Kola Peninsula.
+d The source does not name it.
+r Countries the source names as homes of the Sámi languages.
+s They have hundreds of words for reindeer and for snow. Tundra is a word that came from them.
+f There is not one Sámi language but about ten, and some have only a few speakers left. | Sámi languages | (nine|ten|eleven) 
+p @Bures | A speech bubble with a greeting
+# catalan | Catalan | Where has Catalan been spoken at home for generations? | Recent migrants don't count
+= P("Catalan language")
+L 1=ES 2=AD 3=FR 4=IT ?=
+w It has been spoken there since the Middle Ages.
+! AD = It is the only country where Catalan alone is official.
+! IT = The town of Alghero in Sardinia was settled from Catalonia in the 1300s.
+! FR = It is spoken around Perpignan.
+r Countries the source lists as places where Catalan is native.
+s It is not a kind of Spanish. It grew out of Latin on its own.
+f It is the official language of tiny Andorra. | Catalan language | official language of Andorra|Andorra
+p @Bon dia | A speech bubble with a greeting
+# celtic | Celtic languages | Where do people still speak a Celtic language, such as Irish or Welsh? | Dead languages don't count
+= P("Celtic languages;Welsh language;Scottish Gaelic")
+L 1=IE GB 2=FR 4=AR CA ?=US ES AU
+w Settlers took it over the ocean, and it is still spoken.
+! FR = In Brittany, people speak Breton.
+! AR = Welsh farmers settled in Patagonia in 1865. Some there still speak Welsh.
+! CA = Scots settled on Cape Breton Island. Gaelic is still sung there.
+d The source does not name a living community there.
+r Countries the source names as places with a living Celtic language.
+s Two thousand years ago, Celtic languages were spoken from Ireland to Turkey.
+f There is a town in Wales whose full name has 58 letters. | Llanfairpwllgwyngyll | 58
+p @Dia duit | A speech bubble with a greeting
+# yiddish | Yiddish | Where is Yiddish an official or protected language? | Speakers alone don't count
+= P("Yiddish")
+L 1=IL 2=PL 3=UA RO BY 4=RU SE NL ?=US DE LT HU MD BA CA AR
+w It was once the language of millions of Jews there.
+! RU = It is official in a region by the Chinese border, which Stalin set up for Jews.
+! SE = It is one of five protected languages. Jews came there in the 1700s.
+d People speak it there, but the source does not list a legal status.
+r Countries the source lists as places where Yiddish is official or a recognized minority language.
+s It is close to German, but written in Hebrew letters. Bagel, klutz and schmooze are Yiddish words.
+f The word bagel came to English from Yiddish. | Bagel | Yiddish
+p @שלום | A speech bubble with a greeting
+# french-creole | French creole | Where do many people speak a creole that grew from French? | Only full countries count
+= P("French-based creole languages;Antillean Creole")
+L 1=HT 2=MU SC 3=LC DM 4=TT GD ?=FR US BR VC VN
+w Enslaved people there made it from French and African words.
+! HT = Nearly everyone speaks it, and it is official.
+! SC = There it is called Seselwa, and is official.
+! TT = A few old people still speak it. Carnival is full of its words.
+! GD = A few old people still speak it.
+d It is spoken on French islands or by small groups.
+r Independent countries the source names as homes of a creole based on French.
+s Take French words, drop the hard grammar and mix. Children turned it into a full language.
+f Haiti has more speakers of a French creole than all other places together. | Haitian Creole | 1[0-9] million|1[0-9]\.
+p @Bonjou | A speech bubble with a greeting
+# english-creole | English creole | Where do many people speak a creole or pidgin that grew from English? | Recent migrants don't count
+= P("English-based creole languages")
+L 1=JM 2=NG TT GY BB 3=SL LR GH BS BZ PG AG GD VC KN 4=SR VU SB CM GQ ?=US LC DM AU HN NI PA CR CO SG
+w Its everyday language grew from English words.
+! NG = Tens of millions speak Pidgin. The BBC has a news site in it.
+! SR = Sranan grew there from English, though the Dutch ruled for 300 years.
+! VU = There it is called Bislama, and even the anthem is in it.
+! PG = Tok Pisin is spoken in parliament.
+! GQ = It is spoken on Bioko Island, though Spain ruled there.
+d A smaller group speaks one there.
+r Countries the source names as homes of a creole or pidgin based on English.
+s Sailors, traders and enslaved people needed to talk. They built new languages from what they had.
+f In Tok Pisin, the word for hair is gras bilong het, grass of the head. | Tok Pisin | gras bilong
+p @Wah gwaan | A speech bubble with a greeting
+# portuguese-creole | Portuguese creole | Where do people speak a creole that grew from Portuguese? | Recent migrants don't count
+= P("Portuguese-based creole languages")
+L 1=CV 2=GW ST 3=GQ SN 4=MY LK IN ?=BR SG ID TH AO NL CO
+w Portuguese ships stopped there 500 years ago, and a new language grew.
+! MY = Fishing families in Malacca still speak it.
+! LK = Small groups in the east still speak it.
+! IN = A few hundred people near old Portuguese forts speak it.
+! GQ = The people of Annobón Island speak it.
+d It died out there, or few speak it now.
+r Countries the source names as homes of a creole based on Portuguese.
+s Portugal was first to sail around Africa. Its words were the first to mix.
+f Cape Verdeans call their creole Kriolu. | Cape Verdean Creole | kriolu
+p @Modi ki bu sta | A speech bubble with a greeting
+# clicks | Click sounds | Where do people speak languages with click sounds? | Only Africa counts
+= P("Click consonant;Khoisan languages")
+L 1=ZA NA BW 2=ZW LS SZ 3=TZ MZ 4=KE AO ?=ZM CD ET MW
+w People there click as part of everyday words.
+! TZ = The Hadza hunters click, far from all other click languages.
+! KE = The Dahalo, a very small people by the coast, have clicks.
+d The source does not name one there.
+r African countries the source names as homes of languages with clicks.
+s Make the sound you use to call a horse. In Zulu and Xhosa, that is a letter.
+f The first letter of the language name Xhosa is a click. | Xhosa language | click
+p @ǃ ǀ ǁ ǂ | A speech bubble with click signs
+# austronesian | The island language family | Where is the national language a cousin of both Malay and Hawaiian? | Only national languages count
+= P("Austronesian languages;Oceanic languages;Malay language;Nauru")
+L 1=ID MY PH 2=FJ SG 3=WS TO KI TV BN TL PW MH NR 4=MG ?=NZ TW VU SB PG FM SG
+! SG = Most people there speak English and Chinese, but the national language is Malay.
+w Sailors in canoes took it from island to island.
+! MG = People from Borneo crossed the whole Indian Ocean about 1,500 years ago.
+d Such languages are spoken there, but none is the national one.
+r Countries whose national language belongs to the Austronesian family.
+s The family began in Taiwan. The word for five is lima from Malaysia to Samoa.
+f The language family reaches from Madagascar to Easter Island. | Austronesian languages | Easter Island|Madagascar
+p @Lima | A speech bubble with the word for five
+# uralic | Cousins of Finnish | Which countries' main language is related to Finnish? | Only national languages count
+= P("Uralic languages")
+L 1=FI 2=EE 4=HU ?=RU NO SE LV
+w It is a far cousin, from the other side of the Ural Mountains.
+! HU = Its people left the Urals and rode west over 1,000 years ago.
+! EE = Finns and Estonians can guess much of what the other says.
+d Small groups there speak a related language.
+r Countries whose national language belongs to the Uralic family.
+s They are not related to any neighbor. Fish is kala in Finnish and hal in Hungarian.
+f Finnish has 15 cases, where English mostly uses little words such as in, on and with. | Finnish grammar | fifteen|15
+p @Hei | A speech bubble with a greeting
+# slavic | Slavic languages | Where is the main language Slavic, like Russian? | Only national languages count
+= P("Slavic languages")
+L 1=RU PL UA 2=CZ SK BG RS HR 3=BY SI MK BA ME ?=MD LV DE XK
+w Slavic people settled there about 1,400 years ago.
+d A minority there speaks one.
+r Countries whose national language belongs to the Slavic family.
+s Water is voda from Prague to Vladivostok. The word vodka means little water.
+f The word robot comes from a Czech word for forced work. | Robot | Czech
+p @Voda | A speech bubble with the word for water
+# romance | Children of Latin | Where in Europe is a language that grew from Latin official? | Only Europe counts
+= P("Romance languages")
+L 1=IT FR ES PT 2=RO CH BE 3=MD MC SM VA AD 4=LU ?=RS HR SI
+w It was once part of Rome, or borders on lands that were.
+! CH = It has three: French, Italian and Romansh.
+! LU = French is one of its three official languages.
+d One is official only in a small region.
+r European countries the source names as places where a Romance language is official.
+s Rome fell, but people went on talking. Slowly, their Latin became French, Spanish and Italian.
+f The word romance once meant simply in the Roman way of speaking. | Romance languages | romanice
+p @Amor | A speech bubble with the word for love
+# germanic | Germanic languages | Where in Europe is the main language a cousin of German? | Only Europe counts
+= P("Germanic languages")
+L 1=DE GB NL 2=AT SE DK NO BE 3=IS CH LI LU 4=FI IE ?=FR IT MT
+w It grew from the language of tribes in northern Europe.
+! FI = Swedish is official there, next to Finnish.
+! IE = Most people speak English, though Irish is the first official language.
+d A small region there speaks one, or it is only a second language.
+r European countries where a Germanic language is official and widely spoken.
+s English is one too. House, water and winter sound nearly the same in Dutch and German.
+f Wednesday is named after the Germanic god Woden, or Odin. | Wednesday | Woden
+p @Haus | A speech bubble with the word for house
+# tones | Tone languages | Where does the tune of a word change its meaning in the national language? | Only national languages count
+= P("Tone (linguistics);Thai language;Lao language;Burmese language")
+L 1=CN VN TH 2=TW LA MM 4=SE NO ?=NG GH ZA LT RS JP PA CD
+w Say it higher or lower, and it is another word.
+! SE = Swedish has two tunes. Anden can mean the duck or the spirit.
+! NO = Norwegian has two tunes for words that otherwise sound the same.
+d Many languages there have tones, but the main one does not, or the source is not clear.
+r Countries the source names as having a national language with tones or two word tunes.
+s In Mandarin, ma can mean mother, horse, hemp or scold. It depends on the tune.
+f In Mandarin Chinese, ma can mean mother or horse. | Tone (linguistics) | mother
+p @mā má mǎ mà | A speech bubble with four tones
+# inuit | Inuit languages | Where do people speak an Inuit language, such as Greenlandic? | Recent migrants don't count
+= P("Inuit languages")
+L 1=CA 2=US 3=DK ?=RU
+w Greenland belongs to the kingdom, and nearly everyone there speaks it.
+! US = Inuit people live in the north of Alaska.
+d Yupik, a cousin, is spoken there.
+r Countries the source names as homes of Inuit languages.
+s One long word can say what English needs a whole sentence for.
+f The words kayak and igloo came to English from Inuit languages. | Inuit languages | kayak|igloo|iglu
+p @ᐊᐃ | A speech bubble with a greeting
+# hungarian | Hungarian | Where is Hungarian an official or protected language? | Speakers alone don't count
+= P("Hungarian language")
+L 1=HU 2=RO SK 3=RS UA AT SI HR 4=CZ ?=PL IL US DE
+w The border moved after the First World War. The people stayed.
+! RO = Over a million people speak it in Transylvania.
+! AT = It is official in a part of Burgenland.
+d It is spoken there by some, but the source does not list a legal status.
+r Countries the source lists as places where Hungarian is official or a recognized minority language.
+s In 1920, Hungary lost two thirds of its land. That is why its language crosses so many borders.
+f The word coach comes from Kocs, a Hungarian village that made fine carriages. | Coach (carriage) | Kocs
+p @Szia | A speech bubble with a greeting
+# vietnamese | Vietnamese | Where is Vietnamese an official or protected language? | Speakers alone don't count
+= P("Vietnamese language")
+L 1=VN 4=CZ SK ?=KH US LA CN FR AU
+w In socialist times many Vietnamese came to work and study, and stayed.
+! CZ = Many corner shops there are run by Vietnamese families. Since 2013 they are an official minority.
+d Many people speak it there, but the source does not list a legal status.
+r Countries the source lists as places where Vietnamese is official or a recognized minority language.
+s It has six tones, and little marks above and below the letters show which.
+f Nguyen is by far the most common family name in Vietnam. | Nguyen | most common
+p @Xin chào | A speech bubble with a greeting
+# nepali | Nepali | Where is Nepali an official or protected language? | Speakers alone don't count
+= P("Nepali language")
+L 1=NP 2=IN 3=BT MM ?=BN AU GB
+w Nepali hill people settled there long ago.
+! IN = It is official in Sikkim, between Nepal and Bhutan.
+! MM = The families of Gurkha soldiers settled there.
+d Many Nepalis moved there more lately.
+r Countries the source lists as places where Nepali is official or a recognized minority language.
+s It is close to Hindi and uses the same letters, which hang from a line like washing.
+f In Nepali, Mount Everest is called Sagarmatha. | Mount Everest | Sagarm
+p @नमस्कार | A speech bubble with a greeting
+# armenian | Armenian | Where is Armenian protected by law, or spoken at home for generations? | Recent migrants don't count
+= P("Armenian language")
+L 1=AM 2=GE IR TR 3=CY IQ AZ 4=PL RO BG ?=RU FR US LB SY AR UA HU
+w Armenian traders and refugees settled there long ago.
+! PL = Armenian merchants came to the trading towns of old Poland in the 1300s.
+! IR = Armenians live in Isfahan, where they built a cathedral in the 1600s.
+d Many Armenians live there, but the source does not list it.
+r Countries the source lists as places where Armenian is native, official or protected.
+s Its alphabet was made by one man, a monk, about 1,600 years ago. Children there still learn his name.
+f The Armenian alphabet was made in the year 405 by Mesrop Mashtots. | Armenian alphabet | 405
+p @Բարեւ | A speech bubble with a greeting
+# ukrainian | Ukrainian | Where is Ukrainian an official or protected language? | Speakers alone don't count
+= P("Ukrainian language")
+L 1=UA 2=PL MD 3=RO SK HU CZ RS 4=HR BA ?=RU BY CA BR DE
+w Ukrainian villages there are old, and the law protects their language.
+! BA = Farmers from western Ukraine settled there under Austria-Hungary.
+! HR = Farmers from western Ukraine settled there under Austria-Hungary.
+d Many people speak it there, but its rights are weak or not listed.
+r Countries the source lists as places where Ukrainian is official or a recognized minority language.
+s It shares most of its words with Belarusian and Polish, and fewer with Russian than many think.
+f One letter, ї, is the mark of Ukrainian among the big Slavic languages. | Yi (Cyrillic) | Ukrainian
+p @Привіт | A speech bubble with a greeting
+# afrikaans | Afrikaans | Where do many people speak Afrikaans? | Only Africa counts
+= P("Afrikaans")
+L 1=ZA 2=NA 3=BW ZW ?=ZM KE SZ LS
+w Farmers crossed the border and took it along.
+! NA = Many people in towns use it as a common language.
+d Only a few people speak it there.
+r African countries the source names as homes of Afrikaans.
+s It grew from the Dutch of sailors and settlers at the Cape. Aardvark is an Afrikaans word.
+f The word aardvark comes from Afrikaans, and means earth pig. | Aardvark | earth pig
+p @Goeie dag | A speech bubble with a greeting
+# arabic-letters | Arabic letters, other languages | Outside the Arab world, where is Arabic script used for a local language? | Arab countries don't count
+= P("Arabic script")
+L 1=IR PK 2=AF 3=IN CN 4=MY BN ?=TR ID AZ NG TJ SN NE ML KM PH TH
+w The letters came with Islam and stayed.
+! CN = Uyghur, spoken in Xinjiang, is written with it.
+! IN = Urdu and Kashmiri are written with it.
+! MY = There it is called Jawi. You can see it on street signs in some states.
+! BN = There it is called Jawi, and is on all street signs.
+d It was used there in the past, or only for religious texts.
+r Countries outside the Arab League the source names as places where the script is used today.
+s Persian and Urdu have added letters of their own, because Arabic has no p and no ch.
+f After the Latin alphabet, the Arabic one is the most widely used in the world. | Arabic script | second-most widely used
+p @سلام | A speech bubble with a greeting
+# new-letters | The switch to Latin letters | Which countries changed their language to Latin letters since 1850? | Only a switch counts
+= P("Spread of the Latin script;Latin script;Romanization")
+L 1=TR VN 2=RO 3=AZ UZ TM MD 4=SO ID MY ?=KZ RS KG TJ ID AL
+w A new government wanted a new alphabet.
+! TR = Atatürk himself went around with a blackboard and taught it.
+! VN = Before, it was written with signs much like Chinese ones.
+! RO = It used Cyrillic letters until the 1860s.
+! SO = It chose Latin letters in 1972.
+d The change is not finished, or it was undone.
+r Countries the source names as having moved their main language to Latin letters since the mid-1800s.
+s An old man there may not be able to read his grandfather's letters.
+f Turkey changed its alphabet in 1928. Until then, it used Arabic letters. | Latin script | 1928
+p blackboard,chalkboard,school | A blackboard in a classroom
+# chinese-characters | Chinese characters | Where do people write, or did they once write, in Chinese characters? | Only Asia counts
+= P("Chinese characters")
+L 1=CN JP TW 2=KR VN 3=KP SG 4=MY ?=TH MN
+w Scholars there used them for over a thousand years.
+! VN = Until about 1900. Today only calligraphers and temples use them.
+! KP = It dropped them after 1945.
+! KR = They are still seen in newspapers and on some signs.
+d The source does not name it.
+r Countries in Asia the source names as users of Chinese characters, today or in the past.
+s There are tens of thousands of them. Knowing about 3,000 lets you read a newspaper.
+f The oldest ones known were scratched on bones and turtle shells over 3,000 years ago. | Chinese characters | oracle bone
+p @你好 | A speech bubble with a greeting
+# decimal-comma | A comma in numbers | Where is two and a half written 2,5 and not 2.5? | Only the main way counts
+= P("Decimal separator")
+L 1=DE FR ES IT 2=NL PT RU PL SE BR AR TR AT BE GR NO DK FI UA 3=AL DZ AD AO AM AZ BY BO BA BG CV CM CL CO CR HR CU CZ TL EC EE GE HU IS ID KZ KG LV LB LI LT LU MD MN ME MA MK PY RO SM RS SK SI UY UZ VE TN TM 4=LA MR MZ ZA VN SR ZW ?=CA CH PE NA CY SO
+w The habit came with a European power or a neighbor.
+! ZA = It is the official way, though many people use a point.
+! VN = France brought it.
+! MZ = Portugal brought it.
+d Both ways are used there.
+r Countries the source lists as using a comma to separate decimals.
+s A price of 1.000 can mean one, or one thousand. It depends on where you stand.
+f Space scientists have to agree too. World standards allow both the comma and the point. | Decimal separator | ISO|comma or
+p price tag,receipt,market | Price signs at a market
+# cha-or-tea | Cha or tea | Where do people call tea something like cha or chai? | Only the main word counts
+= P("Etymology of tea")
+L 1=CN IN RU JP TR 2=IR KR 3=NP KG 4=PT ?=ID GB MA PL TH VN PK UA AF KZ
+k KG=Central Asia
+w Tea came there by land, and brought its Chinese name along.
+! PT = It is the odd one out in Western Europe. Its traders bought tea in Macau, where people said cha.
+! KG = Tea came along the Silk Road.
+d Both words are used there, or the source does not say.
+r Countries whose main language the source names as using a word like cha.
+s Both words are Chinese. Tea by sea was called te. Tea by land was called cha.
+f Dutch ships gave most of Western Europe the word tea. They bought it where people said te. | Etymology of tea | Dutch
+p tea,teacup | A cup of tea on a table
+# soccer | Soccer or football | In which countries do many people call football soccer? | Only English speakers count
+= P("Names for association football")
+L 1=US CA 2=AU ZA NZ 3=IE PG 4=BZ LR NG PK ?=JP PH GB JM
+w Another sport there already has the name football.
+! IE = Football there often means Gaelic football.
+! JP = Sakka is a common name there.
+d The source does not say it is common in English there.
+r Countries the source names as places where English speakers use the word soccer.
+s The word is not American. Students in England made it up in the 1880s, from the word association.
+f The word soccer was invented in England. | Names for association football | late 19th century England
+p football,soccer ball | A football on the grass
+# whistled | Whistled languages | Where do people whistle whole sentences to talk over long distances? | Simple signals don't count
+= P("Whistled language;Silbo Gomero")
+L 1=ES 2=TR MX 3=GR FR 4=MA BR VN LA ?=ET CN NP PG GH CO TH BO CM
+w Hills or thick forest make shouting useless.
+! ES = On the island of La Gomera, children learn it at school.
+! TR = In one village in the hills, people call it the bird language.
+! GR = In a village on the island of Evia, only a few can still do it.
+! FR = Shepherds in the Pyrenees did it.
+! VN = Young Hmong people use it to court.
+! LA = Young Hmong people use it to court.
+d It is found there too, but the source says little about it.
+r Countries the source names as homes of a whistled language.
+s A whistle goes ten times as far as a shout. You can ask a neighbor across the valley to dinner.
+f A whistle can be heard up to several kilometers away. | Whistled language | km
+p goat,shepherd,canyon | A shepherd in the hills
+# patronymics | Named after father | Where is your father's first name part of your full name? | Fixed surnames don't count
+= P("Patronymic")
+L 1=IS RU 2=UA ET MY 3=KZ KG AZ AM BG GE TJ UZ SO ER IN 4=MN SG BN ?=BY GR IQ SD DK SE NO NL IE GB IR ID KE FI
+w Sons and daughters carry their father's name there.
+! IS = Björk Guðmundsdóttir is Björk, daughter of Guðmundur. The phone book goes by first names.
+! ET = There are no family names. The second name is the father's, the third is the grandfather's.
+! IN = In the south, an initial often stands for the father's name.
+! MN = The father's name comes first. Family names were banned for 70 years.
+d People did so there in the past, or only some do.
+r Countries the source names as places where a name made from the father's is in common use today.
+s Johnson was once simply the son of John. In some lands, it still works that way.
+f In Iceland, a brother and a sister have different last names. | Patronymic | matronyms
+p family,father,child | A father with a child
+# letter-o-dots | The letter ö | Where does the alphabet of the main language have the letter ö? | Only main languages count
+= P("Ö")
+L 1=DE SE 2=FI TR AT HU 3=IS EE CH 4=AZ TM ?=LU KG LI NL KZ BE UZ DK
+w Its language needs a sound between o and e.
+d It is used there only in some words or by some people.
+r Countries whose main language the source names as using ö.
+s In Swedish, ö is a whole word. It means island.
+f In Swedish, the letter ö alone means island. | Ö | island
+p @ö | A big letter o with two dots
+# runes | Rune stones | Where have old runes been found carved in stone, metal or bone? | Modern carvings don't count
+= P("Runes;Runestone;Runic inscriptions")
+L 1=SE NO DK 2=GB DE 3=IS IE 4=UA RU ?=US NL FI EE GR TR PL AT CH FR HU LV
+w Vikings or their cousins wrote their names there.
+! UA = A Viking lies buried on an island at the mouth of the Dnieper, with a stone for his friend.
+! RU = Vikings traded along its rivers.
+d A few were found there, but the source says little.
+r Countries the source names as places where runes have been found.
+s The lines are straight because it is easier to cut wood that way. Sweden alone has thousands of stones.
+f The Bluetooth sign is made of two runes, for the king Harald Bluetooth. | Bluetooth | rune
+p runestone,rock,standing stone | A tall old stone with carvings
+# stan | Countries that end in -stan | Which countries' names end in -stan? | Regions don't count
+= P("-stan")
+L 1=PK AF 2=KZ UZ 3=TJ KG TM ?=IN AM
+w Stan is an old Persian word for land or place.
+d People there or nearby use a name with stan, but English does not.
+r Countries whose usual English name ends in -stan.
+s Stan is an old word for land. It is a far cousin of the English words stand and state.
+f Armenians call their own country Hayastan. | -stan | Hayastan
+p map,globe | A globe turned to Asia
+# named-river | Named after a river | Which countries are named after a river? | Only rivers count
+= P("List of country-name etymologies")
+L 1=NG IN 2=NE CD CG JO 3=SN GM ZM PY UY 4=MD BA CM ?=BZ LT PE GW BF HR BN PT ME
+w A river runs through it, and gave it its name.
+! IN = The river is the Indus. Today most of it is in Pakistan.
+! CM = Sailors called it River of Shrimp, Rio dos Camarões.
+! BA = The Bosna rises from springs near Sarajevo.
+! ZM = The river is the Zambezi.
+! MD = The river itself is now in Romania.
+d Some say so, but it is not certain, or it was the old name.
+r Countries the source says took their name from a river.
+s Two countries share the Congo, and two share the Niger. Maps came with rivers first.
+f Cameroon got its name from shrimp. Portuguese sailors saw many of them in a river. | List of country-name etymologies | Shrimp River
+p river,boat | A wide river from above
+# named-direction | Named after a direction | Which countries' names speak of north, south, east or west? | Only the English name counts
+= P("List of country-name etymologies")
+L 1=ZA SS KR KP 2=AU NO 3=TL VN AT MK 4=YE JP ?=EE UA ID CF
+w The answer hides in an old word.
+! NO = It means the northern way, along the coast.
+! AU = It comes from Latin for southern.
+! AT = Its own name, Österreich, means eastern realm.
+! VN = Nam means south. China was to the north.
+! TL = Timor comes from a Malay word for east. So it is East of the East.
+! JP = It means where the sun comes up, east of China.
+! YE = It may come from the right-hand side. If you face the sunrise in Arabia, right is south.
+d The source does not say so, or it is not certain.
+r Countries whose name, by the source, contains or comes from a direction.
+s Names were often given by the neighbors. Norway was the way north, seen from the south.
+f Timor comes from a word for east, so Timor-Leste means East East. | List of country-name etymologies | derives from timur|timur
+p compass | A compass on a map
+# named-goods | Named after a thing | Which countries are named after an animal, a plant, a metal or goods? | People and places don't count
+= P("List of country-name etymologies")
+L 1=CI AR 2=BR SG SL 3=CM 4=ES BB ?=CY CL AL PA LK MT GH AG BS
+w Sailors named the coast after what they saw there or bought there.
+! AR = It comes from argentum, Latin for silver.
+! BR = It comes from brazilwood, a tree that gives red dye.
+! SG = It means lion city, though no lions ever lived there.
+! SL = It means lion mountains.
+! CM = It comes from the Portuguese word for shrimp.
+! ES = It may come from old words for land of rabbits.
+! BB = It means the bearded ones, perhaps for its fig trees with hanging roots.
+d Some say so, but it is not certain.
+r Countries whose name, by the source, comes from an animal, plant, metal or something traded.
+s There was no silver in Argentina, and there were no lions in Singapore.
+f Brazil is named after a tree. Its wood gave a red dye that Europe paid well for. | List of country-name etymologies | brazilwood
+p @Ag | The chemical sign for silver
+# new-names | Countries with a new name | Which countries changed their name since 1970? | Nicknames don't count
+= P("Geographical renaming;List of country-name etymologies")
+L 1=MM LK CD 2=MK CZ KH 3=BF ZW BJ SZ 4=CV BZ SR ?=TR IR WS BD VU NA GH TH CI
+w A new time wanted a new name.
+! LK = Until 1972 it was Ceylon.
+! MM = Until 1989 it was Burma.
+! CD = It was called Zaire until 1997.
+! BF = Until 1984 it was Upper Volta. The new name means land of honest people.
+! MK = It became North Macedonia in 2019, to end a quarrel with Greece.
+! SZ = Until 2018 it was Swaziland.
+! CV = It asked the world to say Cabo Verde, also in English.
+d It changed only how others should spell it, or it changed at another time.
+r Countries that have officially changed their name since 1970.
+s Maps go out of date faster than you think. The same country can have had four names in one lifetime.
+f Burkina Faso means land of honest people. | List of country-name etymologies | honest|incorruptible
+p map,globe | An old globe
+# palms-together | Palms together | Where do people greet by pressing their palms together? | Yoga classes don't count
+= P("Añjali Mudrā;Namaste;Thai greeting;Culture of Nepal")
+L 1=IN TH 2=NP KH LK 3=LA MM 4=ID ?=JP CN VN MY BN BD PK
+w It is a greeting and a sign of respect there.
+! TH = There it is called wai. The younger person does it first.
+! KH = There it is called sampeah. The higher the hands, the more respect.
+! LK = There people say ayubowan, may you live long.
+! ID = Hindus on Bali and people on Java do it.
+d It is used there to pray or to thank, not to say hello.
+r Countries the source names as places where the gesture is a greeting.
+s No handshake needed. During the pandemic, world leaders took it up.
+f The word namaste means I bow to you. | Namaste | bow
+p @नमस्ते | A speech bubble with a greeting
+# own-alphabet | An alphabet of its own | Which countries write their main language in letters used almost nowhere else? | Only national scripts count
+= P("Armenian alphabet;Georgian scripts;Khmer script;Thai script;Lao script;Burmese alphabet;Sinhala script;Hangul;Greek alphabet;Hebrew alphabet;Thaana;Geʽez script;Japanese writing system")
+L 1=GR KR TH IL 2=JP KH AM GE KP 3=LA MM LK ET 4=MV ER ?=BD IN CN MN CA CY
+w Its letters are its own, and people are proud of them.
+! KR = King Sejong had it made in the 1440s, so that everyone could learn to read.
+! MV = The first nine letters of Thaana were once numbers.
+! GE = It has 33 letters, all round, with no capitals.
+! ET = Each sign is a whole syllable, such as ha or lu.
+d Its script is shared with a neighbor.
+r Countries whose national language is written in a script made for it.
+s A letter can be round because people wrote on palm leaves. Straight lines would have split them.
+f Korea has a holiday for its alphabet. | Hangul | Hangul Day
+p @ㅎ ก Ω א ქ | A speech bubble with letters from many lands
+# family-name-first | Family name first | Where does the family name come before the first name? | Only the normal order counts
+= P("Personal name;Surname")
+L 1=CN JP KR 2=VN TW KP 3=SG KH 4=HU ?=MY MN RO IN LA
+w The family comes first there, also on paper.
+! HU = It is the only country in Europe that does it. Franz Liszt is Liszt Ferenc at home.
+! JP = In English, its government asked the world in 2019 to use this order too.
+d Only some families do it there, or only on forms.
+r Countries the source names as places where the family name usually comes first.
+s Mao was his family name, and so is Kim. In Vietnam, people still call you by the last word.
+f Hungary is the only country in Europe that puts the family name first. | Personal name | only country in Europe
+p @山田 花子 | A name card in Japanese
+# arabic | Arabic | Where is Arabic an official language? | Only official status counts
+= M("^official languages by country and territory",0,2,"Arabic")
+L 1=SA EG 2=MA DZ IQ AE SY LB JO TN KW QA 3=SD LY 4=TD KM SO DJ MR
+w Arabic is one of its official languages.
+r Countries where Arabic is an official language, in the source's latest list.
+s Israel gives Arabic a special status, but not an official one since 2018.
+f The word algebra comes from Arabic, from the title of a book written around the year 820. | Algebra | Arabic
+p Arabic calligraphy;Arabic alphabet | Arabic writing in ink
+# cyrillic | Cyrillic letters | Which countries write with the Cyrillic alphabet? | Only official use counts
+= H("RU UA BY BG RS MK KZ KG TJ MN BA ME","Cyrillic script")
+L 1=RU UA 2=BG BY RS 3=MK KZ MN 4=KG TJ BA ME ?=UZ
+! UZ=It is moving to Latin letters, but Cyrillic is still common.
+! BA=It uses both alphabets.
+! ME=It uses both alphabets.
+w It writes with Cyrillic letters.
+r Countries where Cyrillic is an official or everyday national alphabet.
+s Mongolia changed from its own tall script to Cyrillic in the 1940s.
+f The alphabet is named after Saint Cyril, a monk born over 1,100 years ago in Thessaloniki. | Saints Cyril and Methodius | Thessalonica
+p Cyrillic script;Birch bark manuscript | Letters scratched on birch bark
+# english-official | English | Which countries outside Europe have English as an official language? | Only official status counts
+= M("^official languages by country and territory",0,2,"English")
+L 1=CA NG 2=IN ZA GH KE SG JM NZ AU US PH PK x=IE MT GB 3=UG 4=RW BI CM SS SD VU PW NA
+w English is one of its official languages.
+r Countries outside Europe where English is an official language or the main one in use, in the source's latest list.
+s Rwanda added English in 1996. Namibia chose it in 1990, though almost nobody spoke it at home.
+f South Africa has 12 official languages. The newest is sign language, added in 2023. | South African Sign Language | 12th|twelfth|2023
+p Alphabet;Scrabble | Letter tiles from a word game
+# english-speakers | English speakers | Where do the most people speak English? | Only the top 14 count
+= T("~English-speaking population",0,2,14)
+L 1=US GB 2=IN CA AU NG PH ZA 3=PK KE DE 4=ID EG JP
+w About {m:.0f} million people there speak it.
+r The 14 countries with the most people who speak English, well or a little, in the source's latest table.
+s India has more English speakers than Britain has people.
+f Pilots on international flights must speak English. | Aviation English | ICAO
+p Dictionary;English language | An open dictionary
+# french | French | Where is French an official language? | Only official status counts
+= M("^official languages by country and territory",0,2,"French")
+L 1=FR CA 2=BE CH SN CI CM CD MC LU HT 3=MG 4=VU GQ BI KM RW SC DJ
+w French is one of its official languages.
+r Countries where French is an official language, in the source's latest list.
+s More people speak French in Africa than in Europe.
+f Until 1980, Britain and France ran Vanuatu together, with two police forces and two sets of laws. | New Hebrides | 1980
+p French language;Café | A street café
+# german | German | Where is German an official language? | Only official status counts
+= M("^official languages by country and territory",0,2,"German")
+L 1=DE AT 2=CH 3=BE LU 4=LI
+w German is one of its official languages.
+r Countries where German is an official language of the state, in the source's latest list.
+s Namibia has a German newspaper, but German is not official there.
+f The Allgemeine Zeitung in Namibia is the oldest daily paper in the country, and it is in German. | Allgemeine Zeitung (Namibia) | German
+p Brothers Grimm;Gingerbread house | A gingerbread house
+# languages | Many languages | Where are the most languages spoken? | Only the top 16 count
+= T("~number of languages",0,1,16)
+L 1=PG IN 2=ID NG CN US BR CM 3=CD PH MX AU 4=TD NP TZ MY
+w {v:.0f} languages are spoken there.
+r The 16 countries with the most living languages, in the source's latest table.
+s Mountains keep people apart. In Papua New Guinea, the next valley may speak another language.
+f On the Canary island of La Gomera, people talk across valleys in a language of whistles. | Silbo Gomero | whistl
+p Silbo Gomero;Writing system | A person whistling with two fingers
+# portuguese | Portuguese | Where is Portuguese an official language? | Only official status counts
+= M("^official languages by country and territory",0,2,"Portuguese")
+L 1=PT BR 2=AO MZ 3=CV 4=TL GQ GW ST
+w Portuguese is one of its official languages.
+r Countries where Portuguese is an official language, in the source's latest list.
+s Angola's capital Luanda has more Portuguese speakers than Lisbon.
+f The Japanese word tempura probably comes from Portuguese. | Tempura | Portuguese
+p Azulejo;Portuguese language | Blue and white tiles
+# spanish | Spanish | Where is Spanish an official language? | Only official status counts
+= M("^official languages by country and territory",0,2,"Spanish")
+L 1=ES MX 2=AR CO PE CU CL VE EC BO x=AG 4=GQ + ?=PH
+w Spanish is one of its official languages.
+! GQ=It was a Spanish colony in Africa until 1968.
+r Countries where Spanish is an official or main language, in the source's latest list.
+s Mexico has more Spanish speakers than Spain and Argentina together.
+f Equatorial Guinea is the only country in Africa with Spanish as an official language. | Equatorial Guinea | Spanish
+p Spanish language;Don Quixote | A windmill on a dry hill
+# sign-language | Sign language | Where is sign language an official language? | Only official status counts
+= M("^official languages by country and territory",0,2,"Sign")
+L 1=NZ 2=ZA IS KR 3=UY 4=PG ZW AR
+w A sign language is one of its official languages.
+r Countries where a sign language is an official language of the state, in the source's latest list.
+s Each country has its own sign language. British and American signers cannot understand each other.
+f In Nicaragua, deaf children invented a new sign language in the 1980s. | Nicaraguan Sign Language | 1980s
+p Sign language | Hands making signs

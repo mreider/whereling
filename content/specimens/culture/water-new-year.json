@@ -1,0 +1,176 @@
+{
+  "id": "water-new-year",
+  "specimen": "water-new-year",
+  "wing": "culture",
+  "name": "New year with water",
+  "question": "Where do people throw water at each other for new year in April?",
+  "tag": "Only Asia counts",
+  "rule": "Countries in Asia the source names as having a water festival or this new year in April.",
+  "countries": [
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "The Dai people of Yunnan do it.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "It is the new year there too, but with quiet games more than with water.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Hill people in the southeast do it.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "People there greet the new year then, but not with a water fight.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "People there greet the new year then, but not with a water fight.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "People there greet the new year then, but not with a water fight.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "People there greet the new year then, but not with a water fight.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "People there greet the new year then, but not with a water fight.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It began with a few drops, poured over the hands of the old. Now it is water guns and fire trucks.",
+  "fact": {
+    "text": "In Thailand, people also wash the statues of the Buddha at Songkran.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Songkran",
+      "url": "https://en.wikipedia.org/wiki/Songkran",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Water festival",
+      "url": "https://en.wikipedia.org/wiki/Water_festival",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Thingyan",
+      "url": "https://en.wikipedia.org/wiki/Thingyan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: South and Southeast Asian solar New Year",
+      "url": "https://en.wikipedia.org/wiki/South_and_Southeast_Asian_solar_New_Year",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "water-new-year",
+    "alt": "People with water guns in a wet street",
+    "credit": "John Shedrick, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/cm_john/13841804853"
+  },
+  "review": "draft"
+}

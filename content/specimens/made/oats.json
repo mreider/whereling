@@ -1,0 +1,84 @@
+{
+  "id": "oats",
+  "specimen": "oats",
+  "wing": "made",
+  "name": "Oats",
+  "question": "Who grows the most oats?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most oats, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Scotland is famous for porridge, but the oats often come from colder, bigger fields.",
+  "fact": {
+    "text": "The world porridge making contest, the Golden Spurtle, is held in the Scottish Highlands.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Oat",
+      "url": "https://en.wikipedia.org/wiki/Oat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: World Porridge Making Championship",
+      "url": "https://en.wikipedia.org/wiki/World_Porridge_Making_Championship",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oats",
+    "alt": "Rolled oats",
+    "credit": "Daniel Lobo, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/daquellamanera/11200282485"
+  },
+  "review": "draft"
+}

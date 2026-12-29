@@ -1,0 +1,167 @@
+{
+  "id": "dulce-de-leche",
+  "specimen": "milk",
+  "wing": "food",
+  "name": "Milk caramel",
+  "question": "Which countries have a milk caramel like dulce de leche?",
+  "tag": "Shops abroad don't count",
+  "rule": "Countries the source names as having a milk caramel of their own.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "why": "In Normandy it is called confiture de lait.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "There it is called kajmak or krówki, little cows.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "There it is made with water buffalo milk.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "A milk sweet called rabri is close to it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "Families boiled whole cans of sweet milk.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "Sweet milk boiled until it turns brown is loved there too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ES",
+      "why": "It is loved there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "It is loved there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It is loved there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "It is loved there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is loved there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "It is loved there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "why": "It is loved there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "It is loved there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Milk, sugar and a lot of stirring. Argentina, Uruguay and their neighbors all say it is theirs.",
+  "fact": {
+    "text": "In Poland it shares its name, kajmak, with a thick cream from Turkey.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dulce de leche",
+      "url": "https://en.wikipedia.org/wiki/Dulce_de_leche",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dulce-de-leche",
+    "alt": "Thick brown caramel in a bowl",
+    "credit": "Beatrice Murch, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/blmurch/2351700985"
+  },
+  "review": "draft"
+}

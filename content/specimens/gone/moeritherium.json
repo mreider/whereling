@@ -1,0 +1,108 @@
+{
+  "id": "moeritherium",
+  "specimen": "moeritherium",
+  "wing": "gone",
+  "name": "Moeritherium",
+  "scientific": "Moeritherium",
+  "question": "Where has the early elephant Moeritherium been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Moeritherium found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It was found in the desert, which was once wet and green.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TN",
+      "why": "It lived in this region, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "It lived in this region, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "It lived in this region, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "It lived in this region, but our sources list no find.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is an early cousin of elephants, but had no trunk. It lived in and near water.",
+  "fact": {
+    "text": "It stood only about 75 centimeters tall.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Moeritherium",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Moeritherium",
+      "url": "https://en.wikipedia.org/wiki/Moeritherium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "moeritherium",
+    "alt": "A long skull seen from below, with rows of teeth",
+    "credit": "Yale Peabody Museum",
+    "license": "CC0",
+    "url": "https://www.gbif.org/occurrence/1039393175"
+  },
+  "review": "draft"
+}

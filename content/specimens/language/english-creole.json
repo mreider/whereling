@@ -1,0 +1,266 @@
+{
+  "id": "english-creole",
+  "specimen": "english-creole",
+  "wing": "language",
+  "name": "English creole",
+  "question": "Where do many people speak a creole or pidgin that grew from English?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source names as homes of a creole or pidgin based on English.",
+  "countries": [
+    {
+      "code": "JM",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "why": "Tens of millions speak Pidgin. The BBC has a news site in it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 3,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "Tok Pisin is spoken in parliament.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 3,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 3,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 3,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 3,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 4,
+      "why": "Sranan grew there from English, though the Dutch ruled for 300 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 4,
+      "why": "There it is called Bislama, and even the anthem is in it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 4,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 4,
+      "why": "Its everyday language grew from English words.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "It is spoken on Bioko Island, though Spain ruled there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DM",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NI",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "A smaller group speaks one there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Sailors, traders and enslaved people needed to talk. They built new languages from what they had.",
+  "fact": {
+    "text": "In Tok Pisin, the word for hair is gras bilong het, grass of the head.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: English-based creole languages",
+      "url": "https://en.wikipedia.org/wiki/English-based_creole_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Tok Pisin",
+      "url": "https://en.wikipedia.org/wiki/Tok_Pisin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "english-creole",
+    "alt": "A speech bubble that says \"Wah gwaan\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "family-name-first",
+  "specimen": "family-name-first",
+  "wing": "language",
+  "name": "Family name first",
+  "question": "Where does the family name come before the first name?",
+  "tag": "Only the normal order counts",
+  "rule": "Countries the source names as places where the family name usually comes first.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "why": "In English, its government asked the world in 2019 to use this order too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "The family comes first there, also on paper.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "The family comes first there, also on paper.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 4,
+      "why": "It is the only country in Europe that does it. Franz Liszt is Liszt Ferenc at home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MY",
+      "why": "Only some families do it there, or only on forms.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Only some families do it there, or only on forms.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "Only some families do it there, or only on forms.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "Only some families do it there, or only on forms.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "Only some families do it there, or only on forms.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Mao was his family name, and so is Kim. In Vietnam, people still call you by the last word.",
+  "fact": {
+    "text": "Hungary is the only country in Europe that puts the family name first.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Personal name",
+      "url": "https://en.wikipedia.org/wiki/Personal_name",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Surname",
+      "url": "https://en.wikipedia.org/wiki/Surname",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "family-name-first",
+    "alt": "A name card in Japanese",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

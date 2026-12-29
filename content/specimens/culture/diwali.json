@@ -1,0 +1,168 @@
+{
+  "id": "diwali",
+  "specimen": "diwali",
+  "wing": "culture",
+  "name": "Diwali",
+  "question": "Where is Diwali, the Hindu festival of lights, a public holiday?",
+  "tag": "Only official holidays count",
+  "rule": "Countries the source lists as having Diwali as an official holiday.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 1,
+      "why": "One day of it is for dogs. They get flowers and a good meal.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 3,
+      "why": "People from India settled there long ago and lit their lamps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "Villages bend bamboo into tall arches and hang thousands of lamps on them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "People from India settled there long ago and lit their lamps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "People from India settled there long ago and lit their lamps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 3,
+      "why": "People from India settled there long ago and lit their lamps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Its Hindus get the day off.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "People from India settled there long ago and lit their lamps.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "It is celebrated there, but it is no national holiday.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is celebrated there, but it is no national holiday.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It is celebrated there, but it is no national holiday.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "It is celebrated there, but it is no national holiday.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It is celebrated there, but it is no national holiday.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Small clay lamps burn on every step and wall. Light wins over darkness.",
+  "fact": {
+    "text": "In Nepal, one day of the festival is for thanking dogs.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Diwali",
+      "url": "https://en.wikipedia.org/wiki/Diwali",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Tihar (festival)",
+      "url": "https://en.wikipedia.org/wiki/Tihar_(festival)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "diwali",
+    "alt": "A small lamp with a bright flame",
+    "credit": "Roshan Nikam, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/31916678@N07/6302539760"
+  },
+  "review": "draft"
+}

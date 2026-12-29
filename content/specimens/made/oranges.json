@@ -1,0 +1,84 @@
+{
+  "id": "oranges",
+  "specimen": "oranges",
+  "wing": "made",
+  "name": "Oranges",
+  "question": "Who grows the most oranges?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that grow the most oranges, in the source's latest table.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The United States fell off this list after a disease killed many trees in Florida.",
+  "fact": {
+    "text": "The color was named after the fruit. Before that, English speakers said \"yellow-red\".",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Orange (fruit)",
+      "url": "https://en.wikipedia.org/wiki/Orange_(fruit)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Orange (colour)",
+      "url": "https://en.wikipedia.org/wiki/Orange_(colour)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "oranges",
+    "alt": "A heap of oranges",
+    "credit": "José Luis Sánchez Mesa, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/maese/1350818203"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "jordan-river",
+  "specimen": "jordan-river",
+  "wing": "earth",
+  "name": "The Jordan River",
+  "question": "Which countries share the Jordan River?",
+  "tag": "Its source streams count",
+  "rule": "Countries that the Jordan River or its source streams touch.",
+  "countries": [
+    {
+      "code": "JO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It comes close to the river near its start.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 3,
+      "why": "One of the streams that feed it starts here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "EG",
+      "why": "It is close, but the river does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "It is close, but the river does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "It is close, but the river does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "It is a small river with a big name. The Bible says that Jesus was baptized in it.",
+  "fact": {
+    "text": "It ends in the Dead Sea, and has no way out from there.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Jordan River",
+      "url": "https://en.wikipedia.org/wiki/Jordan_River",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "jordan-river",
+    "alt": "A map drawing of a river between two small lakes",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

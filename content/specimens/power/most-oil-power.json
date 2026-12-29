@@ -1,0 +1,136 @@
+{
+  "id": "most-oil-power",
+  "specimen": "most-oil-power",
+  "wing": "power",
+  "name": "Most oil power",
+  "question": "Who makes the most electricity by burning oil?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that made the most power from oil in 2023.",
+  "countries": [
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Oil made 17 terawatt hours there in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 4,
+      "why": "Oil made 22 terawatt hours there in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 4,
+      "why": "Oil made 21 terawatt hours there in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "Oil made 21 terawatt hours there in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CU",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Most countries stopped burning oil for power after its price jumped in the 1970s. Places with cheap oil did not.",
+  "fact": {
+    "text": "Oil is measured in barrels of 42 US gallons, about 159 liters.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Barrel (unit)",
+      "url": "https://en.wikipedia.org/wiki/Barrel_(unit)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-oil-power",
+    "alt": "Stacked oil barrels",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

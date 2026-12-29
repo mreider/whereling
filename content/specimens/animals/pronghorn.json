@@ -1,0 +1,67 @@
+{
+  "id": "pronghorn",
+  "specimen": "pronghorn",
+  "wing": "animals",
+  "name": "Pronghorn",
+  "scientific": "Antilocapra americana",
+  "question": "Where do pronghorns live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "why": "It lives on the plains of the south.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "A small number live in the deserts of the north.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It is the fastest land mammal in the Americas, much faster than any hunter there today.",
+  "fact": {
+    "text": "Its closest living relatives are the giraffe and the okapi.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pronghorn",
+      "url": "https://en.wikipedia.org/wiki/Pronghorn",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pronghorn",
+    "alt": "A tan and white animal with short, forked horns",
+    "credit": "scott_young",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/693709929"
+  },
+  "review": "draft"
+}

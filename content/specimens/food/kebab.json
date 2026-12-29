@@ -1,0 +1,264 @@
+{
+  "id": "kebab",
+  "specimen": "kebab",
+  "wing": "food",
+  "name": "Kebabs",
+  "question": "Which countries have a famous kebab of their own?",
+  "tag": "Kebab shops abroad don't count",
+  "rule": "Countries the source names as having a kebab tradition of their own.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "Meat on fire has its own name there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "Meat on fire has its own name there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Meat on fire has its own name there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Meat on fire has its own name there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "Meat on fire has its own name there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Uyghur grills with cumin are on every city corner.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Satay is a kind of kebab too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "There it is called suya, dusted with peanut and chili.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "There it is called sosatie, and is marinated in curry.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "Meat on fire has its own name there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 4,
+      "why": "Meat on fire has its own name there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 4,
+      "why": "Meat on fire has its own name there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Kebabs are sold there, but the source does not give it one of its own.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Meat on a stick over fire is so simple that nearly everyone thought of it. Turkey spread the word around the world.",
+  "fact": {
+    "text": "In Homer's Odyssey, strips of meat are cooked on skewers over a fire.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kebab",
+      "url": "https://en.wikipedia.org/wiki/Kebab",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kebab",
+    "alt": "Grilled meat and peppers on skewers",
+    "credit": "Robert, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mamonello/3399444978"
+  },
+  "review": "draft"
+}

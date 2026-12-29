@@ -1,0 +1,160 @@
+{
+  "id": "smallest-countries",
+  "specimen": "smallest-countries",
+  "wing": "extremes",
+  "name": "Smallest countries",
+  "question": "Which countries have the least land?",
+  "tag": "Only the bottom 14 count",
+  "rule": "The 14 smallest countries by area.",
+  "countries": [
+    {
+      "code": "VA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 3,
+      "why": "It covers only 345 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "It covers only 431 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 3,
+      "why": "It covers only 442 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 4,
+      "why": "It covers only 26 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 4,
+      "why": "It covers only 181 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 4,
+      "why": "It covers only 261 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 4,
+      "why": "It covers only 389 square kilometers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SC",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "You could walk around Monaco in an afternoon.",
+  "fact": {
+    "text": "Nauru, 21 square kilometers, is the third smallest country in the world.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by area",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_area",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Nauru",
+      "url": "https://en.wikipedia.org/wiki/Nauru",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "smallest-countries",
+    "alt": "A whole small island seen from the air",
+    "credit": "Aidan, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/aidanwojtas/4699141615"
+  },
+  "review": "draft"
+}

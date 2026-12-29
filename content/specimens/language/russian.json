@@ -1,0 +1,148 @@
+{
+  "id": "russian",
+  "specimen": "russian",
+  "wing": "language",
+  "name": "Russian",
+  "question": "Where is Russian an official language?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Russian is official for the country or a region.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "The constitution calls it the language for talking between peoples.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 4,
+      "why": "It is official only in the region of Gagauzia.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UA",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Many people speak it there, but it is not official.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "One alphabet of 33 letters. Astronauts have to learn it before they fly to the space station.",
+  "fact": {
+    "text": "Russian is one of the six official languages of the United Nations.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Russian language",
+      "url": "https://en.wikipedia.org/wiki/Russian_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "russian",
+    "alt": "A speech bubble that says \"Привет\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

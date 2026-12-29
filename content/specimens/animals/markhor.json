@@ -1,0 +1,92 @@
+{
+  "id": "markhor",
+  "specimen": "markhor",
+  "wing": "animals",
+  "name": "Markhor",
+  "scientific": "Capra falconeri",
+  "question": "Where do markhors live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Living wild today, in its natural range.",
+  "countries": [
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "This is the northern part of its range.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "This is the northern part of its range.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "This is the northern part of its range.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It climbs steep, rocky slopes. The largest group lives in Chitral, in Pakistan, where it is the national animal.",
+  "fact": {
+    "text": "The horns of a male can grow to 160 centimeters, and twist like a corkscrew.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Markhor",
+      "url": "https://en.wikipedia.org/wiki/Markhor",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "markhor",
+    "alt": "A brown wild goat on a green mountain slope",
+    "credit": "Fábio Olmos",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/124168463"
+  },
+  "review": "draft"
+}

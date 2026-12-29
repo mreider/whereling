@@ -1,0 +1,363 @@
+{
+  "id": "blue-crab",
+  "specimen": "blue-crab",
+  "wing": "invaders",
+  "name": "Atlantic blue crab",
+  "scientific": "Callinectes sapidus",
+  "question": "Where has the Atlantic blue crab spread?",
+  "tag": "The Americas don't count",
+  "rule": "Places outside the Americas where it now lives along the coast.",
+  "countries": [
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "It has spread through the Adriatic Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "It has spread through the Adriatic Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "It has spread through the Adriatic Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "It has spread around the Mediterranean.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "It has spread around the Mediterranean.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It has spread around the Mediterranean.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 3,
+      "why": "It has spread around the Mediterranean.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "It has spread around the Mediterranean.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 3,
+      "why": "It has spread around the Mediterranean.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It has spread around the Mediterranean.",
+      "sources": [
+        "griis",
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "It lives on the Atlantic coast here.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "It has even reached the Black Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "It has even reached the Black Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It has even reached the Black Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It has even reached the Black Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 4,
+      "why": "A few live in the cold North Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "A few live in the cold North Sea.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 4,
+      "why": "A few live in the cold North Sea.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "Some have been found here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "Some have been found here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "Some have been found here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "Some have been found here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "Some have been found here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "Some have been found here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "Some have been found here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Some have been found here, but we could not confirm that they have settled.",
+      "sources": [
+        "griis"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "US",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "This is its home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "why": "It is at home along the coast of the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "It is at home along the coast of the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It is at home along the coast of the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It is at home along the coast of the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "It is at home along the coast of the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "It is at home along the coast of the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It is at home along the coast of the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "why": "It is at home along the coast of the Americas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "It is at home along the coast of the Americas.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The first one in Europe was found in France in 1901. In 2023, Italy named a \"commissioner for the blue crab\" to fight it.",
+  "fact": {
+    "text": "The first part of its Latin name, Callinectes, means \"beautiful swimmer\".",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "griis",
+      "title": "GRIIS Country Compendium 1.0 (IUCN SSC Invasive Species Specialist Group)",
+      "url": "https://zenodo.org/records/6348164",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Callinectes sapidus",
+      "url": "https://en.wikipedia.org/wiki/Callinectes_sapidus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "blue-crab",
+    "alt": "A pale crab with wide back legs, in shallow water",
+    "credit": "Anne Parker",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/734828905"
+  },
+  "review": "draft"
+}

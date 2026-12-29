@@ -17,15 +17,21 @@ Checked 28 December 2026.
 | Wikipedia | Ranges, facts | CC BY-SA 4.0 | Facts only, rewritten. No text copied |
 | Wikimedia Commons | Pictures | Per file | Public domain, CC0 or CC BY only. Credit is in each record |
 | [Natural Earth](https://www.naturalearthdata.com) | The map (through world-atlas), and the river, sea and globe pictures | Public domain | |
-| Our own drawings | Pictures | Original | Made by `tools/research/draw.py` where no free photo was good enough |
+| [Our World in Data energy data](https://github.com/owid/energy-data) | Power | CC BY 4.0 | License section of the repository. Figures are for 2023 |
+| [Open Images](https://storage.googleapis.com/openimages/web/index.html) photos, from Flickr | Pictures of the world wings | CC BY 2.0 | The license in the dataset's own list. Each record credits the photographer and links to the photo |
+| Our own drawings | Pictures | Original | Made by `tools/research/draw.py`, `draw_world.py` and `draw_words.py` where no free photo was good enough |
 
 **Not used:** IUCN Red List and Mindat. Both restrict commercial use. Link to them, but never copy their data.
 
 **Weak spot:** many countries rest on one source. `npm run validate` counts them for each record.
 
-**How the 440 newer records were made:** `tools/research/records` holds one short text per question. Every claim
+**How the 590 newer records were made:** `tools/research/records` holds one short text per question. Every claim
 carries the words that prove it, and `tools/research/build.py` refuses to build a record if those words are not in
 the downloaded source. `content/pictures.json` holds the picture credits. Change those files, not the built JSON.
+
+**How the 560 questions of the world wings were made:** the first 360 by program, from tables, so a list is as good as its table. In food, culture and language most lists were picked by hand from Wikipedia pages: each country is named on its page, and is marked disputed where the page was unclear.
+The scripts and notes are in `tools/research/world`. Rankings change each year: rebuild them about once a year. The flags
+in the drawings are made up, never those of a country.
 
 ## What the data gets wrong
 Seen while making the first ten records:

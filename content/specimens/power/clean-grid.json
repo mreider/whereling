@@ -1,0 +1,162 @@
+{
+  "id": "clean-grid",
+  "specimen": "clean-grid",
+  "wing": "power",
+  "name": "Nearly carbon-free",
+  "question": "Where does at least 95 percent of electricity come without burning coal, oil or gas?",
+  "tag": "Only 95 percent or more counts",
+  "rule": "At least 95 percent of electricity made in 2023 came from water, wind, sun, heat, plants or the atom.",
+  "countries": [
+    {
+      "code": "IS",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "100 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "100 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "100 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "100 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 3,
+      "why": "97 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 3,
+      "why": "96 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CF",
+      "level": 4,
+      "why": "100 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 4,
+      "why": "98 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 4,
+      "why": "97 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 4,
+      "why": "95 percent of its electricity came without coal, oil or gas in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Rich and poor countries share this list. Some have plenty of clean power, others have very little power at all.",
+  "fact": {
+    "text": "Iceland heats about nine in ten of its homes with hot water from the ground.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Geothermal power in Iceland",
+      "url": "https://en.wikipedia.org/wiki/Geothermal_power_in_Iceland",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "clean-grid",
+    "alt": "A tall electricity tower",
+    "credit": "Lydia, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/lydiashiningbrightly/3319335495"
+  },
+  "review": "draft"
+}

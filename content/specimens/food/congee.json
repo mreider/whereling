@@ -1,0 +1,208 @@
+{
+  "id": "congee",
+  "specimen": "congee",
+  "wing": "food",
+  "name": "Rice porridge",
+  "question": "Where is rice porridge a common breakfast or comfort food?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as having their own rice porridge.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "why": "There it is called okayu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It is what you eat when you are ill, or just up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It is what you eat when you are ill, or just up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "It is what you eat when you are ill, or just up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "It is what you eat when you are ill, or just up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "It is what you eat when you are ill, or just up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It is what you eat when you are ill, or just up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It is what you eat when you are ill, or just up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "There it is called lugaw, or arroz caldo with chicken.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It is what you eat when you are ill, or just up.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "There a rice soup called canja came home on the ships from India.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 4,
+      "why": "A sweet kind with cinnamon is loved by children.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NP",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CV",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A little rice, a lot of water and time. Half the world's grandmothers call it medicine.",
+  "fact": {
+    "text": "The word congee comes from kanji, a Tamil word.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Congee",
+      "url": "https://en.wikipedia.org/wiki/Congee",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "congee",
+    "alt": "A white bowl of rice porridge",
+    "credit": "chee.hong, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/chleong/2449343072/"
+  },
+  "review": "draft"
+}

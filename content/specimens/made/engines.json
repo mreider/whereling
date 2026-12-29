@@ -1,0 +1,137 @@
+{
+  "id": "engines",
+  "specimen": "engines",
+  "wing": "made",
+  "name": "Jet engines",
+  "question": "Who sells the most jet engines and gas turbines abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling gas turbines, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It sold 6.8 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It sold 4.6 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "It sold 3.5 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "It sold 3.2 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "It sold 2.6 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NL",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Singapore repairs engines for airlines from all over Asia.",
+  "fact": {
+    "text": "Frank Whittle in Britain and Hans von Ohain in Germany each invented a jet engine without knowing the other.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by gas turbine exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_gas_turbine_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Hans von Ohain",
+      "url": "https://en.wikipedia.org/wiki/Hans_von_Ohain",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "engines",
+    "alt": "The front of a jet engine",
+    "credit": "xlibber, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/xlibber/16241868760"
+  },
+  "review": "draft"
+}

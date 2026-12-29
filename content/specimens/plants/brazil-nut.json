@@ -1,0 +1,116 @@
+{
+  "id": "brazil-nut",
+  "specimen": "brazil-nut",
+  "wing": "plants",
+  "name": "Brazil nut",
+  "scientific": "Bertholletia excelsa",
+  "question": "Where does the Brazil nut tree grow wild?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It grows in the Amazon forest here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It grows in the Amazon forest here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "It grows in the rainforest here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "It grows in the rainforest here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "It grows in French Guiana, in South America.",
+      "sources": [
+        "wcvp"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PE",
+      "why": "People collect the nuts here, but Kew does not list it as native.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "It grows near here, but our sources do not list it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Brazil and Bolivia sell most of the nuts. They come from wild trees that need wild bees, so farms do not work well.",
+  "fact": {
+    "text": "A rodent called the agouti buries the nuts, and forgets some. Those grow into new trees.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Brazil nut",
+      "url": "https://en.wikipedia.org/wiki/Brazil_nut",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "brazil-nut",
+    "alt": "A round, open shell with dark nuts packed inside",
+    "credit": "Anil Madhavapeddy",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/186708300"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "chilies",
+  "specimen": "chili",
+  "wing": "made",
+  "name": "Chili peppers",
+  "question": "Who grows the most green chilies and peppers?",
+  "tag": "Only the top 7 count",
+  "rule": "The 7 countries that grow the most fresh chilies and peppers, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "All of them come from the Americas. Portuguese ships took them to India.",
+  "fact": {
+    "text": "Birds cannot feel the heat of a chili, so they eat them and spread the seeds.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Chili pepper",
+      "url": "https://en.wikipedia.org/wiki/Chili_pepper",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Capsaicin",
+      "url": "https://en.wikipedia.org/wiki/Capsaicin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chilies",
+    "alt": "Red chili peppers",
+    "credit": "Julie Gibbons, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/organikal/5050726205"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "giant-solar",
+  "specimen": "giant-solar",
+  "wing": "power",
+  "name": "Giant solar parks",
+  "question": "Where are the largest solar parks, of 1,000 megawatts or more?",
+  "tag": "Only giant parks count",
+  "rule": "Countries whose largest solar park has at least 1,000 megawatts, in the source's latest list.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "Its largest park has 1,617 megawatts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Its largest park has 1,350 megawatts.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "Its largest park has 1,500 megawatts.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Benban in Egypt can be seen from space, a blue patch in the yellow desert.",
+  "fact": {
+    "text": "India's Bhadla Solar Park covers 56 square kilometers of the Thar Desert.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of photovoltaic power stations",
+      "url": "https://en.wikipedia.org/wiki/List_of_photovoltaic_power_stations",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Bhadla Solar Park",
+      "url": "https://en.wikipedia.org/wiki/Bhadla_Solar_Park",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "giant-solar",
+    "alt": "Long rows of solar panels on a hill",
+    "credit": "Michael Mees, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mmees-photography/5757136469"
+  },
+  "review": "draft"
+}

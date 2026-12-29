@@ -1,0 +1,115 @@
+{
+  "id": "corn-export",
+  "specimen": "corn",
+  "wing": "made",
+  "name": "Corn for the world",
+  "question": "Who sells the most corn abroad?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that sell the most corn abroad, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "It is one of the top sellers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It is one of the top sellers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It is one of the top sellers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It is one of the top sellers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 4,
+      "why": "It is one of the top sellers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Farmers in Brazil can plant two crops a year in the same field, soy first and then corn.",
+  "fact": {
+    "text": "Each strand of silk on an ear of corn leads to one kernel.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by wheat exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_wheat_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Corn silk",
+      "url": "https://en.wikipedia.org/wiki/Corn_silk",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "corn-export",
+    "alt": "Ears of dried corn in a row",
+    "credit": "Ozzy Delaney, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/24931020@N02/15362528175"
+  },
+  "review": "draft"
+}

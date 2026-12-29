@@ -1,0 +1,160 @@
+{
+  "id": "renters",
+  "specimen": "renters",
+  "wing": "people",
+  "name": "Renters",
+  "question": "Where do the fewest people own their home?",
+  "tag": "Only the bottom 14 count",
+  "rule": "The 14 countries with the smallest share of homes owned by the people in them, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Only 47 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Only 50 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "Only 56 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "Only 10 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "Only 37 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "Only 59 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 4,
+      "why": "Only 60 percent of homes belong to the people in them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MA",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Swiss people rent because homes are dear and rents are fair, not because they are poor.",
+  "fact": {
+    "text": "One block of city flats in Vienna, the Karl-Marx-Hof, is over a kilometer long.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by home ownership rate",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_home_ownership_rate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Karl-Marx-Hof",
+      "url": "https://en.wikipedia.org/wiki/Karl-Marx-Hof",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "renters",
+    "alt": "A balcony on a block of flats",
+    "credit": "Eric Chan, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/maveric2003/137231423"
+  },
+  "review": "draft"
+}

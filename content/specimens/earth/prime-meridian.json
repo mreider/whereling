@@ -1,0 +1,144 @@
+{
+  "id": "prime-meridian",
+  "specimen": "prime-meridian",
+  "wing": "earth",
+  "name": "The Greenwich line",
+  "question": "Which countries does the zero line of Greenwich cross?",
+  "tag": "Only land counts",
+  "rule": "Countries where the prime meridian, at zero degrees east and west, crosses land.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "line",
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "line",
+        "w2"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 2,
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "It crosses hundreds of kilometers of desert here.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "It crosses hundreds of kilometers of desert here.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "It crosses the east of this country.",
+      "sources": [
+        "line"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 4,
+      "why": "It crosses only a small piece in the north.",
+      "sources": [
+        "line"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "PT",
+      "why": "The whole country lies west of the line.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "The whole country lies west of the line.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "The whole country lies east of the line.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "The whole country lies east of the line.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "why": "The whole country lies east of the line.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "Maps count east and west from this line. It runs through an old observatory in London.",
+  "fact": {
+    "text": "Countries chose it in a vote in 1884. France did not vote for it, and kept using its own line for years.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "line",
+      "title": "Natural Earth country shapes",
+      "url": "https://www.naturalearthdata.com/",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Prime meridian (Greenwich)",
+      "url": "https://en.wikipedia.org/wiki/Prime_meridian_%28Greenwich%29",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Prime meridian",
+      "url": "https://en.wikipedia.org/wiki/Prime_meridian",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "prime-meridian",
+    "alt": "A globe with a red line from top to bottom, across Europe and Africa",
+    "credit": "Drawn for Whereling with Natural Earth",
+    "license": "Original",
+    "url": "https://www.naturalearthdata.com"
+  },
+  "review": "draft"
+}

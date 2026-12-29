@@ -1,0 +1,233 @@
+{
+  "id": "midsummer",
+  "specimen": "midsummer",
+  "wing": "culture",
+  "name": "Midsummer",
+  "question": "Where is Midsummer a big night of fires and flowers?",
+  "tag": "Only Europe counts",
+  "rule": "European countries the source names as keeping Midsummer as a large feast.",
+  "countries": [
+    {
+      "code": "SE",
+      "level": 1,
+      "why": "People dance around a pole and hop like frogs.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 2,
+      "why": "There everyone wears oak leaves and looks for a fern flower that does not exist.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "People there light fires and stay up through the shortest night.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Girls float wreaths with candles down the river.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "People there light fires and stay up through the shortest night.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "In Porto, people hit each other on the head with plastic hammers.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "People there light fires and stay up through the shortest night.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "People there light fires and stay up through the shortest night.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "There are fires in some places there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The sun hardly sets, so why sleep? Put seven flowers under your pillow and dream of who you will marry.",
+  "fact": {
+    "text": "In Finland and Sweden, Midsummer is an official holiday.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Midsummer",
+      "url": "https://en.wikipedia.org/wiki/Midsummer",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Ivan Kupala",
+      "url": "https://en.wikipedia.org/wiki/Ivan_Kupala",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "midsummer",
+    "alt": "A fire that glows at night",
+    "credit": "Tobias Toft, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/tobiastoft/3704807740"
+  },
+  "review": "draft"
+}

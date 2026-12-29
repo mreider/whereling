@@ -1,0 +1,249 @@
+{
+  "id": "built-capitals",
+  "specimen": "built-capitals",
+  "wing": "people",
+  "name": "Capitals built from nothing",
+  "question": "Which countries built a brand new city to be the capital?",
+  "tag": "Only planned capitals count",
+  "rule": "Countries on Wikipedia's list of capitals built for the purpose.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 4,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "Its capital, now or once, was planned and built for the job.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Myanmar's new capital has a road 20 lanes wide, and hardly any cars.",
+  "fact": {
+    "text": "Seen from above, the center of Brasília looks like an airplane or a bird.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of purpose-built national capitals",
+      "url": "https://en.wikipedia.org/wiki/List_of_purpose-built_national_capitals",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Brasília",
+      "url": "https://en.wikipedia.org/wiki/Bras%C3%ADlia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "built-capitals",
+    "alt": "Rows of seats in a round parliament hall",
+    "credit": "inyucho, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/inyucho/2331899782"
+  },
+  "review": "draft"
+}

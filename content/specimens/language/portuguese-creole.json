@@ -1,0 +1,150 @@
+{
+  "id": "portuguese-creole",
+  "specimen": "portuguese-creole",
+  "wing": "language",
+  "name": "Portuguese creole",
+  "question": "Where do people speak a creole that grew from Portuguese?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source names as homes of a creole based on Portuguese.",
+  "countries": [
+    {
+      "code": "CV",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ST",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "level": 3,
+      "why": "The people of Annobón Island speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "Portuguese ships stopped there 500 years ago, and a new language grew.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "Fishing families in Malacca still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 4,
+      "why": "Small groups in the east still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "A few hundred people near old Portuguese forts speak it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BR",
+      "why": "It died out there, or few speak it now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "It died out there, or few speak it now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "It died out there, or few speak it now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "It died out there, or few speak it now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "why": "It died out there, or few speak it now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It died out there, or few speak it now.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It died out there, or few speak it now.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Portugal was first to sail around Africa. Its words were the first to mix.",
+  "fact": {
+    "text": "Cape Verdeans call their creole Kriolu.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Portuguese-based creole languages",
+      "url": "https://en.wikipedia.org/wiki/Portuguese-based_creole_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Cape Verdean Creole",
+      "url": "https://en.wikipedia.org/wiki/Cape_Verdean_Creole",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "portuguese-creole",
+    "alt": "A speech bubble that says \"Modi ki bu sta?\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

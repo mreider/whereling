@@ -1,0 +1,1010 @@
+# couscous | Couscous | Where is couscous a traditional dish? | Restaurants abroad don't count
+= P("Couscous")
+L 1=MA TN DZ 2=LY 3=EG MR 4=NE ?=IL FR ML SN PS IT ES TR
+w Cooks there have steamed it for centuries too.
+! IT = It is a specialty of western Sicily, but not of the whole country.
+! NE = The Tuareg and other people of the Sahara's south eat it too.
+d It is eaten there, but the source does not call it home.
+r Countries where couscous is a traditional food, not only something sold in shops.
+s Couscous is made of tiny balls of rolled wheat, steamed over a stew. North Africa's Berbers made it first.
+f Four countries asked UNESCO together to honor couscous: Algeria, Mauritania, Morocco and Tunisia. | Couscous | UNESCO
+p couscous | A plate of couscous with vegetables
+# baklava | Baklava | Where is baklava a traditional sweet? | Restaurants abroad don't count
+= P("Baklava")
+L 1=TR GR 2=SY LB IR 3=AM AZ AL BA DZ PS TN IQ XK 4=UZ ?=BG RO MN GB US CY
+w The Ottoman Empire took baklava there, and it stayed.
+! AM = Armenian cooks add cinnamon and cloves.
+! AZ = There it is cut in diamonds and baked for the spring new year.
+! UZ = In Central Asia it is thicker, with more layers of dough.
+d It is eaten there, but the source does not count it as an old home.
+r Countries the source names as places with their own baklava tradition.
+s Thin dough, nuts and syrup. Cooks in the sultan's palace in Istanbul gave baklava the shape we know.
+f In Ottoman times, soldiers in Istanbul were given trays of baklava on the 15th of Ramadan. | Baklava | Janissar
+p baklava,dessert,pastry | A tray of baklava cut in diamonds
+# dolma | Stuffed vine leaves | Where are stuffed vine leaves a traditional dish? | Restaurants abroad don't count
+= P("Dolma")
+L 1=GR TR 2=IR SY LB EG 3=AM AZ IQ AL JO KW GE MK BG PS 4=SE ?=IL IN CY RO RS HR HU RU
+w It is one of the many lands where dolma is home cooking.
+! SE = King Charles the Twelfth brought the idea home from Turkey. Swedes wrap cabbage leaves instead.
+! AZ = There it is listed by UNESCO as part of the culture.
+d Something close to it is eaten there.
+r Countries the source names as places where dolma or something made from it is a tradition.
+s The name comes from a Turkish word for filled. Almost any vegetable can be stuffed.
+f UNESCO lists the making and sharing of dolma as a tradition of Azerbaijan. | Dolma | UNESCO|Intangible
+p vine leaf,stuffed grape leaves,dolma | Stuffed vine leaves on a plate
+# ceviche | Ceviche | Where is ceviche a traditional dish? | Only Latin America counts
+= P("Ceviche")
+L 1=PE MX 2=EC CL CO 3=CR PA SV GT NI 4=HN ?=ES US PH BS CU
+w Cooks along that coast have their own way to make it.
+! PA = There it often comes in little pastry shells.
+! HN = The whole coast makes it, from Mexico down to Chile.
+d It is eaten there, but the source does not count it as home.
+r Latin American countries the source names as homes of ceviche.
+s Raw fish is left in lime juice until it turns firm and white, as if it had been cooked.
+f Peru has a national day for ceviche, on June 28. | Ceviche | June 28|28 June
+p ceviche | Ceviche with lime and onion
+# empanadas | Empanadas | Where are empanadas a traditional food? | Restaurants abroad don't count
+= P("Empanada")
+L 1=AR ES MX 2=CL CO VE 3=BO CU EC UY SV PE NI BZ 4=PH ID ?=PT BR US IT PY CR DO GT
+w Spanish settlers brought the recipe, and local cooks made it their own.
+! PH = Spain ruled there for over 300 years. A famous kind is filled with egg and green papaya.
+! ID = In Sulawesi, a pie called panada is filled with tuna.
+d They are eaten there, but the source does not say much about it.
+r Countries the source names as having their own empanadas.
+s A folded pie with almost anything inside. The name comes from the Spanish for wrapped in bread.
+f A cookbook in Catalan already spoke of empanadas filled with seafood in 1520. | Empanada | 1520
+p empanada | Baked empanadas on a board
+# tamales | Tamales | Where are tamales a traditional food? | Restaurants abroad don't count
+= P("Tamale;Nacatamal")
+L 1=MX GT 2=CU NI SV CO PE 3=BZ CR PA VE EC BO BR DO 4=PH TT ?=HN US CL AR HT JM LC
+w Corn dough in a leaf is an old tradition there too.
+! BR = There a sweet kind called pamonha is made from fresh corn.
+! TT = There they are called pastelles, and are eaten at Christmas.
+! PH = They came with the Spanish galleons from Mexico, and are made with rice.
+d They are eaten there, but the source does not say much about it.
+r Countries the source names as having tamales, or their own dish of the same kind.
+s Corn dough and a filling, steamed in a corn husk or a banana leaf. It is a meal in its own wrapper.
+f People in Mesoamerica made tamales thousands of years ago, long before the Aztecs. | Tamale | (8000|7000|5000|1500)
+p tamale | Tamales in corn husks
+# borscht | Borscht | Where is borscht a traditional soup? | Restaurants abroad don't count
+= P("Borscht")
+L 1=UA RU 2=PL BY LT 3=MD RO 4=AM CN ?=US CA DE GB FR IR HU GE JP AZ FI
+w Home cooks there have made it for generations.
+! AM = There it comes hot, with fresh sour cream.
+! CN = Russians who fled to Harbin and Shanghai brought it. Local cooks made it with tomato.
+d It is eaten there, but the source does not count it as an old home.
+r Countries the source names as places with their own borscht.
+s The first borscht was not made of beets at all, but of a wild plant called hogweed.
+f Borscht was eaten in space, dried and packed in tubes for Soviet crews. | Borscht | space
+p borscht,soup | A bowl of red borscht with cream
+# filled-dumplings | Pierogi and varenyky | Where are half-moon dumplings like pierogi a tradition? | Only Europe counts
+= P("Pierogi;Varenyky")
+L 1=PL UA 2=RU SK 3=BY LT MD RO HU 4=SI AT ?=DE GR EE LV CZ
+w They have their own name for them there.
+! SI = There they are called ajdovi krapi, and are made with buckwheat.
+! AT = In Carinthia they are called Kärntner Kasnudeln.
+d Something like it is eaten there.
+r European countries the source names as homes of these dumplings.
+s Boil them, fry them, fill them with potato, cheese, cabbage or cherries. Everyone's grandmother makes the best.
+f Pierogi have a patron saint in Poland: Saint Hyacinth. | Pierogi | Hyacinth
+p dumpling,pierogi | A plate of half-moon dumplings
+# satay | Satay | Where is satay a traditional street food? | Only Southeast Asia counts
+= P("Satay")
+L 1=ID MY 2=TH SG 3=PH BN ?=VN LA KH TL MM
+w Its street cooks have their own way to make it.
+! BN = Meat on a stick over coals is a favorite there too.
+! PH = There the meat is often pork, with a sweet sauce.
+d It can be bought there, but the source does not count it as home.
+r Countries in Southeast Asia the source names as homes of satay.
+s Small sticks of meat over coals, with peanut sauce. Java's street sellers made it famous.
+f Satay reached South Africa long ago and became sosatie, a favorite at every barbecue. | Satay | sosatie
+p satay,skewer | Sticks of meat over hot coals
+# roti-abroad | Roti outside India | Where is roti an everyday food, outside South Asia? | South Asia doesn't count
+= P("Roti;Chapati")
+L 1=TT 2=MY SG ZA 3=GY SR JM TH ID 4=KE BB ?=GB NL US CA KH MU
+w Indian workers and traders brought it, and it stayed.
+! TT = There a soft roti is wrapped around a whole curry.
+! KE = There it is called chapati, and is eaten in most homes.
+d It is eaten there, but the source does not say how common it is.
+r Countries outside South Asia the source names as places with their own roti.
+s After slavery ended, ships took workers from India around the world. Their bread went with them.
+f The name comes from an old Sanskrit word that simply means bread. | Roti | Sanskrit
+p roti,chapati,flatbread | A stack of round flatbreads
+# paratha-abroad | Flaky paratha | Where is flaky paratha bread a local favorite? | Restaurants abroad don't count
+= P("Paratha")
+L 1=IN PK 2=BD LK 3=MM MV MY SG TH 4=MU TT GY SR ?=AF NP ID AE GB ZA BN OM IR KE YE
+w It has its own name there and its own way of cooking.
+! MU = There it is called farata.
+! TT = There it is called buss-up-shut, because it looks like a torn shirt.
+! MM = There it is called palata, and comes with chicken curry.
+d It is eaten there, but the source does not say much about it.
+r Countries the source names as homes of paratha, or of bread that came from it.
+s The dough is oiled, folded and rolled again and again. That makes the layers.
+f In Trinidad, paratha roti is called buss-up-shut, because it looks like a busted-up shirt. | Paratha | buss[- ]up
+p paratha,flatbread | A flaky round bread, torn open
+# samosas | Samosas | Where are samosas or sambusas a common snack? | Restaurants abroad don't count
+= P("Samosa")
+L 1=IN PK 2=BD NP IR 3=MM ID SO ZA TJ UZ MV 4=PT ?=AO US GB NG GH CA SA LK
+w The snack traveled there with traders, and never left.
+! PT = Goa was once Portuguese. There and in Lisbon they are called chamuças.
+! SO = There sambusas are part of every Ramadan.
+! TJ = There they are baked, with meat inside.
+d They are eaten there, but the source does not say much about it.
+r Countries the source names as having samosas, by that name or a close one.
+s It seems so Indian, but the samosa was born in Persia or Central Asia. Traders carried it east.
+f The Moroccan traveler Ibn Battuta was served a sambusak filled with minced meat in Delhi in the 1300s. | Samosa | Battuta
+p samosa | Golden samosas on a plate
+# injera | Injera | Where is injera, a spongy sour bread, everyday food? | Restaurants abroad don't count
+= P("Injera")
+L 1=ET 2=ER 3=SD KE ?=IL DJ SO TD YE
+w It is eaten near the border with Ethiopia and beyond.
+! SD = It is found in some parts of the country.
+! KE = Refugees and people in the north eat it too.
+d It is eaten there by some, but not by most.
+r Countries the source names as places where injera is eaten at home.
+s Injera is plate, fork and food in one. You tear off a piece and pick up the stew with it.
+f Injera is most often made from teff, a grain so small that its name may come from the word for lost. | Teff | lost
+p injera | A large round injera with stews on top
+# fufu | Fufu | Where is fufu, a soft pounded dough, everyday food? | Only Africa counts
+= P("Fufu")
+L 1=GH NG 2=CM CI CD 3=TG BJ LR SL CG 4=AO GA CF ?=BF GN SN GQ ML MZ
+w It is a daily meal there, often under another name.
+! CM = A 'couscous de Cameroun' is fufu, not couscous.
+! AO = There it is called funge.
+! GA = It is eaten across much of Central Africa.
+! CF = It is eaten across much of Central Africa.
+d Something like it is eaten there.
+r African countries the source names as places where fufu is eaten.
+s Cassava, yam or plantain is boiled and pounded until it is smooth. You dip it in soup, and many people do not chew it.
+f In Cuba and Puerto Rico, fufu turned into mashed plantain dishes. One of them is mofongo. | Fufu | mofongo
+p fufu | A smooth ball of dough beside a bowl of soup
+# jollof | Jollof rice | Which countries argue over who makes the best jollof rice? | Only West Africa counts
+= P("Jollof rice")
+L 1=NG GH 2=SN GM 3=SL LR ML CI 4=MR GW BJ TG GN ?=CM BF NE CV
+w Red rice in one pot is a party dish there too.
+! MR = There it is called ceebu jën, as in Senegal next door.
+d Something close to it is eaten there.
+r Countries in West Africa the source names as homes of jollof rice.
+s Rice, tomatoes and chili in one pot. Nigeria and Ghana have fought the friendly 'jollof wars' for years.
+f The name comes from the Jolof people, who ruled an empire in what is now Senegal. | Jollof rice | (Jolof|Wolof)
+p jollof rice,fried rice | A pan of red rice
+# ugali | Ugali | Where is stiff corn porridge, such as ugali, eaten daily? | Only Africa counts
+= P("Ugali")
+L 1=KE TZ ZA 2=UG ZW ZM MW 3=BW NA LS MZ RW CD 4=GH SZ BI ?=NG SS SD BJ TG AO CM CI TD SL SO
+w It is on the table there every day, under its own name.
+! ZA = There it is called pap.
+! ZW = There it is called sadza.
+! GH = There a sour kind is steamed in corn husks and called kenkey.
+! SZ = Pap is eaten all over Southern Africa.
+d Something like it is eaten there.
+r African countries the source names as places where this porridge is a staple.
+s Ugali, sadza, nsima, pap: one food, many names. Corn came from the Americas and took over.
+f The word nsima, or nshima, is used for the same porridge in Malawi and Zambia. | Ugali | nsh?ima
+p ugali,polenta,porridge | A firm white mound of corn porridge
+# feijoada | Feijoada | Where is feijoada, a bean and meat stew, a local dish? | Restaurants abroad don't count
+= P("Feijoada")
+L 1=BR PT 2=AO 3=MZ 4=TL ?=CV GW ST ES RO FR
+w Portuguese ships took the recipe along.
+d The source does not name it as a local dish there.
+r Countries the source names as having their own feijoada.
+s Black beans with pork is the national dish of Brazil, but the Portuguese already cooked beans this way.
+f The name comes from feijão, the Portuguese word for bean. | Feijoada | feij[ãa]o
+p feijoada,bean,stew | Black bean stew in a clay pot
+# sauerkraut | Sauerkraut | Where is sauerkraut or sour cabbage a traditional food? | Only Europe counts
+= P("Sauerkraut")
+L 1=DE PL 2=AT CZ RU FR 3=UA BG HR RS SK NL HU 4=EE LV LT SI RO BY MK ?=IT CH BE DK FI ME AL BA
+w Cabbage in salt kept families fed through the winter there.
+! FR = In Alsace it is called choucroute.
+! NL = There it is mashed with potatoes.
+! HR = Whole heads are pickled there, to be stuffed later.
+d It is eaten there, but the source does not say much about it.
+r European countries the source names as places with a tradition of sour cabbage.
+s Only cabbage and salt. Bacteria do the rest, and the jar keeps for months.
+f Captain James Cook took sauerkraut to sea, to keep his crew safe from scurvy. | Sauerkraut | Cook
+p sauerkraut,cabbage | A jar of sour cabbage
+# tagine | Tagine | Where is stew cooked in a clay tagine a tradition? | Restaurants abroad don't count
+= P("Tajine")
+L 1=MA 2=TN DZ 3=LY ?=FR EG IL MR ES
+w The whole Maghreb cooks in clay pots like this.
+! TN = There a tajine is something else: a baked egg dish.
+d It is known there, but the source does not count it as home.
+r Countries of the Maghreb the source names as homes of the tajine.
+s The pot has a tall cone for a lid. Steam rises, cools and runs back down, so little water is needed.
+f The dish is named after the pot. In Arabic, both are called tajin. | Tajine | named for the earthenware pot
+p tajine,tagine | A clay pot with a cone lid
+# fermented-milk | Kumis | Where do people drink kumis, a sour horse milk? | Shops abroad don't count
+= P("Kumis")
+L 1=MN KZ 2=KG 3=CN RU ?=UZ TM TJ JP IR
+w Horse people of the steppe live there too.
+! RU = Bashkirs and other people of the southern plains make it.
+! CN = It is made in the north and west of the country.
+d It was drunk there once, or only by a few.
+r Countries the source names as places where kumis is made and drunk.
+s Horse milk is sweeter than cow's milk, so it turns slightly fizzy and a little alcoholic as it sours.
+f The writer Leo Tolstoy dreamed of running away from his troubles to drink kumis on the plains. | Kumis | Tolstoy
+p horse,mare,foal | A mare with her foal on the grass
+# mate | Mate | Where do people sip mate through a metal straw? | Shops abroad don't count
+= P("Mate (drink)")
+L 1=AR UY 2=PY BR 3=CL BO 4=SY LB ?=PE CU US ES
+w Its south drinks mate, as its neighbors do.
+! SY = Syria buys more yerba mate than any land outside South America. People who came home from Argentina brought it.
+! LB = People who came home from Argentina brought it, above all to the mountains.
+d Some people drink it there, but the source does not say it is common.
+r Countries the source names as places where mate is a habit.
+s One cup and one straw go around the circle. It is rude to wipe the straw.
+f The Guaraní and Tupi drank mate long before the Spanish arrived. | Mate (drink) | Guaran[ií]
+p mate,yerba mate | A gourd of mate with a metal straw
+# palm-wine | Palm wine | Where do people drink palm wine, made from tree sap? | Shops abroad don't count
+= P("Palm wine")
+L 1=NG GH 2=IN PH ID CM 3=CD LK MY KE SL BJ CI TL 4=MX KI TN GM ?=CG TV BD MM KH TH LR SN GQ GA PG DZ MG NA
+w Tappers climb the palms there each morning.
+! IN = There it is called toddy.
+! TN = In the south, date palms give a drink called lagmi.
+! MX = Filipino sailors showed people on the west coast how to tap coconut palms.
+! KI = Islanders cut the coconut flower and catch the sap.
+d It is made there too, but the source says little about it.
+r Countries the source names as places where palm wine is a habit.
+s The sap starts to turn into wine within two hours. By evening it is strong, and the next day it is vinegar.
+f Nigeria's Amos Tutuola wrote a famous novel in 1952, The Palm-Wine Drinkard. | Palm wine | Drinkard
+p coconut palm,palm tree | Tall palms against the sky
+# anise-drinks | Anise drinks | Which countries have a famous drink that turns milky with water? | Only anise drinks count
+= P("Arak (drink);Pastis;Ouzo")
+L 1=GR FR TR 2=LB IT 3=SY JO IL PS IQ 4=MK BG CY ?=ES IR AM EG SD MA DE RU UA US
+w It has its own strong drink with the taste of anise.
+! MK = There it is called mastika.
+! BG = There it is called mastika.
+! CY = Ouzo may only be made there and in Greece.
+! IQ = It is one of the old homes of arak.
+d Something like it is made there.
+r Countries the source names as homes of arak, raki, ouzo, pastis or a close relative.
+s The oil in anise melts in alcohol, but not in water. Add water, and it turns to a white cloud.
+f The milky look has a name: the ouzo effect. | Ouzo | ouzo effect
+p drinking water,glass,cocktail | A glass of cloudy white drink
+# whisky | Whisky | Which countries are known for making their own whisky? | Only makers count
+= P("Whisky")
+L 1=GB IE US 2=JP CA 3=IN AU TW DE 4=FI SE DK FR ZA NL ?=IT ES MX NZ CZ AT BE
+w It has its own distilleries now, and some win prizes.
+! IN = It drinks more whisky than any other land, and makes most of it.
+! TW = Its Kavalan whisky has beaten Scotch in blind tests.
+! AU = Tasmania's whisky has been named the best in the world.
+d It has a few makers, but the source says little about them.
+r Countries the source has a section on, or names as whisky makers.
+s Ireland and Scotland still argue over who made it first. The name comes from their word for water of life.
+f The word whisky comes from Gaelic words that mean water of life. | Whisky | water of life|lively water
+p whisky,barrel,distilled beverage | A glass of whisky beside a barrel
+# turkish-coffee | Coffee in a little pot | Where is unfiltered coffee from a small pot a tradition? | Restaurants abroad don't count
+= P("Turkish coffee")
+L 1=TR GR 2=BA RS EG 3=AM CY SY HR MK 4=CZ SK LT ?=FR ME SI PL ID DK GB IR IL LB AL BG
+w The Ottoman Empire took it there, and people never stopped.
+! AM = There it is called Armenian coffee, or soorj.
+! CZ = There the name is used for grounds with hot water poured on top.
+! SK = There the name is used for grounds with hot water poured on top.
+! LT = There the name is used for grounds with hot water poured on top.
+! GR = Since 1974 it has mostly been called Greek coffee.
+d It is drunk there, but the source says little about it.
+r Countries the source names as places with this way of making coffee.
+s You boil fine grounds and wait for them to sink. Old women read the future in what is left.
+f In Bosnia, the coffee is made and served in a special set, with its own little copper pot. | Turkish coffee | Bosnian coffee
+p coffee,turkish coffee | A small cup of dark coffee with foam
+# butter-tea | Butter tea | Where do people drink tea with yak butter and salt? | Restaurants abroad don't count
+= P("Butter tea")
+L 1=CN 2=BT NP 3=IN 4=PK AF TJ ?=MN KZ UZ MM
+w It is a mountain drink there too.
+! IN = In Ladakh and Sikkim, high in the Himalaya, it is drunk all day.
+! PK = It is drunk in the far north, high in the mountains.
+! AF = It is drunk in the high valleys of the east.
+! TJ = It is drunk high in the Pamir mountains.
+d Tea with butter or milk and salt is drunk there, but not quite this one.
+r Countries the source names as places where butter tea is drunk.
+s At 4,000 meters you need the fat. The butter also keeps lips from cracking in the wind.
+f A guest's cup is filled again after each sip, so the cup is never empty. | Butter tea | (refill|filled)
+p yak | A yak in the high mountains
+# fish-sauce | Fish sauce | Where is fish sauce a basic of the kitchen? | Only East Asia counts
+= P("Fish sauce")
+L 1=VN TH 2=PH KH LA 3=MM KR JP CN 4=ID MY ?=KP SG BD
+w It has its own kind, with its own name.
+! KR = It goes into kimchi.
+! JP = There are only a few kinds, such as shottsuru, made from sandfish.
+! ID = There the paste is more common than the sauce.
+d The source says little about it there.
+r Countries in East and Southeast Asia the source names as users of fish sauce.
+s Fish and salt, a year in a barrel. It smells strong in the bottle and vanishes in the pan.
+f The Romans made fish sauce too, and called it garum. | Fish sauce | garum
+p sauce,anchovy,condiment | Small fish drying in the sun
+# insects | Eating insects | Where are insects a traditional food? | Novelty snacks don't count
+= P("Entomophagy in humans;Insects as food")
+L 1=TH MX 2=CN AU CO 3=ZA PG KR LA 4=BR ZW BW IN ?=CD JP GH ID US CA NL BE CH IT KH UG VN NG CM ZM BF ML
+w People there have eaten them for a very long time.
+! CO = In the north, big ants called hormigas culonas are roasted and salted.
+! AU = Aboriginal people ate witchetty grubs and honey ants.
+! KR = Silkworms in a paper cup are a street snack called beondegi.
+! ZW = Mopane worms, which are caterpillars, are dried and sold in bags.
+! BW = Mopane worms, which are caterpillars, are dried and sold in bags.
+d They are eaten there, but the source says little about it.
+r Countries the source names as places where people have long eaten insects.
+s About two billion people eat insects. Crickets need far less food and water than cattle.
+f Even the red dye cochineal, found in many foods, is made from insects. | Entomophagy in humans | cochineal
+p grasshopper,cricket,insect | A grasshopper on a leaf
+# blood-sausage | Blood sausage | Where is blood sausage a traditional food? | Restaurants abroad don't count
+= P("Blood sausage")
+L 1=GB DE ES 2=IE FR PL 3=PT IT FI SE AT HU KR AR 4=EE CN KE UY CO TW ?=NL US TH MT RU BE MN BR MX CL DK LV BB VN
+w Nothing was wasted there when a pig was killed.
+! KR = There it is called sundae, and is sold from street carts.
+! EE = There it is a Christmas dish.
+! KE = There it is called mutura, and is sold by the road.
+! FI = The city of Tampere is famous for its own kind.
+! TW = There pig's blood and sticky rice come on a stick.
+d It is eaten there, but the source says little about it.
+r Countries the source names as having their own blood sausage.
+s Black pudding, morcilla, boudin noir: many names for one very old idea.
+f In Finland and Sweden, it is served with sweet lingonberry jam. | Blood sausage | lingonberry
+p sausage,blood sausage | Dark sausages on a wooden board
+# snails | Eating snails | Where are snails a traditional food? | Modern imports don't count
+= P("Snails as food")
+L 1=FR ES 2=PT IT GR MA 3=NG GH PH CN DZ VN 4=IN MT TN KH TH ?=ID HU GB DE LB PE AD CY NP CI
+w Snails are on the menu there too.
+! MA = There they come hot in broth, from carts on the street.
+! NG = There the giant ones are a treat, as big as a hand.
+! IN = In the hills of the northeast, snails are home cooking.
+! MT = There they are cooked with tomato and mint.
+d They are eaten there, but the source says little about it.
+r Countries the source names as places where people have long eaten snails.
+s Heaps of old shells in caves show that people were eating snails before they had farms.
+f In a cave in Greece, people left piles of snail shells more than 12,000 years ago. | Snails as food | Franchthi
+p snail,escargot | A snail on a leaf
+# horse-meat | Horse meat | Where is horse meat a normal food? | Rare treats don't count
+= P("Horse meat")
+L 1=FR IT KZ 2=MN BE CH 3=IS JP KG SI CN DE 4=TO MX NL AR ID ?=ES CA AT PL RU SE HU MT NO FI KR BG CL
+w Shops and restaurants there sell it openly.
+! JP = There it is served raw and cold, and called sakura, for cherry blossom.
+! TO = There horse is eaten in stews and from the earth oven.
+! SI = There horse steak and even horse burgers are common.
+! IS = Horses outnumber people in some valleys, and some are kept for meat.
+! AR = It raises and sells much of it, but few people there eat it.
+d Some is eaten there, but not much.
+r Countries the source names as places where horse meat is eaten or produced in number.
+s In some lands it is a treat, and in others unthinkable. A pope banned it in the year 732.
+f In 732, Pope Gregory the Third called for an end to eating horses. | Horse meat | Gregory III|Pope Gregory
+p horse | A horse in a green field
+# frog-legs | Frog legs | Where are frog legs a well-known food? | Rare treats don't count
+= P("Frog legs;Thai cuisine")
+L 1=FR 2=CN VN TH ID 3=IT SI ES GR US AL 4=HR UA RO ?=BE SG CA MX PT IN BR GB LU
+w They are a local dish there, too.
+! US = They are a favorite in Louisiana and much of the South.
+! SI = Ljubljana is known for them.
+! TH = There they come from street stalls, in curry or fried.
+! RO = They are eaten in the Danube Delta.
+d They are eaten there by some.
+r Countries the source names as places where frog legs are eaten.
+s They taste a bit like chicken. In France they come with butter and garlic, and only the legs are eaten.
+f Indonesia sells more frog legs abroad than any other country, over 5,000 tons a year. | Frog legs | more than 5,000 tonnes
+p frog | A green frog on a stone
+# fermented-fish | Fermented fish | Which countries have a famously smelly fermented fish? | Shops abroad don't count
+= P("Fermented fish")
+L 1=SE IS 2=NO JP KR 3=PH EG MM IN CN KH 4=GH SN SD BD ?=ID MY TH VN LK NL DK IT BJ GR
+w It has its own kind, and it smells.
+! IS = There it is shark, buried and then dried for months.
+! EG = There it is called fesikh, and is eaten in spring.
+! SE = There the cans swell as the fish inside goes on working.
+! SD = Its fermented fish is close to the Egyptian kind.
+d It is made there too, but the source says little about it.
+r Countries the source names as having a traditional fermented fish.
+s Before fridges, letting fish go sour in salt was the way to keep it.
+f Sweden's fermented herring, surströmming, comes in cans that bulge from the gas inside. | Surströmming | bulg
+p herring,dried fish,fish | Rows of dried fish
+# salt-cod | Dried salt cod | Where is dried salt cod a traditional food? | Modern imports don't count
+= P("Dried and salted cod")
+L 1=PT NO 2=ES IT IS 3=GR FR BR DO 4=JM ?=CA GB US MX DE HR CV NG AO FI NL DK
+w It came by ship and stayed on the menu.
+! IS = It dried cod for half of Europe.
+! JM = Salt fish with ackee is the national dish.
+! BR = Portugal brought it, and it is eaten at Easter.
+d It is eaten or made there, but the source says little about it.
+r Countries the source names as makers or old eaters of salt cod.
+s Dried cod lasts for years. It fed sailors, slaves and Catholics on days without meat.
+f In Portugal, people say there are over 1,000 ways to cook it. | Bacalhau | over 1,?000
+p dried fish,cod,stockfish | Dried cod hanging on a rack
+# guinea-pig | Guinea pig dinner | Where are guinea pigs a traditional food? | Only South America counts
+= P("Guinea pig")
+L 1=PE 2=EC BO 3=CO ?=CL AR VE
+w People in the southern highlands eat it at feasts.
+d The source does not name it.
+r Countries in South America the source names as places where guinea pigs are eaten.
+s Andean families keep them in the kitchen. They need little room and grow fast.
+f A painting of the Last Supper in Cusco shows Jesus and the disciples eating guinea pig. | Guinea pig | Last Supper
+p guinea pig | A guinea pig
+# lavash | Lavash | Where is lavash, a paper-thin bread, a tradition? | Restaurants abroad don't count
+= P("Lavash")
+L 1=AM IR 2=AZ TR 3=GE KZ KG 4=RU ?=IQ SY LB AF UZ TM US
+w Bakers there slap it on the wall of a hot clay oven too.
+! KG = There it is part of UNESCO's shared list of flatbread traditions.
+! KZ = There it is part of UNESCO's shared list of flatbread traditions.
+! RU = People from the Caucasus brought it, and now shops everywhere sell it.
+d It is eaten there, but the source does not count it as home.
+r Countries the source names as homes of lavash.
+s Dried lavash keeps for a year. Sprinkle water on it, and it is soft again.
+f Armenians drape lavash over the shoulders of a bride and groom, for luck. | Lavash | (bride|newlywed|shoulders)
+p flatbread,lavash | Thin flatbread fresh from the oven
+# pilaf | Pilaf | Where is pilaf or plov a national favorite? | Restaurants abroad don't count
+= P("Pilaf")
+L 1=UZ IR TR 2=AF IN PK TJ 3=AZ AM BD KZ GR KG 4=TT KE LT ?=TZ BR ES PT TM LV FR IL SA RO AL HU
+w Rice cooked in broth is a feast dish there too.
+! TT = There it is called pelau, and has burnt sugar and pigeon peas.
+! KE = There it is called pilau, and came with traders across the Indian Ocean.
+! LT = There it is called plovas, and is full of vegetables.
+! AZ = There are dozens of kinds, and the rice comes with a crust.
+d It is eaten there, but the source says little about it.
+r Countries the source names as places with their own pilaf.
+s Each grain should stay apart. In Uzbekistan, one pot at a wedding can feed a thousand guests.
+f UNESCO lists the plov traditions of both Uzbekistan and Tajikistan. | Pilaf | UNESCO|Intangible
+p pilaf,rice,fried rice | A big pan of rice with carrots
+# manti | Manti | Where are manti, small meat dumplings, a favorite? | Restaurants abroad don't count
+= P("Manti (food)")
+L 1=TR UZ 2=KZ AF KG 3=AM TJ RU 4=BA AZ XK ?=CN KR IR JP GE MN PK
+w They traveled there with Turkic people along the Silk Road.
+! AM = There they are baked open in a pan, with yogurt.
+! BA = There they are a baked pastry called klepe or mantije.
+! XK = There they are a tray of small baked pastries.
+d A dumpling with a close name is eaten there.
+r Countries the source names as homes of manti.
+s They are pinched shut one by one, and the smaller they are, the prouder the cook.
+f The name is close to China's mantou and Korea's mandu. | Manti (food) | (mandu|mantou)
+p dumpling | Small dumplings with yogurt
+# marzipan | Marzipan | Which countries have a famous marzipan tradition? | Shops abroad don't count
+= P("Marzipan")
+L 1=DE ES IT 2=FR PT DK SE 3=NL NO GB MT CY GR FI 4=MX PH SY IR EE ?=HU AT BE CH US IN GT
+w Almonds and sugar are a holiday sweet there too.
+! EE = Tallinn says its town pharmacy sold it in the 1400s.
+! PH = There a kind is made from pili or cashew nuts.
+! MX = There mazapán is made from peanuts.
+! NO = Each person there eats more at Easter and Christmas than almost anyone.
+! SY = Traders took it west from the Middle East.
+d It is made there, but the source says little about it.
+r Countries the source names as having marzipan of their own.
+s Ground almonds and sugar, shaped into pigs, fruit and flowers. Germany and Italy both claim it.
+f People in Denmark, Sweden and Norway eat marzipan pigs at Christmas. | Marzipan | marzipan pigs around Christmas
+p marzipan,confectionery | Marzipan shaped like small fruit
+# nougat | Nougat | Which countries have a traditional nougat? | Shops abroad don't count
+= P("Nougat")
+L 1=FR ES IT 2=IR 3=GR MT IQ TR 4=TW HR ?=DE US GB BR AU CN PT RO FI
+w Honey, nuts and egg white are an old sweet there too.
+! IR = There it is called gaz, and comes from Isfahan.
+! IQ = There it is called mann al-sama, sent from the sky.
+! TW = There it is soft, with milk and peanuts.
+! MT = It is sold at every village feast.
+d It is made there, but the source says little about it.
+r Countries the source names as having a nougat of their own.
+s Montélimar in France, Alicante in Spain and Cremona in Italy all live from it.
+f Cookbooks from Baghdad and Syria had recipes for white nougat hundreds of years before France made it famous. | Nougat | Middle Eastern cookbooks
+p nougat,confectionery | White nougat full of nuts
+# turkish-delight | Turkish delight | Where is Turkish delight a local sweet? | Shops abroad don't count
+= P("Turkish delight")
+L 1=TR 2=GR BG CY 3=RO RS AM BA EG IR 4=IE ?=GB HU CA AU IL PS ZA NZ HR US MK
+w The Ottomans left it behind, and people still make it.
+! GR = The island of Syros is known for it, under the name loukoumi.
+! IE = Dublin's Hadji Bey made it for over 100 years, after Armenians brought it to Cork.
+! CY = It has a protected name for its own kind, from Geroskipou.
+d It is sold there, but the source does not count it as a home.
+r Countries the source names as places that make their own.
+s Only sugar, starch and rose water. The Turkish name, lokum, means comfort of the throat.
+f In The Lion, the Witch and the Wardrobe, Edmund betrays his family for Turkish delight. | Turkish delight | (Narnia|Wardrobe)
+p turkish delight,confectionery | Pink cubes dusted with sugar
+# dulce-de-leche | Milk caramel | Which countries have a milk caramel like dulce de leche? | Shops abroad don't count
+= P("Dulce de leche")
+L 1=AR MX 2=FR CL BR 3=PL PH 4=IN RU PT ?=ES UY CO PE US PY DO CR
+w Sweet milk boiled until it turns brown is loved there too.
+! PL = There it is called kajmak or krówki, little cows.
+! FR = In Normandy it is called confiture de lait.
+! RU = Families boiled whole cans of sweet milk.
+! PH = There it is made with water buffalo milk.
+! IN = A milk sweet called rabri is close to it.
+d It is loved there, but the source does not say much about it.
+r Countries the source names as having a milk caramel of their own.
+s Milk, sugar and a lot of stirring. Argentina, Uruguay and their neighbors all say it is theirs.
+f In Poland it shares its name, kajmak, with a thick cream from Turkey. | Dulce de leche | named after Turkish kaymak
+p caramel,dulce de leche | A spoon of thick brown caramel
+# instant-noodles | Instant noodles | Which countries eat the most instant noodles? | Only the top 14 count
+= TN()
+L 1=CN ID JP 2=IN VN US KR PH TH 3=BR RU NG MY NP
+w People there eat about {b:.1f} billion packs a year.
+r The 14 countries that ate the most packs in the latest year of the source's table.
+s Three minutes in hot water. The world eats over 100 billion packs a year.
+f In 2000, people in Japan voted instant noodles the best Japanese invention of the 20th century. | Instant noodles | best Japanese invention
+p noodle,instant noodles,ramen | A bowl of noodles with steam
+# rice-in-leaves | Rice in a leaf | Where are leaf-wrapped rice dumplings like zongzi a tradition? | Only Asia counts
+= P("Zongzi")
+L 1=CN 2=TW VN JP 3=MY SG ID TH 4=PH KH LA MM ?=KR IN BD
+w Families there tie sticky rice into leaves too.
+! PH = There it is called machang.
+! KH = There it is called nom chang.
+! MM = There it is called hpet htoke.
+d The source does not name it there.
+r Asian countries the source names as having zongzi or a close relative.
+s A legend says people threw rice into a river to keep the fish from eating a drowned poet.
+f The rice dumplings honor the poet Qu Yuan, who drowned himself in a river over 2,000 years ago. | Zongzi | Qu Yuan
+p zongzi,rice,banana leaf | Rice tied up in green leaves
+# congee | Rice porridge | Where is rice porridge a common breakfast or comfort food? | Restaurants abroad don't count
+= P("Congee")
+L 1=CN 2=JP VN KR TH ID 3=IN SG KH LA LK MY MM PH TW 4=PT HU ?=NP BD CV BR MV MN
+w It is what you eat when you are ill, or just up.
+! PT = There a rice soup called canja came home on the ships from India.
+! HU = A sweet kind with cinnamon is loved by children.
+! PH = There it is called lugaw, or arroz caldo with chicken.
+! JP = There it is called okayu.
+d Something like it is eaten there.
+r Countries the source names as having their own rice porridge.
+s A little rice, a lot of water and time. Half the world's grandmothers call it medicine.
+f The word congee comes from kanji, a Tamil word. | Congee | Tamil
+p congee,porridge,rice | A bowl of rice porridge
+# banana-leaf | Banana leaf cooking | Where is food cooked or served in banana leaves? | Restaurants abroad don't count
+= P("Banana leaf")
+L 1=IN TH ID 2=PH MY MX 3=VN LK SG MM NI KH 4=BZ TT HT CR ?=JM EC US LA CN DO VE BR FJ UG
+w The leaf is plate and foil in one.
+! TT = Christmas pastelles are wrapped in them.
+! NI = Big tamales called nacatamales are wrapped in them.
+! HT = Doukounou, a sweet corn pudding, is wrapped in them.
+d They are used there too, but the source says little about it.
+r Countries the source names as places where cooks use banana leaves.
+s The leaves are big, bend well and keep out water. Afterward, the plate goes to the goat.
+f In South India, a festive meal is served on a whole banana leaf. | Banana leaf | South India
+p banana leaf,banana | Food served on a banana leaf
+# east-africa-chapati | Chapati | Where is chapati an everyday bread? | Restaurants abroad don't count
+= P("Chapati")
+L 1=IN PK 2=KE BD 3=UG TZ LK 4=MV OM ?=NP GB SO AF AE BH MM YE MY
+w Indian traders took it there long ago.
+! UG = Rolled around an egg, it is a street snack called a Rolex.
+! KE = It is a treat for guests and holidays.
+! MV = There it is called roshi, and comes with tuna at breakfast.
+d It is eaten there, but the source says little about it.
+r Countries the source names as places where chapati is an everyday bread.
+s Flour, water, and hands. The word comes from slapping the dough flat between the palms.
+f The name comes from a Hindi word for a slap, because of how the dough is made flat. | Chapati | slap
+p chapati,roti,flatbread | Round flatbread on a hot plate
+# rye-bread | Dark rye bread | Where is rye bread the traditional loaf? | Only Europe counts
+= P("Rye bread")
+L 1=DE FI 2=DK SE PL RU 3=EE LV LT NO UA BY 4=IS NL AT CZ ?=IE CH FR GB BE SK
+w Rye grows where winters are too cold for wheat.
+! IS = Some is baked in the ground, by the heat of hot springs.
+! FI = It was voted the national food in 2017.
+! NL = There a dense black loaf comes with pea soup.
+d It is eaten there, but the source says little about it.
+r European countries the source names as rye bread lands.
+s Rye grows in poor, cold soil. Finns dry the loaves and keep them for months.
+f In Iceland, one kind of rye bread is nicknamed thunder bread, because eating too much gives you gas. | Rúgbrauð | thunderbread
+p rye bread,bread,sourdough | A dark loaf of rye bread
+# stuffed-cabbage | Stuffed cabbage | Where are stuffed cabbage rolls a home favorite? | Restaurants abroad don't count
+= P("Cabbage roll")
+L 1=PL HU RO 2=UA RU TR RS 3=BG HR SE FI MD CZ EG BA 4=IT CN JP AM ?=DE VN GR AZ BR US IL SK AT NO EE MK FR
+w Families there roll them for winter and for feasts.
+! SE = The idea came from Turkey with a king. November 30 is the day of the cabbage roll.
+! JP = They came from Europe and are now cooked in soup at home.
+! EG = There they are thin as a finger, with rice and herbs.
+! CN = In the northeast and elsewhere, cabbage is rolled around pork.
+d They are eaten there, but the source says little about it.
+r Countries the source names as having their own cabbage rolls.
+s Meat and rice in a leaf. Every country gives it its own sauce, from tomato to sour cream.
+f The Polish name, gołąbki, means little pigeons. | Gołąbki | pigeon
+p cabbage roll,cabbage | Cabbage rolls in tomato sauce
+# moussaka | Moussaka | Where is moussaka a traditional dish? | Restaurants abroad don't count
+= P("Moussaka")
+L 1=GR 2=TR EG 3=LB RO 4=BG MK SA ?=SY GB IQ RS AL BA NO CY PS
+w It has its own version there.
+! TR = There it is a pan of fried eggplant without the white top.
+! EG = There it is often made without any meat at all.
+! LB = There it is a cold dish with chickpeas.
+d It is eaten there, but the source says little about it.
+r Countries the source names as having their own moussaka.
+s The creamy white top that everyone knows is only about 100 years old.
+f The Greek chef Nikolaos Tselementes added the creamy top in the 1920s. | Moussaka | Tselementes
+p moussaka,casserole,lasagne | A slice of moussaka
+# burek | Börek | Where is börek or burek a favorite pastry? | Restaurants abroad don't count
+= P("Börek")
+L 1=TR 2=BA GR RS BG 3=AL MK SI XK HR IL AM RO 4=DZ TN LY ?=MD ME SA HU RU SY CY DE IR UZ
+w The Ottomans left it there, and every bakery sells it.
+! SI = It arrived with people from the south of old Yugoslavia, and is now the night owl's snack.
+! DZ = There it is a thin crisp roll called bourek, eaten in Ramadan.
+! LY = There it is called brik.
+! TN = There it is a thin pastry with a runny egg inside, called brik.
+! IL = Jews from Turkey and the Balkans brought it.
+d It is eaten there, but the source says little about it.
+r Countries the source names as homes of börek.
+s In Bosnia, only the one with meat may be called burek. With cheese, it needs another name.
+f The Turkish word börek was already written down in a heroic tale from the 1100s. | Börek | 12th-century Turkish epic
+p börek,pastry,strudel | A coil of flaky pastry
+# rakia | Fruit brandy of the Balkans | Where is rakia, a strong fruit brandy, the drink of the house? | Only the Balkans count
+= P("Rakia")
+L 1=RS BG 2=HR BA 3=MK ME AL 4=XK GR ?=TR RO SI
+w Families there make their own, mostly from plums or grapes.
+! GR = There tsipouro and tsikoudia are close relatives.
+d Something close to it is drunk there.
+r Balkan countries the source names as homes of rakia.
+s You toast with it, wash wounds with it and offer it to guests at breakfast.
+f In 2022, UNESCO added Serbia's plum brandy, šljivovica, to its list of living traditions. | Slivovitz | Inscription 2022
+p plum,liqueur,distilled beverage | Ripe plums on a branch
+# tostones | Fried plantains | Where are flat, twice-fried plantains a side dish? | Only Latin America counts
+= P("Tostones")
+L 1=CU DO 2=CO VE PA 3=CR EC NI HN 4=HT PE ?=MX GT US BR SV JM
+w They come with almost every meal there.
+! HT = There they are called bannann peze.
+! HN = There they are called tajadas or tostones, by region.
+d They are eaten there by some.
+r Countries the source names as places where they are common.
+s Slice, fry, smash flat, fry again. Half the region calls them patacones.
+f Haitians call them bannann peze, which means pressed bananas. | Tostones | peze
+p plantain,banana,fried food | Flat golden slices of plantain
+# rice-and-beans | Rice and beans | Which countries call rice and beans their own dish? | Only the Americas count
+= P("Rice and beans")
+L 1=BR CU 2=MX CR NI US 3=DO HT CO GT 4=SR JM PE HN ?=VE EC CL SV PA BZ
+w It is on the table almost every day there.
+! NI = There it is called gallo pinto. So it is in Costa Rica, and they argue about it.
+! CR = There it is called gallo pinto. So it is in Nicaragua, and they argue about it.
+! US = In Louisiana, red beans and rice were the meal for wash day, Monday.
+! PE = There leftovers become a crisp cake called tacu tacu.
+! CU = There it is called Moors and Christians.
+d It is eaten there, but the source says little about it.
+r Countries in the Americas the source names as having their own rice and beans.
+s Beans give what rice lacks, and rice gives what beans lack. Together they feed a continent.
+f Cuba's version is called Moros y Cristianos, Moors and Christians: black beans and white rice. | Rice and beans | Moros
+p bean,black beans,rice | Rice and black beans on a plate
+# kava | Kava | Where do people drink kava, a root that numbs the tongue? | Only the Pacific counts
+= P("Kava")
+L 1=FJ TO 2=VU WS 3=FM 4=SB PG ?=NZ AU KI TV US
+w Its islands have an old kava tradition too.
+! VU = It has more kinds of kava than any other land, and may be where it was first grown.
+! FM = On Pohnpei it is called sakau, and is pounded on big stones.
+d People there drink it now, but it is no old tradition.
+r Pacific countries the source names as old homes of kava.
+s Kava calms you but does not make you drunk. Chiefs seal deals with it.
+f In Vanuatu, the place where people meet to drink kava is called a nakamal. | Nakamal | drinking of kava
+p kava,coconut,bowl | A wooden bowl of muddy drink
+# betel | Betel nut | Where do people chew betel nut, which turns the mouth red? | Recent migrants don't count
+= P("Betel nut chewing;Areca nut")
+L 1=IN MM TW 2=PG VN BD 3=TH ID LK PH KH PK LA 4=PW FM BT SB MY ?=CN MV NP KM MG AE GB
+w The red smile is an old tradition there.
+! PW = On Palau, most grown-ups chew it.
+! TW = Young women sell it from bright glass booths by the road.
+! BT = There guests are greeted with it.
+! VN = Betel and areca are still wedding gifts.
+d It is chewed there by some, or the source says little.
+r Countries the source names as places with an old habit of chewing betel.
+s It gives a warm buzz and red spit. It also causes cancer, so many cities try to stop it.
+f Old skeletons in the Philippines show that people chewed betel over 4,000 years ago. | Betel nut chewing | (Duyong|4,?[0-9]00|2680)
+p areca nut,betel,palm | Green areca nuts on a palm
+# earth-oven | Earth ovens | Where are whole feasts cooked in a pit in the ground? | Backyard barbecues don't count
+= P("Earth oven")
+L 1=NZ MX WS 2=FJ TO PE CL 3=PG US MA 4=TR GR IE BO SB ?=AU FM TW CN GB MG
+k NZ=Māori; US=Hawaiian
+w Hot stones or coals in a hole do the cooking there.
+! NZ = There it is called a hangi.
+! CL = On the island of Chiloé it is called curanto, with shellfish and potatoes.
+! IE = Bronze Age people left thousands of cooking pits behind.
+! PE = There it is called pachamanca, earth pot.
+! US = Hawaii's kalua pig is cooked this way, and so is a New England clambake.
+d It was done there too, but the source says little.
+r Countries the source names as having a tradition of cooking in an earth oven.
+s Dig, heat stones, add food and leaves, cover and wait. It is one of the oldest ways to cook.
+f The Māori hangi and the Hawaiian imu are both earth ovens. | Earth oven | imu
+p barbecue,fire,bonfire | Hot stones and fire in a pit
+# kvass | Kvass | Where is kvass, a drink made from old bread, a tradition? | Shops abroad don't count
+= P("Kvass")
+L 1=RU UA 2=PL LV LT 3=BY EE MD 4=CN ?=FI GE KZ AM RS HU SE UZ US RO
+w It was the cheap drink of every farm there.
+! CN = Russians who built the railway to Harbin brought it. It is still sold there.
+! LV = It sold so well that Coca-Cola bought a local brand.
+d It is drunk there, but the source says little about it.
+r Countries the source names as places with their own kvass tradition.
+s Stale rye bread, water and yeast. In summer it was sold from yellow tanks on wheels.
+f Kvass was first written about in an old chronicle, in the story of Prince Vladimir's baptism in 988. | Kvass | baptism in 988
+p kvass,rye bread,beer | A glass of brown foamy drink
+# cider | Cider | Which countries have an old tradition of apple cider? | Only alcoholic cider counts
+= P("Cider")
+L 1=GB FR 2=IE ES DE 3=US SE AT PL ZA 4=LU CH JP ?=IT AU CA NZ FI BE AR DK NO NL IN BR CL PT
+w Apple orchards there have been pressed for generations.
+! ES = In Asturias, waiters pour it from over their heads.
+! DE = In Frankfurt it is called Apfelwein, and has its own blue and gray jug.
+! US = Early settlers drank more of it than water.
+! ZA = It is one of the largest makers in the world.
+d It is made there, but the source says little of any tradition.
+r Countries the source names as having a cider tradition or a large cider industry.
+s The best cider apples are often so bitter you could not eat them. Britain has thousands of kinds of apple.
+f Nobody drinks more cider per person than the people of Britain and Ireland. | Cider | highest per capita
+p cider,apple | Red apples in a wooden crate
+# ice-wine | Ice wine | Which countries make wine from frozen grapes? | Only makers count
+= P("Ice wine")
+L 1=CA DE 2=AT 3=LU FR US CN HU 4=CZ SI HR LT RO SK ?=JP DK GB SE IT PL MD GE ES CH IL
+w It has winters that are cold enough in some years.
+! CN = Its cold northeast now makes some of the most.
+! CA = It makes more than anyone else.
+! LT = Few would guess it has vineyards at all.
+d A little is made there, or the source says little.
+r Countries the source names as makers of ice wine.
+s Pickers wait for a night at eight below zero, then hurry before the sun is up. Only drops come out.
+f The Roman writer Pliny said that some grapes were not picked until after the first frost. | Ice wine | Pliny
+p grape,vineyard | Grapes on the vine in the cold
+# salty-liquorice | Salty licorice | Where do people love salty licorice? | Only Europe counts
+= P("Salty liquorice")
+L 1=FI SE NL 2=DK NO 3=DE ?=IS EE LV BE
+w It is loved along the coast in the north.
+d It is eaten there, but the source does not name it.
+r Countries the source names as fans of salty licorice.
+s It is black, sharp and burns a little. Most visitors spit it out.
+f The salt is not table salt. It is ammonium chloride, once used as cough medicine. | Salty liquorice | cough
+p liquorice,candy | Black licorice sweets
+# herring | Pickled herring | Where is pickled or salted herring a tradition? | Only Europe counts
+= P("Pickled herring;Soused herring")
+L 1=NL SE 2=DE DK NO 3=PL FI RU 4=UA LT ?=GB IE FR IS EE LV CZ BE
+w A plate of herring is on every feast table there.
+! NL = There you hold it by the tail and let it slide in.
+! PL = It is eaten on Christmas Eve, one of twelve dishes.
+! UA = There it hides in a salad under beets.
+d It is eaten there, but the source says little about it.
+r European countries the source names as herring lands.
+s One little fish made the Dutch rich. Amsterdam, they say, is built on herring bones.
+f The Dutch eat new herring young, before it breeds, because it is fattest then. | Soused herring | richer in oils
+p herring,sardine,fish | Silver herring on ice
+# mulled-wine | Hot spiced wine | Which countries have their own name for hot spiced wine? | Only local names count
+= P("Mulled wine")
+L 1=DE GB SE 2=FR DK 3=NO FI PL HU CH IT 4=CL MD BG MK RO ?=AT RU EE NL BE CZ HR SK RS LV LT PT UA TR BR US
+w It has its own name there.
+! CL = There it is called candola, or navegado, and has oranges in it.
+! FR = There it is called vin chaud, and is drunk after skiing.
+d It is drunk there, but the source says little about it.
+r Countries the source names as having hot spiced wine of their own.
+s The Romans took it along as they marched north. Now it smells of Christmas markets.
+f The Romans drank hot spiced wine in the second century. | Mulled wine | (Roman|2nd century)
+p mulled wine,wine,cinnamon | Hot red wine with orange and cinnamon
+# cassava-bread | Cassava flatbread | Where is flat bread made from cassava a tradition? | Only the Americas count
+= P("Cassava-based dishes;Casabe")
+L 1=VE CU 2=DO HT BR 3=HN JM GY SR CO 4=DM BZ PY ?=PA EC US TT GT NI PE BO CR
+w The first people of the region made it, and it never went away.
+! HN = The Garifuna people call it ereba, and make it together.
+! JM = There it is called bammy, and comes with fried fish.
+! PY = There cassava starch goes into cheese breads.
+d Cassava is eaten there, but the source says little about bread.
+r Countries in the Americas the source names as having breads made of cassava.
+s Raw cassava is poison. The Taíno grated it and pressed out the juice, and the bread kept for months.
+f UNESCO lists cassava bread as a tradition shared by Cuba, the Dominican Republic, Haiti, Honduras and Venezuela. | Casabe | UNESCO|Intangible
+p cassava,flatbread | Long brown cassava roots
+# hot-pot | Hot pot | Where do people cook together in a hot pot at the table? | Only East Asia counts
+= P("Hot pot")
+L 1=CN 2=JP TW KR 3=TH VN KH 4=LA PH MY ?=MN SG ID MM KP
+w Everyone cooks in one pot there too.
+! TH = There it is called suki, after a Japanese dish.
+! JP = There it is called shabu-shabu, for the sound of meat in the pot.
+! LA = There it is a pot and a grill in one.
+d It is eaten there, but the source does not say much.
+r Countries in East and Southeast Asia the source names as having their own hot pot.
+s A bubbling soup in the middle, raw food around it. Nobody has to cook, and everybody does.
+f In the 1700s, China's Qianlong Emperor liked hot pot so much that he ate it for almost every meal. | Hot pot | Qianlong Emperor was very fond
+p hot pot,soup | A steaming pot in the middle of a table
+# birds-nest | Bird's nest soup | Which countries gather swift nests for bird's nest soup? | Only suppliers count
+= P("Edible bird's nest")
+L 1=ID MY 2=TH VN 3=PH 4=MM KH ?=CN SG TW IN LK
+w Swifts build in caves or empty houses there.
+d The soup is eaten there, but the source does not name it as a supplier.
+r Countries the source names as places where the nests come from.
+s The nests are made of nothing but bird spit. The best ones cost more than silver.
+f People build whole concrete houses just for the birds, and collect the nests inside. | Edible bird's nest | reinforced concrete
+p swallow,bird nest,bird | A small nest under a roof
+# peanut-stew | Peanut stew | Where is stew with a peanut sauce a tradition? | Only West Africa counts
+= P("Maafe")
+L 1=SN GH 2=ML NG GM 3=CI 4=MR NE GW CM ?=GN BF BJ TG SL LR
+w A thick peanut sauce goes over the rice there too.
+! ML = The Mandinka people of Mali may have made it first.
+d It is eaten there, but the source does not name it.
+r Countries the source names as homes of maafe or peanut stew.
+s Peanuts came from South America with the Portuguese. West Africa took to them at once.
+f In Mali it has another name, tigadèguèna, and comes with a soft millet porridge. | Maafe | served with Malian fufu
+p peanut,groundnut,stew | A pile of peanuts in shells
+# mint-tea | Sweet mint tea | Where is green tea with mint the drink of welcome? | Only North Africa counts
+= P("Maghrebi mint tea")
+L 1=MA 2=DZ TN 3=LY MR 4=ML NE ?=EG SN SD
+w Tuareg and other desert people drink it too.
+! MR = There three rounds are poured, each one sweeter.
+d It is drunk there, but the source does not count it as home.
+r Countries the source names as homes of this tea.
+s The tea is poured from high up, to make foam. To refuse a glass is rude.
+f A saying goes: the first glass is as bitter as life, the second as strong as love, the third as soothing as death. | Maghrebi mint tea | bitter as life
+p mint,tea,teapot | A silver teapot and glasses of mint tea
+# flan | Caramel custard | Where is flan, a caramel custard, a classic dessert? | Restaurants abroad don't count
+= P("Crème caramel")
+L 1=FR ES MX 2=PT CU AR JP 3=VN PH CL VE BR UY PE DO 4=KH IN BD MY HR ?=TH TW LA CR US GB CO
+w It has its own version there.
+! VN = The French brought it. There it comes with black coffee and ice.
+! PH = There it is called leche flan, and is on the table at every party.
+! BR = There it is made with sweet canned milk, and is called pudim.
+! KH = The French brought it.
+! HR = There it is called rožata, and comes from Dubrovnik.
+d It is eaten there, but the source says little about it.
+r Countries the source names as having a version of their own.
+s Baked upside down, and served with its own sauce. The French and Spanish empires took it everywhere.
+f In Japan it is called purin, from the English word pudding, and is sold in convenience stores. | Crème caramel | purin
+p caramel,custard,pudding | A flan with caramel running down
+# kebab | Kebabs | Which countries have a famous kebab of their own? | Kebab shops abroad don't count
+= P("Kebab")
+L 1=TR IR 2=GR IN AF PK 3=AZ AM BD EG IQ CN ID 4=NG ZA RO BG GH ?=GB DE ES IT US FR IL MY VE FI TH LB SY
+w Meat on fire has its own name there.
+! NG = There it is called suya, dusted with peanut and chili.
+! CN = Uyghur grills with cumin are on every city corner.
+! ZA = There it is called sosatie, and is marinated in curry.
+! ID = Satay is a kind of kebab too.
+d Kebabs are sold there, but the source does not give it one of its own.
+r Countries the source names as having a kebab tradition of their own.
+s Meat on a stick over fire is so simple that nearly everyone thought of it. Turkey spread the word around the world.
+f In Homer's Odyssey, strips of meat are cooked on skewers over a fire. | Kebab | Odyssey
+p kebab,skewer,shashlik | Meat on long skewers
+# rice-pudding | Rice pudding | Where is rice pudding a traditional dessert? | Restaurants abroad don't count
+= P("Rice pudding")
+L 1=IN GB ES 2=SE NO DK TR 3=FI IS PT EG LK MX PH 4=FR AR PE ID LB ?=AF CN DE NL IT GR IR US TH VN MY IE CO CL CU DO PL MA
+w Sweet rice with milk is a family dessert there too.
+! DK = On Christmas Eve, whoever finds the whole almond wins a present.
+! NO = On Christmas Eve, whoever finds the whole almond wins a present.
+! PH = There it is made with chocolate for breakfast, and called champorado.
+! ID = There black sticky rice makes it purple.
+! TR = There it is called sütlaç, and is browned on top.
+d It is eaten there, but the source says little about it.
+r Countries the source names as having a rice pudding of their own.
+s Rice, milk and sugar, from Lima to Delhi. The Nordic lands leave some out for the barn elf.
+f In Nordic Christmas rice, one whole almond is hidden. Whoever finds it gets a prize. | Rice pudding | almond
+p rice pudding,pudding | Rice pudding with cinnamon
+# seaweed | Eating seaweed | Where is seaweed a traditional food? | Sushi bars abroad don't count
+= P("Edible seaweed;Durvillaea antarctica")
+L 1=JP KR 2=CN IE PH 3=ID GB IS KP 4=CL FR ?=NZ AU NO VN TW MY SG LK ES CA FM
+w People on that coast have long picked it to eat.
+! IE = There dulse and carrageen moss are old snacks.
+! GB = In Wales, laver is cooked for hours and eaten at breakfast.
+! IS = There dried dulse is called söl, and comes with butter.
+! CL = There bull kelp is sold as cochayuyo.
+d It is eaten there, but the source says little about it.
+r Countries the source names as places where people have long eaten seaweed.
+s You eat it more often than you think. Ice cream and toothpaste hold together with seaweed.
+f Feeding one kind of red seaweed to cows cuts the methane they burp. | Edible seaweed | methane emissions
+p seaweed,nori,sushi | Green seaweed on a beach
+# chopsticks | Chopsticks | Where are chopsticks an everyday tool? | Restaurants abroad don't count
+= P("Chopsticks")
+L 1=CN JP KR 2=VN TW KP 3=SG MY TH 4=MN KH LA MM NP ?=ID BN
+w People use them for noodles, and for some other dishes.
+! TH = Only noodles are eaten with them. For the rest, it is a spoon and a fork.
+! MN = In the past, men carried a pair together with a knife on the belt.
+! KR = There they are made of metal.
+! NP = People in the mountains and Tibetans use them.
+d They are used there by some, mostly people with Chinese roots.
+r Countries the source names as places where chopsticks are in use.
+s They were first for cooking, not for eating. China used them over 3,000 years ago.
+f The oldest known bronze pair was found in the ruins of Yin, China's capital over 3,000 years ago. | Chopsticks | (Yin|Anyang)
+p chopsticks | A pair of chopsticks over a bowl
+# floating-markets | Floating markets | Where do people shop at markets on boats? | Only floating markets count
+= P("Floating market")
+L 1=TH 2=VN ID 3=IN BD 4=LK MM ?=CN KH BN LA
+w Farmers there sell from their boats too.
+! IN = On Dal Lake in Kashmir, vegetables are sold from boats at sunrise.
+! BD = Boats piled with guavas meet in the southern canals.
+d The source does not name one there.
+r Countries the source names as having a floating market.
+s In the old days, rivers were the only roads. The market simply stayed on the water.
+f When Bangkok got roads and railways, many of its floating markets closed or moved onto land. | Floating market | forced to
+p floating market,boat,canoe | Wooden boats loaded with fruit
+# dry-lands | Alcohol bans | Which countries ban alcohol, for most people or for everyone? | Only national bans count
+= P("Prohibition;List of countries with alcohol prohibition")
+L 1=SA IR AF 2=KW LY PK 3=YE BD MV SO SD ?=BN IQ DJ KM IN QA AE EG MR MY OM NG
+w The law bans it, at least for its own people.
+! MV = Resort islands may serve it, but the rest of the country may not.
+! PK = Muslims may not buy it, but one old brewery still works.
+d Only some places or some people are under the ban.
+r Countries the source names as banning the sale or drinking of alcohol, at least for most people.
+s Finland, Norway, Iceland and the United States all tried it once too. None kept it.
+f The United States banned alcohol from 1920 to 1933. | Prohibition | 1933
+p glass,bottle | An empty glass upside down
+# samovars | Samovars | Where is tea made with a samovar a tradition? | Museums don't count
+= P("Samovar")
+L 1=RU 2=IR TR 3=AZ ?=UA KZ GE AF IN LV UZ TJ
+w Tea there comes from a samovar too.
+! AZ = A samovar 3,600 years old, made of clay, is said to have been found there.
+d They were used there too, but the source says little.
+r Countries the source names as homes of the samovar.
+s The big metal pot boils the water, and a small teapot on top holds strong tea. It hums as it heats.
+f Tula made so many samovars that Russians say it is pointless to travel to Tula with your own. | Samovar | travel to Tula
+p samovar,teapot | A shiny metal samovar
+# clay-oven | Tandoor | Where is bread baked on the wall of a clay tandoor? | Restaurants abroad don't count
+= P("Tandoor;Naan")
+L 1=IN PK 2=IR AF 3=AM AZ GE TM 4=YE ?=UZ TJ TR IQ KG CN BD IL SY
+w Bakers there slap the dough on the hot wall too.
+! GE = There it is called a tone, and makes long pointed loaves.
+! AM = There it is called a tonir.
+! TM = It is treated as holy, and a new home needs one.
+d It is used there, but the source says little about it.
+r Countries the source names as homes of the tandoor.
+s Fire at the bottom, bread on the wall. It can reach 480 degrees, so a loaf takes about a minute.
+f The word tandoor goes back to Akkadian, a language of ancient Iraq. Its parts mean mud and fire. | Tandoor | Akkadian
+p tandoor,oven,bread | Bread on the wall of a clay oven
+# hummus | Hummus | Which countries say hummus is their own? | Restaurants abroad don't count
+= P("Hummus")
+L 1=LB IL 2=EG SY 3=PS TR 4=CY IQ ?=GR JO US GB CA
+w It is on the table there every day.
+! EG = The oldest known recipes come from Cairo cookbooks.
+! CY = There it has its own name, humoi.
+d It is loved there, but the source says little of it.
+r Countries the source names as places where hummus is a local food.
+s Chickpeas, sesame, lemon and garlic. Lebanon and Israel have fought over it with bigger and bigger record plates.
+f The word simply means chickpeas in Arabic. | Hummus | chickpeas
+p hummus,chickpea | A plate of hummus with oil
+# beer | Beer drinkers | Who drinks the most beer per person? | Only the top 14 count
+= T("~beer consumption per capita",0,1,14)
+L 1=DE CZ 2=IE AT PL NL ES 3=RO BG SI HR EE LV 4=NA
+w Each person drinks {v:.0f} liters a year.
+r The 14 countries that drink the most beer per person, in the source's latest table.
+s Namibia was once a German colony, and its beer still follows the German rules of 1516.
+f Pilsner beer is named after the Czech city of Plzeň. | Pilsner | Plzeň
+p Beer | A glass of beer with foam
+# milk-drinkers | Milk drinkers | Who uses the most milk per person, with cheese and yogurt? | Only the top 14 count
+= T("~milk consumption per capita",0,3,14)
+L 1=NL CH 2=FI SE DK NO DE IE AT 3=EE LT 4=AL ME KZ
+w Each person uses {v:.0f} kilograms a year.
+r The 14 countries that use the most milk per person, with cheese and yogurt counted, in the source's latest table.
+s In Kazakhstan, people also drink horse milk, a little sour and fizzy.
+f Kumis is a fizzy drink made from horse milk in Central Asia. | Kumis | mare
+p Milk;Yogurt | A bottle of milk
+# tea-drinkers | Tea drinkers | Who drinks the most tea per person? | Only the top 14 count
+= T("~tea consumption per capita",0,2,14)
+L 1=GB TR 2=IE IR MA RU PK JP 3=EG SA AZ PL 4=CL NZ
+w Each person uses {v:.1f} kilograms of tea leaves a year.
+r The 14 countries that use the most tea per person, in the source's latest table.
+s The Irish drink more tea than the British. Chileans have a tea-time meal called once.
+f In Turkey, tea is served in small glasses shaped like a tulip. | Turkish tea | glass
+p Turkish tea;Teapot | Tea in a small curved glass
+# meat-eaters | Meat eaters | Who eats the most meat per person? | Only the top 14 count
+= T("~meat consumption",0,4,14)
+L 1=US AR 2=AU NZ ES PT CA 3=IL IS PL MN 4=WS VC LC
+w There is {v:.0f} kilograms for each person a year.
+r The 14 countries with the most meat per person, in the source's latest table.
+s Samoans buy much of theirs from New Zealand, in tins and frozen boxes.
+f An Argentine asado is slow barbecue. It usually takes about two hours to cook. | Asado | around two hours
+p Asado;Barbecue | Meat on an open fire
+# less-meat | Least meat | Who eats the least meat per person? | Only the bottom 14 count
+= T("~meat consumption",0,4,14,rev=True)
+L 1=IN 2=BD ET LK NG 3=RW ID UG MZ 4=GM SL SB CM BF
+w There is only {v:.0f} kilograms for each person a year.
+r The 14 countries with the least meat per person, in the source's latest table.
+s In India, over a quarter of people eat no meat at all. Ethiopians skip it on about 200 fasting days a year.
+f Food sold in India must carry a mark: green for vegetarian, and another for food with meat. | Vegetarian and non-vegetarian marks | green
+p Dal;Thali | A plate of rice, lentils and vegetables
+# fish-eaters | Fish eaters | Who eats the most fish per person? | Only the top 14 count
+= T("~seafood consumption",0,2,14)
+L 1=JP IS 2=NO PT KR MV 3=MY KI SC 4=KH MM AG FM NR
+w There is {v:.0f} kilograms for each person a year.
+r The 14 countries with the most fish and seafood per person, in the source's latest table.
+s Portugal loves dried cod most of all, a fish that does not live in its own waters.
+f The Portuguese are said to have a cod recipe for every day of the year, and more. | Bacalhau | (1,?000|365|1001)
+p Bacalhau;Fish market | Fish on ice at a market
+# michelin | Three-star kitchens | Where are the restaurants with three Michelin stars? | One or two stars don't count
+= C("^Michelin 3-star restaurants",0)
+L 1=FR JP 2=IT ES US DE GB CN CH BE 3=DK SG TW AT NL SE KR 4=SI NO BR TH AE
+w It has at least one restaurant with three stars.
+r Countries with a restaurant that holds three Michelin stars, in the source's latest list.
+s A tire company gives the stars. It wanted people to drive farther for dinner.
+f The Michelin tire company printed its first guide in 1900, when France had fewer than 3,000 cars. | Michelin Guide | 1900
+p Haute cuisine;Michelin Guide | A tiny dish on a big plate
+# most-mcdonalds | Most McDonald's | Where are there the most McDonald's? | Only the top 14 count
+= T("^countries with McDonald's restaurants",0,4,14)
+L 1=US CN 2=JP FR DE CA AU BR 3=IN ES 4=PH IT PL SA
+w It has about {v:,.0f} of them.
+r The 14 countries with the most McDonald's restaurants, in the source's latest table.
+s France loves them, for a country so proud of its food. Some sell beer and macarons.
+f In India, McDonald's sells no beef. It makes a burger from spiced potato instead. | McDonald's | India
+p French fries;Fast food | A box of fries
+# no-mcdonalds | No McDonald's | Which countries had McDonald's and lost it? | Short closures don't count
+= M("^countries with McDonald's restaurants",1)
+L 1=RU 2=IS 3=BB BO JM 4=ME KZ BY MK SM LK BA
+w It once had McDonald's, and now has none.
+r Countries where McDonald's opened and later closed, in the source's latest list.
+s Iceland's last burger was sold in 2009. Someone kept it, and it hardly changed.
+f McDonald's left Iceland in 2009, when the crash made meat and cheese from abroad too dear. | List of countries with McDonald's restaurants | Iceland
+p Hamburger;French fries | A burger and fries
+# most-food | Most food | Where is there the most food energy per person? | Only the top 14 count
+= T("~food energy intake",0,2,14)
+L 1=US 2=IE BE DE IT CA FR AT TR 3=RO PL 4=IS ME IL
+w Shops and farms supply about {v:,.0f} kilojoules a person each day.
+r The 14 countries with the most food energy per person, in the source's latest table. Wasted food is counted too.
+s This counts what is sold, not what is eaten. About a third may be thrown away.
+f About a third of all food in the world is lost or thrown away. | Food loss and waste | third
+p Food loss and waste;Supermarket | Shelves full of food

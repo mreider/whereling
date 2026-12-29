@@ -1,0 +1,135 @@
+{
+  "id": "car-export",
+  "specimen": "car",
+  "wing": "made",
+  "name": "Cars for sale",
+  "question": "Who earns the most from selling vehicles abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling vehicles, in the source's latest table.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It is one of the 12 biggest sellers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "It is one of the 12 biggest sellers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "It is one of the 12 biggest sellers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SK",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Slovakia, just next door, makes more cars for each person than any other country.",
+  "fact": {
+    "text": "Škoda began as a bicycle maker, Laurin & Klement, in 1895.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by vehicle exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_vehicle_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Škoda Auto",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Auto",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "car-export",
+    "alt": "A yellow toy car",
+    "credit": "Jeff, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jeffedoe/4038942611"
+  },
+  "review": "draft"
+}

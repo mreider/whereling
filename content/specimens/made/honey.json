@@ -1,0 +1,84 @@
+{
+  "id": "honey",
+  "specimen": "honey",
+  "wing": "made",
+  "name": "Honey",
+  "question": "Who makes the most honey?",
+  "tag": "Only the top 6 count",
+  "rule": "The 6 countries that make the most honey, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It is one of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 4,
+      "why": "It is one of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Ethiopians hang long hives high in trees, and brew a honey wine called tej.",
+  "fact": {
+    "text": "Bees tell each other where flowers are with a dance.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Honey",
+      "url": "https://en.wikipedia.org/wiki/Honey",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Waggle dance",
+      "url": "https://en.wikipedia.org/wiki/Waggle_dance",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "honey",
+    "alt": "Bees on a honeycomb",
+    "credit": "Bradley Gordon, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/icanchangethisright/19089879773"
+  },
+  "review": "draft"
+}

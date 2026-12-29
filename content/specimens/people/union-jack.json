@@ -1,0 +1,78 @@
+{
+  "id": "union-jack",
+  "specimen": "union-jack",
+  "wing": "people",
+  "name": "A flag in the corner",
+  "question": "Whose flag shows the British flag in the corner?",
+  "tag": "Only whole countries count",
+  "rule": "Countries, apart from Britain, whose national flag shows the British flag.",
+  "countries": [
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 3,
+      "why": "The British flag is in the corner.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 4,
+      "why": "The British flag is in the corner.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "It is the whole flag, not just the corner.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Canada had it too until 1965. Hawaii still does, though it was never British.",
+  "fact": {
+    "text": "Canada took its maple leaf flag on 15 February 1965.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Union Jack",
+      "url": "https://en.wikipedia.org/wiki/Union_Jack",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Flag of Canada",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Canada",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "union-jack",
+    "alt": "A flag with a cross in one corner",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

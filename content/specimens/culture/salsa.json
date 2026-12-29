@@ -1,0 +1,149 @@
+{
+  "id": "salsa",
+  "specimen": "salsa",
+  "wing": "culture",
+  "name": "Salsa",
+  "question": "Where is salsa music and dance a local tradition?",
+  "tag": "Only the Americas count",
+  "rule": "Countries in the Americas the source names as having their own salsa scene.",
+  "countries": [
+    {
+      "code": "CU",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "why": "Cubans and Puerto Ricans in New York gave it its name.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "why": "Cali calls itself the world capital of salsa, and dances it very fast.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "It has its own bands and its own way to dance it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "It has its own bands and its own way to dance it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It has its own bands and its own way to dance it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 3,
+      "why": "It has its own bands and its own way to dance it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ES",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The name means sauce. The rhythm came from Cuba, and the name from New York.",
+  "fact": {
+    "text": "The word salsa simply means sauce in Spanish.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Salsa (dance)",
+      "url": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Salsa music",
+      "url": "https://en.wikipedia.org/wiki/Salsa_music",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Salsa (sauce)",
+      "url": "https://en.wikipedia.org/wiki/Salsa_(sauce)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "salsa",
+    "alt": "Two people dancing salsa",
+    "credit": "Alan Kotok, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/runneralan/2078068113"
+  },
+  "review": "draft"
+}

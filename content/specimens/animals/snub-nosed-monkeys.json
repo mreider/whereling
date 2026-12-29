@@ -1,0 +1,67 @@
+{
+  "id": "snub-nosed-monkeys",
+  "specimen": "snub-nosed-monkeys",
+  "wing": "animals",
+  "name": "Snub-nosed monkeys",
+  "scientific": "Rhinopithecus",
+  "question": "Where do snub-nosed monkeys live wild?",
+  "tag": "Zoos don't count",
+  "rule": "Any kind of snub-nosed monkey, living wild today.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "One kind lives in the forests of the north.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "One kind lives in the mountains of the north.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Some live in mountain forests with long, snowy winters. When food runs low, the big groups split up.",
+  "fact": {
+    "text": "They are named for the short stump of a nose on their round faces.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Snub-nosed monkey",
+      "url": "https://en.wikipedia.org/wiki/Snub-nosed_monkey",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "snub-nosed-monkeys",
+    "alt": "An orange monkey with a pale blue face",
+    "credit": "steve b",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/519130809"
+  },
+  "review": "draft"
+}

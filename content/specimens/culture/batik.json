@@ -1,0 +1,155 @@
+{
+  "id": "batik",
+  "specimen": "batik",
+  "wing": "culture",
+  "name": "Batik",
+  "question": "Where is batik, cloth patterned with wax, an old craft?",
+  "tag": "Factory prints don't count",
+  "rule": "Countries the source names as homes of batik.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "The Dutch brought it from Java.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "The Miao people of Guizhou have done it for centuries, in blue and white.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SG",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "It is made or worn there, but the source says little of an old craft.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Where the wax goes, the dye cannot. Dye, melt, wax again, and one cloth takes months.",
+  "fact": {
+    "text": "October 2 is National Batik Day in Indonesia, and people wear it that day.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Batik",
+      "url": "https://en.wikipedia.org/wiki/Batik",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Batik Day",
+      "url": "https://en.wikipedia.org/wiki/Batik_Day",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "batik",
+    "alt": "Hands at work on red patterned cloth",
+    "credit": "Department of Foreign Affairs and Trade, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dfataustralianaid/10694536703"
+  },
+  "review": "draft"
+}

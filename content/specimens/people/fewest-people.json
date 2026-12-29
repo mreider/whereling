@@ -1,0 +1,161 @@
+{
+  "id": "fewest-people",
+  "specimen": "fewest-people",
+  "wing": "people",
+  "name": "Fewest people",
+  "question": "Which countries have the fewest people?",
+  "tag": "Only the bottom 16 count",
+  "rule": "The 16 countries with the fewest people, in the source's latest table.",
+  "countries": [
+    {
+      "code": "VA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "Only about 16,733 people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 3,
+      "why": "Only about 42,418 people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KN",
+      "level": 3,
+      "why": "Only about 51,320 people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "Only about 75,817 people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "Only about 100,179 people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 4,
+      "why": "Only about 65,375 people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 4,
+      "why": "Only about 106,365 people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 4,
+      "why": "Only about 109,021 people live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 4,
+      "why": "Only about 109,296 people live there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Everyone in Tuvalu could sit in one small sports stadium.",
+  "fact": {
+    "text": "Vatican City covers less than half a square kilometer. It is the smallest country of all.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries and dependencies by population",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Vatican City",
+      "url": "https://en.wikipedia.org/wiki/Vatican_City",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fewest-people",
+    "alt": "Thin islands in a turquoise sea",
+    "credit": "Sarah_Ackerman, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sackerman519/5087028300"
+  },
+  "review": "draft"
+}

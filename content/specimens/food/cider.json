@@ -1,0 +1,234 @@
+{
+  "id": "cider",
+  "specimen": "apples",
+  "wing": "food",
+  "name": "Cider",
+  "question": "Which countries have an old tradition of apple cider?",
+  "tag": "Only alcoholic cider counts",
+  "rule": "Countries the source names as having a cider tradition or a large cider industry.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "why": "In Asturias, waiters pour it from over their heads.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "why": "In Frankfurt it is called Apfelwein, and has its own blue and gray jug.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "Early settlers drank more of it than water.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "Apple orchards there have been pressed for generations.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "Apple orchards there have been pressed for generations.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Apple orchards there have been pressed for generations.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It is one of the largest makers in the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 4,
+      "why": "Apple orchards there have been pressed for generations.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 4,
+      "why": "Apple orchards there have been pressed for generations.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "Apple orchards there have been pressed for generations.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IT",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It is made there, but the source says little of any tradition.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The best cider apples are often so bitter you could not eat them. Britain has thousands of kinds of apple.",
+  "fact": {
+    "text": "Nobody drinks more cider per person than the people of Britain and Ireland.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cider",
+      "url": "https://en.wikipedia.org/wiki/Cider",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cider",
+    "alt": "Red apples in a box",
+    "credit": "Chris Evans, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/drumminhands/7992895184"
+  },
+  "review": "draft"
+}

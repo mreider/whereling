@@ -1,0 +1,114 @@
+{
+  "id": "rice-export",
+  "specimen": "rice",
+  "wing": "made",
+  "name": "Rice for the world",
+  "question": "Who sells the most rice abroad?",
+  "tag": "Only the top 10 count",
+  "rule": "The 10 countries that sell the most rice abroad, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It sold 2.6 million tonnes abroad.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It sold 1.3 million tonnes abroad.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It sold 0.9 million tonnes abroad.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "It sold 0.8 million tonnes abroad.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Uruguay has more cows than people, and is also a big seller of rice.",
+  "fact": {
+    "text": "The name basmati goes back to a Sanskrit word for fragrance.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by wheat exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_wheat_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Basmati",
+      "url": "https://en.wikipedia.org/wiki/Basmati",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rice-export",
+    "alt": "Rice ripening on the plant",
+    "credit": "Keith  Bacongco, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/kitoy/3109901771"
+  },
+  "review": "draft"
+}

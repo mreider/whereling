@@ -1,0 +1,129 @@
+{
+  "id": "electronics",
+  "specimen": "electronics",
+  "wing": "made",
+  "name": "Electronics",
+  "question": "Who sells the most electronics abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling electronics, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It sold 184 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It sold 124 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It sold 63 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "It sold 110 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "It sold 58 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Many Samsung phones are now put together in Vietnam.",
+  "fact": {
+    "text": "The first mobile phone call was made on a New York street in 1973.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by electronics exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_electronics_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Martin Cooper (inventor)",
+      "url": "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "electronics",
+    "alt": "Two phones on a table",
+    "credit": "Mark Guim, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mackarus/2851262330"
+  },
+  "review": "draft"
+}

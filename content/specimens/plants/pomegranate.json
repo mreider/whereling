@@ -1,0 +1,200 @@
+{
+  "id": "pomegranate",
+  "specimen": "pomegranate",
+  "wing": "plants",
+  "name": "Pomegranate",
+  "scientific": "Punica granatum",
+  "question": "Where does the pomegranate come from?",
+  "tag": "Farms don't count",
+  "rule": "Its natural home, as listed by Kew. Later plantings do not count.",
+  "countries": [
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "It grows wild in the dry hills here.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It grows wild in the dry hills here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 3,
+      "why": "It grows wild in the dry hills here.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It grows wild by the warm Caspian coast in the south.",
+      "sources": [
+        "wcvp",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GE",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "Kew lists the south Caucasus as one area, so we cannot tell which.",
+      "sources": [
+        "wcvp"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "Some stretch its natural home this far, but Kew does not.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "It has been grown here for so long that its home is hard to tell.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It has been grown here for so long that its home is hard to tell.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "It has been grown here for so long that its home is hard to tell.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "It has been grown here for so long that its home is hard to tell.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "ES",
+      "why": "It is grown here, but it came from the east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It is grown here, but it came from the east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "It is grown here, but it came from the east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "It is grown here, but it came from the east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is grown here, but it came from the east.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "People in and around Iran began to farm it about 5,000 years ago.",
+  "fact": {
+    "text": "The French word for it, grenade, gave the hand grenade its name.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "wcvp",
+      "title": "Kew World Checklist of Vascular Plants, June 2026",
+      "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+      "license": "CC BY"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pomegranate",
+      "url": "https://en.wikipedia.org/wiki/Pomegranate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "pomegranate",
+    "alt": "Red pomegranates on a tree",
+    "credit": "corlened",
+    "license": "CC0",
+    "url": "https://www.inaturalist.org/photos/580647160"
+  },
+  "review": "draft"
+}

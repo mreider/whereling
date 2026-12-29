@@ -1,0 +1,71 @@
+{
+  "id": "safflower",
+  "specimen": "safflower",
+  "wing": "made",
+  "name": "Safflower",
+  "question": "Who grows the most safflower?",
+  "tag": "Only the top 5 count",
+  "rule": "The 5 countries that grow the most safflower, in the source's latest table.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "It is one of the biggest growers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Its petals dye cloth red and yellow, and cheat as saffron in some markets.",
+  "fact": {
+    "text": "Garlands of safflower were found in the tomb of Tutankhamun.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Safflower",
+      "url": "https://en.wikipedia.org/wiki/Safflower",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "safflower",
+    "alt": "An orange safflower",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

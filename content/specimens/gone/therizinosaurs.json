@@ -1,0 +1,119 @@
+{
+  "id": "therizinosaurs",
+  "specimen": "therizinosaurs",
+  "wing": "gone",
+  "name": "Therizinosaurs",
+  "scientific": "Therizinosauridae",
+  "question": "Where have therizinosaurs been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of any therizinosaurid found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "MN",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "Several finds were made here, from Kyushu to Hokkaido.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "A find was made by the old Aral Sea.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PL",
+      "why": "Only footprints were found here, and nobody can be sure who made them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "Only footprints were found here, and nobody can be sure who made them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They stood on two thick legs, and had long arms with huge claws and a round belly.",
+  "fact": {
+    "text": "The biggest, Therizinosaurus, was about 10 meters long.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Therizinosauridae",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Therizinosauridae",
+      "url": "https://en.wikipedia.org/wiki/Therizinosauridae",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "therizinosaurs",
+    "alt": "A drawing of the bones of a hand with three very long claws",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

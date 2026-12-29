@@ -1,0 +1,106 @@
+{
+  "id": "high-airports",
+  "specimen": "high-airports",
+  "wing": "extremes",
+  "name": "Highest airports",
+  "question": "Where are the highest airports, above 3,300 meters?",
+  "tag": "Only the highest ones count",
+  "rule": "Countries with an airport on Wikipedia's list of the highest.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 4,
+      "why": "It has one of the highest airports.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "It has one of the highest airports.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 4,
+      "why": "It has one of the highest airports.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "In thin air a plane needs a longer run to take off, so these runways are very long.",
+  "fact": {
+    "text": "Daocheng Yading Airport in China, at 4,411 meters, is the highest in the world.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of highest airports",
+      "url": "https://en.wikipedia.org/wiki/List_of_highest_airports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Daocheng Yading Airport",
+      "url": "https://en.wikipedia.org/wiki/Daocheng_Yading_Airport",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "high-airports",
+    "alt": "A dusty runway",
+    "credit": "Peter Levey, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/leveypa/3657322067"
+  },
+  "review": "draft"
+}

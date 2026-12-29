@@ -1,0 +1,231 @@
+{
+  "id": "bullfighting",
+  "specimen": "bullfighting",
+  "wing": "culture",
+  "name": "Bullfighting",
+  "question": "Where are there still bullfights?",
+  "tag": "Only fights with people count",
+  "rule": "Countries the source names as places with fights between people and bulls today or until lately.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 2,
+      "why": "There the bull is not killed in the ring.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "why": "In the south, men in white snatch ribbons from the horns.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It passed a law in 2024 to end it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Spain took it along to its colonies.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "There the bull may not be hurt. The people who jump in often are.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 4,
+      "why": "On Pemba island, Portuguese sailors left a gentle kind behind.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "In Tamil Nadu, men try to hold on to a bull's hump.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PH",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "It is banned there, or bulls fight only each other.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Some call it art, and others call it cruelty. Each year, more places ban it.",
+  "fact": {
+    "text": "The bull does not see red. It charges because the cloth moves.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Bullfighting",
+      "url": "https://en.wikipedia.org/wiki/Bullfighting",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bullfighting",
+    "alt": "A bullring with a bull and a fighter with a cape",
+    "credit": "Theodore Scott, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/theodorescott/3123769946"
+  },
+  "review": "draft"
+}

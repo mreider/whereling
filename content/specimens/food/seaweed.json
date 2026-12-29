@@ -1,0 +1,224 @@
+{
+  "id": "seaweed",
+  "specimen": "seaweed",
+  "wing": "food",
+  "name": "Eating seaweed",
+  "question": "Where is seaweed a traditional food?",
+  "tag": "Sushi bars abroad don't count",
+  "rule": "Countries the source names as places where people have long eaten seaweed.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "why": "There dulse and carrageen moss are old snacks.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "People on that coast have long picked it to eat.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 3,
+      "why": "In Wales, laver is cooked for hours and eaten at breakfast.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "There dried dulse is called söl, and comes with butter.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 3,
+      "why": "People on that coast have long picked it to eat.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 4,
+      "why": "There bull kelp is sold as cochayuyo.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "People on that coast have long picked it to eat.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NZ",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FM",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "You eat it more often than you think. Ice cream and toothpaste hold together with seaweed.",
+  "fact": {
+    "text": "Feeding one kind of red seaweed to cows cuts the methane they burp.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Edible seaweed",
+      "url": "https://en.wikipedia.org/wiki/Edible_seaweed",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Durvillaea antarctica",
+      "url": "https://en.wikipedia.org/wiki/Durvillaea_antarctica",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "seaweed",
+    "alt": "Green seaweed under water",
+    "credit": "Anna  Barnett, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/anna-barnett/4416470676"
+  },
+  "review": "draft"
+}

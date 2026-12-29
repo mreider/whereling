@@ -1,0 +1,160 @@
+{
+  "id": "small-families",
+  "specimen": "small-families",
+  "wing": "people",
+  "name": "Small families",
+  "question": "Where do women have the fewest children?",
+  "tag": "Only the bottom 14 count",
+  "rule": "The 14 countries with the fewest children per woman, in the source's latest table.",
+  "countries": [
+    {
+      "code": "KR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 3,
+      "why": "Women there have 1.1 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "Women there have 1.1 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Women there have 1.2 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 4,
+      "why": "Women there have 1.1 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 4,
+      "why": "Women there have 1.2 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "Women there have 1.2 children on average.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 4,
+      "why": "Women there have 1.2 children on average.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LT",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It takes about 2.1 children per woman for a population to stay the same size.",
+  "fact": {
+    "text": "In Japan, more diapers have been sold for adults than for babies since 2014.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by total fertility rate",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_total_fertility_rate",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Aging of Japan",
+      "url": "https://en.wikipedia.org/wiki/Aging_of_Japan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "small-families",
+    "alt": "An empty stroller",
+    "credit": "andrew bishop, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/giantrobot/8275700455"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,154 @@
+{
+  "id": "organic-share",
+  "specimen": "organic",
+  "wing": "made",
+  "name": "Organic farms",
+  "question": "Where is the biggest share of farmland organic?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the largest share of organic farmland, in the source's latest table.",
+  "countries": [
+    {
+      "code": "AT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 3,
+      "why": "42 percent of its farmland is organic.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "22 percent of its farmland is organic.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "15 percent of its farmland is organic.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "15 percent of its farmland is organic.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "12 percent of its farmland is organic.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ST",
+      "level": 4,
+      "why": "21 percent of its farmland is organic.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "20 percent of its farmland is organic.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 4,
+      "why": "14 percent of its farmland is organic.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SI",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Tiny Liechtenstein is first. On São Tomé, organic cocoa made farms worth keeping.",
+  "fact": {
+    "text": "One of the first organic movements began with talks by Rudolf Steiner of Austria in 1924.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by organic farmland",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_organic_farmland",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Biodynamic agriculture",
+      "url": "https://en.wikipedia.org/wiki/Biodynamic_agriculture",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "organic-share",
+    "alt": "Fresh vegetables in a bowl",
+    "credit": "Ian Wilder, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/25645682@N00/14333746547"
+  },
+  "review": "draft"
+}

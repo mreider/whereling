@@ -1,0 +1,146 @@
+{
+  "id": "serbo-croatian",
+  "specimen": "serbo-croatian",
+  "wing": "language",
+  "name": "Serbian and Croatian",
+  "question": "Where is Serbian, Croatian or Bosnian official or protected?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where the language is official or a recognized minority language.",
+  "countries": [
+    {
+      "code": "RS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "XK",
+      "level": 3,
+      "why": "Small communities there have legal rights to their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "Small communities there have legal rights to their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Small communities there have legal rights to their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "In Molise, three villages have spoken an old kind of Croatian for 500 years.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "Small communities there have legal rights to their language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "Croats settled in Moravia in the 1500s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 4,
+      "why": "Small communities there have legal rights to their language.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AT",
+      "why": "It is spoken there by some, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "It is spoken there by some, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It is spoken there by some, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It is spoken there by some, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "People from Belgrade, Zagreb and Sarajevo understand each other. The name depends on who you ask.",
+  "fact": {
+    "text": "It can be written in two alphabets, Latin and Cyrillic.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Serbo-Croatian",
+      "url": "https://en.wikipedia.org/wiki/Serbo-Croatian",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "serbo-croatian",
+    "alt": "A speech bubble that says \"Zdravo\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

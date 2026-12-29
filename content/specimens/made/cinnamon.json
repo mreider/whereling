@@ -1,0 +1,64 @@
+{
+  "id": "cinnamon",
+  "specimen": "cinnamon",
+  "wing": "made",
+  "name": "Cinnamon",
+  "question": "Who makes the most cinnamon?",
+  "tag": "Only the top 4 count",
+  "rule": "The 4 countries that make the most cinnamon, in the source's latest table.",
+  "countries": [
+    {
+      "code": "LK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It is one of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It is one of the biggest makers.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It is the inner bark of a tree. It curls into sticks as it dries.",
+  "fact": {
+    "text": "Cinnamon was once so dear that sellers told tales of giant birds guarding it.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cinnamon",
+      "url": "https://en.wikipedia.org/wiki/Cinnamon",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cinnamon",
+    "alt": "Cinnamon sticks, tea and star anise",
+    "credit": "Cris, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/31314555@N02/6778570685"
+  },
+  "review": "draft"
+}

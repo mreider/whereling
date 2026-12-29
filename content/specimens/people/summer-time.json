@@ -1,0 +1,153 @@
+{
+  "id": "summer-time",
+  "specimen": "summer-time",
+  "wing": "people",
+  "name": "Changing the clocks",
+  "question": "Which countries outside Europe change their clocks for summer?",
+  "tag": "Only outside Europe counts",
+  "rule": "Countries outside Europe that change their clocks for summer, at least in part.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "People there still change the clocks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "People there still change the clocks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 3,
+      "why": "People there still change the clocks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "level": 4,
+      "why": "People there still change the clocks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 4,
+      "why": "People there still change the clocks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 4,
+      "why": "People there still change the clocks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "Only some cities on the border with the United States still do.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PY",
+      "why": "It stopped in 2024 and stays on summer time.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "It does the reverse, and moves its clocks for Ramadan.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Egypt gave it up, then brought it back in 2023 to save power.",
+  "fact": {
+    "text": "Lord Howe Island in Australia moves its clocks by only half an hour.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Daylight saving time by country",
+      "url": "https://en.wikipedia.org/wiki/Daylight_saving_time_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Time in Australia",
+      "url": "https://en.wikipedia.org/wiki/Time_in_Australia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "summer-time",
+    "alt": "An old alarm clock",
+    "credit": "John Christian Fjellestad, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jkfjellestad/8063839208"
+  },
+  "review": "draft"
+}

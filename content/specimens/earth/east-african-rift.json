@@ -1,0 +1,180 @@
+{
+  "id": "east-african-rift",
+  "specimen": "east-african-rift",
+  "wing": "earth",
+  "name": "The East African Rift",
+  "question": "Which countries does the East African Rift cross?",
+  "tag": "Its lakes count",
+  "rule": "Countries with part of the East African Rift, where Africa is slowly breaking in two.",
+  "countries": [
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BI",
+      "level": 3,
+      "why": "The western arm of the rift runs along its border.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "The western arm of the rift runs along its border.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "The rift reaches this far south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "The rift reaches this far south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 3,
+      "why": "The land is tearing open here too, by the Red Sea.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "The land is tearing open here too, by the Red Sea.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SO",
+      "why": "Some maps draw an arm of the rift here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "why": "Some maps draw an arm of the rift here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "why": "Some maps draw an arm of the rift here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "The old name \"Great Rift Valley\" took in this land too, but it is another crack.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "The old name \"Great Rift Valley\" took in this land too, but it is another crack.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "The old name \"Great Rift Valley\" took in this land too, but it is another crack.",
+      "sources": [
+        "w2"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "The old name \"Great Rift Valley\" took in this land too, but it is another crack.",
+      "sources": [
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Africa is splitting into two parts here, by less than a centimeter a year.",
+  "fact": {
+    "text": "Many bones of early humans come from this valley, such as the famous Lucy.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: East African Rift",
+      "url": "https://en.wikipedia.org/wiki/East_African_Rift",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Great Rift Valley",
+      "url": "https://en.wikipedia.org/wiki/Great_Rift_Valley",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "east-african-rift",
+    "alt": "A drawing of a deep valley with steep sides, a lake and a volcano",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

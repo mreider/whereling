@@ -1,0 +1,135 @@
+{
+  "id": "most-watered",
+  "specimen": "most-watered",
+  "wing": "extremes",
+  "name": "Watered fields",
+  "question": "Who waters the most farmland?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the most irrigated farmland.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It waters about 81,270 square kilometers of fields.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It waters about 79,721 square kilometers of fields.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It waters about 52,150 square kilometers of fields.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RU",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Pakistan runs one of the largest canal networks in the world, all fed by one river, the Indus.",
+  "fact": {
+    "text": "The Chand Baori stepwell in India goes 13 floors down to reach water.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by irrigated land area",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_irrigated_land_area",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Chand Baori",
+      "url": "https://en.wikipedia.org/wiki/Chand_Baori",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-watered",
+    "alt": "A long ditch that brings water to fields",
+    "credit": "Jeremy Buckingham, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/62459458@N08/7644960676"
+  },
+  "review": "draft"
+}

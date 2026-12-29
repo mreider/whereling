@@ -1,0 +1,272 @@
+{
+  "id": "austronesian",
+  "specimen": "austronesian",
+  "wing": "language",
+  "name": "The island language family",
+  "question": "Where is the national language a cousin of both Malay and Hawaiian?",
+  "tag": "Only national languages count",
+  "rule": "Countries whose national language belongs to the Austronesian family.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 3,
+      "why": "Sailors in canoes took it from island to island.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 3,
+      "why": "Sailors in canoes took it from island to island.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 3,
+      "why": "Sailors in canoes took it from island to island.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 3,
+      "why": "Sailors in canoes took it from island to island.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "Sailors in canoes took it from island to island.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 3,
+      "why": "Sailors in canoes took it from island to island.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 3,
+      "why": "Sailors in canoes took it from island to island.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 3,
+      "why": "Sailors in canoes took it from island to island.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 3,
+      "why": "Sailors in canoes took it from island to island.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "MG",
+      "level": 4,
+      "why": "People from Borneo crossed the whole Indian Ocean about 1,500 years ago.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SG",
+      "why": "Most people there speak English and Chinese, but the national language is Malay.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "Such languages are spoken there, but none is the national one.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "Such languages are spoken there, but none is the national one.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "VU",
+      "why": "Such languages are spoken there, but none is the national one.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "SB",
+      "why": "Such languages are spoken there, but none is the national one.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "Such languages are spoken there, but none is the national one.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "FM",
+      "why": "Such languages are spoken there, but none is the national one.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The family began in Taiwan. The word for five is lima from Malaysia to Samoa.",
+  "fact": {
+    "text": "The language family reaches from Madagascar to Easter Island.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Austronesian languages",
+      "url": "https://en.wikipedia.org/wiki/Austronesian_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Oceanic languages",
+      "url": "https://en.wikipedia.org/wiki/Oceanic_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: Nauru",
+      "url": "https://en.wikipedia.org/wiki/Nauru",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "austronesian",
+    "alt": "A speech bubble with the word for five",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,214 @@
+{
+  "id": "tones",
+  "specimen": "tones",
+  "wing": "language",
+  "name": "Tone languages",
+  "question": "Where does the tune of a word change its meaning in the national language?",
+  "tag": "Only national languages count",
+  "rule": "Countries the source names as having a national language with tones or two word tunes.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 4,
+      "why": "Swedish has two tunes. Anden can mean the duck or the spirit.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 4,
+      "why": "Norwegian has two tunes for words that otherwise sound the same.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NG",
+      "why": "Many languages there have tones, but the main one does not, or the source is not clear.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "Many languages there have tones, but the main one does not, or the source is not clear.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "Many languages there have tones, but the main one does not, or the source is not clear.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "Many languages there have tones, but the main one does not, or the source is not clear.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Many languages there have tones, but the main one does not, or the source is not clear.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "Many languages there have tones, but the main one does not, or the source is not clear.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "Many languages there have tones, but the main one does not, or the source is not clear.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "Many languages there have tones, but the main one does not, or the source is not clear.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In Mandarin, ma can mean mother, horse, hemp or scold. It depends on the tune.",
+  "fact": {
+    "text": "In Mandarin Chinese, ma can mean mother or horse.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tone (linguistics)",
+      "url": "https://en.wikipedia.org/wiki/Tone_(linguistics)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Lao language",
+      "url": "https://en.wikipedia.org/wiki/Lao_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: Burmese language",
+      "url": "https://en.wikipedia.org/wiki/Burmese_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tones",
+    "alt": "A speech bubble with four tones",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

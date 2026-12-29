@@ -1,0 +1,175 @@
+{
+  "id": "orthodox-lands",
+  "specimen": "orthodox-lands",
+  "wing": "culture",
+  "name": "Orthodox lands",
+  "question": "In which countries are most people Orthodox Christians?",
+  "tag": "Only a majority counts",
+  "rule": "Countries where the source counts more than half of the people as Orthodox, or names the Orthodox church as that of the nation.",
+  "countries": [
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "Its churches have domes, icons and a lot of gold there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "It became Christian in the 300s, one of the first countries to do so.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "Its churches have domes, icons and a lot of gold there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "Its churches have domes, icons and a lot of gold there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "Its churches have domes, icons and a lot of gold there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "It was the first country to become Christian, in the year 301.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MK",
+      "why": "About half of the people are, or counts differ.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "About half of the people are, or counts differ.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ER",
+      "why": "About half of the people are, or counts differ.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "About half of the people are, or counts differ.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In 1054, the church split in two: Rome in the west, Constantinople in the east.",
+  "fact": {
+    "text": "Russia alone has about half of all the Eastern Orthodox Christians in the world.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Eastern Orthodoxy by country",
+      "url": "https://en.wikipedia.org/wiki/Eastern_Orthodoxy_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Oriental Orthodox Churches",
+      "url": "https://en.wikipedia.org/wiki/Oriental_Orthodox_Churches",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "orthodox-lands",
+    "alt": "Golden onion domes",
+    "credit": "Tom Hilton, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/tomhilton/4042992167"
+  },
+  "review": "draft"
+}

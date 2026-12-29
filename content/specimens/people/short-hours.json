@@ -1,0 +1,158 @@
+{
+  "id": "short-hours",
+  "specimen": "short-hours",
+  "wing": "people",
+  "name": "Short hours",
+  "question": "Where do workers work the fewest hours in a year?",
+  "tag": "Only the bottom 14 count",
+  "rule": "The 14 countries with the shortest working year, in the source's latest table.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "Workers there put in about 1,454 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "Workers there put in about 1,506 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 4,
+      "why": "Workers there put in about 1,533 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 4,
+      "why": "Workers there put in about 1,552 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 4,
+      "why": "Workers there put in about 1,593 hours a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Germans work about 400 hours a year fewer than Americans. That is ten weeks.",
+  "fact": {
+    "text": "Bosses in Denmark must give every worker five weeks of holiday a year.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by average annual labor hours",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_average_annual_labor_hours",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: List of minimum annual leave by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_minimum_annual_leave_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "short-hours",
+    "alt": "A hammock by the sea",
+    "credit": "Mark Mitchell, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mmitchell/2247205735"
+  },
+  "review": "draft"
+}

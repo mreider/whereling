@@ -1,0 +1,177 @@
+{
+  "id": "no-rivers",
+  "specimen": "no-rivers",
+  "wing": "extremes",
+  "name": "No rivers",
+  "question": "Which countries have no river that flows all year?",
+  "tag": "Only no lasting river counts",
+  "rule": "Countries on Wikipedia's list with no permanent natural river.",
+  "countries": [
+    {
+      "code": "KW",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 1,
+      "why": "It is the largest country in the world without one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "No natural river runs here all year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "No natural river runs here all year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "No natural river runs here all year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 3,
+      "why": "No natural river runs here all year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 3,
+      "why": "No natural river runs here all year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 3,
+      "why": "No natural river runs here all year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 4,
+      "why": "Its streams run only after rain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 4,
+      "why": "Its low coral islands are too small for one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 4,
+      "why": "Rain sinks straight into the coral rock.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LI",
+      "why": "The list names it, but the Rhine runs along its border.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In the desert, a wadi is a riverbed that is dry until it rains. Then it can flood within minutes.",
+  "fact": {
+    "text": "Libya's Great Man-Made River pumps old water from under the Sahara to its cities, through giant pipes.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries without rivers",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_without_rivers",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Great Man-Made River",
+      "url": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "no-rivers",
+    "alt": "Flat bare sand",
+    "credit": "Ed Webster, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ed_webster/17129211274"
+  },
+  "review": "draft"
+}

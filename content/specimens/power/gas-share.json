@@ -1,0 +1,123 @@
+{
+  "id": "gas-share",
+  "specimen": "gas",
+  "wing": "power",
+  "name": "Gas-powered grids",
+  "question": "Where does natural gas make nearly all the electricity?",
+  "tag": "Only 85 percent or more counts",
+  "rule": "Natural gas made at least 85 percent of the country's electricity in 2023.",
+  "countries": [
+    {
+      "code": "QA",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "Gas made 100 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "Gas made 99 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "Gas made 95 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 4,
+      "why": "Gas made 93 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 4,
+      "why": "Gas made 86 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 4,
+      "why": "Gas made 86 percent of its electricity in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Most of these sit on huge gas fields. Singapore, Malta and Moldova buy theirs.",
+  "fact": {
+    "text": "Natural gas has no smell. The smell is added so that people notice a leak.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Natural gas",
+      "url": "https://en.wikipedia.org/wiki/Natural_gas",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "gas-share",
+    "alt": "A pot on a blue gas flame",
+    "credit": "Jimmy Tan, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jimmytst/19356463639"
+  },
+  "review": "draft"
+}

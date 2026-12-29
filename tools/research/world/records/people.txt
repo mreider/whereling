@@ -1,0 +1,617 @@
+# most-people | Most people | Which countries have the most people? | Only the top 20 count
+= T("^countries and dependencies by population",0,1,20)
+L 1=IN CN US 2=ID PK NG BD EG PH TR VN 3=ET IR TH 4=CD
+w About {m:.0f} million people live there.
+r The 20 countries with the most people, in the source's latest table.
+s India passed China in 2023. Nigeria may pass the United States around the middle of this century.
+f Most of the people on Earth live in a circle drawn around the South China Sea. | Valeriepieris circle | half|majority
+p Crowd;Shibuya Crossing | A street full of people
+# fewest-people | Fewest people | Which countries have the fewest people? | Only the bottom 16 count
+= T("^countries and dependencies by population",0,1,16,rev=True)
+L 1=VA MC 2=SM LI TV NR AD 3=PW TO MH FM KN 4=DM AG GD VC
+w Only about {v:,.0f} people live there.
+r The 16 countries with the fewest people, in the source's latest table.
+s Everyone in Tuvalu could sit in one small sports stadium.
+f Vatican City covers less than half a square kilometer. It is the smallest country of all. | Vatican City | smallest (sovereign )?(state|country)
+p Tuvalu;Funafuti | A thin strip of island with a few houses
+# oldest-people | Oldest populations | Where is the average person oldest? | Only the top 14 count
+= T("~median age",0,2,14)
+L 1=JP IT 2=DE MC
+w Half the people there are over {v:.0f}.
+r The 14 countries with the highest median age, in the source's latest table. Half the people are older than that age.
+s Long lives and few babies push the number up.
+f In Japan, over 90,000 people are at least 100 years old. | Centenarian | Japan
+p Old age;Centenarian | Two old people on a bench
+# youngest-people | Youngest populations | Where is the average person youngest? | Only the bottom 14 count
+= T("~median age",0,2,14,rev=True)
+L 1=NE UG 2=ML TD CD AO
+w Half the people there are under {v:.0f}.
+r The 14 countries with the lowest median age, in the source's latest table. Half the people are younger than that age.
+s In these countries a grandmother may be 35.
+f In Niger, about half of all people are under 15. | Demographics of Niger | 15
+p School;Child | Children in a schoolyard
+# long-life | Long lives | Where do people live the longest? | Only the top 14 count
+= T("~life expectancy",2,1,14)
+L 1=JP 2=CH IT ES SE SG KR AU 3=NO IL AD 4=KW LU AE
+w A baby born there can expect to live {v:.0f} years.
+r The 14 countries with the longest life expectancy, in the source's table of World Health Organization data.
+s Good hospitals help, and so does food. Japan and Spain both eat a lot of fish and vegetables.
+f Jeanne Calment of France lived to 122, longer than anyone else on record. She was born in 1875. | Jeanne Calment | 122
+p Jeanne Calment;Birthday cake | A birthday cake with many candles
+# big-families | Big families | Where do women have the most children? | Only the top 14 count
+= T("~total fertility rate",0,2,14)
+L 1=NE 2=TD SO CD ML AO 3=BI AF CF MZ TZ BJ 4=MR YE
+w Women there have {v:.1f} children on average.
+r The 14 countries with the most children per woman, in the source's latest table.
+s The number falls almost everywhere as more girls stay in school.
+f A population stays the same size when women have about 2.1 children each. | Total fertility rate | 2\.1
+p Family;Infant | A big family
+# small-families | Small families | Where do women have the fewest children? | Only the bottom 14 count
+= T("~total fertility rate",0,2,14,rev=True)
+L 1=KR IT 2=CN SG TW UA VA 3=TH AD MT 4=CL MU AE SM
+w Women there have {v:.1f} children on average.
+r The 14 countries with the fewest children per woman, in the source's latest table.
+s It takes about 2.1 children per woman for a population to stay the same size.
+f In Japan, more diapers have been sold for adults than for babies since 2014. | Aging of Japan | Sales of adult diapers surpassed
+p Baby transport;Infant | An empty stroller
+# more-men | More men | Where do men outnumber women the most? | Only the top 14 count
+= T("~sex ratio",0,5,14)
+L 1=QA AE 2=SA KW BH 3=OM IN EG 4=GQ PG BT GA SC JO
+w It has about {v:.2f} men for every woman.
+r The 14 countries with the most men for each woman, in the source's latest table.
+s Gulf countries are full of men who came to build and drive, and left their families at home.
+f About three of every four people living in Qatar came from another country. | Demographics of Qatar | Immigrant share 76
+p Construction worker;Doha | Builders in hard hats
+# more-women | More women | Where do women outnumber men the most? | Only the top 14 count
+= T("~sex ratio",0,5,14,rev=True)
+L 1=RU 2=LV LT EE PL PT 3=BY MD 4=DJ BS AG SZ BW SV
+w It has only {v:.2f} men for every woman.
+r The 14 countries with the most women for each man, in the source's latest table.
+s Women live longer nearly everywhere. In eastern Europe the gap is about ten years.
+f Iceland elected a woman as president in 1980, the first country in the world to do so by vote. | Vigdís Finnbogadóttir | first ++ 1980
+p Woman;Folk costume | Women in folk dress
+# city-people | City people | Where do nearly all people live in cities? | Only the top 14 count
+= T("~urban population",0,2,14)
+L 1=SG MC 2=VA KW QA BE NL IL US 3=MT IS SM 4=NR UY
+w {v:.0f} percent of its people live in towns and cities.
+r The 14 countries with the largest share of people in towns and cities, in the source's latest table.
+s Iceland is empty, but almost everyone lives in or near Reykjavík.
+f In 2007, for the first time, more people lived in cities than in the country. | Urbanization | 2007
+p City;Skyline | Tall city buildings close together
+# country-people | Village people | Where do most people live outside cities? | Only the bottom 14 count
+= T("~urban population",0,2,14,rev=True)
+L 1=NP ET 2=PG RW MW BI NE LK 3=SS WS FM TO 4=LI LC
+w Only {v:.0f} percent of its people live in cities.
+r The 14 countries with the smallest share of people in cities, in the source's latest table.
+s Rich Liechtenstein is here too. It has only small towns, with cows between them.
+f The Hadza of Tanzania still live by hunting and gathering. | Hadza people | hunt
+p Village;Terrace (earthworks) | A village among fields
+# growing-fast | Growing fast | Where is the number of people growing fastest? | Only the top 14 count
+= T("~population growth rate",0,2,14)
+L 1=NE 2=CD UG AO SY TD ML 3=SS BI TZ ZM BJ 4=GQ GN
+w It grew by {v:.1f} percent in a year.
+r The 14 countries where the number of people grows fastest, in the source's latest table.
+s Syria is on the list because millions of people are going home after a long war.
+f At 3 percent a year, a population doubles in about 23 years. | Rule of 72 | doubl
+p World population;Kampala | A busy market street
+# shrinking | Shrinking countries | Where is the number of people falling fastest? | Only the bottom 14 count
+= T("~population growth rate",0,2,14,rev=True)
+L 1=JP UA 2=LV LT RO BG EE HR RS 3=MD BY 4=FM ME AM
+w It shrank by {p:.1f} percent in a year.
+r The 14 countries where the number of people falls fastest, in the source's latest table.
+s Young people leave to work elsewhere, and few babies are born.
+f Nagoro in Japan once had about 300 people. About 25 are left, along with hundreds of life-size dolls. | Nagoro | Population \(2026\) • Total 25
+p Nagoro;Ghost town | Dolls sitting at a bus stop
+# most-babies | Most babies | Where are the most babies born each year? | Only the top 14 count
+= T("~number of births",0,1,14)
+L 1=IN CN 2=NG PK US ID 3=CD ET BD PH 4=TZ EG
+w About {m:.1f} million babies are born there in a year.
+r The 14 countries with the most births in a year, in the source's latest table.
+s Nigeria now has almost as many babies a year as China, with a sixth of the people.
+f About four babies are born in the world every second. | Birth rate | 4\.3 births per second
+p Infant;Birth | A sleeping baby
+# holidays | Most days off | Where are there the most public holidays? | Only the top 14 count
+= T("~number of public holidays",0,1,14)
+L 1=IN 2=NP LK CO IR KH 3=BD MM PH 4=LI BT LB MV TL
+w It has at least {v:.0f} public holidays a year.
+r The 14 countries with the most public holidays, in the source's latest table.
+s Nepal marks the feasts of Hindus, Buddhists, Muslims, Christians and others.
+f Sri Lanka has a holiday for every full moon. | Poya | full moon
+p Diwali;Lantern | Colored lamps at a festival
+# few-holidays | Fewest days off | Where are there the fewest public holidays? | Only the bottom 12 count
+= T("~number of public holidays",0,1,12,rev=True)
+L 1=US GB 2=NL CH CA AU BE BR 3=MX VN 4=RS BY
+w It has only about {v:.0f} public holidays that all people get.
+r The 12 countries with the fewest public holidays, in the source's latest table. Extra local days are not counted.
+s Dates on a weekend are simply lost in some of these countries. Others move them to Monday.
+f In Mexico, families build small altars with flowers and food for their dead each November. | Day of the Dead | home altars
+p Office;Calendar | A wall calendar
+# billionaires | Billionaires | Who has the most billionaires? | Only the top 14 count
+= T("~number of billionaires",0,2,14)
+L 1=US CN 2=IN RU DE GB CA IT FR 3=BR KR SE 4=TW SG
+w It has {v:.0f} of them.
+r The 14 countries with the most billionaires, in the source's latest table.
+s For its size, Sweden has more billionaires than the United States.
+f If you spent a dollar every second, a billion dollars would last almost 32 years. | 1,000,000,000 | 31\.\d+ years|32 years|31 years
+p Superyacht;Gold bar | A huge white yacht
+# doctors | Doctors | Where are there the most doctors for each person? | Only the top 14 count
+= T("~number of physicians",0,1,14)
+L 1=CU 2=SE NO AT GR PT BE 3=MC IS LT 4=GE UY BG SM
+w It has about {v:.0f} doctors for every 10,000 people.
+r The 14 countries with the most doctors per person, in the source's latest table.
+s Cuba sends doctors to work in dozens of other countries.
+f The first stethoscope was a rolled-up tube of paper, made by René Laennec in France in 1816. | René Laennec | rolled a quire of paper ++ 1816
+p Stethoscope;Physician | A stethoscope
+# car-owners | Cars per person | Where are there the most cars and trucks per person? | Only the top 14 count
+= T("~vehicles per capita",0,1,14)
+L 1=US 2=IT AU CA NZ FI LU 3=TW MY LI 4=SM AD BN EE
+w It has {v:.0f} for every 1,000 people.
+r The 14 countries with the most motor vehicles per person, in the source's latest table.
+s San Marino has more cars than people.
+f The first drive-in restaurant opened in Dallas, Texas, in 1921. | Drive-in | 1921 ++ Dallas
+p Traffic congestion;Car | Rows of parked cars
+# train-riders | Train riders | Who travels the farthest by train, per person? | Only the top 14 count
+= T("~rail usage",3,1,14)
+L 1=JP CH 2=FR AT DE KR SE BE DK GB IT 3=FI 4=HU CZ
+w Each person rides about {v:,.0f} kilometers a year.
+r The 14 countries where people travel the most kilometers by train, per person, in the source's latest table.
+s In Hungary, everyone over 65 rides free.
+f Tokyo's trains are so full that staff in gloves push people in. | Oshiya | push
+p Rail transport in Japan;Passenger train | People waiting for a train
+# offline | Life offline | Where do the fewest people use the internet? | Only the bottom 14 count
+= T("~number of Internet users",0,1,14,rev=True)
+L 1=KP 2=SS TD CF ET CD 3=BI YE MG MW UG MZ 4=ER PG
+w Only about {v:.0f} percent of people use it.
+! KP=Almost nobody may use the real internet. Most see only a small national network.
+r The 14 countries where the smallest share of people use the internet, in the source's latest table.
+s In Eritrea, most people go online in a few cafés.
+f North Korea has its own closed network, called Kwangmyong. | Kwangmyong (network) | intranet
+p Radio receiver;Internet café | An old radio
+# farm-work | Farm jobs | Where do most people work on farms? | Only the top 14 count
+= T("~employment in agriculture",0,1,14)
+L 1=ET NE 2=TD CF MG ML UG MZ 3=BI TZ MW 4=LA NP ER
+w {v:.0f} percent of workers there work on farms.
+r The 14 countries with the largest share of workers in farming, in the source's latest table.
+s Most of them feed their own family first, and sell only what is left.
+f About one in four of the world's workers still works on a farm. | Agriculture | 27% of the global workforce
+p Farmer;Ox | A farmer with two oxen
+# no-farm-work | Hardly any farmers | Where do the fewest people work on farms? | Only the bottom 14 count
+= T("~employment in agriculture",0,1,14,rev=True)
+L 1=SG 2=GB BE DE US CA AE IL 3=LU BH MT BN 4=AR DJ
+w Only {v:.1f} percent of workers there work on farms.
+r The 14 countries with the smallest share of workers in farming, in the source's latest table.
+s Argentina is a farming giant, but machines do the work, and the survey asks mostly in cities.
+f Singapore opened the world's first commercial farm in a tower in 2012. | Vertical farming | first commercial vertical farm
+p Vertical farming;Combine harvester | Lettuce growing on indoor shelves
+# long-hours | Long hours | Where do workers work the most hours in a year? | Only the top 14 count
+= T("~average annual labor hours",0,1,14)
+L 1=CN IN 2=AE QA BD PK KH 3=JO EG LB 4=SD CO BF SN
+w Workers there put in about {v:,.0f} hours a year.
+r The 14 countries with the longest working year, in the source's latest table.
+s Japan and South Korea are famous for long hours, but their numbers have dropped a lot.
+f Henry Ford gave his factory workers a five-day week in 1926. | Workweek and weekend | 1926
+p Clock;Time clock | An old punch clock
+# short-hours | Short hours | Where do workers work the fewest hours in a year? | Only the bottom 14 count
+= T("~average annual labor hours",0,1,14,rev=True)
+L 1=FR DE 2=DK NO NL CH BE SE FI 3=IS LU 4=UY EC SI
+w Workers there put in about {v:,.0f} hours a year.
+r The 14 countries with the shortest working year, in the source's latest table.
+s Germans work about 400 hours a year fewer than Americans. That is ten weeks.
+f Bosses in Denmark must give every worker five weeks of holiday a year. | List of minimum annual leave by country | Denmark
+p Hammock;Coffee | A hammock between two trees
+# home-owners | Home owners | Where do the most people own their home? | Only the top 14 count
+= T("~home ownership rate",0,1,14)
+L 1=CN SG 2=ES IT RO HU BG 3=IN RU TR 4=AM KZ VE LK
+w {v:.0f} percent of homes belong to the people in them.
+r The 14 countries with the largest share of homes owned by the people in them, in the source's latest table.
+s When communism fell in eastern Europe, families could buy their state flat for very little.
+f In Singapore, about four in five people live in flats built by the government. | Public housing in Singapore | \d\d(\.\d)?%|per ?cent
+p House;Keychain | A key in a front door
+# renters | Renters | Where do the fewest people own their home? | Only the bottom 14 count
+= T("~home ownership rate",0,1,14,rev=True)
+L 1=DE CH 2=SE FR GB DK NL 3=KR CZ CO 4=NG EG UY HT
+w Only {v:.0f} percent of homes belong to the people in them.
+r The 14 countries with the smallest share of homes owned by the people in them, in the source's latest table.
+s Swiss people rent because homes are dear and rents are fair, not because they are poor.
+f One block of city flats in Vienna, the Karl-Marx-Hof, is over a kilometer long. | Karl-Marx-Hof | 1,?100 m|1\.1 k|kilomet
+p Apartment;Berlin | Rows of balconies on a block of flats
+# late-weddings | Late weddings | Where are brides oldest, on average? | Only the top 14 count
+= T("~age at first marriage",0,2,14)
+L 1=SE NO 2=ES DE IE IT DK FI 3=CL AR 4=LC JM BB UY
+w Women there marry for the first time at {v:.0f}, on average.
+r The 14 countries where women marry latest, in the source's latest table.
+s Many couples in these places live together for years first, or never marry.
+f In China, brides traditionally wore red, not white. | Wedding dress | red
+p Wedding;Wedding cake | A wedding cake
+# nobel | Nobel prizes | Whose people have won the most Nobel prizes? | Only the top 16 count
+= T("^Nobel laureates by country",0,1,16)
+L 1=US GB DE 2=FR JP SE RU CA CH 3=NL IT AT PL 4=HU AU IL
+w {v:.0f} of its people have won one.
+r The 16 countries with the most Nobel prize winners, in the source's latest table.
+s Switzerland, Sweden and Austria have won very many for their size.
+f A group of brilliant scientists from Hungary were jokingly called The Martians. | The Martians (scientists) | Hungar
+p Nobel Prize;Alfred Nobel | A gold medal
+# high-prices | Highest prices | Where does the same shopping cost the most? | Only the top 14 count
+= T("~price level",0,1,14)
+L 1=CH NO 2=IS DK US AU SE CA LU 3=NZ FI IL 4=BB BS
+w Prices there are {v:.0f} on a scale where the world average is 100.
+r The 14 countries with the highest prices, in the source's latest table of World Bank data.
+s Islands pay more because nearly everything comes by ship.
+f A magazine compares prices with the cost of a Big Mac. It began as a joke in 1986. | Big Mac Index | 1986
+p Big Mac Index;Cash register | An old cash register
+# low-prices | Lowest prices | Where does the same shopping cost the least? | Only the bottom 14 count
+= T("~price level",0,1,14,rev=True)
+L 1=EG PK 2=AF UZ MM SY SD 3=UA KG TJ 4=GE AZ SR BT
+w Prices there are {v:.0f} on a scale where the world average is 100.
+r The 14 countries with the lowest prices, in the source's latest table of World Bank data.
+s Low prices often go with low pay. A haircut costs little where barbers earn little.
+f Large stones were once used as money on the island of Yap. | Rai stones | money
+p Marketplace;Coin | Fruit stalls at a street market
+# money-home | Money from abroad | Where does money sent home by family abroad matter most? | Only the top 14 count
+= T("~remittances received",0,2,14)
+L 1=NP 2=LB HN SV GT TJ HT 3=KG NI WS 4=TO LS KM GM
+w It equals {v:.0f} percent of the whole economy.
+r The 14 countries where money sent home is the largest share of the economy, in the source's latest table.
+s Half of all Tongans live overseas, mostly in New Zealand.
+f Tonga earns a large part of its income from Tongans who live overseas. | Tonga | significant portion of Tonga's income
+p Remittance;Envelope | An airmail envelope
+# embassies | Embassies | Who has the most embassies and consulates abroad? | Only the top 14 count
+= T("~number of diplomatic missions",0,2,14)
+L 1=US CN 2=FR GB RU DE JP IN 3=ES IT BR 4=TR KR MX
+w It has {v:.0f} around the world.
+r The 14 countries with the most embassies and consulates abroad, in the source's latest table.
+s Turkey has opened dozens in Africa in 20 years, and is now third.
+f The American embassy in London stands behind a curved pond that one newspaper called a moat. | Embassy of the United States, London | moat
+p Flag;Diplomatic mission | Many flags in a row
+# drive-left | Driving on the left | Where do people drive on the left? | Only the left side counts
+= M("Left- and right-hand traffic",0,2,"^LHT|Left")
+L 1=GB AU JP 2=IN IE NZ ZA SG KE 3=TH ID PK MY 4=SR TL GY MZ BT NR CY MT
+w People there drive on the left.
+r Countries where traffic keeps to the left, with the driver on the right side of the car.
+s Mozambique and Suriname were not British, but their neighbors drove on the left.
+f Samoa switched from right to left in 2009, to use cheaper cars from Australia and New Zealand. | Left- and right-hand traffic | Samoa
+p Left- and right-hand traffic;Traffic sign | A road sign that says keep left
+# time-zones | Most time zones | Who uses four or more time zones? | Only 4 or more counts
+= T("^time zones by country",0,1,lo=4)
+L 1=RU US 2=CA AU FR GB 3=BR MX 4=DK NZ AR
+w It uses {v:.0f} of them.
+r Countries that use at least four time zones, with lands overseas counted.
+s France has the most of all, because of its islands around the globe.
+f China is as wide as the United States, but has just one official time. | Time in China | one|single
+p Time zone;Clock | Clocks showing different times
+# dollars | Dollars | Whose money is called the dollar? | Only dollars count
+= M("^circulating currencies",0,1,"[Dd]ollar")
+L 1=US CA AU 2=NZ SG JM BS TT FJ 3=TW EC PA 4=LR SR NA SV TL BN
+w People pay with dollars there.
+r Countries where the money in use is called the dollar, in the source's latest list.
+s Ecuador gave up its own money in 2000 and uses the American dollar.
+f The word dollar comes from Joachimsthal, a silver mining town now in Czechia. | Dollar | Joachimsthal
+p Coin;Dollar | A pile of coins
+# us-dollars | American dollars abroad | Who else uses the United States dollar as its own money? | Only official use counts
+= M("^circulating currencies",0,1,"United States dollar")
+L x=US LR 1=PA EC 2=SV 3=FM MH PW 4=TL
+w The American dollar is its official money.
+r Countries outside the United States where the American dollar is official money, in the source's latest list.
+s Panama has used it since 1904, but still mints its own coins.
+f Zimbabwe once printed a banknote of 100 trillion dollars. | Hyperinflation in Zimbabwe | 100 trillion|10 14
+p Hyperinflation in Zimbabwe;Banknote | A banknote with far too many zeros
+# euro-outside | The euro | Who uses the euro without being in the European Union? | Only non-members count
+= H("MC SM VA AD ME XK","Eurozone")
+L 1=MC VA 2=AD SM 3=XK ME
+w It uses the euro but is not in the European Union.
+r Countries that use the euro and are not members of the European Union.
+s Kosovo and Montenegro simply began to use it. The tiny states signed a deal first.
+f Vatican euro coins show the pope or his coat of arms, and collectors pay a lot for them. | Vatican euro coins | pope
+p Euro coins;Euro banknotes | Euro coins
+# peso | Pesos | Whose money is called the peso? | Only money called peso counts
+= M("^circulating currencies",0,1,"[Pp]eso")
+L 1=MX AR 2=CO CL PH 3=CU UY DO
+w People pay with pesos there.
+r Countries where the money is called the peso, in the source's latest list.
+s Seven are in Latin America. The eighth is an ocean away, and was also ruled by Spain.
+f The old Spanish peso was used on so many continents that it is called the first world currency. | Spanish dollar | first world currency
+p Spanish dollar;Mexican peso | An old silver coin
+# francs | Francs | Whose money is still called the franc? | Only money called franc counts
+= M("^circulating currencies",0,1,"franc")
+L 1=CH 2=SN CM CI CD LI 3=ML 4=KM DJ GQ GW
+w People pay with francs there.
+r Countries where the money is called the franc, in the source's latest list.
+s France gave up the franc in 2002. Much of Africa still uses it.
+f Fourteen African countries share two kinds of CFA franc. | CFA franc | fourteen|14
+p Swiss franc;CFA franc | Old franc coins
+# dinars | Dinars | Whose money is called the dinar? | Only money called dinar counts
+= M("^circulating currencies",0,1,"dinar")
+L 1=RS IQ 2=JO KW TN DZ 3=LY BH PS
+w People pay with dinars there.
+r Countries where the money is called the dinar, in the source's latest list.
+s The name comes from an ancient Roman coin, the denarius.
+f The Kuwaiti dinar is worth more than any other money, over three US dollars. | Kuwaiti dinar | highest
+p Dinar;Gold dinar | An old gold coin
+# pounds | Pounds | Whose money is called the pound? | Only money called pound counts
+= M("^circulating currencies",0,1,"[Pp]ound")
+L 2=EG LB 3=SY SD 4=SS x=PS +=GB 1=GB
+w People pay with pounds there.
+! GB=The pound sterling is the oldest money still in use.
+r Countries where the money is called the pound, in the source's latest list.
+s Pounds once meant a pound in weight of silver.
+f The British pound is the oldest money still in use. | Pound sterling | oldest
+p Pound sterling;Egyptian pound | A round coin with two colors
+# rupees | Rupees | Whose money is called the rupee? | Only money called rupee counts
+= M("^circulating currencies",0,1,"rupee")
+L 1=IN PK 2=LK NP 3=MU 4=SC x=BT
+w People pay with rupees there.
+r Countries whose own money is called the rupee, in the source's latest list.
+s Indian traders and workers carried it across the ocean to Mauritius and Seychelles.
+f The word rupee comes from Sanskrit, and has to do with silver. | Rupee | silver
+p Indian rupee;Rupee | A coin with a lion emblem
+# crowns | Crowns | Whose money has a name that means crown? | Only krone-like names count
+= M("^circulating currencies",0,1,"kron|krón|korun")
+L 1=SE NO DK 2=CZ 3=IS
+w Its money is named after a crown.
+r Countries where the money is the krone, krona, króna or koruna, in the source's latest list.
+s Sweden, Norway and Denmark once shared one kind of money. They split up during the First World War.
+f Danish coins have had a hole in the middle, so you can tell them by touch. | Danish krone | hole
+p Danish krone;Crown (headgear) | Coins with a hole in the middle
+# monarchs | Kings and queens | Which countries have a king, queen or other monarch? | Only current monarchs count
+= M("^current monarchs of sovereign states",0)
+L 1=GB SA ES 2=JP NL SE NO DK BE TH MA JO CA AU MC VA 3=KH MY BT NZ QA KW AE JM 4=AD TV SB BZ PG LS TO SZ GD KN
+w It has a monarch.
+r Countries with a monarch as head of state, in the source's latest list. Britain's king is also king of 14 others.
+s Malaysia's nine sultans take turns as king, five years each.
+f Andorra has two princes at once: the president of France and a bishop in Spain. | Co-princes of Andorra | bishop
+p Crown jewels;Crown (headgear) | A jeweled crown
+# absolute | Rule of one | Where does a monarch still hold full power? | Only full power counts
+= M("Absolute monarchy",0)
+L 1=SA VA 2=OM AE 3=BN 4=SZ ?=QA
+! QA=Some lists include it. Others say it now has a constitution that limits the ruler.
+w Its ruler holds full power.
+r Countries listed as absolute monarchies today, in the source's latest list.
+s The pope is elected, but once chosen he rules Vatican City alone.
+f The sultan of Brunei has ruled since 1967. | Hassanal Bolkiah | 1967
+p Throne;Sultan Omar Ali Saifuddin Mosque | An empty golden throne
+# no-army | No army | Which countries have no army of their own? | Only no army counts
+= M("^sovereign states without armed forces",[0,1])
+L 1=CR VA 2=IS LI AD MC 3=PA 4=MU KI NR SB VC WS GD DM LC MH FM PW TV VU
+w It has no army of its own.
+r Countries without a standing army, in the source's latest list. Some have armed police, or are protected by a neighbor.
+s Costa Rica gave up its army in 1948 and turned a fort into a museum.
+f Liechtenstein's last war was in 1866. Eighty men left, and 81 came home, with a new friend. | Military of Liechtenstein | 1866 ++ 81
+p National Museum of Costa Rica;Swiss Guard | An old fort painted yellow
+# named-people | Named after a person | Which countries are named after a real or holy person? | Only named after people counts
+= M("^countries named after people",0)
+L 1=BO CO 2=US PH 3=SA 4=KI MU SC MH SZ MZ UZ PE SV LC VC KN ST DO SM AZ VE
+w Its name goes back to a person.
+r Countries that Wikipedia lists as named after a person. Some of the links are old stories.
+s Simón Bolívar and Christopher Columbus each have one. So does a Scottish sailor called Gilbert.
+f Kiribati is how the name Gilbert sounds in the local language. | Kiribati | Gilbert
+p Simón Bolívar;Christopher Columbus | A statue of a rider on a horse
+# capital-surprise | Not the biggest city | Where is the capital not the largest city? | Only a smaller capital counts
+= M("^countries whose capital is not their largest city",0)
+L 1=AU US CA BR 2=TR CN IN NZ CH NG PK ZA MA VN 3=EC KZ PH CM TZ 4=BZ GM LI MT TT BI BJ FM PW SM MM GQ ?=IL PS
+w Another city there is larger than the capital.
+r Countries where another city has more people than the capital, in the source's latest list.
+s Many people guess Istanbul, Sydney or Toronto. None of them is a capital.
+f The capital of Palau, Ngerulmud, has a grand capitol building and almost nobody living there. | Ngerulmud | least.populous|population
+p Ngerulmud;Canberra | A white capitol among green hills
+# two-capitals | Two capitals | Which countries have more than one capital, or a government in another city? | Only split capitals count
+= M("^countries with multiple capitals",0)
+L 1=ZA BO 2=NL MY x=US PS KR 3=LK CI PH 4=SZ BJ BI HN YE
+w Its government is split between cities.
+r Countries that Wikipedia lists with more than one capital city.
+s South Africa has three: one each for the president, the parliament and the top judges.
+f Amsterdam is the capital of the Netherlands, but the government sits in The Hague. | The Hague | Amsterdam
+p Capital city;Parliament | A grand parliament building
+# built-capitals | Capitals built from nothing | Which countries built a brand new city to be the capital? | Only planned capitals count
+= M("^purpose-built national capitals",0)
+L 1=BR AU 2=US PK NG IN 3=KZ 4=MM BZ GQ PW 
+w Its capital, now or once, was planned and built for the job.
+r Countries on Wikipedia's list of capitals built for the purpose.
+s Myanmar's new capital has a road 20 lanes wide, and hardly any cars.
+f Seen from above, the center of Brasília looks like an airplane or a bird. | Brasília | airplane|bird|aeroplane
+p Brasília;National Congress of Brazil | White modern government buildings
+# tallest-people | Tall people | Where are young men tallest, on average? | Only the top 14 count
+= H("NL BE EE LV DK BA HR RS IS CZ ME SI NO UA DE SE","Average human height by country")
+L 1=NL 2=DK NO SE DE 3=BE EE LV IS CZ HR RS 4=BA ME SI UA
+w Men there are over 180 centimeters tall, on average.
+r Countries where young men are around 180 centimeters or more, in published studies.
+s The Dutch were short 200 years ago. Milk, cheese and good health care may explain the change.
+f The Dutch are the tallest people in the world on average. | Human height | Netherlands|Dutch
+p Human height;Measuring instrument | A height chart on a wall
+# newcomers-share | Born elsewhere | Where were the biggest share of people born abroad? | Only the top 14 count
+= T("^sovereign states by immigrant and emigrant population",0,2,14)
+L 1=AE QA 2=KW SG BH SA LU OM 3=MC VA AD 4=LI MT PW
+w {v:.0f} percent of its people were born in another country.
+r The 14 countries where the largest share of people were born abroad, in the source's latest table.
+s In Dubai you may go all day without meeting anyone from there.
+f People from India are the largest group in the United Arab Emirates. | Demographics of the United Arab Emirates | Indian
+p Suitcase;Human migration | Old suitcases in a pile
+# newcomers-total | Newcomers | Where do the most people born abroad live? | Only the top 14 count
+= T("^sovereign states by immigrant and emigrant population",0,1,14)
+L 1=US DE 2=GB CA FR AU SA ES AE RU 3=TR IT 4=EG UA
+w {m:.0f} million people from abroad live there.
+r The 14 countries with the most people who were born abroad, in the source's latest table.
+s Egypt took in millions of people who fled the war in Sudan next door.
+f About 12 million people passed through Ellis Island on their way into the United States. | Ellis Island | 12 million
+p Ellis Island;Statue of Liberty | A ship full of people near a harbor
+# refugees | Safe harbor | Who has taken in the most refugees? | Only the top 14 count
+= T("^sovereign states by refugee population",0,1,14)
+L 1=DE TR 2=PK JO LB FR BD PL 3=IR UG KE 4=TD ET SD
+w About {k:.0f} refugees live there.
+r The 14 countries that host the most refugees, in the source's latest table.
+s Most people who flee go only as far as the country next door. Uganda gives them land to farm.
+f The refugee team at the Olympics began in Rio de Janeiro in 2016, with ten athletes. | Refugee Olympic Team at the 2016 Summer Olympics | ten
+p Tent;Refugee camp | Rows of white tents
+# space-people | People in space | Which countries have had a citizen go to space? | Only real spaceflight counts
+= M("Timeline of space travel by nationality",0)
+L 1=US RU 2=CN JP CA FR GB IT IN ES AU BR AE 3=UA KZ SA NL PL TR KR IL 4=MN CU VN AF SY KN AG BS PA NG MY SK BG EG MT +=DE 2=DE
+w One of its people has been to space.
+r Countries with a citizen who has flown to the edge of space or beyond, in the source's latest list. Short tourist flights are counted.
+s Cuba, Mongolia and Vietnam all sent someone around 1980, as guests of the Soviet Union.
+f Syria's Muhammed Faris took a jar of soil from Damascus to space in 1987. | Muhammed Faris | 1987
+p Astronaut;Space suit | An astronaut floating above Earth
+# museums | Busiest museums | Where are the most visited museums in the world? | Only the busiest ones count
+= C("^most-visited museums",0)
+L 1=FR GB US 2=CN IT RU ES VA NL JP GR 3=TW KR 4=PL AT MX BR SG TR AU
+w It has one of the most visited museums.
+r Countries with a museum on Wikipedia's list of the most visited.
+s China has more on the list than any other country. Entry is often free.
+f The Mona Lisa became world famous after it was stolen from the Louvre in 1911. | Mona Lisa | 1911
+p Louvre;Museum | A glass pyramid outside a palace
+# bike-share | Shared bikes | Who has the most cities with shared bikes? | Only the top 14 count
+= pick(dict(C("^bicycle-sharing systems",0)[0]),top=14)
+L 1=NL CN 2=DE US FR IT ES 3=TW PT PL CH 4=FI SK GR
+w It has {v:.0f} systems on the list.
+r The 14 countries with the most bike sharing systems on Wikipedia's list.
+s In China, failed companies left behind huge piles of shared bikes, like colorful hills.
+f In 1965 a group in Amsterdam painted 50 bikes white and left them for anyone to use. | Bicycle-sharing system | 1965
+p Bicycle-sharing system;Bicycle | A row of shared bikes
+# left-uk | Once British | Which countries in the Americas became independent from Britain? | Only the Americas count
+= H("US CA JM TT BB GY BS GD DM LC VC AG BZ KN","List of countries that have gained independence from the United Kingdom")
+L 1=US CA 2=JM TT BB BS 3=GY BZ 4=GD DM LC VC AG KN
+w It became independent from Britain.
+r Countries in the Americas that gained independence from Britain.
+s The newest is Saint Kitts and Nevis, in 1983.
+f Barbados stopped having the British monarch as head of state in 2021. | Republicanism in Barbados | 2021
+p Barbados;Independence Hall | A colorful Caribbean street
+# newest-countries | New countries | Which countries became independent after 1989? | Only after 1989 counts
+= H("RU UA BY EE LV LT MD GE AM AZ KZ UZ TM TJ KG HR SI BA MK CZ SK ER NA PW TL ME RS SS XK MH FM","List of sovereign states by date of formation")
+L 1=SS UA 2=HR SK CZ EE LV LT SI KZ 3=GE AM AZ UZ BA MK MD BY 4=NA ER PW TL MH FM ?=RU YE DE
+! RU=It went on as the main heir of the Soviet Union.
+! YE=Two countries became one in 1990.
+! DE=Two countries became one in 1990.
+! MH=The United Nations ended its trust status in 1990.
+! FM=The United Nations ended its trust status in 1990.
+w It became independent in 1990 or later.
+r Countries that became independent in 1990 or later.
+s Fifteen came out of the Soviet Union and seven out of Yugoslavia.
+f South Sudan became independent on 9 July 2011. | South Sudan | 9 July 2011
+p Flag of South Sudan;Independence Day | Fireworks over a crowd
+# nordic-cross | Flag of one cross | Whose flag is a sideways cross? | Only that cross counts
+= H("DK SE NO FI IS","Nordic cross flag")
+L 1=SE DK 2=NO FI 3=IS
+w Its flag has a cross that sits off center.
+r Countries whose national flag is a Nordic cross.
+s Denmark's flag came first. The others copied the shape and changed the colors.
+f A legend says the Danish flag fell from the sky during a battle in 1219. | Flag of Denmark | 1219
+p | A plain flag with a cross
+# star-moon | Moon on the flag | Whose flag shows a crescent moon? | Only a crescent counts
+= H("TR TN PK DZ MY MV MR LY AZ UZ TM KM SG NP MN BN","Star and crescent")
+L 1=TR PK 2=TN DZ MY SG 3=MV AZ LY MR UZ 4=TM KM NP MN BN ?=HR
+! HR=A small crescent hides in the shields at the top of its coat of arms.
+! NP=The white shape at the top of its flag is a moon.
+! BN=A crescent with its points up holds its emblem.
+! MN=A crescent sits under the sun and the flame in its old symbol.
+w Its flag shows a crescent.
+r Countries whose national flag shows a crescent moon.
+s Singapore says its crescent stands for a young nation, not for a faith.
+f Nepal's flag is the only national flag that is not a rectangle with four sides. | Flag of Nepal | only
+p | A crescent moon
+# flag-sun | Sun on the flag | Whose flag shows the sun? | Only a sun counts
+= H("JP AR UY PH TW KZ BD MK KG RW NA MW KI AG MN NE NP EC","List of national flags of sovereign states")
+L 1=JP AR 2=PH UY TW KZ NP 3=BD MK KG RW NA MW KI 4=AG MN NE EC ?=LA BO
+! LA=Its white disk is the full moon over the Mekong.
+! BO=A small sun is in the arms, which only some of its flags show.
+! BD=The red disk is the sun rising over Bengal.
+! NE=The orange disk stands for the sun.
+! EC=A small sun sits in the arms at its center.
+! MN=A sun sits in the old symbol at the side.
+w Its flag shows a sun.
+r Countries whose national flag shows the sun, or a disk that stands for it.
+s Argentina and Uruguay share the same sun with a face. It marks the revolt against Spain in May 1810.
+f The sun on the flag of Argentina is called the Sun of May, and it has a face. | Sun of May | face
+p | A rising sun
+# flag-creatures | Creatures on flags | Whose flag shows an animal, a bird or a dragon? | Only living shapes count
+= H("AL MX LK UG BT EG KZ ZM PG RS ME MD KI ZW DM EC GT ES HR AD FJ","List of national flags of sovereign states")
+L 1=MX AL 2=EG LK UG ES RS 3=ZM PG BT KZ EC ZW ME 4=KI DM MD GT HR AD FJ ?=BO PE VE PY
+! ES=A lion is one of the shapes in its shield.
+! HR=A goat, a marten and lions sit in the small shields at the top.
+! AD=Two cows are in its shield.
+! FJ=A small dove and a lion are in its shield.
+! MD=An eagle holds a shield with the head of a wild ox.
+! BO=A llama is in the arms, which only some of its flags show.
+! PE=A vicuña is in the arms, which only the state flag shows.
+! VE=A horse is in the arms, which only the state flag shows.
+! PY=A lion is on the back of its flag only.
+w A creature is on its flag.
+r Countries whose national flag shows an animal, a bird or a dragon, arms included.
+s Dominica's parrot lives nowhere else on Earth.
+f Bhutan's flag shows the Thunder Dragon, holding jewels in its claws. | Flag of Bhutan | jewel
+p | A flag with a dragon shape
+# flag-weapons | Weapons on flags | Whose flag shows a weapon? | Only weapons count
+= H("SA KE MZ AO LK OM BB SZ GT HT","List of national flags of sovereign states")
+L 1=SA 2=KE MZ LK 3=AO OM SZ BB 4=GT HT ?=SV DO EC BO
+! HT=Cannons and rifles stand around a palm tree.
+! GT=Two rifles and two swords cross behind a bird.
+! AO=A machete crosses half a gear wheel.
+! OM=Two swords cross behind a curved dagger.
+! SZ=Two spears and a fighting stick lie by a shield.
+! BB=The black shape is the head of a broken trident.
+! SV=Its flag poles look like spears.
+! DO=Spears hold the flags behind its Bible.
+! EC=An axe in a bundle of rods is part of its arms.
+! BO=Rifles are in the arms, which only some of its flags show.
+w A weapon is on its flag.
+r Countries whose national flag shows a sword, spear, rifle or other weapon, arms included.
+s Mozambique has the only national flag with a modern rifle in its main design.
+f The rifle on Mozambique's flag is an AK-47. It crosses a hoe, over an open book. | Flag of Mozambique | hoe
+p | A shield and two spears
+# flag-red-white | Only red and white | Whose flag has only red and white? | Only those two colors count
+= H("JP CA CH DK AT PL TR ID PE SG MC BH TN GE TO LV","List of national flags of sovereign states")
+L 1=JP CA 2=CH DK AT PL TR 3=ID PE SG TN MC GE 4=BH TO LV ?=QA MT
+! QA=Its dark color is a maroon, almost purple.
+! MT=The cross in its corner is gray, with a thin red edge.
+! LV=The red is very dark, like wine.
+w Its flag has only red and white.
+r Countries whose national flag has only red and white.
+s Monaco and Indonesia have the same flag. Only the shape is a little different.
+f Chad's flag is almost the same as Romania's. In 2004 Chad asked the United Nations to look into it. | Flag of Chad | 2004 that the United Nations
+p | A flag with red and white bands
+# flag-green-gold-red | Green, yellow and red | Whose flag has only green, yellow and red? | Only those three colors count
+= H("ML SN CM GN BJ BF CG LT GD MR","List of national flags of sovereign states")
+L 1=CM SN 2=ML GN 3=BF BJ CG 4=LT GD MR ?=BO ET GH
+! BO=The plain flag has only these colors, but the one with the arms has more.
+! ET=Its flag has a blue disk in the middle.
+! GH=Its star is black.
+! GD=Even the nutmeg on the side is yellow, green and red.
+w Its flag has only green, yellow and red.
+r Countries whose national flag has only green, yellow and red.
+s Ethiopia was never fully ruled by Europe, so new nations in Africa took its colors.
+f Ethiopia's colors inspired so many flags that they are called the Pan-African colors. | Pan-African colours | Ethiopia
+p | A flag of green, yellow and red bands
+# union-jack | A flag in the corner | Whose flag shows the British flag in the corner? | Only whole countries count
+= H("AU NZ FJ TV","Union Jack")
+L 1=AU NZ 3=FJ 4=TV ?=GB
+! GB=It is the whole flag, not just the corner.
+w The British flag is in the corner.
+r Countries, apart from Britain, whose national flag shows the British flag.
+s Canada had it too until 1965. Hawaii still does, though it was never British.
+f Canada took its maple leaf flag on 15 February 1965. | Flag of Canada | February 15, 1965
+p | A flag with a cross in one corner
+# summer-time | Changing the clocks | Which countries outside Europe change their clocks for summer? | Only outside Europe counts
+= H("US CA BS HT CU EG LB IL PS CL AU NZ MX","Daylight saving time by country")
+L 1=US CA AU 2=NZ IL CL 3=EG LB CU 4=HT BS PS MX ?=PY MA
+! MX=Only some cities on the border with the United States still do.
+! PY=It stopped in 2024 and stays on summer time.
+! MA=It does the reverse, and moves its clocks for Ramadan.
+w People there still change the clocks.
+r Countries outside Europe that change their clocks for summer, at least in part.
+s Egypt gave it up, then brought it back in 2023 to save power.
+f Lord Howe Island in Australia moves its clocks by only half an hour. | Time in Australia | Lord Howe
+p Daylight saving time;Alarm clock | An old alarm clock
+# national-lion | Lions far from home | Which countries have a lion as a national animal? | Only listed lions count
+= H("ET KE MA IR SG TG BE BG CZ NL GB NO LU IL","List of national animals")
+L 1=KE GB 2=ET NL SG MA BE 3=BG CZ NO IR 4=TG LU IL ?=LK LR
+! IL=The Lion of Judah is an old sign of Jerusalem.
+w The lion is one of its national animals.
+r Countries with the lion as a national or royal animal, in the source's latest list.
+s No lion ever lived wild in Singapore, though its name means Lion City.
+f Singapore means Lion City. A prince is said to have seen one, but it was probably a tiger. | Singapore | lion
+p Merlion;Lion | A stone lion
+# national-eagle | Eagles | Which countries have an eagle as the national bird? | Only eagles count
+= H("US MX AL DE PL PH EG KZ PA RO RS ID ZM ZW NA MW AF AT TJ","List of national birds")
+L 1=US DE MX 2=PL AL PH EG 3=KZ PA ID ZW ZM 4=NA MW RO RS AF TJ AT ?=NG AM SS
+w An eagle is its national bird.
+r Countries with an eagle as the national bird, in the source's latest list.
+s Four countries in Africa share one, the fish eagle with a white head.
+f The bald eagle became the national bird of the United States by law only in December 2024. | Bald eagle | December 23, 2024
+p Bald eagle;Golden eagle | An eagle in flight

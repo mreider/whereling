@@ -1,0 +1,143 @@
+{
+  "id": "fast-trains",
+  "specimen": "fast-trains",
+  "wing": "extremes",
+  "name": "Fast trains",
+  "question": "Who has the most kilometers of high-speed railway?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the longest high-speed railways in use, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "It has about 1,711 kilometers of fast track.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It has about 1,549 kilometers of fast track.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It has about 1,270 kilometers of fast track.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It has about 987 kilometers of fast track.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "It has about 1,161 kilometers of fast track.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China has about two thirds of all the fast track in the world.",
+  "fact": {
+    "text": "Japan opened the first fast line in 1964, just before the Tokyo Olympics.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of high-speed railway lines",
+      "url": "https://en.wikipedia.org/wiki/List_of_high-speed_railway_lines",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Shinkansen",
+      "url": "https://en.wikipedia.org/wiki/Shinkansen",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fast-trains",
+    "alt": "A white bullet train",
+    "credit": "Simon Monk, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/simonmonk/5848678544"
+  },
+  "review": "draft"
+}

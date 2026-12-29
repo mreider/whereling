@@ -1,0 +1,123 @@
+{
+  "id": "legoland",
+  "specimen": "legoland",
+  "wing": "culture",
+  "name": "Legoland",
+  "question": "Which countries have a Legoland park?",
+  "tag": "Parks not yet open don't count",
+  "rule": "Countries the source lists as having a Legoland park.",
+  "countries": [
+    {
+      "code": "DK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It was the first one in Asia, in 2012.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "Dubai's has the world's tallest building again, in bricks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "Whole cities there are built from small bricks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It stands on an island in a lake.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Whole cities there are built from small bricks.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BE",
+      "why": "One is planned there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The first one opened next to the factory. The name comes from Danish words for play well.",
+  "fact": {
+    "text": "The name Lego comes from two Danish words that mean play well.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Legoland",
+      "url": "https://en.wikipedia.org/wiki/Legoland",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Lego",
+      "url": "https://en.wikipedia.org/wiki/Lego",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "legoland",
+    "alt": "A pile of bright toy bricks",
+    "credit": "paz.ca, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/pazca/12273244793"
+  },
+  "review": "draft"
+}

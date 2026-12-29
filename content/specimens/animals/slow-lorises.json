@@ -1,0 +1,158 @@
+{
+  "id": "slow-lorises",
+  "specimen": "slow-lorises",
+  "wing": "animals",
+  "name": "Slow lorises",
+  "scientific": "Nycticebus",
+  "question": "Where do slow lorises live wild?",
+  "tag": "Pets don't count",
+  "rule": "Any kind of slow loris, living wild today. The slender lorises of India and Sri Lanka are another animal.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "They reach the forests of the northeast.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "They reach the forests of the northeast.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "They live in the far south.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "They live in the rainforest here.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 4,
+      "why": "A few live in the forest of this city state.",
+      "sources": [
+        "mdd",
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [
+    {
+      "code": "LK",
+      "why": "The slender loris lives here, not the slow loris.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "They creep through the trees at night with almost no sound. When scared, they stop and stay still.",
+  "fact": {
+    "text": "Its bite is toxic, which is very rare in a mammal.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mdd",
+      "title": "Mammal Diversity Database 2.5",
+      "url": "https://zenodo.org/records/21654811",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Slow loris",
+      "url": "https://en.wikipedia.org/wiki/Slow_loris",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "slow-lorises",
+    "alt": "A small, furry animal behind long leaves",
+    "credit": "Ian Dugdale",
+    "license": "CC BY 4.0",
+    "url": "https://www.inaturalist.org/photos/544849730"
+  },
+  "review": "draft"
+}

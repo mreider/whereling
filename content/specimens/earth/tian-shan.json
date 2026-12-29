@@ -1,0 +1,100 @@
+{
+  "id": "tian-shan",
+  "specimen": "tian-shan",
+  "wing": "earth",
+  "name": "The Tian Shan",
+  "question": "Which countries share the Tian Shan?",
+  "tag": "Other mountains don't count",
+  "rule": "Countries with part of the Tian Shan mountains.",
+  "countries": [
+    {
+      "code": "KG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "The western end of the range is here, near Tashkent.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TJ",
+      "why": "The range runs into the Pamirs here, and maps draw the line in different places.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [
+    {
+      "code": "MN",
+      "why": "It is close, but the range does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "It is close, but the range does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It is close, but the range does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It is close, but the range does not reach it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "story": "The highest peak is over 7,400 meters. The second highest is called \"Lord of the Spirits\".",
+  "fact": {
+    "text": "Its glaciers have lost more than a quarter of their ice since 1961.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tian Shan",
+      "url": "https://en.wikipedia.org/wiki/Tian_Shan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tian-shan",
+    "alt": "A drawing of snowy mountains with tall, dark spruce trees below",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "most-crowded",
+  "specimen": "most-crowded",
+  "wing": "extremes",
+  "name": "Most crowded",
+  "question": "Where do the most people share each square kilometer?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries with the most people for each square kilometer.",
+  "countries": [
+    {
+      "code": "MC",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "About 656 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 3,
+      "why": "About 597 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 4,
+      "why": "About 892 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 4,
+      "why": "About 657 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "About 637 people share each square kilometer.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Bangladesh is the only large country here. It fits more people than Russia into the area of a small US state.",
+  "fact": {
+    "text": "Manila in the Philippines is one of the most crowded cities on Earth.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries and dependencies by population density",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_density",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Manila",
+      "url": "https://en.wikipedia.org/wiki/Manila",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-crowded",
+    "alt": "A huge crowd seen from far away",
+    "credit": "Guzmán Lozano, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/pictfactory/2796367140"
+  },
+  "review": "draft"
+}

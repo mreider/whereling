@@ -1,0 +1,165 @@
+{
+  "id": "germanic",
+  "specimen": "germanic",
+  "wing": "language",
+  "name": "Germanic languages",
+  "question": "Where in Europe is the main language a cousin of German?",
+  "tag": "Only Europe counts",
+  "rule": "European countries where a Germanic language is official and widely spoken.",
+  "countries": [
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "It grew from the language of tribes in northern Europe.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "It grew from the language of tribes in northern Europe.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 3,
+      "why": "It grew from the language of tribes in northern Europe.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "It grew from the language of tribes in northern Europe.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 4,
+      "why": "Swedish is official there, next to Finnish.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 4,
+      "why": "Most people speak English, though Irish is the first official language.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "A small region there speaks one, or it is only a second language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "A small region there speaks one, or it is only a second language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "why": "A small region there speaks one, or it is only a second language.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "English is one too. House, water and winter sound nearly the same in Dutch and German.",
+  "fact": {
+    "text": "Wednesday is named after the Germanic god Woden, or Odin.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Germanic languages",
+      "url": "https://en.wikipedia.org/wiki/Germanic_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Wednesday",
+      "url": "https://en.wikipedia.org/wiki/Wednesday",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "germanic",
+    "alt": "A speech bubble with the word for house",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

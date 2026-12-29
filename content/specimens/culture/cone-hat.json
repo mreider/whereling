@@ -1,0 +1,164 @@
+{
+  "id": "cone-hat",
+  "specimen": "cone-hat",
+  "wing": "culture",
+  "name": "The cone hat",
+  "question": "Where do farmers wear a cone-shaped hat of leaf or bamboo?",
+  "tag": "Only Asia counts",
+  "rule": "Countries in Asia the source names as places where such hats are worn.",
+  "countries": [
+    {
+      "code": "VN",
+      "level": 1,
+      "why": "There it is called nón lá, leaf hat. Some hide a poem inside.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "It works for the sun and the rain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "It works for the sun and the rain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "It works for the sun and the rain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It works for the sun and the rain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "There it is called satgat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "It works for the sun and the rain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "It works for the sun and the rain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "In Assam it is called japi, and is given to guests.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It works for the sun and the rain.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NP",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Dip it in water, and it cools your head as it dries. It is also a basket and a fan.",
+  "fact": {
+    "text": "It has other names all over Asia, such as jaapi in Assam in India and salakót in the Philippines.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Asian conical hat",
+      "url": "https://en.wikipedia.org/wiki/Asian_conical_hat",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cone-hat",
+    "alt": "A person in a wide cone hat",
+    "credit": "Rob Taylor, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/britsinvade/8182679326"
+  },
+  "review": "draft"
+}

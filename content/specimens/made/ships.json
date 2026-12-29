@@ -1,0 +1,137 @@
+{
+  "id": "ships",
+  "specimen": "ships",
+  "wing": "made",
+  "name": "Ships",
+  "question": "Who sells the most ships abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling ships, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "It sold 2.4 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "It sold 1.7 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It sold 1.6 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 4,
+      "why": "It sold 2.3 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 4,
+      "why": "It sold 1.3 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Finland builds some of the largest cruise ships in the world.",
+  "fact": {
+    "text": "The cruise ship Icon of the Seas was built in Turku, Finland.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by ship exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_ship_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Icon of the Seas",
+      "url": "https://en.wikipedia.org/wiki/Icon_of_the_Seas",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "ships",
+    "alt": "Cranes of a shipyard in the evening",
+    "credit": "Ben Sutherland, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/bensutherland/2367630358"
+  },
+  "review": "draft"
+}

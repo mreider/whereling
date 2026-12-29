@@ -70,6 +70,10 @@ jobs:
             sleep 10
           done
           echo "::error::Deployed, but https://wherel.ing/api/today did not answer as expected."; exit 1
+      # Housekeeping, so a problem here does not fail a release that is already live.
+      - name: Remove players who left long ago
+        continue-on-error: true
+        run: npm run reap -- --remote
   # Tags made with this token do not start another run, so this does not deploy twice.
   publish:
     needs: [plan, deploy]

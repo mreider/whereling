@@ -1,0 +1,155 @@
+{
+  "id": "renewables-total",
+  "specimen": "renewables-total",
+  "wing": "power",
+  "name": "Most green power",
+  "question": "Who makes the most electricity from water, wind and sun?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that made the most electricity from renewable sources in 2023.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It made 134 terawatt hours from green sources in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It made 119 terawatt hours from green sources in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IT",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It came just outside the list.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "China leads by far. Norway makes the list with only five and a half million people.",
+  "fact": {
+    "text": "The Rance station in France has made power from the tide since 1966.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Rance Tidal Power Station",
+      "url": "https://en.wikipedia.org/wiki/Rance_Tidal_Power_Station",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "renewables-total",
+    "alt": "Wind turbines at sunset",
+    "credit": "thephotographymuse, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/marcygallery/3915857109"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,158 @@
+{
+  "id": "aluminum",
+  "specimen": "bauxite",
+  "wing": "made",
+  "name": "Aluminum",
+  "question": "Who makes the most aluminum?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries that make the most aluminum, in the source's latest table.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It makes 1100 thousand tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 3,
+      "why": "It makes 776 thousand tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It makes 718 thousand tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 4,
+      "why": "It makes 1600 thousand tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "It makes 870 thousand tonnes a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "QA",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It takes so much power that makers settle where electricity is cheap, like Iceland and Bahrain.",
+  "fact": {
+    "text": "The tip of the Washington Monument is a small pyramid of aluminum. It was a rare metal in 1884.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by aluminium production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_aluminium_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Washington Monument",
+      "url": "https://en.wikipedia.org/wiki/Washington_Monument",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "aluminum",
+    "alt": "A red drinks can",
+    "credit": "Jelene Morris, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/jelene/2635952138"
+  },
+  "review": "draft"
+}

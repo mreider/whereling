@@ -1,0 +1,202 @@
+{
+  "id": "no-army",
+  "specimen": "no-army",
+  "wing": "people",
+  "name": "No army",
+  "question": "Which countries have no army of their own?",
+  "tag": "Only no army counts",
+  "rule": "Countries without a standing army, in the source's latest list. Some have armed police, or are protected by a neighbor.",
+  "countries": [
+    {
+      "code": "VA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LI",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GD",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MH",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NR",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LC",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VC",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "It has no army of its own.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Costa Rica gave up its army in 1948 and turned a fort into a museum.",
+  "fact": {
+    "text": "Liechtenstein's last war was in 1866. Eighty men left, and 81 came home, with a new friend.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of sovereign states without armed forces",
+      "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_without_armed_forces",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Military of Liechtenstein",
+      "url": "https://en.wikipedia.org/wiki/Military_of_Liechtenstein",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "no-army",
+    "alt": "An old cannon on display",
+    "credit": "squirrel83, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/squirrel02/12958002364"
+  },
+  "review": "draft"
+}

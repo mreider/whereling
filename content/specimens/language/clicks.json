@@ -1,0 +1,162 @@
+{
+  "id": "clicks",
+  "specimen": "clicks",
+  "wing": "language",
+  "name": "Click sounds",
+  "question": "Where do people speak languages with click sounds?",
+  "tag": "Only Africa counts",
+  "rule": "African countries the source names as homes of languages with clicks.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LS",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 3,
+      "why": "The Hadza hunters click, far from all other click languages.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "People there click as part of everyday words.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 4,
+      "why": "The Dahalo, a very small people by the coast, have clicks.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 4,
+      "why": "People there click as part of everyday words.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ZM",
+      "why": "The source does not name one there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "The source does not name one there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ET",
+      "why": "The source does not name one there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "The source does not name one there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Make the sound you use to call a horse. In Zulu and Xhosa, that is a letter.",
+  "fact": {
+    "text": "The first letter of the language name Xhosa is a click.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Click consonant",
+      "url": "https://en.wikipedia.org/wiki/Click_consonant",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Khoisan languages",
+      "url": "https://en.wikipedia.org/wiki/Khoisan_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Xhosa language",
+      "url": "https://en.wikipedia.org/wiki/Xhosa_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "clicks",
+    "alt": "A speech bubble with click signs",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

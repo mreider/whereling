@@ -1,0 +1,230 @@
+{
+  "id": "dry-lands",
+  "specimen": "dry-lands",
+  "wing": "food",
+  "name": "Alcohol bans",
+  "question": "Which countries ban alcohol, for most people or for everyone?",
+  "tag": "Only national bans count",
+  "rule": "Countries the source names as banning the sale or drinking of alcohol, at least for most people.",
+  "countries": [
+    {
+      "code": "SA",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "why": "Muslims may not buy it, but one old brewery still works.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "The law bans it, at least for its own people.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "The law bans it, at least for its own people.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "Resort islands may serve it, but the rest of the country may not.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "The law bans it, at least for its own people.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "The law bans it, at least for its own people.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BN",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DJ",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KM",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "QA",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MR",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "Only some places or some people are under the ban.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Finland, Norway, Iceland and the United States all tried it once too. None kept it.",
+  "fact": {
+    "text": "The United States banned alcohol from 1920 to 1933.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Prohibition",
+      "url": "https://en.wikipedia.org/wiki/Prohibition",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: List of countries with alcohol prohibition",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_with_alcohol_prohibition",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dry-lands",
+    "alt": "A crossed-out glass of wine",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

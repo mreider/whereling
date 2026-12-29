@@ -1,0 +1,149 @@
+{
+  "id": "dinofelis",
+  "specimen": "dinofelis",
+  "wing": "gone",
+  "name": "Dinofelis",
+  "scientific": "Dinofelis",
+  "question": "Where has the big cat Dinofelis been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Dinofelis found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It was found here too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "One find is on record here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "It was found in Texas.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "Few would guess that it was found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 4,
+      "why": "Few would guess that it was found here.",
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 4,
+      "why": "Few would guess that it was found here.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "FR",
+      "why": "It lived in this part of the world, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "It lived in this part of the world, but our sources do not settle it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "Only doubtful fossils are on record.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It lived in Africa at the same time as our early ancestors. But it seems to have hunted mostly grazing animals.",
+  "fact": {
+    "text": "Its long teeth were flatter than those of lions, but shorter than those of other saber-toothed cats.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dinofelis",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dinofelis",
+      "url": "https://en.wikipedia.org/wiki/Dinofelis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dinofelis",
+    "alt": "A drawing of a cat skull with long, flat teeth",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

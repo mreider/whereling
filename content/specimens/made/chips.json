@@ -1,0 +1,129 @@
+{
+  "id": "chips",
+  "specimen": "chips",
+  "wing": "made",
+  "name": "Computer chips",
+  "question": "Who sells the most computer chips abroad?",
+  "tag": "Only the top 12 count",
+  "rule": "The 12 countries that earn the most from selling computer chips, in the source's latest table.",
+  "countries": [
+    {
+      "code": "TW",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It sold 73 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It sold 32 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 4,
+      "why": "It sold 28 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 4,
+      "why": "It sold 15 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 4,
+      "why": "It sold 11 billion dollars of them in a year.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Chips are often made in one country, then cut, tested and packed in another, such as Malaysia.",
+  "fact": {
+    "text": "Engineers hide tiny drawings on computer chips, too small to see without a microscope.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by integrated circuit exports",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_integrated_circuit_exports",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Chip art",
+      "url": "https://en.wikipedia.org/wiki/Chip_art",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chips",
+    "alt": "A computer chip on a board",
+    "credit": "Karl Baron, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/kalleboo/2036413891"
+  },
+  "review": "draft"
+}

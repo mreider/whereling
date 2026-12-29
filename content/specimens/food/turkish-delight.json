@@ -1,0 +1,198 @@
+{
+  "id": "turkish-delight",
+  "specimen": "turkish-delight",
+  "wing": "food",
+  "name": "Turkish delight",
+  "question": "Where is Turkish delight a local sweet?",
+  "tag": "Shops abroad don't count",
+  "rule": "Countries the source names as places that make their own.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "why": "The island of Syros is known for it, under the name loukoumi.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 2,
+      "why": "It has a protected name for its own kind, from Geroskipou.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "The Ottomans left it behind, and people still make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "The Ottomans left it behind, and people still make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "The Ottomans left it behind, and people still make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 3,
+      "why": "The Ottomans left it behind, and people still make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "The Ottomans left it behind, and people still make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "The Ottomans left it behind, and people still make it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 4,
+      "why": "Dublin's Hadji Bey made it for over 100 years, after Armenians brought it to Cork.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "why": "It is sold there, but the source does not count it as a home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Only sugar, starch and rose water. The Turkish name, lokum, means comfort of the throat.",
+  "fact": {
+    "text": "In The Lion, the Witch and the Wardrobe, Edmund betrays his family for Turkish delight.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Turkish delight",
+      "url": "https://en.wikipedia.org/wiki/Turkish_delight",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "turkish-delight",
+    "alt": "Stacks of soft cubes in many colors",
+    "credit": "HishMFaz, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mstudioproduction/13963829530"
+  },
+  "review": "draft"
+}

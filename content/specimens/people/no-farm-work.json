@@ -1,0 +1,152 @@
+{
+  "id": "no-farm-work",
+  "specimen": "no-farm-work",
+  "wing": "people",
+  "name": "Hardly any farmers",
+  "question": "Where do the fewest people work on farms?",
+  "tag": "Only the bottom 14 count",
+  "rule": "The 14 countries with the smallest share of workers in farming, in the source's latest table.",
+  "countries": [
+    {
+      "code": "SG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 3,
+      "why": "Only 0.9 percent of workers there work on farms.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "Only 0.9 percent of workers there work on farms.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 3,
+      "why": "Only 1.1 percent of workers there work on farms.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "Only 1.5 percent of workers there work on farms.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "Only 0.6 percent of workers there work on farms.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 4,
+      "why": "Only 1.1 percent of workers there work on farms.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "QA",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Argentina is a farming giant, but machines do the work, and the survey asks mostly in cities.",
+  "fact": {
+    "text": "Singapore opened the world's first commercial farm in a tower in 2012.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by employment in agriculture",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_employment_in_agriculture",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Vertical farming",
+      "url": "https://en.wikipedia.org/wiki/Vertical_farming",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "no-farm-work",
+    "alt": "A green lettuce",
+    "credit": "Eric BC Lim, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ericlbc/3704845618"
+  },
+  "review": "draft"
+}

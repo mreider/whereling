@@ -1,0 +1,124 @@
+{
+  "id": "plug-l",
+  "specimen": "plug-l",
+  "wing": "power",
+  "name": "Plug with three pins in a row",
+  "question": "Where does the plug with three round pins in a row fit?",
+  "tag": "Only common sockets count",
+  "rule": "Countries where the type L plug, with three round pins in a line, is in use.",
+  "countries": [
+    {
+      "code": "IT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "Its sockets take the plug with three pins in a row.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Its sockets take the plug with three pins in a row.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "Its sockets take the plug with three pins in a row.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "Its sockets take the plug with three pins in a row.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 4,
+      "why": "Its sockets take the plug with three pins in a row.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 4,
+      "why": "Its sockets take the plug with three pins in a row.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 4,
+      "why": "Its sockets take the plug with three pins in a row.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "This is Italy's plug. Chile picked it up too.",
+  "fact": {
+    "text": "Early plugs screwed into a lamp socket, because power for light was often sold at a lower price.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mains electricity by country",
+      "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: AC power plugs and sockets",
+      "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "plug-l",
+    "alt": "A wall socket with three round holes in a row",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

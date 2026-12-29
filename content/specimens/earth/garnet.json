@@ -1,0 +1,169 @@
+{
+  "id": "garnet",
+  "specimen": "garnet",
+  "wing": "earth",
+  "name": "Garnet",
+  "question": "Which countries mine the most industrial garnet?",
+  "tag": "Only top miners count",
+  "rule": "Named as an industrial garnet miner in the 2026 US Geological Survey report. Smaller miners are not named there.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Its dark red garnets are also an old favorite for jewelry.",
+      "sources": [
+        "mcs"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "The US report names it among the top miners.",
+      "sources": [
+        "mcs"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LK",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Garnets are found here too, but the report does not name it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is used in jewelry, and also to grind and polish. People have used it since the Bronze Age.",
+  "fact": {
+    "text": "The name may come from the pomegranate, because the small red stones look like its seeds.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "mcs",
+      "title": "USGS Mineral Commodity Summaries 2026",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "license": "Public domain"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Garnet",
+      "url": "https://en.wikipedia.org/wiki/Garnet",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "garnet",
+    "alt": "A round, dark red cut stone",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/30e65ae4f-eff6-482d-8bc4-08e8504b0647"
+  },
+  "review": "draft"
+}

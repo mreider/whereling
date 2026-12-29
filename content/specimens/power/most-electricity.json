@@ -1,0 +1,147 @@
+{
+  "id": "most-electricity",
+  "specimen": "most-electricity",
+  "wing": "power",
+  "name": "Most electricity",
+  "question": "Who makes the most electricity?",
+  "tag": "Only the top 15 count",
+  "rule": "The 15 countries that made the most electricity in 2023.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 3,
+      "why": "It made 382 terawatt hours in 2023.",
+      "sources": [
+        "owid"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "It made 320 terawatt hours in 2023.",
+      "sources": [
+        "owid"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "China makes more than twice as much as the United States.",
+  "fact": {
+    "text": "New York's lights went out on 13 July 1977, and stayed out into the next day.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "owid",
+      "title": "Our World in Data: energy data, 2023",
+      "url": "https://github.com/owid/energy-data",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: New York City blackout of 1977",
+      "url": "https://en.wikipedia.org/wiki/New_York_City_blackout_of_1977",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-electricity",
+    "alt": "City lights at night",
+    "credit": "Michael Rehfeldt, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ipjmike/116132690"
+  },
+  "review": "draft"
+}

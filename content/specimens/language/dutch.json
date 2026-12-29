@@ -1,0 +1,106 @@
+{
+  "id": "dutch",
+  "specimen": "dutch",
+  "wing": "language",
+  "name": "Dutch",
+  "question": "Where is Dutch official, or spoken at home for generations?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source lists as places where Dutch is official or native.",
+  "countries": [
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 2,
+      "why": "It is the only country in South America where Dutch is official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "Around Dunkirk, old people still speak a Flemish kind of Dutch.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "It was important there once, or a few people still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "It was important there once, or a few people still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "It was important there once, or a few people still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It was important there once, or a few people still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It was important there once, or a few people still speak it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It was important there once, or a few people still speak it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It sits between English and German, and sounds a bit like both.",
+  "fact": {
+    "text": "Three Caribbean islands use Dutch too: Aruba, Curaçao and Sint Maarten.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dutch language",
+      "url": "https://en.wikipedia.org/wiki/Dutch_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "dutch",
+    "alt": "A speech bubble that says \"Hallo\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

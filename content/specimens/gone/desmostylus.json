@@ -1,0 +1,88 @@
+{
+  "id": "desmostylus",
+  "specimen": "desmostylus",
+  "wing": "gone",
+  "name": "Desmostylus",
+  "scientific": "Desmostylus",
+  "question": "Where has the sea mammal Desmostylus been found?",
+  "tag": "Museum fossils don't count",
+  "rule": "Fossils of Desmostylus found inside today's borders. Museum displays do not count.",
+  "countries": [
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "pbdb"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "It was found in Baja California.",
+      "sources": [
+        "pbdb",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "It was found on the island of Sakhalin.",
+      "sources": [
+        "pbdb"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "It lived along the North Pacific, but our sources list no find here.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "It lived along the North Pacific, but our sources list no find here.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It was a bit like a hippo, but it lived in the shallow sea along the coast.",
+  "fact": {
+    "text": "It has no living relatives. Scientists once took it for a sea cow.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "pbdb",
+      "title": "Paleobiology Database",
+      "url": "https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Desmostylus",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "w1",
+      "title": "Wikipedia: Desmostylus",
+      "url": "https://en.wikipedia.org/wiki/Desmostylus",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "desmostylus",
+    "alt": "A tooth made of many round, stacked tubes, seen from above",
+    "credit": "University of California Museum of Paleontology",
+    "license": "CC BY 4.0",
+    "url": "https://www.gbif.org/occurrence/787138896"
+  },
+  "review": "draft"
+}

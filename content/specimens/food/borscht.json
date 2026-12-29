@@ -1,0 +1,179 @@
+{
+  "id": "borscht",
+  "specimen": "borscht",
+  "wing": "food",
+  "name": "Borscht",
+  "question": "Where is borscht a traditional soup?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as places with their own borscht.",
+  "countries": [
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "Home cooks there have made it for generations.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Home cooks there have made it for generations.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "There it comes hot, with fresh sour cream.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 4,
+      "why": "Russians who fled to Harbin and Shanghai brought it. Local cooks made it with tomato.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The first borscht was not made of beets at all, but of a wild plant called hogweed.",
+  "fact": {
+    "text": "Borscht was eaten in space, dried and packed in tubes for Soviet crews.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Borscht",
+      "url": "https://en.wikipedia.org/wiki/Borscht",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "borscht",
+    "alt": "A pot of red borscht",
+    "credit": "lns1122, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/minijoegreen/8491358016"
+  },
+  "review": "draft"
+}

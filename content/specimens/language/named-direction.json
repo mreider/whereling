@@ -1,0 +1,155 @@
+{
+  "id": "named-direction",
+  "specimen": "named-direction",
+  "wing": "language",
+  "name": "Named after a direction",
+  "question": "Which countries' names speak of north, south, east or west?",
+  "tag": "Only the English name counts",
+  "rule": "Countries whose name, by the source, contains or comes from a direction.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "why": "It comes from Latin for southern.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "why": "It means the northern way, along the coast.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 3,
+      "why": "Timor comes from a Malay word for east. So it is East of the East.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Nam means south. China was to the north.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "Its own name, Österreich, means eastern realm.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "The answer hides in an old word.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "It may come from the right-hand side. If you face the sunrise in Arabia, right is south.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 4,
+      "why": "It means where the sun comes up, east of China.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EE",
+      "why": "The source does not say so, or it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "The source does not say so, or it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "The source does not say so, or it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "why": "The source does not say so, or it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Names were often given by the neighbors. Norway was the way north, seen from the south.",
+  "fact": {
+    "text": "Timor comes from a word for east, so Timor-Leste means East East.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of country-name etymologies",
+      "url": "https://en.wikipedia.org/wiki/List_of_country-name_etymologies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "named-direction",
+    "alt": "A compass on a map",
+    "credit": "Calsidyrose, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/calsidyrose/4925267732"
+  },
+  "review": "draft"
+}

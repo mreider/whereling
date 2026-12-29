@@ -1,0 +1,105 @@
+{
+  "id": "highest-towns",
+  "specimen": "highest-towns",
+  "wing": "extremes",
+  "name": "Highest towns",
+  "question": "Where do people live in a town above 4,000 meters?",
+  "tag": "Only above 4,000 meters counts",
+  "rule": "Countries with a town or village lived in all year above 4,000 meters.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 4,
+      "why": "Its highest town is at 4,139 meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 4,
+      "why": "Its highest town is at 4,013 meters.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "The air up there holds about 40 percent less oxygen than at the beach.",
+  "fact": {
+    "text": "La Rinconada in Peru, over 5,000 meters up, is the highest lasting settlement in the world.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of highest towns by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_highest_towns_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: La Rinconada, Peru",
+      "url": "https://en.wikipedia.org/wiki/La_Rinconada,_Peru",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "highest-towns",
+    "alt": "Houses along a mountain ridge",
+    "credit": "David Lowry, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/iamdavidlowry/17329658830"
+  },
+  "review": "draft"
+}

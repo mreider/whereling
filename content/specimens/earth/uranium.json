@@ -1,0 +1,303 @@
+{
+  "id": "uranium",
+  "specimen": "uranium",
+  "wing": "earth",
+  "name": "Uranium",
+  "question": "Which countries mine uranium?",
+  "tag": "Closed mines don't count",
+  "rule": "Named as a uranium producer in recent lists.",
+  "countries": [
+    {
+      "code": "KZ",
+      "level": 1,
+      "sources": [
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w2",
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "It is one of the biggest miners in the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It mines a smaller share.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It mines a smaller share.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It mines a smaller share.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It mines a very small share.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "It mines a very small share.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "It mines a very small share.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CZ",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "BG",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "CD",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It mined uranium in the past, but we found no working mine today.",
+      "sources": [
+        "w3"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "Uranium is in the ground here. We are not sure that a mine works today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Uranium is in the ground here. We are not sure that a mine works today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Uranium is in the ground here. We are not sure that a mine works today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "why": "Uranium is in the ground here. We are not sure that a mine works today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "Uranium is in the ground here. We are not sure that a mine works today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "Uranium is in the ground here. We are not sure that a mine works today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "Uranium is in the ground here. We are not sure that a mine works today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "why": "Uranium is in the ground here. We are not sure that a mine works today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "Uranium is in the ground here. We are not sure that a mine works today.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "One country digs up about 40 percent of the world's uranium: Kazakhstan.",
+  "fact": {
+    "text": "It was named after the planet Uranus, found just before it.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by uranium production",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_uranium_production",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Uranium",
+      "url": "https://en.wikipedia.org/wiki/Uranium",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Uranium mining by country",
+      "url": "https://en.wikipedia.org/wiki/Uranium_mining_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "uranium",
+    "alt": "A rock covered in dark green, shiny crystals",
+    "credit": "Smithsonian, National Museum of Natural History",
+    "license": "CC0",
+    "url": "http://n2t.net/ark:/65665/347943f6f-74f4-4797-a984-c0b0e6da8046"
+  },
+  "review": "draft"
+}
