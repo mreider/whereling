@@ -6,6 +6,8 @@ export interface DayView {
   day: string;
   rounds: RoundView[];
   score: number;
+  /** The most anyone could score today. */
+  best: number;
   finished: boolean;
   wallet: Wallet;
 }

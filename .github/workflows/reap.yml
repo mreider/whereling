@@ -1,4 +1,4 @@
-# Removes wallets nobody uses. tools/reap.sql has the rules. Run it from the Actions tab.
+# Removes players nobody uses any more. tools/reap.sql has the rules. Run it from the Actions tab.
 # It only counts them unless "delete" is ticked. Each release also does this.
 name: reap
 on:

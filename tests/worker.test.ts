@@ -2,6 +2,9 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { after, before, beforeEach, test } from "node:test";
 import { getPlatformProxy } from "wrangler";
+import { best } from "../shared/engine";
+import { MOST_GIFTS } from "../shared/wallet";
+import { WHERELINGS } from "../shared/wherelings";
 import { load } from "../tools/content";
 import { createApp, type Env } from "../worker/app";
 
@@ -307,4 +310,100 @@ test("using a wallet keeps it", async () => {
   await env.DB.prepare("UPDATE players SET used_at = 5 WHERE name = 'Regular'").run();
   await go("wallet/open", {});
   assert.equal((await env.DB.prepare("SELECT used_at FROM players WHERE name = 'Regular'").first<{ used_at: number }>())!.used_at, clock);
+});
+
+/** The picks that score the most. */
+const perfect = (id: string) => {
+  const s = answers(id), all = [...s.countries].sort((a, b) => b.level - a.level).map((c) => c.code);
+  return [...all, ...s.disputed.map((c) => c.code), ...wrong(id)].slice(0, 3);
+};
+test("the day's highest score is the same for everyone, and says nothing about a single round", async () => {
+  clock = Date.parse("2027-04-01T12:00:00Z");
+  const a = client(), b = client();
+  let { data } = await a("today");
+  const most = data.best;
+  assert.equal(most, data.rounds.reduce((t: number, r: any) => t + best(answers(r.question.id)), 0));
+  assert.ok(!JSON.stringify(data.rounds).includes("best"));
+  for (const [i, r] of data.rounds.entries()) {
+    const before = data.score;
+    data = (await a("submit", { day: data.day, id: r.question.id, codes: perfect(r.question.id) })).data;
+    assert.equal(data.score - before, best(answers(r.question.id)), r.question.id);
+    assert.equal(data.best, most);
+    assert.equal(data.finished, i === 4);
+  }
+  assert.deepEqual([data.score, data.wallet.bucks], [most, most], "a perfect day fills the bar, and pays all of it");
+  await finish(b, 5);
+  assert.equal((await b("today")).data.best, most);
+  const board = (await b(`board?day=${data.day}`)).data;
+  assert.deepEqual([board.top[0].score, board.top[0].me, board.me.rank], [most, false, 2]);
+});
+test("points add up over many days, and each day is a new five", async () => {
+  const go = client(), seen = new Set<string>();
+  let sum = 0;
+  for (let d = 0; d < 20; d++) {
+    clock = Date.parse("2027-05-01T12:00:00Z") + d * 86_400_000;
+    const { data: t } = await go("today");
+    assert.deepEqual([t.score, t.finished, t.wallet.bucks], [0, false, sum], "a new day starts at nothing, and keeps the wherebucks");
+    for (const r of t.rounds) { assert.ok(!seen.has(r.question.id), r.question.id); seen.add(r.question.id); }
+    const done = await finish(go, d % 6);
+    sum += done.score;
+    assert.equal(done.wallet.bucks, sum);
+  }
+  assert.equal(seen.size, 100);
+});
+test("every whereling can be bought, worn, sent, and kept or sold by the one who gets it", async () => {
+  const all = WHERELINGS.filter((w) => w.price), cost = all.reduce((t, w) => t + w.price, 0);
+  const ann = await rich("Shopper", cost), ben = await rich("Collector", 0);
+  let left = cost;
+  for (const w of all) {
+    const { status, data } = await ann("wallet/buy", { item: w.id });
+    left -= w.price;
+    assert.deepEqual([status, data.bucks, data.owned.at(-1)], [200, left, w.id], w.name);
+    assert.equal((await ann("wallet/wear", { item: w.id })).data.avatar, w.id);
+  }
+  assert.equal(left, 0);
+  let kept: string[] = [], bucks = 0;
+  for (const [i, w] of all.entries()) {
+    clock += 1000;
+    assert.equal((await ann("wallet/send", { item: w.id, to: "collector" })).status, 200, w.name);
+    const [gift] = (await ben("today")).data.wallet.gifts;
+    assert.deepEqual([gift.item, gift.from], [w.id, "Shopper"]);
+    const as = i % 2 ? "bucks" : "keep", { data } = await ben("wallet/take", { id: gift.id, as });
+    if (as === "keep") kept.push(w.id); else bucks += w.price;
+    assert.deepEqual([data.owned, data.bucks, data.gifts], [kept, bucks, []]);
+  }
+  assert.deepEqual((await ann("wallet/open", {})).data.owned, []);
+  assert.equal((await ann("wallet/open", {})).data.avatar, "bear", "sending the one being worn leaves the first one");
+});
+test("a player can only have so many gifts waiting, and a refused one is not lost", async () => {
+  const from = await rich("Generous", 100_000), to = await rich("Swamped", 0);
+  const items = WHERELINGS.filter((w) => w.price).slice(0, MOST_GIFTS + 1);
+  for (const w of items) await from("wallet/buy", { item: w.id });
+  for (const w of items.slice(0, MOST_GIFTS)) assert.equal((await from("wallet/send", { item: w.id, to: "Swamped" })).status, 200);
+  const { status, data } = await from("wallet/send", { item: items.at(-1)!.id, to: "Swamped" });
+  assert.deepEqual([status, data.error], [409, "Swamped has too many gifts waiting."]);
+  assert.deepEqual((await from("wallet/open", {})).data.owned, [items.at(-1)!.id]);
+  assert.equal((await to("today")).data.wallet.gifts.length, MOST_GIFTS);
+});
+test("a new name and a new look show on the scores, and equal scores keep the order they came in", async () => {
+  clock = Date.parse("2027-06-01T12:00:00Z");
+  const a = client(), b = client();
+  const { day } = await finish(a, 3);
+  clock += 5000;
+  await finish(b, 3);
+  await a("wallet/name", { name: "First In" });
+  await b("wallet/name", { name: "Second In" });
+  const { name } = (await a("wallet/open", {})).data;
+  await env.DB.prepare("UPDATE players SET bucks = 500 WHERE name = ?").bind(name).run();
+  await a("wallet/buy", { item: "frog" });
+  await a("wallet/wear", { item: "frog" });
+  const { data } = await b(`board?day=${day}`);
+  assert.deepEqual(data.top.map((r: any) => [r.name, r.avatar, r.me]), [["First In", "frog", false], ["Second In", "bear", true]]);
+  assert.equal((await b("who?name=first-in")).data.avatar, "frog");
+  assert.equal((await b("who?name=Nobody%20Such")).status, 404);
+});
+test("no message to a player says wallet", async () => {
+  const go = client();
+  const said = [await go("wallet/buy", { item: "frog" }), await go("wallet/enter", { code: "x" }), await go("wallet/nothing", {}), await go("board?day=2027-06-01")].map((r) => r.data.error);
+  for (const s of said) assert.ok(s && !/wallet/i.test(s), s);
 });

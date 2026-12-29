@@ -1,14 +1,15 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import { countryName, type Choice } from "../shared/countries";
-import { dayLabel } from "../shared/day";
-import { bonus, RULES, type RoundView } from "../shared/engine";
+import { dayLabel, dayNumber } from "../shared/day";
+import { bonus, isTop, RULES, type RoundView } from "../shared/engine";
 import type { Wing } from "../shared/schema";
 import { About, Foot } from "./About";
 import type { Api, DayView } from "./api";
 import { CountryInput, hasMouse } from "./CountryInput";
 import { End } from "./End";
 import { More } from "./More";
-import { lookOf, moodOf, Pencil, Shape, Whereling, WING } from "./parts";
+import { lookOf, moodOf, Pencil, Shape, Star, Whereling, WING } from "./parts";
+import { Power, stretches } from "./Power";
 import { Picture } from "./Picture";
 import { Key, Showcase, wordOf } from "./Showcase";
 import type { Wallet } from "../shared/wallet";
@@ -44,9 +45,9 @@ export function App({ api }: { api: Api }) {
   const [hidden, setHidden] = useState<number | null>(null);
   const [about, setAbout] = useState(location.hash === "#about");
 
-  /** Points on their way into the wallet, from finishing the day until they have landed. */
+  /** Points on their way to becoming wherebucks, from finishing the day until they have landed. */
   const [pay, setPay] = useState<number | null>(null);
-  const [den, setDen] = useState<"shop" | "wallet" | null>(null);
+  const [den, setDen] = useState<"shop" | "name" | null>(null);
   const [later, setLater] = useState(false);
   const setWallet = (wallet: Wallet) => setDay((d) => d && { ...d, wallet });
 
@@ -74,31 +75,35 @@ export function App({ api }: { api: Api }) {
   const gift = wallet.gifts[0];
   return (
     <main class={`stage ${size} ${view?.question.wing ?? "final"} ${stage.h < 430 ? "tight" : size === "desk" && stage.h < 620 ? "short" : ""}`} style={style}>
-      <p class="daytag">{api.solo ? api.solo.label() : dayLabel(day.day)}</p>
+      <div class="strip">
+        <p class="daytag">{api.solo ? api.solo.label() : size === "desk" ? dayLabel(day.day) : `Day ${dayNumber(day.day)}`}</p>
+        <Power list={stretches(day.rounds.filter((_, i) => hidden === null || i !== at).map((r) => r.round))} of={day.best} />
+      </div>
       <header class="top">
         <p class="logo">Whereling</p>
         <nav class="hud" aria-label="Today's five">
           {day.rounds.map((r, i) => {
+            const top = isTop(r) && !(i === at && hidden !== null);
             const mood = i === at && hidden !== null ? "playing" : moodOf(r.round, i === at);
             return (
               <button
                 disabled={mood === "waiting" || hidden !== null} aria-current={i === at ? "step" : undefined} onClick={() => setAt(i)}
-                aria-label={`${WING[r.question.wing].name}: ${mood === "done" || mood === "sad" ? `${r.round.score} points` : mood}`}
+                aria-label={`${WING[r.question.wing].name}: ${mood === "done" || mood === "sad" ? `${r.round.score} points${top ? ", top score" : ""}` : mood}`}
               >
                 <Whereling wing={r.question.wing} mood={mood} score={r.round.score} />
+                {top && <Star />}
               </button>
             );
           })}
         </nav>
         <div class="corner">
-          <p class="total"><span class="unseen">Points today:</span>{day.score - (hidden ?? 0)}</p>
           <Chip wallet={wallet} bucks={bucks} onOpen={() => setDen("shop")} />
         </div>
       </header>
       {view ? (
         <Play key={view.question.id} view={view} at={at} day={day} api={api} stage={stage} size={size} onDay={enterDay} onHidden={setHidden} onNext={next} upNext={day.rounds.find((r) => r.round.status === "open")?.question.wing} />
       ) : (
-        <End key={`${day.day}${wallet.code}`} day={day} api={api} stage={stage} pay={pay} onPaid={() => setPay(null)} onShop={() => setDen("shop")} onName={() => setDen("wallet")} onReload={start} />
+        <End key={`${day.day}${wallet.code}`} day={day} api={api} stage={stage} pay={pay} onPaid={() => setPay(null)} onShop={() => setDen("shop")} onName={() => setDen("name")} onReload={start} />
       )}
       <Foot onAbout={() => setAbout(true)} />
       {den && <Den start={den} wallet={wallet} api={api} onWallet={setWallet} onDay={open} onAbout={() => { setDen(null); setAbout(true); }} onClose={() => setDen(null)} />}
@@ -209,7 +214,7 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
       onHidden(r.score);
       onDay(d);
       const each = r.guesses.map((g) => `${countryName(g.code)}: ${wordOf(g)}, ${g.points ?? 0} points.`);
-      setSaid([...each, ...(bonus(r) ? [`Every country found, ${bonus(r)} extra.`] : []), `${r.score} points this round.`].join(" "));
+      setSaid([...each, ...(bonus(r) ? [`Every country found, ${bonus(r)} extra.`] : []), `${r.score} points this round.`, ...(isTop(d.rounds.find((x) => x.question.id === q.id)!) ? ["Top score! Nothing could have scored more."] : [])].join(" "));
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -237,7 +242,7 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
           {showing ? <p class="fact">{reveal!.fact.text} <button class="read" aria-label="Read more about your answers" aria-haspopup="dialog" onClick={() => setMore(true)}>Read more</button></p> : <button class="tag" aria-expanded={rule} onClick={() => setRule(!rule)}>{q.tag}</button>}
           {!showing && <p id="rule" class={rule ? "rule" : "unseen"}>{q.rule}</p>}
         </header>
-        <Picture file={q.image.file} alt={q.image.alt} score={showing ? round.score : null} picks={isOpen ? filled.length : RULES.picks} done={showing} />
+        <Picture file={q.image.file} alt={q.image.alt} score={showing ? round.score : null} top={showing && isTop(view)} picks={isOpen ? filled.length : RULES.picks} done={showing} />
         <div class="gap" ref={gap} />
         <ul class="slots" aria-label="Your picks">
           {isOpen && picks.map((code, i) => (
@@ -269,7 +274,7 @@ function Play({ view, at, day, api, stage, size, upNext, onDay, onHidden, onNext
           </div>
         )}
       </article>
-      {!isOpen && !settled && <Showcase wing={q.wing} round={round} before={day.score - round.score} onDone={finish} />}
+      {!isOpen && !settled && <Showcase wing={q.wing} round={round} before={day.rounds.filter((r) => r !== view && r.round.status !== "open").map((r) => r.round)} of={day.best} top={isTop(view)} onDone={finish} />}
       <p class="unseen" role="status">{said}</p>
       {error && <p class="error" role="alert">{error}</p>}
       {more && <More view={view} reveal={reveal!} onClose={() => setMore(false)} />}

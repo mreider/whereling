@@ -1,6 +1,6 @@
 /** Plays entirely in the browser, for trying out the pilot. Answers are inside this build, so never deploy it as the game. */
 import { boardOf, countsOf, TOP, type Board, type Counts } from "../shared/board";
-import { newRound, resume, submit, view, type Round } from "../shared/engine";
+import { best, newRound, resume, submit, view, type Round } from "../shared/engine";
 import { RESTING } from "../shared/resting";
 import { NATURE, WORLD, type Specimen, type Wing } from "../shared/schema";
 import { buyError, nameError, newCode, NOBODY, owns, priceOf, randomName, readCode, sendError, type Wallet } from "../shared/wallet";
@@ -54,6 +54,7 @@ function show(): DayView {
     day: `set-${set + 1}`,
     rounds: list,
     score: list.reduce((t, r) => t + r.round.score, 0),
+    best: SETS[set]!.reduce((t, id) => t + best(byId.get(id)!), 0),
     finished: list.every((r) => r.round.status !== "open"),
     wallet: wallet ?? NOBODY,
   };
@@ -131,7 +132,7 @@ export const soloApi: Api = {
   },
   enter: async (code) => {
     const state = mine(), all = [state.wallet, ...(state.others ?? [])], next = all.find((w) => w.code === readCode(code));
-    if (!next) throw new Error("No wallet has that code. You still have your own.");
+    if (!next) throw new Error("Nobody has that wherecode. You still have your own.");
     store.write({ ...state, wallet: next, others: all.filter((w) => w !== next) });
     return show();
   },

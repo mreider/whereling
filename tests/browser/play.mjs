@@ -3,14 +3,20 @@ import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
 import { createRequire } from "node:module";
+import { audit, problems } from "./audit.mjs";
+import { extras } from "./extras.mjs";
 
 const { chromium } = createRequire(import.meta.url)("playwright");
 const names = Object.fromEntries(JSON.parse(readFileSync("content/countries.json", "utf8")).countries.split(";").map((r) => r.split("|")).map((r) => [r[0], r[2]]));
 const records = readdirSync("content/specimens", { recursive: true }).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(readFileSync("content/specimens/" + f, "utf8")));
 const PORT = 4188;
+const best = (s) => {
+  const top = s.countries.map((c) => [0, 5, 15, 40, 100][c.level]).sort((a, b) => b - a).slice(0, 3);
+  return top.reduce((t, p) => t + p, 0) + 5 * Math.min(3 - top.length, s.disputed.length) + (s.countries.length <= 3 ? 25 : 0);
+};
 
 let players = 0;
-/** Buys a whereling, sends it to someone in another browser, and opens the same wallet in a third. */
+/** Buys a whereling, sends it to someone in another browser, and opens the same wherecode there. */
 async function trade(browser, page, bucks, onScreen) {
   const visit = async () => {
     const p = await (await browser.newContext({ viewport: page.viewportSize(), reducedMotion: "reduce", extraHTTPHeaders: { "cf-connecting-ip": `198.51.100.${++players}` } })).newPage();
@@ -25,11 +31,15 @@ async function trade(browser, page, bucks, onScreen) {
   const to = await friend.textContent(".den .nameplate span");
   await page.click(".end .shop");
   await page.waitForSelector(".den[open]");
+  await page.waitForTimeout(400);
+  await audit(page, "shop");
   await page.click(".card:has-text('Phoenix Nick')");
   assert.equal(await page.locator(".sheet .buy").count(), 0, "too dear");
   await page.keyboard.press("Escape");
   await page.click(".card:has-text('Frog Doug')");
   await onScreen(".sheet .buy");
+  await page.waitForTimeout(400);
+  await audit(page, "sheet");
   await page.keyboard.press("Enter"); // yes
   await page.waitForSelector(".sheet.new");
   await page.keyboard.press("Enter"); // wear it
@@ -55,10 +65,16 @@ async function trade(browser, page, bucks, onScreen) {
   await friend.click(".chip");
   await friend.click(".tabs button:nth-child(2)");
   await friend.waitForSelector(".card.worn:has-text('Frog Doug')");
-  // The code opens the same wallet, and its finished day, somewhere else. A wrong one changes nothing.
+  // The wherecode opens the same player, and the finished day, somewhere else. A wrong one changes nothing.
   await page.click(".tabs button:nth-child(3)");
-  await page.click(".code .read");
-  const code = await page.textContent(".code code");
+  await audit(page, "wherecode");
+  await page.context().grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.click(".code code"); // anywhere on the panel copies
+  await page.waitForSelector(".code.copied");
+  assert.equal(await page.textContent(".code .go"), "Copied! my wherecode");
+  const code = await page.evaluate(() => navigator.clipboard.readText());
+  assert.match(code, /^WB(-[0-9A-HJKMNP-TV-Z]{4}){4}$/);
+  assert.equal(code, await page.textContent(".code code"));
   await page.click(".den .close");
   await friend.click(".tabs button:nth-child(3)");
   await friend.fill("#other-code", "WB-1234-1234-1234-1234");
@@ -92,13 +108,23 @@ async function play(browser, viewport, calm) {
   const focused = (part) => page.waitForFunction((x) => document.activeElement.matches(x), part, { timeout: 4000 }).catch(() => { throw new Error(`${part} does not take the focus at ${where}`); });
 
   let expected = 0, clicks = 0;
+  const bar = async (part = ".strip") => Object.fromEntries(await page.$eval(`${part} .tube`, (t) => ["now", "max"].map((k) => [k, Number(t.getAttribute(`aria-value${k}`))])));
+  /** The day's highest score. Known from the start, and it never changes. */
+  let most = 0;
   for (let i = 0; i < 5; i++) {
     await page.waitForSelector("#country");
     const title = await page.textContent("#question");
     const s = records.find((r) => r.question === title);
     assert.ok(s, `no record asks "${title}"`);
+    const { now, max } = await bar();
+    assert.equal(now, expected, "the bar holds the points so far");
+    assert.equal(max, (most ||= max));
+    assert.equal(await page.textContent(".strip .tally"), `${expected}/${most}`);
+    await onScreen(".strip .tube", ".strip .tally", ".daytag");
     if (viewport.height > 430) await onScreen(".hud", ".chip"); // a phone on its side has no room for it
     await onScreen(".bubble", ".tag", ".plate", ".slots", "#country");
+    await page.waitForTimeout(calm ? 50 : 450); // the bubble lands
+    await audit(page, `question ${s.id}`);
     const picked = (n) => page.waitForFunction((n) => document.querySelectorAll(".slots .picked").length === n, n, { timeout: 8000 });
     const say = async (code, n) => {
       await page.focus("#country");
@@ -115,10 +141,10 @@ async function play(browser, viewport, calm) {
       assert.equal(await page.locator(".slots .picked").count(), 0, "one letter must not name a country");
       await page.keyboard.press("Escape");
     }
-    // Right countries first, then wrong ones. Later rounds have more right ones.
-    const right = s.countries.slice(0, Math.min(i + 1, 3));
+    // Right countries first, then wrong ones. Later rounds have more right ones. The last one cannot be beaten.
+    const last = i === 4, right = (last ? [...s.countries].sort((a, b) => b.level - a.level) : s.countries).slice(0, Math.min(i + 1, 3));
     const wrong = Object.keys(names).filter((c) => ![...s.countries, ...s.disputed].some((x) => x.code === c));
-    const codes = [...right.map((c) => c.code), ...wrong].slice(0, 3);
+    const spare = last ? s.disputed.map((c) => c.code) : [], codes = [...right.map((c) => c.code), ...spare, ...wrong].slice(0, 3);
     if (i === 1) {
       // Fill up with a mistake, then change it in its place.
       const inOrder = () => page.$$eval(".slots .picked button > span", (l) => l.map((x) => x.textContent));
@@ -173,21 +199,36 @@ async function play(browser, viewport, calm) {
     }
     assert.equal(await page.locator(".cards, .fact").count(), 0, "nothing is given away before submitting");
     await onScreen(".submit", ".slots");
+    await page.waitForTimeout(calm ? 50 : 400);
+    await audit(page, `picked ${s.id}`);
     await focused(".submit"); // Enter submits
     await page.keyboard.press("Enter");
-    const round = right.reduce((t, c) => t + [0, 5, 15, 40, 100][c.level], 0) + (right.length === s.countries.length ? 25 : 0);
+    const round = right.reduce((t, c) => t + [0, 5, 15, 40, 100][c.level], 0) + (right.length === s.countries.length ? 25 : 0) + 5 * codes.filter((c) => spare.includes(c)).length;
+    const top = round === best(s);
     await page.waitForFunction(() => ![undefined, "Skip"].includes(document.querySelector(".onto")?.textContent), null, { timeout: 12000 });
     await page.waitForTimeout(600); // the total runs up
     assert.equal(await page.textContent(".onto"), right.length === s.countries.length ? "Tell me more" : "Where else?");
-    await onScreen(".bank", ".hero img", ".hero .score", ".cards", ".show .key", ".onto");
+    await onScreen(".bank", ".hero img", ".hero .score", ".cards", top ? ".cheer" : ".show .key", ".onto");
+    assert.equal(await page.locator(".cheer").count(), Number(top), `${s.id}: ${round} of ${best(s)}`);
+    if (top) assert.equal(await page.locator(".paper").count() > 50, !calm, "confetti for a top score, but not with reduced motion");
+    else assert.equal(await page.locator(".paper").count(), 0);
+    await page.waitForTimeout(calm ? 0 : 500); // the bar stops shaking
+    await audit(page, `points ${s.id}`);
     assert.equal(Number(await page.textContent(".hero .score b")), round, `${s.id} points at ${where}`);
     expected += round;
     assert.equal(Number(await page.textContent(".bank b")), expected);
+    assert.deepEqual(await bar(".bank"), { now: expected, max: most });
     await focused(".onto"); // Enter goes to the map
     await page.keyboard.press("Enter");
     await page.waitForSelector(".fact");
     await onScreen(".slots", ".showing .key");
     await onScreen(".plate", ".fact", ".read", ".next");
+    await page.waitForTimeout(calm ? 50 : 450);
+    await audit(page, `map ${s.id}`);
+    assert.equal(await page.locator(".plate .star").count(), Number(top));
+    // Each answer that earned something is a stretch as long as its share of the day.
+    const share = await page.$$eval(".strip .fuel", (l) => l.reduce((t, x) => t + parseFloat(x.style.width), 0));
+    assert.ok(Math.abs(share - (expected / most) * 100) < 0.01, `the bar is ${share}% full at ${where}`);
     await focused(".next"); // Enter moves on
     if (i === 0) {
       await page.focus(".read");
@@ -202,11 +243,14 @@ async function play(browser, viewport, calm) {
       await page.keyboard.press("Enter");
     }
   }
-  // The day is over: the points go into the wallet.
+  // The day is over: the points turn into wherebucks.
   await page.waitForSelector(".payday");
   await page.waitForFunction((n) => Number(document.querySelector(".till .purse").childNodes[1].textContent) === n, expected, { timeout: 6000 });
   await onScreen(".reel", ".payday h1", ".sum", ".till", ".till .nameplate", ".payday .go");
   assert.equal(await page.locator(".shares, .rows").count(), 0);
+  assert.deepEqual(await bar(".payday"), { now: expected, max: most });
+  await page.waitForTimeout(calm ? 50 : 1200);
+  await audit(page, "payday");
   const name = await page.textContent(".till .nameplate");
   await focused(".payday .go");
   await page.keyboard.press("Enter");
@@ -214,6 +258,8 @@ async function play(browser, viewport, calm) {
   await page.waitForTimeout(calm ? 0 : 2300); // the row lands
   assert.match(await page.textContent(".row.me"), new RegExp(`${name} \\(you\\)${expected}$`));
   await onScreen(".list h1", ".row", ".row.me", ".list .facts", ".end .share", ".end .shop", ".soon");
+  await page.waitForFunction(() => !document.querySelector(".paper, .bit"), null, { timeout: 9000 });
+  await audit(page, "scores");
   if (viewport.width === 1280 || viewport.width === 360) await trade(browser, page, expected, onScreen);
   // Coming back shows the scores at once, and nothing to play.
   await page.reload();
@@ -230,6 +276,8 @@ async function play(browser, viewport, calm) {
     await page.waitForFunction(() => { const l = [...document.querySelectorAll(".shares li")]; return l.length > 2 && l.every((x) => x.classList.contains("lit")); }, null, { timeout: 9000 });
     await onScreen(".answer h1", ".still", ".answer .facts", ".shares", ".shares li:last-child", ".end .all");
     assert.equal(await page.locator(".shares .mine-too").count(), 3, "it shows the player's own answers");
+    await page.waitForTimeout(calm ? 50 : 700);
+    await audit(page, `answer ${i}`);
   }
   await page.click(".end .all");
   await page.waitForSelector("dialog[open] .yours");
@@ -242,6 +290,7 @@ async function play(browser, viewport, calm) {
   if (viewport.height > 430) await page.click(".foot button");
   else await page.evaluate(() => { location.hash = "#about"; location.reload(); });
   await page.waitForSelector("dialog.about[open]");
+  await audit(page, "about");
   assert.match(await page.textContent(".about .version"), /^Version \d+\.\d+\.\d+$/);
   await page.keyboard.press("Escape");
   await page.waitForSelector("dialog", { state: "detached" });
@@ -256,16 +305,19 @@ try {
   });
   const browser = await chromium.launch();
   await play(browser, { width: 390, height: 844 }, true); // first, so the dev server has warmed up
-  const done = await Promise.all([
+  const runs = await Promise.allSettled([
     play(browser, { width: 390, height: 844 }),
     play(browser, { width: 390, height: 508 }), // keyboard open
     play(browser, { width: 360, height: 640 }),
     play(browser, { width: 1280, height: 800 }),
     play(browser, { width: 1000, height: 498 }), // short, wide window
     play(browser, { width: 844, height: 390 }, true), // phone on its side
+    extras(browser, `http://localhost:${PORT}/`),
   ]);
   await browser.close();
-  console.log(done.join("\n"));
+  const failed = runs.filter((r) => r.status === "rejected");
+  console.log([...runs.map((r) => r.value ?? `FAILED: ${r.reason.stack}`), ...new Set(problems)].join("\n"));
+  assert.equal(failed.length + problems.length, 0, "see above");
 } finally {
   process.kill(-server.pid);
 }

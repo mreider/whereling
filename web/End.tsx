@@ -2,13 +2,14 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/ho
 import { highlights, shareOf, TOP, type Board } from "../shared/board";
 import { countryName } from "../shared/countries";
 import { dayNumber, endOf } from "../shared/day";
-import { found } from "../shared/engine";
+import { found, isTop } from "../shared/engine";
 import { money, owns } from "../shared/wallet";
 import { SHELVES } from "../shared/wherelings";
 import type { Api, DayView } from "./api";
 import { More } from "./More";
-import { Avatar, Coin, lookOf, moodOf, Pencil, Shape, Trophy, Whereling, WING } from "./parts";
-import { Count, fly, still } from "./Showcase";
+import { confetti, Count, fly, still } from "./fx";
+import { Avatar, Coin, lookOf, moodOf, Pencil, Shape, Star, Trophy, Whereling, WING } from "./parts";
+import { Power, stretches } from "./Power";
 import { useGap, WorldMap, type Mark, type Tag } from "./WorldMap";
 
 interface Stage { w: number; h: number }
@@ -18,7 +19,7 @@ const SCORES_MS = 12_000, BEAT_MS = 850, HOLD_MS = 5_000;
 const nth = (n: number) => `${n}${n % 100 > 10 && n % 100 < 14 ? "th" : (["th", "st", "nd", "rd"][n % 10] ?? "th")}`;
 
 /**
- * The end of the day. First the points go into the wallet. After that the screen goes round by itself,
+ * The end of the day. First the points turn into wherebucks. After that the screen goes round by itself,
  * like an arcade machine nobody is playing: the high scores, then each of the five answers.
  */
 export function End({ day, api, stage, pay, onPaid, onShop, onName, onReload }: {
@@ -79,6 +80,7 @@ export function End({ day, api, stage, pay, onPaid, onShop, onName, onReload }: 
           return (
             <button key={i} class={i === stop ? "on" : ""} aria-current={i === stop ? "true" : undefined} aria-label={r ? `${WING[r.question.wing].name}: the answers` : "High scores"} disabled={paying} onClick={() => go(i)}>
               {r ? <Whereling wing={r.question.wing} mood={moodOf(r.round, false)} score={i === stop ? r.round.score : 0} /> : <Trophy />}
+              {r && isTop(r) && <Star />}
               <span class="bar"><i key={`${running}${stop}`} class={i === stop ? (running ? "run" : "full") : ""} style={{ animationDuration: `${lasts}ms` }} /></span>
             </button>
           );
@@ -98,7 +100,7 @@ export function End({ day, api, stage, pay, onPaid, onShop, onName, onReload }: 
   );
 }
 
-/** The five throw the day's points into the wallet, and they come out as wherebucks. */
+/** The five throw the day's points at the player's whereling, and they come out as wherebucks. */
 function Payday({ day, pay, onDone, onName, part }: { day: DayView; pay: number; onDone: () => void; onName: () => void; part: (s: string) => ArrayLike<Element> }) {
   const { wallet } = day;
   const [step, setStep] = useState(still() ? 2 : 0);
@@ -115,7 +117,7 @@ function Payday({ day, pay, onDone, onName, part }: { day: DayView; pay: number;
   const next = SHELVES.find((s) => s.price > wallet.bucks), can = SHELVES.some((s) => s.price <= wallet.bucks && s.items.some((w) => !owns(wallet, w.id)));
   return (
     <div class="payday">
-      <div><h1>Today's five are done</h1><p class="sum"><Tally to={pay} /><span class="unseen"> points</span></p></div>
+      <div><h1>Today's five are done</h1><p class="sum"><Tally to={pay} /><small>/{day.best}</small><span class="unseen"> points</span></p><Power big bare list={stretches(day.rounds.map((r) => r.round))} of={day.best} fresh={0} /></div>
       <div class={`till ${step ? "fed" : ""}`}>
         <Avatar id={wallet.avatar} />
         <button class="nameplate" aria-label={`Your name: ${wallet.name}. Change it`} onClick={onName}><span>{wallet.name}</span><Pencil /></button>
@@ -148,7 +150,9 @@ function Scores({ board, day, api, fresh, onLanded, onShop, onReload, part }: {
       const row = part(".row.me")[0] ?? null;
       [...Array.from(part(".reel .whereling"))].forEach((pet, i) => fly(pet, row, day.rounds[i]!.round.score, i % 2 ? "#ff86d4" : "#ffd23f"));
     }, 950);
-    return () => clearTimeout(t);
+    // First of everyone so far is worth a party.
+    const party = me.rank === 1 && board.players > 1 && setTimeout(() => confetti((part(".row.me")[0]?.closest(".end") as HTMLElement | null) ?? null), 1900);
+    return () => { clearTimeout(t); if (party) clearTimeout(party); };
   }, []);
   const line = (place: string, name: string, avatar: string, score: number | null, mine: boolean, i: number) => (
     <li key={place} class={`row ${mine ? "me" : ""} ${score === null ? "free" : ""}`} style={{ "--i": i }} aria-hidden={score === null ? "true" : undefined}>
@@ -189,8 +193,8 @@ function Soon({ day, onReload }: { day: string; onReload: () => void }) {
 function Share({ day, api, date }: { day: DayView; api: Api; date: string }) {
   const [copied, setCopied] = useState("");
   const share = async () => {
-    const rows = day.rounds.map((r) => WING[r.question.wing].emoji + r.round.guesses.map((g) => (g.level ? SQUARE[g.level] : g.kind === "disputed" ? "⬜" : "⬛")).join(""));
-    const text = [`Whereling, ${date}: ${day.score}`, ...rows, ...(api.solo ? [] : [location.origin])].join("\n");
+    const rows = day.rounds.map((r) => WING[r.question.wing].emoji + r.round.guesses.map((g) => (g.level ? SQUARE[g.level] : g.kind === "disputed" ? "⬜" : "⬛")).join("") + (isTop(r) ? "⭐" : ""));
+    const text = [`Whereling, ${date}: ${day.score}/${day.best}`, ...rows, ...(api.solo ? [] : [location.origin])].join("\n");
     try {
       if (navigator.share && matchMedia("(pointer: coarse)").matches && !api.solo) await navigator.share({ text });
       else {

@@ -4,14 +4,15 @@ A daily browser game about where things on Earth are found. Read this first, the
 
 ## The game in a minute
 - Five rounds a day, the same for everyone. Each question belongs to a **wing**. Two come from the nature wings (animals, plants, earth, gone, invaders) and three from the world wings (extremes, made, power, people, food, culture, language), never two from one wing, in any order. A new set starts at midnight in New York, for the whole world. Days are counted from Day 1, 2026-12-28. With 900 questions in play, 180 days pass before any returns, and then they come in new combinations.
-- A wallet plays each day once. Opening the same wallet elsewhere brings that day's game with it.
+- A player is known by a **wherecode**. It is never called a wallet in anything a player reads, although the code and the API still use that word. Each wherecode plays a day once, and pasting it elsewhere brings that day's game along.
+- A **power bar** runs across the top of every screen: the day's points out of the most anyone could score that day. Each answer adds a stretch in the color of its level.
 - A round shows a picture and a question ("Where do Atlantic puffins nest?"). The player types three countries.
 - Until they submit, any **pick** can be changed, and nothing says whether it is right. Pressing a numbered place opens it for typing, and the old answer stays until a new one replaces it.
 - On a screen 760 pixels or wider, a click on the map puts that country in the type box, and Enter picks it. Submitting scores all three and ends the round.
 - A right country scores by how surprising it is: Familiar 5, Lesser known 15, Surprising 40, Astonishing 100. A disputed one earns 5. A wrong one earns nothing and takes nothing away. Naming every country there is earns 25 extra.
-- Then comes the **showcase**: each card opens with its level and points, the points fly into the character, and then up into the day's total. After it, the map shows every answer, with a key to the colors, and the character tells a fact.
+- Then comes the **showcase**: each card opens with its level and points, the points fly into the character, and then up into the power bar. A **top score**, which nothing could have beaten, gets confetti, and a star on that character. After it, the map shows every answer, with a key to the colors, and the character tells a fact.
 - The game never says how many countries there are.
-- When the day is done, the points go into the player's **wallet** as **wherebucks**, one for one, and the day's ten best scores appear, each with a name and a whereling. Then the screen goes round by itself, darker than the game: the scores, then each answer, where countries light up with the share of players who named them. Coming back later the same day shows only this.
+- When the day is done, the points become the player's **wherebucks**, one for one, and the day's ten best scores appear, each with a name and a whereling. Then the screen goes round by itself, darker than the game: the scores, then each answer, where countries light up with the share of players who named them. Coming back later the same day shows only this.
 - One spot at the bottom always holds the next step: type box, Submit, "Where else?" (or "So where?" with none right, "Tell me more" with all found), Next.
 - The picture sharpens with each pick, whether right or wrong: 40, 60, then 96 pixels wide, always recognizable, and full detail on the map screen.
 - Wherebucks buy new wherelings to wear, from 100 (half a good day) to 1,500 (about a week). They can be sent to another player by name. The receiver sees a present before the game, and keeps it or takes its price. Everyone starts as Bear Goggles.
@@ -29,9 +30,9 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `tools/wherelings_art.py` | The drawings, as text. `python3 tools/wherelings.py look.png` makes `web/wherelings.png` and a big picture to check |
 | `shared/board.ts` | The high scores, the counts of what everyone answered, and which answers the end of the day shows |
 | `worker/app.ts` | The API: `GET /api/today`, `POST /api/submit`, `GET /api/board`, `GET /api/who`, `POST /api/wallet/<open, enter, buy, wear, send, take, name>` |
-| `tools/reap.sql` | Which unused wallets are deleted: empty ones after 30 days, all others after a year. Runs after each release, or from the `reap` workflow |
+| `tools/reap.sql` | Which unused players are deleted: empty ones after 30 days, all others after a year. Runs after each release, or from the `reap` workflow |
 | `migrations/` | D1 tables. Add new files, never edit an applied one |
-| `web/App.tsx` | All screens. `Wallet` (corner button, shop, wallet, presents), `End` (payday, scores and the tour of answers), `More`, `Showcase`, `Picture`, `WorldMap`, `CountryInput` and `About` sit beside it, and `parts.tsx` holds the shapes and characters |
+| `web/App.tsx` | All screens. `Wallet` (corner button, shop, wherecode, presents), `Power` (the power bar), `End` (payday, scores and the tour of answers), `More`, `Showcase`, `Picture`, `WorldMap`, `CountryInput` and `About` sit beside it, `parts.tsx` holds the shapes and characters, and `fx.tsx` the moving things, such as confetti |
 | `web/style.css` | All styling. The colors and fonts are variables at the top |
 | `web/solo.ts` | Runs the whole game in the browser for playtests |
 | `content/specimens/<wing>/<id>.json` | The questions and answers |
@@ -42,9 +43,9 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `content/SOURCES.md` | Which sources may be used and why. Read it before adding content |
 
 ## Must stay true
-1. **Answers stay on the server until a round ends.** `question()` in `shared/engine.ts` is all a player gets before that. Scores and what others answered wait until all five are done. Picture credits wait too, because file names give places away. Never deploy the solo build as the game: it contains every answer.
+1. **Answers stay on the server until a round ends.** `question()` in `shared/engine.ts` is all a player gets before that. Scores and what others answered wait until all five are done. The day's highest possible score is sent from the start, but only as one total: a single round's would hint at its answers. On the last round it can be worked out, which we accept. Picture credits wait too, because file names give places away. Never deploy the solo build as the game: it contains every answer.
 2. **`DAILY_SEED` is secret.** The repo is public, so the seed is the only thing hiding which question comes next. It is set in Cloudflare and nobody has a copy. Changing it only reorders future days.
-3. **A wallet code is a key.** It is 16 random characters, made from nothing else. Only its owner is ever sent it, the database holds only its hash, and it never goes in an address, a log or an error. Others find a player by name. Each purchase or gift is one database step, so a double tap cannot spend or pay twice.
+3. **A wherecode is a key.** It is 16 random characters, made from nothing else. Only its owner is ever sent it, the database holds only its hash, and it never goes in an address, a log or an error. Others find a player by name. Each purchase or gift is one database step, so a double tap cannot spend or pay twice.
 4. **Nothing that forbids commercial use.** No non-commercial data or pictures. IUCN and Mindat may be linked, never copied.
 5. **Every country needs a source.** Surprising and Astonishing ones also need a `why`. Where sources disagree, mark it `disputed`.
 6. **Looking costs no database write.** A player is saved when they first submit, and each round is one write. The last round also adds to the `tallies` row of the day and to the player's wherebucks. Statistics are read from that row: never count all the runs. The free daily allowance is shared with other sites on the account.
@@ -54,7 +55,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 10. **Plain writing.** Short, simple sentences. No em dashes anywhere, in the game, docs or commits.
 
 ## Working on it
-- `npm run check` (types, content, tests) and `npm run test:browser` (plays full days at six screen sizes) must pass before a push.
+- `npm run check` (types, content, tests) and `npm run test:browser` (plays full days at six screen sizes) must pass before a push. The browser test also runs `tests/browser/audit.mjs` on each screen, which finds text that overlaps or is cut off and buttons that are covered or too small.
 - Look at screenshots after any visual change, on a phone, a phone with the keyboard open (about 390x508), and a desktop.
 - To try it without a server, `npm run build:solo` and serve `dist-solo`.
 - To change one of the 590 questions listed in `tools/research/records`, change it there and run `build.py`, not the JSON. For the world wings, see `tools/research/world/README.md`.

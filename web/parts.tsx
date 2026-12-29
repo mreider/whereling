@@ -56,6 +56,9 @@ export const Trophy = () => <Blocks name="trophy" rows={TROPHY} />;
 export const Coin = () => <Blocks name="coin" rows={["..####..", ".#aabb#.", "#aw##bb#", "#a#bbbc#", "#b#bbbc#", "#bb##cc#", ".#bccc#.", "..####.."]} />;
 export const Present = () => <Blocks name="present" rows={["...ww....ww...", "..w..w..w..w..", "...w..ww..w...", "....wwwwww....", "rrrrrrwwrrrrrr", "rrrrrrwwrrrrrr", "RRRRRRwwRRRRRR", ".rrrrrwwrrrrr.", ".rrrrrwwrrrrr.", ".wwwwwwwwwwww.", ".rrrrrwwrrrrr.", ".rrrrrwwrrrrr.", ".RRRRRwwRRRRR."]} />;
 
+/** Marks a round where nothing could have scored more. */
+export const Star = () => <Blocks name="star" rows={["....#....", "...#a#...", "...#b#...", "####b####", "#abbbbbc#", ".#bbbbc#.", "..#bbb#..", ".#bb#bc#.", ".##...##."]} />;
+
 /** A whereling someone can wear. The sheet has them side by side, eyes open above and shut below. */
 export const Avatar = ({ id }: { id: string }) => {
   const { at } = lookup(id), n = WHERELINGS.length;

@@ -2,7 +2,7 @@ import { boardOf, countsOf, TOP, type Counts } from "../shared/board";
 import { isCountry } from "../shared/countries";
 import { dayOf } from "../shared/day";
 import { pickDay } from "../shared/daily";
-import { resume, RULES, submit, view, type Round } from "../shared/engine";
+import { best, resume, RULES, submit, view, type Round } from "../shared/engine";
 import type { Specimen } from "../shared/schema";
 import { buyError, MOST_GIFTS, nameError, nameKey, newCode, NOBODY, owns, randomName, readCode, sendError, type Wallet } from "../shared/wallet";
 import { STARTER, whereling } from "../shared/wherelings";
@@ -131,6 +131,8 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
     day,
     rounds: set.map((s, i) => view(s, rounds[i]!)),
     score: rounds.reduce((t, r) => t + r.score, 0),
+    // Only the whole day's, never one round's: that would hint at its answers.
+    best: set.reduce((t, s) => t + best(s), 0),
     finished: rounds.every((r) => r.status !== "open"),
   });
 
@@ -261,7 +263,7 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
         // Another wallet, and with it that wallet's day. A wrong code changes nothing.
         const code = readCode(body.code);
         const row = code && (await db.prepare(`${PLAYER} WHERE token_hash = ?`).bind(await hash(code)).first<PlayerRow>());
-        if (!row) throw new HttpError(404, "No wallet has that code. You still have your own.");
+        if (!row) throw new HttpError(404, "Nobody has that wherecode. You still have your own.");
         await touch(db, row);
         return json(await all({ ...row, code }), 200, remember(code));
       }
@@ -269,7 +271,7 @@ export function createApp(specimens: Specimen[], now: () => number = Date.now) {
       if (action) {
         if (!Object.hasOwn(actions, action)) throw new HttpError(404, "not found");
         // Only opening makes a new wallet.
-        if (!player && action !== "open") throw new HttpError(401, "Your wallet is not open. Please reload the page.");
+        if (!player && action !== "open") throw new HttpError(401, "Your wherecode is missing. Please reload the page.");
         const mine = await open(db, player);
         await actions[action]!(db, mine.player, body);
         return json(await walletOf(db, mine.player), 200, mine.headers);

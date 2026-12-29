@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { matchExact, suggest } from "../shared/countries";
-import { bonus, newRound, resume, RoundClosed, RULES, submit, view } from "../shared/engine";
+import { best, bonus, isTop, newRound, resume, RoundClosed, RULES, submit, view, type Round, type RoundView } from "../shared/engine";
 import { dayNumber, dayOf, endOf } from "../shared/day";
 import { pickDay } from "../shared/daily";
 import { RESTING } from "../shared/resting";
@@ -117,4 +117,24 @@ test("all 900 questions come up once in the first 180 days, and the resting ones
   assert.equal(seen.size, all.length - RESTING.size);
   assert.equal(seen.size, 900);
   assert.ok([...seen.values()].every((n) => n === 1));
+});
+test("the highest score is the three most surprising countries, with the extra when there are no more", () => {
+  assert.equal(best(spec(6)), 300);
+  assert.equal(best(spec(3)), 5 + 15 + 40 + RULES.completeBonus);
+  assert.equal(best(spec(1)), 5 + RULES.disputed + RULES.completeBonus);
+  const seen = (round: Round) => ({ round, reveal: round.status === "open" ? undefined : spec(3) }) as unknown as RoundView;
+  assert.equal(isTop(seen(play(spec(3), ["KE", "TZ", "IN"]))), true);
+  assert.equal(isTop(seen(play(spec(3), ["KE", "TZ", "US"]))), false);
+  assert.equal(isTop(seen(newRound())), false);
+});
+test("after 180 days the same questions come back in other company", async () => {
+  const all = load(), lap = async (from: number) => (await Promise.all(Array.from({ length: 180 }, (_, d) => pickDay(all, dateOf(from + d), "a")))).map((ids) => [...ids].sort());
+  const [first, second, third] = [await lap(0), await lap(180), await lap(360)];
+  for (const l of [second, third]) assert.deepEqual(new Set(l.flat()), new Set(first.flat()));
+  assert.equal(new Set([...first, ...second, ...third].map(String)).size, 540, "no set of five comes twice");
+  // And each one has had a rest.
+  const days = new Map<string, number[]>();
+  [...first, ...second, ...third].forEach((ids, d) => ids.forEach((id) => days.set(id, [...(days.get(id) ?? []), d])));
+  const gaps = [...days.values()].flatMap((l) => l.slice(1).map((d, i) => d - l[i]!));
+  assert.ok(Math.min(...gaps) > 60, `the shortest rest is ${Math.min(...gaps)} days`);
 });

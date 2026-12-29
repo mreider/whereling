@@ -1,4 +1,4 @@
--- Removes wallets nobody uses, with their games and any gifts still waiting for them. Safe to run at any time.
+-- Removes players who left long ago, with their games and any gifts still waiting for them. Safe to run at any time.
 -- Runs after each release, and by hand from the "reap" workflow. The two rules:
 --   1. Not used for a year.
 --   2. Nothing in it (no wherebucks, no wherelings, no gift waiting) and not used for 30 days.

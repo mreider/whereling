@@ -32,6 +32,15 @@ export const found = (r: Round) => r.guesses.filter((g) => g.kind === "found");
 /** Points for naming every country there is, on top of what each one earned. */
 export const bonus = (r: Round) => r.score - r.guesses.reduce((t, g) => t + (g.points ?? 0), 0);
 
+/** The most a round can bring: its three most surprising countries, and the extra when that is all of them. */
+export function best(s: Pick<Specimen, "countries" | "disputed">): number {
+  const top = s.countries.map((c) => RULES.points[c.level]!).sort((a, b) => b - a).slice(0, RULES.picks);
+  const spare = Math.min(RULES.picks - top.length, s.disputed.length);
+  return top.reduce((t, p) => t + p, 0) + spare * RULES.disputed + (s.countries.length <= RULES.picks ? RULES.completeBonus : 0);
+}
+/** Nothing could have scored more. Only known once the round is over. */
+export const isTop = (v: RoundView) => !!v.reveal && v.round.score >= best(v.reveal);
+
 export class RoundClosed extends Error {}
 
 /** Score all of a player's picks at once. This ends the round. */
