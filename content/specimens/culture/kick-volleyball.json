@@ -1,0 +1,119 @@
+{
+  "id": "kick-volleyball",
+  "specimen": "kick-volleyball",
+  "wing": "culture",
+  "name": "Volleyball with the feet",
+  "question": "Where do people play sepak takraw, volleyball with the feet?",
+  "tag": "Only Southeast Asia counts",
+  "rule": "Countries in Southeast Asia the source names as places where it is played.",
+  "countries": [
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "why": "There it was called sipa, and was the national sport.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "There it is called chinlone. Nobody wins. It is about grace.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "There it is called kataw.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Its old game was to keep the ball up in a circle.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "Its old game was to keep the ball up in a circle.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "Its old game was to keep the ball up in a circle.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "Its old game was to keep the ball up in a circle.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TL",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Players flip upside down and kick the ball over a net. Then they try to land on their feet.",
+  "fact": {
+    "text": "The name mixes two languages. Sepak is Malay for kick, and takraw is Thai for ball.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sepak takraw",
+      "url": "https://en.wikipedia.org/wiki/Sepak_takraw",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kick-volleyball",
+    "alt": "A woven ball on the sand",
+    "credit": "Sepaktakraw Group, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sepaktakraw_group/5174490944"
+  },
+  "review": "draft"
+}

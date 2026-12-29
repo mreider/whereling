@@ -1,0 +1,99 @@
+{
+  "id": "afrikaans",
+  "specimen": "afrikaans",
+  "wing": "language",
+  "name": "Afrikaans",
+  "question": "Where do many people speak Afrikaans?",
+  "tag": "Only Africa counts",
+  "rule": "African countries the source names as homes of Afrikaans.",
+  "countries": [
+    {
+      "code": "ZA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "level": 2,
+      "why": "Many people in towns use it as a common language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BW",
+      "level": 3,
+      "why": "Farmers crossed the border and took it along.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "Farmers crossed the border and took it along.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ZM",
+      "why": "Only a few people speak it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "Only a few people speak it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SZ",
+      "why": "Only a few people speak it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LS",
+      "why": "Only a few people speak it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It grew from the Dutch of sailors and settlers at the Cape. Aardvark is an Afrikaans word.",
+  "fact": {
+    "text": "The word aardvark comes from Afrikaans, and means earth pig.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Aardvark",
+      "url": "https://en.wikipedia.org/wiki/Aardvark",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "afrikaans",
+    "alt": "A speech bubble that says \"Goeie dag\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

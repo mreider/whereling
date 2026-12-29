@@ -1,0 +1,123 @@
+{
+  "id": "berber",
+  "specimen": "berber",
+  "wing": "language",
+  "name": "Berber",
+  "question": "Where do people speak Berber languages, also called Tamazight?",
+  "tag": "Only Africa counts",
+  "rule": "African countries the source names as homes of Berber languages.",
+  "countries": [
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "The Tuareg of the Sahara speak one of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 3,
+      "why": "The Tuareg of the Sahara speak one of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "They live in the oasis of Siwa, near Libya.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "Berber speakers lived there long before Arabic arrived.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 4,
+      "why": "The Tuareg live in the dry north.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SN",
+      "why": "The source does not name it as a home today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "The source does not name it as a home today.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "The source does not name it as a home today.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They have an alphabet of their own, Tifinagh. You can see it on road signs in Morocco.",
+  "fact": {
+    "text": "Berber was made an official language of Morocco in 2011.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Berber languages",
+      "url": "https://en.wikipedia.org/wiki/Berber_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "berber",
+    "alt": "A speech bubble that says \"ⴰⵣⵓⵍ\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

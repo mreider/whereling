@@ -1,0 +1,190 @@
+{
+  "id": "clay-oven",
+  "specimen": "clay-oven",
+  "wing": "food",
+  "name": "Tandoor",
+  "question": "Where is bread baked on the wall of a clay tandoor?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as homes of the tandoor.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "There it is called a tonir.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "Bakers there slap the dough on the hot wall too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "There it is called a tone, and makes long pointed loaves.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "It is treated as holy, and a new home needs one.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 4,
+      "why": "Bakers there slap the dough on the hot wall too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UZ",
+      "why": "It is used there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "It is used there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It is used there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "It is used there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "It is used there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It is used there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "It is used there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "It is used there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "It is used there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Fire at the bottom, bread on the wall. It can reach 480 degrees, so a loaf takes about a minute.",
+  "fact": {
+    "text": "The word tandoor goes back to Akkadian, a language of ancient Iraq. Its parts mean mud and fire.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tandoor",
+      "url": "https://en.wikipedia.org/wiki/Tandoor",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Naan",
+      "url": "https://en.wikipedia.org/wiki/Naan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "clay-oven",
+    "alt": "A baker puts flat bread in a hot oven",
+    "credit": "Denise Krebs, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mrsdkrebs/20264883141"
+  },
+  "review": "draft"
+}

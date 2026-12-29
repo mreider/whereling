@@ -1,0 +1,241 @@
+{
+  "id": "name-days",
+  "specimen": "name-days",
+  "wing": "culture",
+  "name": "Name days",
+  "question": "Where do people celebrate their name day as well as their birthday?",
+  "tag": "Only Europe counts",
+  "rule": "European countries the source names as places where name days are kept.",
+  "countries": [
+    {
+      "code": "GR",
+      "level": 1,
+      "why": "It can matter more than a birthday. Friends just turn up, and you feed them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "why": "Even the king and queen have an official flag day for theirs.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "Every day in the calendar there belongs to a few names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "Every day has a few names, and there is a day for people who are on no page.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Every day in the calendar there belongs to a few names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "Every day in the calendar there belongs to a few names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Every day in the calendar there belongs to a few names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "Every day in the calendar there belongs to a few names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 3,
+      "why": "Every day in the calendar there belongs to a few names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "Every day in the calendar there belongs to a few names.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Every day in the calendar there belongs to a few names.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LT",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "It is known there, but the source does not say it is widely kept.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Look at the calendar: today may be Anna. If you know an Anna, call her.",
+  "fact": {
+    "text": "May 22 is one of the days for people whose name is not in the calendar.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Name day",
+      "url": "https://en.wikipedia.org/wiki/Name_day",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "name-days",
+    "alt": "A calendar page with the name Anna",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

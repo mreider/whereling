@@ -1,0 +1,162 @@
+{
+  "id": "jollof",
+  "specimen": "jollof",
+  "wing": "food",
+  "name": "Jollof rice",
+  "question": "Which countries argue over who makes the best jollof rice?",
+  "tag": "Only West Africa counts",
+  "rule": "Countries in West Africa the source names as homes of jollof rice.",
+  "countries": [
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "Red rice in one pot is a party dish there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 3,
+      "why": "Red rice in one pot is a party dish there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "Red rice in one pot is a party dish there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "Red rice in one pot is a party dish there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 4,
+      "why": "There it is called ceebu jën, as in Senegal next door.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "level": 4,
+      "why": "Red rice in one pot is a party dish there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 4,
+      "why": "Red rice in one pot is a party dish there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 4,
+      "why": "Red rice in one pot is a party dish there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "level": 4,
+      "why": "Red rice in one pot is a party dish there too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CM",
+      "why": "Something close to it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "Something close to it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "why": "Something close to it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CV",
+      "why": "Something close to it is eaten there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Rice, tomatoes and chili in one pot. Nigeria and Ghana have fought the friendly 'jollof wars' for years.",
+  "fact": {
+    "text": "The name comes from the Jolof people, who ruled an empire in what is now Senegal.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Jollof rice",
+      "url": "https://en.wikipedia.org/wiki/Jollof_rice",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "jollof",
+    "alt": "A plate of red rice",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

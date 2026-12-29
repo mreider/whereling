@@ -1,0 +1,173 @@
+{
+  "id": "armenian",
+  "specimen": "armenian",
+  "wing": "language",
+  "name": "Armenian",
+  "question": "Where is Armenian protected by law, or spoken at home for generations?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source lists as places where Armenian is native, official or protected.",
+  "countries": [
+    {
+      "code": "AM",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "why": "Armenians live in Isfahan, where they built a cathedral in the 1600s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "Armenian traders and refugees settled there long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "Armenian traders and refugees settled there long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "Armenian traders and refugees settled there long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "Armenian merchants came to the trading towns of old Poland in the 1300s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 4,
+      "why": "Armenian traders and refugees settled there long ago.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 4,
+      "why": "Armenian traders and refugees settled there long ago.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RU",
+      "why": "Many Armenians live there, but the source does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Many Armenians live there, but the source does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Many Armenians live there, but the source does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "Many Armenians live there, but the source does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "why": "Many Armenians live there, but the source does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "Many Armenians live there, but the source does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "Many Armenians live there, but the source does not list it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "Many Armenians live there, but the source does not list it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Its alphabet was made by one man, a monk, about 1,600 years ago. Children there still learn his name.",
+  "fact": {
+    "text": "The Armenian alphabet was made in the year 405 by Mesrop Mashtots.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Armenian language",
+      "url": "https://en.wikipedia.org/wiki/Armenian_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Armenian alphabet",
+      "url": "https://en.wikipedia.org/wiki/Armenian_alphabet",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "armenian",
+    "alt": "A speech bubble that says \"Բարեւ\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

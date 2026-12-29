@@ -1,0 +1,159 @@
+{
+  "id": "holi",
+  "specimen": "holi",
+  "wing": "culture",
+  "name": "Holi",
+  "question": "Where do people throw bright powder for Holi?",
+  "tag": "Modern color runs don't count",
+  "rule": "Countries the source names as having an old Holi tradition.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 2,
+      "why": "Its Hindus celebrate it, mostly in the south.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 3,
+      "why": "Workers from India brought it 150 years ago.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 3,
+      "why": "Workers from India brought it 150 years ago.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "Workers from India brought it 150 years ago.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "There it is called Phagwah, and is a day off for everyone.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "Workers from India brought it 150 years ago.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "It is held there by newer arrivals or as a party.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is held there by newer arrivals or as a party.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "It is held there by newer arrivals or as a party.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "It is held there by newer arrivals or as a party.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JM",
+      "why": "It is held there by newer arrivals or as a party.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "For one day nobody cares who is rich or old. By noon, everyone is pink.",
+  "fact": {
+    "text": "The night before, people light a fire to remember a demon called Holika.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Holi",
+      "url": "https://en.wikipedia.org/wiki/Holi",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Phagwah",
+      "url": "https://en.wikipedia.org/wiki/Phagwah",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "holi",
+    "alt": "A crowd under clouds of colored powder",
+    "credit": "Rachid EL QOMRI, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/elqomri/15010829774"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "hindi-urdu",
+  "specimen": "hindi-urdu",
+  "wing": "language",
+  "name": "Hindi and Urdu",
+  "question": "Where does the law or a court use Hindi or Urdu?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Hindi or Urdu is official or recognized by law.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "The constitution protects both.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 3,
+      "why": "Since 2019, people can use Hindi in the courts of Abu Dhabi.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 4,
+      "why": "Indians came to cut sugar cane in the 1800s. Fiji Hindi is spoken by a third of the people.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NP",
+      "why": "It is spoken there by many, but the source does not list a legal status.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "It is spoken there by many, but the source does not list a legal status.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "MU",
+      "why": "It is spoken there by many, but the source does not list a legal status.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is spoken there by many, but the source does not list a legal status.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "TT",
+      "why": "It is spoken there by many, but the source does not list a legal status.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "GY",
+      "why": "It is spoken there by many, but the source does not list a legal status.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "SR",
+      "why": "It is spoken there by many, but the source does not list a legal status.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Spoken, they are nearly the same. Written, Hindi goes left to right and Urdu right to left.",
+  "fact": {
+    "text": "The words shampoo, jungle and pajamas came to English from Hindi and Urdu.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hindustani language",
+      "url": "https://en.wikipedia.org/wiki/Hindustani_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Urdu",
+      "url": "https://en.wikipedia.org/wiki/Urdu",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: List of English words of Hindi or Urdu origin",
+      "url": "https://en.wikipedia.org/wiki/List_of_English_words_of_Hindi_or_Urdu_origin",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hindi-urdu",
+    "alt": "A speech bubble that says \"नमस्ते\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

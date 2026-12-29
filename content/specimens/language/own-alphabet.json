@@ -1,0 +1,513 @@
+{
+  "id": "own-alphabet",
+  "specimen": "own-alphabet",
+  "wing": "language",
+  "name": "An alphabet of its own",
+  "question": "Which countries write their main language in letters used almost nowhere else?",
+  "tag": "Only national scripts count",
+  "rule": "Countries whose national language is written in a script made for it.",
+  "countries": [
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 1,
+      "why": "King Sejong had it made in the 1440s, so that everyone could learn to read.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 2,
+      "why": "It has 33 letters, all round, with no capitals.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Its letters are its own, and people are proud of them.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Its letters are its own, and people are proud of them.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "Its letters are its own, and people are proud of them.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 3,
+      "why": "Each sign is a whole syllable, such as ha or lu.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 4,
+      "why": "The first nine letters of Thaana were once numbers.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 4,
+      "why": "Its letters are its own, and people are proud of them.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BD",
+      "why": "Its script is shared with a neighbor.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "Its script is shared with a neighbor.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Its script is shared with a neighbor.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Its script is shared with a neighbor.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "Its script is shared with a neighbor.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "Its script is shared with a neighbor.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w7",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "w13"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A letter can be round because people wrote on palm leaves. Straight lines would have split them.",
+  "fact": {
+    "text": "Korea has a holiday for its alphabet.",
+    "source": "w8"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Armenian alphabet",
+      "url": "https://en.wikipedia.org/wiki/Armenian_alphabet",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Georgian scripts",
+      "url": "https://en.wikipedia.org/wiki/Georgian_scripts",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Khmer script",
+      "url": "https://en.wikipedia.org/wiki/Khmer_script",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: Thai script",
+      "url": "https://en.wikipedia.org/wiki/Thai_script",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w5",
+      "title": "Wikipedia: Lao script",
+      "url": "https://en.wikipedia.org/wiki/Lao_script",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w6",
+      "title": "Wikipedia: Burmese alphabet",
+      "url": "https://en.wikipedia.org/wiki/Burmese_alphabet",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w7",
+      "title": "Wikipedia: Sinhala script",
+      "url": "https://en.wikipedia.org/wiki/Sinhala_script",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w8",
+      "title": "Wikipedia: Hangul",
+      "url": "https://en.wikipedia.org/wiki/Hangul",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w9",
+      "title": "Wikipedia: Greek alphabet",
+      "url": "https://en.wikipedia.org/wiki/Greek_alphabet",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w10",
+      "title": "Wikipedia: Hebrew alphabet",
+      "url": "https://en.wikipedia.org/wiki/Hebrew_alphabet",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w11",
+      "title": "Wikipedia: Thaana",
+      "url": "https://en.wikipedia.org/wiki/Thaana",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w12",
+      "title": "Wikipedia: Geʽez script",
+      "url": "https://en.wikipedia.org/wiki/Ge%CA%BDez_script",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w13",
+      "title": "Wikipedia: Japanese writing system",
+      "url": "https://en.wikipedia.org/wiki/Japanese_writing_system",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "own-alphabet",
+    "alt": "Nine letters from nine alphabets",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

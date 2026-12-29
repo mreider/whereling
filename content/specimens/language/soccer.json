@@ -1,0 +1,146 @@
+{
+  "id": "soccer",
+  "specimen": "soccer",
+  "wing": "language",
+  "name": "Soccer or football",
+  "question": "In which countries do many people call football soccer?",
+  "tag": "Only English speakers count",
+  "rule": "Countries the source names as places where English speakers use the word soccer.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "Football there often means Gaelic football.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "Another sport there already has the name football.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "Another sport there already has the name football.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "level": 4,
+      "why": "Another sport there already has the name football.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 4,
+      "why": "Another sport there already has the name football.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "Another sport there already has the name football.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "Sakka is a common name there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "The source does not say it is common in English there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "The source does not say it is common in English there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "why": "The source does not say it is common in English there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The word is not American. Students in England made it up in the 1880s, from the word association.",
+  "fact": {
+    "text": "The word soccer was invented in England.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Names for association football",
+      "url": "https://en.wikipedia.org/wiki/Names_for_association_football",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "soccer",
+    "alt": "A football on the grass",
+    "credit": "Tyler Yeo, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/tylermyeo/5199176410"
+  },
+  "review": "draft"
+}

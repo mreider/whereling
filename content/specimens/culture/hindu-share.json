@@ -1,0 +1,142 @@
+{
+  "id": "hindu-share",
+  "specimen": "hindu",
+  "wing": "culture",
+  "name": "Hindus",
+  "question": "In which countries is at least one person in ten Hindu?",
+  "tag": "Fewer than 10% doesn't count",
+  "rule": "Countries where the source counts more than 10 in 100 people as Hindu.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 2,
+      "why": "It is the largest group, almost half of the island.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "More than one in ten people there is Hindu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "More than one in ten people there is Hindu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 3,
+      "why": "More than one in ten people there is Hindu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "More than one in ten people there is Hindu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "More than one in ten people there is Hindu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "level": 4,
+      "why": "Millions of workers from India and Nepal live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "QA",
+      "level": 4,
+      "why": "Many workers from India and Nepal live there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 4,
+      "why": "Many workers from India live there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BD",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "Sources disagree on this one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Nine out of ten Hindus live in India. British ships took workers to sugar islands around the world.",
+  "fact": {
+    "text": "Nepal has the largest share of Hindus in the world, ahead of India.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hinduism by country",
+      "url": "https://en.wikipedia.org/wiki/Hinduism_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hindu-share",
+    "alt": "Painted figures on a temple",
+    "credit": "Fred von Lohmann, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/vonlohmann/6254600204"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "couscous",
+  "specimen": "couscous",
+  "wing": "food",
+  "name": "Couscous",
+  "question": "Where is couscous a traditional dish?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries where couscous is a traditional food, not only something sold in shops.",
+  "countries": [
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "Cooks there have steamed it for centuries too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MR",
+      "level": 3,
+      "why": "Cooks there have steamed it for centuries too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 4,
+      "why": "The Tuareg and other people of the Sahara's south eat it too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IL",
+      "why": "It is eaten there, but the source does not call it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is eaten there, but the source does not call it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "It is eaten there, but the source does not call it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "It is eaten there, but the source does not call it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "It is eaten there, but the source does not call it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It is a specialty of western Sicily, but not of the whole country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It is eaten there, but the source does not call it home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "It is eaten there, but the source does not call it home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Couscous is made of tiny balls of rolled wheat, steamed over a stew. North Africa's Berbers made it first.",
+  "fact": {
+    "text": "Four countries asked UNESCO together to honor couscous: Algeria, Mauritania, Morocco and Tunisia.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Couscous",
+      "url": "https://en.wikipedia.org/wiki/Couscous",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "couscous",
+    "alt": "A plate of couscous with vegetables",
+    "credit": "sushi♥ina, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/30360780@N02/4872020553"
+  },
+  "review": "draft"
+}

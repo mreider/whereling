@@ -1,0 +1,212 @@
+{
+  "id": "polka",
+  "specimen": "polka",
+  "wing": "culture",
+  "name": "Polka",
+  "question": "Where is polka a folk dance tradition?",
+  "tag": "Dance classes don't count",
+  "rule": "Countries the source names as having a polka of their own.",
+  "countries": [
+    {
+      "code": "CZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "German and Czech settlers brought the accordion. Norteño music still beats like a polka.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "It traveled with settlers and soldiers, and people made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "In County Kerry, sets are danced to fast polkas.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It traveled with settlers and soldiers, and people made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "It traveled with settlers and soldiers, and people made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "It traveled with settlers and soldiers, and people made it their own.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 4,
+      "why": "There it is the national music, in its own rhythm.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 4,
+      "why": "There it became a song for soccer teams and for the country itself.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 4,
+      "why": "It traveled with settlers and soldiers, and people made it their own.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PH",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "It is danced there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It swept out of Bohemia in the 1830s and 1840s. All of Europe caught polka fever.",
+  "fact": {
+    "text": "Polka is not from Poland. It comes from what is now Czechia.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Polka",
+      "url": "https://en.wikipedia.org/wiki/Polka",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "polka",
+    "alt": "An accordion",
+    "credit": "Orin Zebest, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/orinrobertjohn/3369363243"
+  },
+  "review": "draft"
+}

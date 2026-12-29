@@ -1,0 +1,129 @@
+{
+  "id": "buddhist-lands",
+  "specimen": "buddhist-lands",
+  "wing": "culture",
+  "name": "Buddhist lands",
+  "question": "In which countries are most people Buddhist?",
+  "tag": "Only a majority counts",
+  "rule": "Countries where the source counts more than half of the people as Buddhist.",
+  "countries": [
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 2,
+      "why": "Prayer flags blow on every pass.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "Orange robes and golden roofs are everywhere there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "Its Buddhism came from Tibet, and so did the title Dalai Lama's name.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "Many people there mix it with other beliefs, so counts differ widely.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "Many people there mix it with other beliefs, so counts differ widely.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "Many people there mix it with other beliefs, so counts differ widely.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "Many people there mix it with other beliefs, so counts differ widely.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Many people there mix it with other beliefs, so counts differ widely.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "Many people there mix it with other beliefs, so counts differ widely.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It began in India, where fewer than one in 100 people are Buddhist today.",
+  "fact": {
+    "text": "Less than one in 100 people in India, where it began, are Buddhist.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Buddhism by country",
+      "url": "https://en.wikipedia.org/wiki/Buddhism_by_country",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "buddhist-lands",
+    "alt": "Three monks in orange robes",
+    "credit": "Cambodia4kids.org Beth Kanter, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/cambodia4kidsorg/10736675"
+  },
+  "review": "draft"
+}

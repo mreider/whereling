@@ -1,0 +1,246 @@
+{
+  "id": "runes",
+  "specimen": "runes",
+  "wing": "language",
+  "name": "Rune stones",
+  "question": "Where have old runes been found carved in stone, metal or bone?",
+  "tag": "Modern carvings don't count",
+  "rule": "Countries the source names as places where runes have been found.",
+  "countries": [
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 3,
+      "why": "Vikings or their cousins wrote their names there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 3,
+      "why": "Vikings or their cousins wrote their names there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "A Viking lies buried on an island at the mouth of the Dnieper, with a stone for his friend.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "Vikings traded along its rivers.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "TR",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "A few were found there, but the source says little.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The lines are straight because it is easier to cut wood that way. Sweden alone has thousands of stones.",
+  "fact": {
+    "text": "The Bluetooth sign is made of two runes, for the king Harald Bluetooth.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Runes",
+      "url": "https://en.wikipedia.org/wiki/Runes",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Runestone",
+      "url": "https://en.wikipedia.org/wiki/Runestone",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Runic inscriptions",
+      "url": "https://en.wikipedia.org/wiki/Runic_inscriptions",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Bluetooth",
+      "url": "https://en.wikipedia.org/wiki/Bluetooth",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "runes",
+    "alt": "A tall old stone with red carvings",
+    "credit": "Kenny_lex, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/kenny_lex/1797958809"
+  },
+  "review": "draft"
+}

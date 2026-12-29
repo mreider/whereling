@@ -1,0 +1,228 @@
+{
+  "id": "new-names",
+  "specimen": "new-names",
+  "wing": "language",
+  "name": "Countries with a new name",
+  "question": "Which countries changed their name since 1970?",
+  "tag": "Nicknames don't count",
+  "rule": "Countries that have officially changed their name since 1970.",
+  "countries": [
+    {
+      "code": "MM",
+      "level": 1,
+      "why": "Until 1989 it was Burma.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 1,
+      "why": "Until 1972 it was Ceylon.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 1,
+      "why": "It was called Zaire until 1997.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 2,
+      "why": "It became North Macedonia in 2019, to end a quarrel with Greece.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BF",
+      "level": 3,
+      "why": "Until 1984 it was Upper Volta. The new name means land of honest people.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 3,
+      "why": "A new time wanted a new name.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "A new time wanted a new name.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SZ",
+      "level": 3,
+      "why": "Until 2018 it was Swaziland.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CV",
+      "level": 4,
+      "why": "It asked the world to say Cabo Verde, also in English.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "A new time wanted a new name.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 4,
+      "why": "A new time wanted a new name.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TR",
+      "why": "It changed only how others should spell it, or it changed at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It changed only how others should spell it, or it changed at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "WS",
+      "why": "It changed only how others should spell it, or it changed at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "It changed only how others should spell it, or it changed at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VU",
+      "why": "It changed only how others should spell it, or it changed at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "It changed only how others should spell it, or it changed at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "It changed only how others should spell it, or it changed at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "It changed only how others should spell it, or it changed at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CI",
+      "why": "It changed only how others should spell it, or it changed at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Maps go out of date faster than you think. The same country can have had four names in one lifetime.",
+  "fact": {
+    "text": "Burkina Faso means land of honest people.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Geographical renaming",
+      "url": "https://en.wikipedia.org/wiki/Geographical_renaming",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: List of country-name etymologies",
+      "url": "https://en.wikipedia.org/wiki/List_of_country-name_etymologies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "new-names",
+    "alt": "An old globe",
+    "credit": "Matthieu Guyonnet-Duluc, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/matthieu/6776006741"
+  },
+  "review": "draft"
+}

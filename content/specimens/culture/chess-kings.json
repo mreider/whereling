@@ -1,0 +1,183 @@
+{
+  "id": "chess-kings",
+  "specimen": "chess-kings",
+  "wing": "culture",
+  "name": "Chess champions",
+  "question": "Which countries have had a world chess champion?",
+  "tag": "Only champions count",
+  "rule": "Countries the source names as home of a world chess champion, in any of the lines of the title.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "why": "In 2024, Gukesh won at 18. He is the youngest ever.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "why": "Magnus Carlsen was number one for over ten years, and then gave up the title.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "why": "Javokhir Sindarov beat Gukesh in 2026 to take the title.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "Max Euwe, a math teacher, won in 1935.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 3,
+      "why": "José Raúl Capablanca learned the game at four, by watching his father.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Veselin Topalov won in 2005.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "One of its players was the best in the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "One of its players was the best in the world.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LV",
+      "why": "It gave the Soviet Union a champion or a great player, but the source does not name it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "It gave the Soviet Union a champion or a great player, but the source does not name it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "It gave the Soviet Union a champion or a great player, but the source does not name it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It gave the Soviet Union a champion or a great player, but the source does not name it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It gave the Soviet Union a champion or a great player, but the source does not name it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "It gave the Soviet Union a champion or a great player, but the source does not name it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It gave the Soviet Union a champion or a great player, but the source does not name it as a home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It gave the Soviet Union a champion or a great player, but the source does not name it as a home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The Soviet Union treated chess as a second army. From 1948 to 1972, every champion was Soviet.",
+  "fact": {
+    "text": "In 2024, Gukesh Dommaraju of India became champion at the age of 18.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: World Chess Championship",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "chess-kings",
+    "alt": "Chess pieces on a board",
+    "credit": "Duncan Hull, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/dullhunk/6097218131"
+  },
+  "review": "draft"
+}

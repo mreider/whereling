@@ -1,0 +1,106 @@
+{
+  "id": "salty-liquorice",
+  "specimen": "salty-liquorice",
+  "wing": "food",
+  "name": "Salty licorice",
+  "question": "Where do people love salty licorice?",
+  "tag": "Only Europe counts",
+  "rule": "Countries the source names as fans of salty licorice.",
+  "countries": [
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It is loved along the coast in the north.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IS",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It is eaten there, but the source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is black, sharp and burns a little. Most visitors spit it out.",
+  "fact": {
+    "text": "The salt is not table salt. It is ammonium chloride, once used as cough medicine.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Salty liquorice",
+      "url": "https://en.wikipedia.org/wiki/Salty_liquorice",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "salty-liquorice",
+    "alt": "Black licorice sweets",
+    "credit": "Godis Online, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/godispanatet/8092047691"
+  },
+  "review": "draft"
+}

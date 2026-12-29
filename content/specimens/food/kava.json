@@ -1,0 +1,129 @@
+{
+  "id": "kava",
+  "specimen": "kava",
+  "wing": "food",
+  "name": "Kava",
+  "question": "Where do people drink kava, a root that numbs the tongue?",
+  "tag": "Only the Pacific counts",
+  "rule": "Pacific countries the source names as old homes of kava.",
+  "countries": [
+    {
+      "code": "FJ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VU",
+      "level": 2,
+      "why": "It has more kinds of kava than any other land, and may be where it was first grown.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "level": 3,
+      "why": "On Pohnpei it is called sakau, and is pounded on big stones.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "level": 4,
+      "why": "Its islands have an old kava tradition too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "Its islands have an old kava tradition too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "NZ",
+      "why": "People there drink it now, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "People there drink it now, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "why": "People there drink it now, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "why": "People there drink it now, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "People there drink it now, but it is no old tradition.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Kava calms you but does not make you drunk. Chiefs seal deals with it.",
+  "fact": {
+    "text": "In Vanuatu, the place where people meet to drink kava is called a nakamal.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Kava",
+      "url": "https://en.wikipedia.org/wiki/Kava",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Nakamal",
+      "url": "https://en.wikipedia.org/wiki/Nakamal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "kava",
+    "alt": "Hands mixing a muddy drink in a wooden bowl",
+    "credit": "Dave Lonsdale, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/davelonsdale/6563539541"
+  },
+  "review": "draft"
+}

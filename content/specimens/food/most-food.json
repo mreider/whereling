@@ -1,0 +1,158 @@
+{
+  "id": "most-food",
+  "specimen": "most-food",
+  "wing": "food",
+  "name": "Most food",
+  "question": "Where is there the most food energy per person?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most food energy per person, in the source's latest table. Wasted food is counted too.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Shops and farms supply about 14,980 kilojoules a person each day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Shops and farms supply about 14,800 kilojoules a person each day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 4,
+      "why": "Shops and farms supply about 15,290 kilojoules a person each day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 4,
+      "why": "Shops and farms supply about 15,000 kilojoules a person each day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 4,
+      "why": "Shops and farms supply about 14,760 kilojoules a person each day.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PT",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "This counts what is sold, not what is eaten. About a third may be thrown away.",
+  "fact": {
+    "text": "About a third of all food in the world is lost or thrown away.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries by food energy intake",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_food_energy_intake",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Food loss and waste",
+      "url": "https://en.wikipedia.org/wiki/Food_loss_and_waste",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-food",
+    "alt": "Shelves full of food",
+    "credit": "rudlavibizon, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/rudlavibizon/1213542272"
+  },
+  "review": "draft"
+}

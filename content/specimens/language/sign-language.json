@@ -1,0 +1,100 @@
+{
+  "id": "sign-language",
+  "specimen": "sign-language",
+  "wing": "language",
+  "name": "Sign language",
+  "question": "Where is sign language an official language?",
+  "tag": "Only official status counts",
+  "rule": "Countries where a sign language is an official language of the state, in the source's latest list.",
+  "countries": [
+    {
+      "code": "NZ",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "A sign language is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "A sign language is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 4,
+      "why": "A sign language is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 4,
+      "why": "A sign language is one of its official languages.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Each country has its own sign language. British and American signers cannot understand each other.",
+  "fact": {
+    "text": "In Nicaragua, deaf children invented a new sign language in the 1980s.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of official languages by country and territory",
+      "url": "https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Nicaraguan Sign Language",
+      "url": "https://en.wikipedia.org/wiki/Nicaraguan_Sign_Language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sign-language",
+    "alt": "A hand making a sign",
+    "credit": "Drawn for Whereling",
+    "license": "Original",
+    "url": "https://wherel.ing"
+  },
+  "review": "draft"
+}

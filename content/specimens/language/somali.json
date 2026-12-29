@@ -1,0 +1,92 @@
+{
+  "id": "somali",
+  "specimen": "somali",
+  "wing": "language",
+  "name": "Somali",
+  "question": "Where is Somali an official or home language?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source lists as places where Somali is official or native.",
+  "countries": [
+    {
+      "code": "SO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "why": "A whole region in the east is named for them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "level": 3,
+      "why": "Somali people have lived there far longer than the border.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "YE",
+      "why": "Many Somalis live there, but it is not their old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "Many Somalis live there, but it is not their old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Many Somalis live there, but it is not their old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "Many Somalis live there, but it is not their old home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Somalis love poems. News, love and even quarrels have been carried in verse.",
+  "fact": {
+    "text": "Somali only got its official Latin alphabet in 1972.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Somali language",
+      "url": "https://en.wikipedia.org/wiki/Somali_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "somali",
+    "alt": "A speech bubble that says \"Salaan\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

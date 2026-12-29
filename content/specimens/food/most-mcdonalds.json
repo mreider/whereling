@@ -1,0 +1,152 @@
+{
+  "id": "most-mcdonalds",
+  "specimen": "most-mcdonalds",
+  "wing": "food",
+  "name": "Most McDonald's",
+  "question": "Where are there the most McDonald's?",
+  "tag": "Only the top 14 count",
+  "rule": "The 14 countries with the most McDonald's restaurants, in the source's latest table.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It has about 757 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "It has about 659 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 4,
+      "why": "It has about 851 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "It has about 805 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 4,
+      "why": "It has about 618 of them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "level": 4,
+      "why": "It has about 458 of them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TW",
+      "why": "It came just outside the list.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "France loves them, for a country so proud of its food. Some sell beer and macarons.",
+  "fact": {
+    "text": "In India, McDonald's sells no beef. It makes a burger from spiced potato instead.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries with McDonald's restaurants",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_with_McDonald's_restaurants",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: McDonald's",
+      "url": "https://en.wikipedia.org/wiki/McDonald's",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "most-mcdonalds",
+    "alt": "A plate with fries",
+    "credit": "Yasuhiro Chatani, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/chatani/6525278679"
+  },
+  "review": "draft"
+}

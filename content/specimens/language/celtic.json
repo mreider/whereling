@@ -1,0 +1,127 @@
+{
+  "id": "celtic",
+  "specimen": "celtic",
+  "wing": "language",
+  "name": "Celtic languages",
+  "question": "Where do people still speak a Celtic language, such as Irish or Welsh?",
+  "tag": "Dead languages don't count",
+  "rule": "Countries the source names as places with a living Celtic language.",
+  "countries": [
+    {
+      "code": "IE",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "why": "In Brittany, people speak Breton.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 4,
+      "why": "Welsh farmers settled in Patagonia in 1865. Some there still speak Welsh.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 4,
+      "why": "Scots settled on Cape Breton Island. Gaelic is still sung there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "The source does not name a living community there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "The source does not name a living community there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "The source does not name a living community there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Two thousand years ago, Celtic languages were spoken from Ireland to Turkey.",
+  "fact": {
+    "text": "There is a town in Wales whose full name has 58 letters.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Celtic languages",
+      "url": "https://en.wikipedia.org/wiki/Celtic_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Welsh language",
+      "url": "https://en.wikipedia.org/wiki/Welsh_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Scottish Gaelic",
+      "url": "https://en.wikipedia.org/wiki/Scottish_Gaelic",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Llanfairpwllgwyngyll",
+      "url": "https://en.wikipedia.org/wiki/Llanfairpwllgwyngyll",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "celtic",
+    "alt": "A speech bubble that says \"Dia duit\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

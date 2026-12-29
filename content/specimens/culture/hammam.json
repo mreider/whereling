@@ -1,0 +1,284 @@
+{
+  "id": "hammam",
+  "specimen": "hammam",
+  "wing": "culture",
+  "name": "Hammam",
+  "question": "Where are steam baths, or hammams, an old tradition?",
+  "tag": "Hotel spas don't count",
+  "rule": "Countries the source names as having old hammams.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "Domes with small round windows still stand there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "Domes with small round windows still stand there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "Domes with small round windows still stand there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Domes with small round windows still stand there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "The Ottomans built them 450 years ago over the hot springs of Budapest. People still bathe in them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 3,
+      "why": "Domes with small round windows still stand there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "In Skopje, one is now an art gallery.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 3,
+      "why": "The Moors built hundreds. The one in Girona still stands.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "The Mughals built them inside their palaces.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 4,
+      "why": "Domes with small round windows still stand there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "Domes with small round windows still stand there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PK",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IQ",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "XK",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LB",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They grew from Roman baths. For women it was the place to talk, eat and look for a bride for a son.",
+  "fact": {
+    "text": "For women, the hammam was one of the few public places to meet friends.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Turkish bath",
+      "url": "https://en.wikipedia.org/wiki/Turkish_bath",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Hammam",
+      "url": "https://en.wikipedia.org/wiki/Hammam",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hammam",
+    "alt": "A round stone basin in an old bath house",
+    "credit": "Alt-x, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/krista-x/5873306526/"
+  },
+  "review": "draft"
+}

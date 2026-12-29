@@ -1,0 +1,147 @@
+{
+  "id": "hot-pot",
+  "specimen": "hot-pot",
+  "wing": "food",
+  "name": "Hot pot",
+  "question": "Where do people cook together in a hot pot at the table?",
+  "tag": "Only East Asia counts",
+  "rule": "Countries in East and Southeast Asia the source names as having their own hot pot.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "why": "There it is called shabu-shabu, for the sound of meat in the pot.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "There it is called suki, after a Japanese dish.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "Everyone cooks in one pot there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "Everyone cooks in one pot there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "There it is a pot and a grill in one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 4,
+      "why": "Everyone cooks in one pot there too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "Everyone cooks in one pot there too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MN",
+      "why": "It is eaten there, but the source does not say much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "It is eaten there, but the source does not say much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "It is eaten there, but the source does not say much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "It is eaten there, but the source does not say much.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KP",
+      "why": "It is eaten there, but the source does not say much.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A bubbling soup in the middle, raw food around it. Nobody has to cook, and everybody does.",
+  "fact": {
+    "text": "In the 1700s, China's Qianlong Emperor liked hot pot so much that he ate it for almost every meal.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hot pot",
+      "url": "https://en.wikipedia.org/wiki/Hot_pot",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hot-pot",
+    "alt": "A pot of soup with vegetables and meat",
+    "credit": "Edinburgh Blog, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/theedinburghblog/5408733264"
+  },
+  "review": "draft"
+}

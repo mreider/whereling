@@ -1,0 +1,203 @@
+{
+  "id": "january-christmas",
+  "specimen": "january-christmas",
+  "wing": "culture",
+  "name": "Christmas in January",
+  "question": "Where do most churches celebrate Christmas on January 7?",
+  "tag": "Only main churches count",
+  "rule": "Countries the source names where the main church celebrates on January 7.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 1,
+      "why": "Families burn an oak branch the night before.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "why": "There it is called Genna, and is played with a kind of hockey.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "The church there still follows Julius Caesar's calendar.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "The church there still follows Julius Caesar's calendar.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "The church there still follows Julius Caesar's calendar.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "The Copts are the largest group of Christians in the Middle East.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UA",
+      "why": "It moved its Christmas to December 25 in 2023.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Only some churches there do, or they use another day.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Only some churches there do, or they use another day.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Only some churches there do, or they use another day.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "PS",
+      "why": "Only some churches there do, or they use another day.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "Only some churches there do, or they use another day.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "Only some churches there do, or they use another day.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The old calendar runs 13 days late. By 2101 it will be 14 days, and Christmas will move to January 8.",
+  "fact": {
+    "text": "Ukraine moved Christmas from January 7 to December 25 in 2023.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Christmas",
+      "url": "https://en.wikipedia.org/wiki/Christmas",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Christmas in Serbia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_in_Serbia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Christmas in Ethiopia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_in_Ethiopia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Christmas in Ukraine",
+      "url": "https://en.wikipedia.org/wiki/Christmas_in_Ukraine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "january-christmas",
+    "alt": "Two church domes, one blue and one gold",
+    "credit": "Wonderlane, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/wonderlane/3280835350"
+  },
+  "review": "draft"
+}

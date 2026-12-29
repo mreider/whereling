@@ -14,6 +14,9 @@ export const WING: Record<Wing, { name: string; emoji: string }> = {
   made: { name: "Made here", emoji: "📦" },
   power: { name: "Power", emoji: "💡" },
   people: { name: "People", emoji: "🏠" },
+  food: { name: "Food", emoji: "🍜" },
+  culture: { name: "Culture", emoji: "🎭" },
+  language: { name: "Language", emoji: "💬" },
 };
 
 /** One shape and color for each kind of answer, on chips, the map and the score card. */

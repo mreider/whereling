@@ -1,0 +1,119 @@
+{
+  "id": "samovars",
+  "specimen": "samovars",
+  "wing": "food",
+  "name": "Samovars",
+  "question": "Where is tea made with a samovar a tradition?",
+  "tag": "Museums don't count",
+  "rule": "Countries the source names as homes of the samovar.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "A samovar 3,600 years old, made of clay, is said to have been found there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "UA",
+      "why": "They were used there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "They were used there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "why": "They were used there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "They were used there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "They were used there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "They were used there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "They were used there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "They were used there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The big metal pot boils the water, and a small teapot on top holds strong tea. It hums as it heats.",
+  "fact": {
+    "text": "Tula made so many samovars that Russians say it is pointless to travel to Tula with your own.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Samovar",
+      "url": "https://en.wikipedia.org/wiki/Samovar",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "samovars",
+    "alt": "A shiny metal samovar with a teapot on top",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

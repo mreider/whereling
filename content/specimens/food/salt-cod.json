@@ -1,0 +1,201 @@
+{
+  "id": "salt-cod",
+  "specimen": "salt-cod",
+  "wing": "food",
+  "name": "Dried salt cod",
+  "question": "Where is dried salt cod a traditional food?",
+  "tag": "Modern imports don't count",
+  "rule": "Countries the source names as makers or old eaters of salt cod.",
+  "countries": [
+    {
+      "code": "PT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "why": "It dried cod for half of Europe.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "It came by ship and stayed on the menu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It came by ship and stayed on the menu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "Portugal brought it, and it is eaten at Easter.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "It came by ship and stayed on the menu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 4,
+      "why": "Salt fish with ackee is the national dish.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CV",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "It is eaten or made there, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Dried cod lasts for years. It fed sailors, slaves and Catholics on days without meat.",
+  "fact": {
+    "text": "In Portugal, people say there are over 1,000 ways to cook it.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Dried and salted cod",
+      "url": "https://en.wikipedia.org/wiki/Dried_and_salted_cod",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Bacalhau",
+      "url": "https://en.wikipedia.org/wiki/Bacalhau",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "salt-cod",
+    "alt": "A pile of dried fish",
+    "credit": "lamoix, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/lamoix/4150075208"
+  },
+  "review": "draft"
+}

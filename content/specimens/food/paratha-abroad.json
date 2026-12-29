@@ -1,0 +1,212 @@
+{
+  "id": "paratha-abroad",
+  "specimen": "paratha-abroad",
+  "wing": "food",
+  "name": "Flaky paratha",
+  "question": "Where is flaky paratha bread a local favorite?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as homes of paratha, or of bread that came from it.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "There it is called palata, and comes with chicken curry.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "It has its own name there and its own way of cooking.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "It has its own name there and its own way of cooking.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "It has its own name there and its own way of cooking.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It has its own name there and its own way of cooking.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MU",
+      "level": 4,
+      "why": "There it is called farata.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "There it is called buss-up-shut, because it looks like a torn shirt.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 4,
+      "why": "It has its own name there and its own way of cooking.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 4,
+      "why": "It has its own name there and its own way of cooking.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AF",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AE",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "It is eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The dough is oiled, folded and rolled again and again. That makes the layers.",
+  "fact": {
+    "text": "In Trinidad, paratha roti is called buss-up-shut, because it looks like a busted-up shirt.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Paratha",
+      "url": "https://en.wikipedia.org/wiki/Paratha",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "paratha-abroad",
+    "alt": "A flaky flatbread on a plate",
+    "credit": "Andrew Abogado, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ajabogado/7608962272/"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,192 @@
+{
+  "id": "baklava",
+  "specimen": "baklava",
+  "wing": "food",
+  "name": "Baklava",
+  "question": "Where is baklava a traditional sweet?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as places with their own baklava tradition.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 3,
+      "why": "Armenian cooks add cinnamon and cloves.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "There it is cut in diamonds and baked for the spring new year.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "The Ottoman Empire took baklava there, and it stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 3,
+      "why": "The Ottoman Empire took baklava there, and it stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 3,
+      "why": "The Ottoman Empire took baklava there, and it stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 3,
+      "why": "The Ottoman Empire took baklava there, and it stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 3,
+      "why": "The Ottoman Empire took baklava there, and it stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "The Ottoman Empire took baklava there, and it stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "XK",
+      "level": 3,
+      "why": "The Ottoman Empire took baklava there, and it stayed.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 4,
+      "why": "In Central Asia it is thicker, with more layers of dough.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BG",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "It is eaten there, but the source does not count it as an old home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Thin dough, nuts and syrup. Cooks in the sultan's palace in Istanbul gave baklava the shape we know.",
+  "fact": {
+    "text": "In Ottoman times, soldiers in Istanbul were given trays of baklava on the 15th of Ramadan.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Baklava",
+      "url": "https://en.wikipedia.org/wiki/Baklava",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "baklava",
+    "alt": "A tray of baklava cut in diamonds",
+    "credit": "ukahbob777, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/michaelcrane123/13928167951"
+  },
+  "review": "draft"
+}

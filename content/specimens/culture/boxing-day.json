@@ -1,0 +1,185 @@
+{
+  "id": "boxing-day",
+  "specimen": "boxing-day",
+  "wing": "culture",
+  "name": "Boxing Day",
+  "question": "Where is December 26 a holiday called Boxing Day?",
+  "tag": "Only that name counts",
+  "rule": "Countries the source names as calling the day Boxing Day.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "British rule left the day off behind.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 3,
+      "why": "British rule left the day off behind.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 3,
+      "why": "British rule left the day off behind.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ZA",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GY",
+      "why": "The day has another name there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It has nothing to do with boxing. Servants got a box of gifts the day after they had worked for others.",
+  "fact": {
+    "text": "The name comes from the Christmas box, a gift for servants and workers.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Boxing Day",
+      "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "boxing-day",
+    "alt": "A box tied with a ribbon",
+    "credit": "Robo Android, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/49140926@N07/5734182633"
+  },
+  "review": "draft"
+}

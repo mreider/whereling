@@ -1,0 +1,262 @@
+{
+  "id": "saint-nicholas",
+  "specimen": "saint-nicholas",
+  "wing": "culture",
+  "name": "Saint Nicholas brings gifts",
+  "question": "Where does Saint Nicholas bring gifts to children in early December?",
+  "tag": "Only Europe counts",
+  "rule": "European countries the source names as places where children get gifts on his day.",
+  "countries": [
+    {
+      "code": "NL",
+      "level": 1,
+      "why": "He comes by boat from Spain, with a white horse that walks on roofs.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 2,
+      "why": "He comes with an angel and a devil on a chain.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Children there put out a shoe or a boot the night before.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Children there put out a shoe or a boot the night before.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Children there put out a shoe or a boot the night before.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LU",
+      "level": 3,
+      "why": "Children there put out a shoe or a boot the night before.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CH",
+      "level": 3,
+      "why": "Children there put out a shoe or a boot the night before.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "Children there put out a shoe or a boot the night before.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "Children there put out a shoe or a boot the night before.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Saint Mykolai puts gifts under the pillow.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Children there put out a shoe or a boot the night before.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "Only in the northeast, in Alsace and Lorraine.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "Children there put out a shoe or a boot the night before.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IT",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MT",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "He is honored there, but the source does not say he brings gifts.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "He was a bishop in what is now Turkey. Dutch children made him famous, and America turned him into Santa.",
+  "fact": {
+    "text": "Santa Claus got his name from the Dutch Sinterklaas.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Saint Nicholas Day",
+      "url": "https://en.wikipedia.org/wiki/Saint_Nicholas_Day",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Sinterklaas",
+      "url": "https://en.wikipedia.org/wiki/Sinterklaas",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "saint-nicholas",
+    "alt": "A pair of tall leather boots",
+    "credit": "Thomas Quine, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/quinet/17131334055"
+  },
+  "review": "draft"
+}

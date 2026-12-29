@@ -1,0 +1,225 @@
+{
+  "id": "cassava-bread",
+  "specimen": "cassava",
+  "wing": "food",
+  "name": "Cassava flatbread",
+  "question": "Where is flat bread made from cassava a tradition?",
+  "tag": "Only the Americas count",
+  "rule": "Countries in the Americas the source names as having breads made of cassava.",
+  "countries": [
+    {
+      "code": "VE",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HT",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HN",
+      "level": 3,
+      "why": "The Garifuna people call it ereba, and make it together.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "There it is called bammy, and comes with fried fish.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "The first people of the region made it, and it never went away.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "The first people of the region made it, and it never went away.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "The first people of the region made it, and it never went away.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DM",
+      "level": 4,
+      "why": "The first people of the region made it, and it never went away.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 4,
+      "why": "The first people of the region made it, and it never went away.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 4,
+      "why": "There cassava starch goes into cheese breads.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PA",
+      "why": "Cassava is eaten there, but the source says little about bread.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "Cassava is eaten there, but the source says little about bread.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Cassava is eaten there, but the source says little about bread.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TT",
+      "why": "Cassava is eaten there, but the source says little about bread.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "Cassava is eaten there, but the source says little about bread.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NI",
+      "why": "Cassava is eaten there, but the source says little about bread.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "Cassava is eaten there, but the source says little about bread.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BO",
+      "why": "Cassava is eaten there, but the source says little about bread.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CR",
+      "why": "Cassava is eaten there, but the source says little about bread.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Raw cassava is poison. The Taíno grated it and pressed out the juice, and the bread kept for months.",
+  "fact": {
+    "text": "UNESCO lists cassava bread as a tradition shared by Cuba, the Dominican Republic, Haiti, Honduras and Venezuela.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Cassava-based dishes",
+      "url": "https://en.wikipedia.org/wiki/Cassava-based_dishes",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Casabe",
+      "url": "https://en.wikipedia.org/wiki/Casabe",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cassava-bread",
+    "alt": "Long brown cassava roots",
+    "credit": "Joy, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/joyosity/3276845866"
+  },
+  "review": "draft"
+}

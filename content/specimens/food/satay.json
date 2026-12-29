@@ -1,0 +1,114 @@
+{
+  "id": "satay",
+  "specimen": "satay",
+  "wing": "food",
+  "name": "Satay",
+  "question": "Where is satay a traditional street food?",
+  "tag": "Only Southeast Asia counts",
+  "rule": "Countries in Southeast Asia the source names as homes of satay.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "There the meat is often pork, with a sweet sauce.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "Meat on a stick over coals is a favorite there too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "VN",
+      "why": "It can be bought there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "It can be bought there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "It can be bought there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "why": "It can be bought there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "It can be bought there, but the source does not count it as home.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Small sticks of meat over coals, with peanut sauce. Java's street sellers made it famous.",
+  "fact": {
+    "text": "Satay reached South Africa long ago and became sosatie, a favorite at every barbecue.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Satay",
+      "url": "https://en.wikipedia.org/wiki/Satay",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "satay",
+    "alt": "Meat on thin sticks beside bowls of sauce",
+    "credit": "MarPa87, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/135702251@N07/20845130191"
+  },
+  "review": "draft"
+}

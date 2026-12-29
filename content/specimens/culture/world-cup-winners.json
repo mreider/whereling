@@ -1,0 +1,98 @@
+{
+  "id": "world-cup-winners",
+  "specimen": "world-cup-winners",
+  "wing": "culture",
+  "name": "World Cup winners",
+  "question": "Which countries have won the men's soccer World Cup?",
+  "tag": "Only winners count",
+  "rule": "Countries whose men's team has won the World Cup.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "level": 2,
+      "why": "England won once, at home in 1966.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "It won the very first one, in 1930, and again in 1950.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Only eight countries have ever won it. The Netherlands lost three finals.",
+  "fact": {
+    "text": "In 1966, the cup was stolen in London. A dog named Pickles found it under a hedge.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: FIFA World Cup",
+      "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: FIFA World Cup Trophy",
+      "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "world-cup-winners",
+    "alt": "A black and white football",
+    "credit": "VIA Gallery, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/viagallery/6373805699"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "disney-parks",
+  "specimen": "disney-parks",
+  "wing": "culture",
+  "name": "Disney parks",
+  "question": "Which countries have a Disneyland or Disney World?",
+  "tag": "Parks not yet open don't count",
+  "rule": "Countries with a Disney theme park that is open.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "why": "Tokyo's was the first one outside America, in 1983.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 2,
+      "why": "There is one in Shanghai and one in Hong Kong.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "AE",
+      "why": "One is planned there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Four countries are enough for all of them. A new one is planned in Abu Dhabi.",
+  "fact": {
+    "text": "Tokyo Disneyland was the first Disney park outside the United States.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Disney Experiences",
+      "url": "https://en.wikipedia.org/wiki/Disney_Experiences",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Disneyland",
+      "url": "https://en.wikipedia.org/wiki/Disneyland",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Tokyo Disneyland",
+      "url": "https://en.wikipedia.org/wiki/Tokyo_Disneyland",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "disney-parks",
+    "alt": "A fairy tale castle with fireworks",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

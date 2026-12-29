@@ -1,0 +1,85 @@
+{
+  "id": "guinea-pig",
+  "specimen": "guinea-pig",
+  "wing": "food",
+  "name": "Guinea pig dinner",
+  "question": "Where are guinea pigs a traditional food?",
+  "tag": "Only South America counts",
+  "rule": "Countries in South America the source names as places where guinea pigs are eaten.",
+  "countries": [
+    {
+      "code": "PE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "People in the southern highlands eat it at feasts.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CL",
+      "why": "The source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "The source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "The source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Andean families keep them in the kitchen. They need little room and grow fast.",
+  "fact": {
+    "text": "A painting of the Last Supper in Cusco shows Jesus and the disciples eating guinea pig.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Guinea pig",
+      "url": "https://en.wikipedia.org/wiki/Guinea_pig",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "guinea-pig",
+    "alt": "A guinea pig",
+    "credit": "Michael James, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mjjames/2767817164"
+  },
+  "review": "draft"
+}

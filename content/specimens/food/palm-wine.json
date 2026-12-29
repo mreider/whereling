@@ -1,0 +1,272 @@
+{
+  "id": "palm-wine",
+  "specimen": "palm-wine",
+  "wing": "food",
+  "name": "Palm wine",
+  "question": "Where do people drink palm wine, made from tree sap?",
+  "tag": "Shops abroad don't count",
+  "rule": "Countries the source names as places where palm wine is a habit.",
+  "countries": [
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "why": "There it is called toddy.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 3,
+      "why": "Tappers climb the palms there each morning.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 3,
+      "why": "Tappers climb the palms there each morning.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Tappers climb the palms there each morning.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Tappers climb the palms there each morning.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 3,
+      "why": "Tappers climb the palms there each morning.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "Tappers climb the palms there each morning.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "Tappers climb the palms there each morning.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 3,
+      "why": "Tappers climb the palms there each morning.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 4,
+      "why": "Filipino sailors showed people on the west coast how to tap coconut palms.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KI",
+      "level": 4,
+      "why": "Islanders cut the coconut flower and catch the sap.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "In the south, date palms give a drink called lagmi.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 4,
+      "why": "Tappers climb the palms there each morning.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CG",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TV",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LR",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GQ",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DZ",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MG",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NA",
+      "why": "It is made there too, but the source says little about it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The sap starts to turn into wine within two hours. By evening it is strong, and the next day it is vinegar.",
+  "fact": {
+    "text": "Nigeria's Amos Tutuola wrote a famous novel in 1952, The Palm-Wine Drinkard.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Palm wine",
+      "url": "https://en.wikipedia.org/wiki/Palm_wine",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "palm-wine",
+    "alt": "A tall palm against the sky",
+    "credit": "Christopher, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/qilin/3262876707/"
+  },
+  "review": "draft"
+}

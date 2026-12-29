@@ -1,0 +1,185 @@
+{
+  "id": "roti-abroad",
+  "specimen": "roti-abroad",
+  "wing": "food",
+  "name": "Roti outside India",
+  "question": "Where is roti an everyday food, outside South Asia?",
+  "tag": "South Asia doesn't count",
+  "rule": "Countries outside South Asia the source names as places with their own roti.",
+  "countries": [
+    {
+      "code": "TT",
+      "level": 1,
+      "why": "There a soft roti is wrapped around a whole curry.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GY",
+      "level": 3,
+      "why": "Indian workers and traders brought it, and it stayed.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SR",
+      "level": 3,
+      "why": "Indian workers and traders brought it, and it stayed.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "Indian workers and traders brought it, and it stayed.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Indian workers and traders brought it, and it stayed.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Indian workers and traders brought it, and it stayed.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 4,
+      "why": "There it is called chapati, and is eaten in most homes.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 4,
+      "why": "Indian workers and traders brought it, and it stayed.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "It is eaten there, but the source does not say how common it is.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It is eaten there, but the source does not say how common it is.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is eaten there, but the source does not say how common it is.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It is eaten there, but the source does not say how common it is.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "It is eaten there, but the source does not say how common it is.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MU",
+      "why": "It is eaten there, but the source does not say how common it is.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "After slavery ended, ships took workers from India around the world. Their bread went with them.",
+  "fact": {
+    "text": "The name comes from an old Sanskrit word that simply means bread.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Roti",
+      "url": "https://en.wikipedia.org/wiki/Roti",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Chapati",
+      "url": "https://en.wikipedia.org/wiki/Chapati",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "roti-abroad",
+    "alt": "Round flatbread with brown spots",
+    "credit": "Gagandeep Sapra, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/gagandeepsapra/5277030648"
+  },
+  "review": "draft"
+}

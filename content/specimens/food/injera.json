@@ -1,0 +1,106 @@
+{
+  "id": "injera",
+  "specimen": "injera",
+  "wing": "food",
+  "name": "Injera",
+  "question": "Where is injera, a spongy sour bread, everyday food?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as places where injera is eaten at home.",
+  "countries": [
+    {
+      "code": "ET",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 3,
+      "why": "It is found in some parts of the country.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 3,
+      "why": "Refugees and people in the north eat it too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IL",
+      "why": "It is eaten there by some, but not by most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "why": "It is eaten there by some, but not by most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "why": "It is eaten there by some, but not by most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "why": "It is eaten there by some, but not by most.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "why": "It is eaten there by some, but not by most.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Injera is plate, fork and food in one. You tear off a piece and pick up the stew with it.",
+  "fact": {
+    "text": "Injera is most often made from teff, a grain so small that its name may come from the word for lost.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Injera",
+      "url": "https://en.wikipedia.org/wiki/Injera",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Teff",
+      "url": "https://en.wikipedia.org/wiki/Teff",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "injera",
+    "alt": "A large round injera with stews on top",
+    "credit": "Eugene Kim, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/eekim/2321736696"
+  },
+  "review": "draft"
+}

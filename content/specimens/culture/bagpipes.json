@@ -1,0 +1,543 @@
+{
+  "id": "bagpipes",
+  "specimen": "bagpipes",
+  "wing": "culture",
+  "name": "Bagpipes",
+  "question": "Where are bagpipes an old folk instrument?",
+  "tag": "Modern imports don't count",
+  "rule": "Countries the source names as having bagpipes of their own.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "why": "In Galicia and Asturias, they lead every parade.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "why": "Around Christmas, shepherds come down to the towns to play.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 3,
+      "why": "In the Rhodope mountains, a hundred deep pipes play together.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LV",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BE",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 3,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 4,
+      "why": "There they are called mezwed, and are loved at parties.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "On the Gulf coast they are called ney-anban, and drive the dancing.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MT",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AM",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BH",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "OM",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DZ",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KW",
+      "level": 4,
+      "why": "Shepherds there made pipes from a goat or sheep skin.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UG",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DK",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FI",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "They came there with armies or settlers, or the source says little.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A bag, a few pipes and strong lungs. Scotland made them famous, but half of Europe had them.",
+  "fact": {
+    "text": "The Roman emperor Nero was said to play the bagpipes.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of bagpipes",
+      "url": "https://en.wikipedia.org/wiki/List_of_bagpipes",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Bagpipes",
+      "url": "https://en.wikipedia.org/wiki/Bagpipes",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "bagpipes",
+    "alt": "A piper with bagpipes",
+    "credit": "UpSticksNGo Crew, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/upsticksngo/17107199319"
+  },
+  "review": "draft"
+}

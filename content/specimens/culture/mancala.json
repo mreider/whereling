@@ -1,0 +1,300 @@
+{
+  "id": "mancala",
+  "specimen": "mancala",
+  "wing": "culture",
+  "name": "Mancala",
+  "question": "Where are counting games with seeds and holes an old tradition?",
+  "tag": "Modern board games don't count",
+  "rule": "Countries the source names as homes of a mancala game.",
+  "countries": [
+    {
+      "code": "GH",
+      "level": 1,
+      "why": "There it is called oware.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KE",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NG",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ET",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UG",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TZ",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "You pick up the seeds, drop one in each hole, and try to take more.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "You pick up the seeds, drop one in each hole, and try to take more.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 3,
+      "why": "There it is called togyzkumalak, nine balls, and has a world championship.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "There it is called toguz korgool, and herders played it in the pastures.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ML",
+      "level": 3,
+      "why": "You pick up the seeds, drop one in each hole, and try to take more.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CI",
+      "level": 3,
+      "why": "You pick up the seeds, drop one in each hole, and try to take more.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "You pick up the seeds, drop one in each hole, and try to take more.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 3,
+      "why": "You pick up the seeds, drop one in each hole, and try to take more.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ER",
+      "level": 3,
+      "why": "You pick up the seeds, drop one in each hole, and try to take more.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AG",
+      "level": 4,
+      "why": "Enslaved Africans brought it, and it is the national game.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SN",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BB",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CV",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ZW",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MW",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CM",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Two rows of holes in the dirt and some beans are enough. Children learn to count with it.",
+  "fact": {
+    "text": "The name comes from an Arabic word that means to move.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Mancala",
+      "url": "https://en.wikipedia.org/wiki/Mancala",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Oware",
+      "url": "https://en.wikipedia.org/wiki/Oware",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "mancala",
+    "alt": "A wooden board with holes and seeds",
+    "credit": "Narasimman Jayaraman, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/narasclicks/4654106883"
+  },
+  "review": "draft"
+}

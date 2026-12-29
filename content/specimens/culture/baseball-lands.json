@@ -1,0 +1,196 @@
+{
+  "id": "baseball-lands",
+  "specimen": "baseball-lands",
+  "wing": "culture",
+  "name": "Baseball countries",
+  "question": "Where is baseball one of the most loved sports?",
+  "tag": "Small leagues don't count",
+  "rule": "Countries the source names as places where baseball is among the top sports.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 2,
+      "why": "One town, San Pedro de Macorís, has sent over 100 players to America.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "American canal workers played it there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 3,
+      "why": "American soldiers left the game there over 100 years ago.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "Its players are on the 500 dollar note.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 3,
+      "why": "Every town there has a field, and children dream of the big leagues.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CA",
+      "why": "It is played there, but other sports come first.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "It is played there, but other sports come first.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It is played there, but other sports come first.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "It is played there, but other sports come first.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It is played there, but other sports come first.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It is played there, but other sports come first.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "It is played there, but other sports come first.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "It is played there, but other sports come first.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "American sailors, teachers and soldiers took it along. Japan has played since the 1870s.",
+  "fact": {
+    "text": "Baseball came to Japan in 1872, with an American teacher.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Baseball",
+      "url": "https://en.wikipedia.org/wiki/Baseball",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: World Baseball Classic",
+      "url": "https://en.wikipedia.org/wiki/World_Baseball_Classic",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Baseball in Japan",
+      "url": "https://en.wikipedia.org/wiki/Baseball_in_Japan",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "baseball-lands",
+    "alt": "A catcher with a baseball glove",
+    "credit": "MICDS Photographer, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ramphoto/2458895147"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "floating-markets",
+  "specimen": "floating-markets",
+  "wing": "food",
+  "name": "Floating markets",
+  "question": "Where do people shop at markets on boats?",
+  "tag": "Only floating markets count",
+  "rule": "Countries the source names as having a floating market.",
+  "countries": [
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "On Dal Lake in Kashmir, vegetables are sold from boats at sunrise.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 3,
+      "why": "Boats piled with guavas meet in the southern canals.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 4,
+      "why": "Farmers there sell from their boats too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "Farmers there sell from their boats too.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CN",
+      "why": "The source does not name one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "The source does not name one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "The source does not name one there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "The source does not name one there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In the old days, rivers were the only roads. The market simply stayed on the water.",
+  "fact": {
+    "text": "When Bangkok got roads and railways, many of its floating markets closed or moved onto land.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Floating market",
+      "url": "https://en.wikipedia.org/wiki/Floating_market",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "floating-markets",
+    "alt": "Small boats full of fruit and food",
+    "credit": "Russ Bowling, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/robphoto/2901558325"
+  },
+  "review": "draft"
+}

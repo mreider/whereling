@@ -1,0 +1,105 @@
+{
+  "id": "vietnamese",
+  "specimen": "vietnamese",
+  "wing": "language",
+  "name": "Vietnamese",
+  "question": "Where is Vietnamese an official or protected language?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Vietnamese is official or a recognized minority language.",
+  "countries": [
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "level": 4,
+      "why": "Many corner shops there are run by Vietnamese families. Since 2013 they are an official minority.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 4,
+      "why": "In socialist times many Vietnamese came to work and study, and stayed.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KH",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It has six tones, and little marks above and below the letters show which.",
+  "fact": {
+    "text": "Nguyen is by far the most common family name in Vietnam.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Nguyen",
+      "url": "https://en.wikipedia.org/wiki/Nguyen",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "vietnamese",
+    "alt": "A speech bubble that says \"Xin chào\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

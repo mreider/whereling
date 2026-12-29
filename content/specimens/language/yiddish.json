@@ -1,0 +1,158 @@
+{
+  "id": "yiddish",
+  "specimen": "yiddish",
+  "wing": "language",
+  "name": "Yiddish",
+  "question": "Where is Yiddish an official or protected language?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Yiddish is official or a recognized minority language.",
+  "countries": [
+    {
+      "code": "IL",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "It was once the language of millions of Jews there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "It was once the language of millions of Jews there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "It was once the language of millions of Jews there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 4,
+      "why": "It is official in a region by the Chinese border, which Stalin set up for Jews.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 4,
+      "why": "It is one of five protected languages. Jews came there in the 1700s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "It was once the language of millions of Jews there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "US",
+      "why": "People speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "People speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "People speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "why": "People speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "why": "People speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "why": "People speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "People speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "People speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is close to German, but written in Hebrew letters. Bagel, klutz and schmooze are Yiddish words.",
+  "fact": {
+    "text": "The word bagel came to English from Yiddish.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Yiddish",
+      "url": "https://en.wikipedia.org/wiki/Yiddish",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Bagel",
+      "url": "https://en.wikipedia.org/wiki/Bagel",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "yiddish",
+    "alt": "A speech bubble that says \"שלום\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,164 @@
+{
+  "id": "miss-universe",
+  "specimen": "miss-universe",
+  "wing": "culture",
+  "name": "Miss Universe",
+  "question": "Which countries have won Miss Universe more than once?",
+  "tag": "Only two wins or more count",
+  "rule": "Countries the source counts as having won Miss Universe at least twice.",
+  "countries": [
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 1,
+      "why": "It has won seven times. There are schools just for contests like this.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "why": "On the night of the show, streets there are empty.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It has won the crown at least twice.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "It has won the crown at least twice.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "It has won the crown at least twice.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "It won the first contest, in 1952, and one more in 1975.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "It has won the crown at least twice.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "It has won the crown at least twice.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "It has won the crown at least twice.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 3,
+      "why": "Two winners come from there, and it has only 1.5 million people.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It has won the crown at least twice.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "It has won the crown at least twice.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "In 2015, the host read out the wrong winner. He had to take the crown back on live television.",
+  "fact": {
+    "text": "In 2015, Miss Colombia was crowned by mistake and had to give the crown back.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of Miss Universe countries",
+      "url": "https://en.wikipedia.org/wiki/List_of_Miss_Universe_countries",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Miss Universe 2015",
+      "url": "https://en.wikipedia.org/wiki/Miss_Universe_2015",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "miss-universe",
+    "alt": "A sparkling crown",
+    "credit": "MuLaN™, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mulan5/405196908"
+  },
+  "review": "draft"
+}

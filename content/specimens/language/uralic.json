@@ -1,0 +1,91 @@
+{
+  "id": "uralic",
+  "specimen": "uralic",
+  "wing": "language",
+  "name": "Cousins of Finnish",
+  "question": "Which countries' main language is related to Finnish?",
+  "tag": "Only national languages count",
+  "rule": "Countries whose national language belongs to the Uralic family.",
+  "countries": [
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EE",
+      "level": 2,
+      "why": "Finns and Estonians can guess much of what the other says.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 4,
+      "why": "Its people left the Urals and rode west over 1,000 years ago.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RU",
+      "why": "Small groups there speak a related language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "Small groups there speak a related language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "Small groups there speak a related language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "Small groups there speak a related language.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They are not related to any neighbor. Fish is kala in Finnish and hal in Hungarian.",
+  "fact": {
+    "text": "Finnish has 15 cases, where English mostly uses little words such as in, on and with.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Uralic languages",
+      "url": "https://en.wikipedia.org/wiki/Uralic_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Finnish grammar",
+      "url": "https://en.wikipedia.org/wiki/Finnish_grammar",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "uralic",
+    "alt": "A speech bubble that says \"Hei\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

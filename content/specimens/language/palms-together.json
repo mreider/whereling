@@ -1,0 +1,208 @@
+{
+  "id": "palms-together",
+  "specimen": "palms-together",
+  "wing": "language",
+  "name": "Palms together",
+  "question": "Where do people greet by pressing their palms together?",
+  "tag": "Yoga classes don't count",
+  "rule": "Countries the source names as places where the gesture is a greeting.",
+  "countries": [
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "why": "There it is called wai. The younger person does it first.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "why": "There it is called sampeah. The higher the hands, the more respect.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 2,
+      "why": "There people say ayubowan, may you live long.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 3,
+      "why": "It is a greeting and a sign of respect there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It is a greeting and a sign of respect there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "Hindus on Bali and people on Java do it.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "It is used there to pray or to thank, not to say hello.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "It is used there to pray or to thank, not to say hello.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "It is used there to pray or to thank, not to say hello.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "It is used there to pray or to thank, not to say hello.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "It is used there to pray or to thank, not to say hello.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "It is used there to pray or to thank, not to say hello.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "It is used there to pray or to thank, not to say hello.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "No handshake needed. During the pandemic, world leaders took it up.",
+  "fact": {
+    "text": "The word namaste means I bow to you.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Añjali Mudrā",
+      "url": "https://en.wikipedia.org/wiki/A%C3%B1jali_Mudr%C4%81",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Namaste",
+      "url": "https://en.wikipedia.org/wiki/Namaste",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Thai greeting",
+      "url": "https://en.wikipedia.org/wiki/Thai_greeting",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w4",
+      "title": "Wikipedia: Culture of Nepal",
+      "url": "https://en.wikipedia.org/wiki/Culture_of_Nepal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "palms-together",
+    "alt": "A speech bubble that says \"สวัสดี\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "sami",
+  "specimen": "sami",
+  "wing": "language",
+  "name": "Sámi",
+  "question": "Where do people speak Sámi, the language of the reindeer herders?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source names as homes of the Sámi languages.",
+  "countries": [
+    {
+      "code": "NO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "A few hundred Sámi live on the cold Kola Peninsula.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "EE",
+      "why": "The source does not name it.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They have hundreds of words for reindeer and for snow. Tundra is a word that came from them.",
+  "fact": {
+    "text": "There is not one Sámi language but about ten, and some have only a few speakers left.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sámi languages",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A1mi_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sami",
+    "alt": "A speech bubble that says \"Bures\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

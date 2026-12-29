@@ -1,0 +1,108 @@
+{
+  "id": "romanian",
+  "specimen": "romanian",
+  "wing": "language",
+  "name": "Romanian",
+  "question": "Where is Romanian an official or protected language?",
+  "tag": "Speakers alone don't count",
+  "rule": "Countries the source lists as places where Romanian is official or a recognized minority language.",
+  "countries": [
+    {
+      "code": "RO",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 1,
+      "why": "For years it was called Moldovan there. It is the same language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "It is official in the region of Vojvodina.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 3,
+      "why": "Romanian villages lie across the border.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "Romanian villages lie across the border.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BG",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IL",
+      "why": "Many people speak it there, but the source does not list a legal status.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Roman soldiers and settlers left their Latin there. It is closer to Italian than to any neighbor.",
+  "fact": {
+    "text": "Romanian comes from the Latin that Romans spoke by the Danube.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Romanian language",
+      "url": "https://en.wikipedia.org/wiki/Romanian_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "romanian",
+    "alt": "A speech bubble that says \"Bună\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

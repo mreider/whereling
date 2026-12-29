@@ -1,4 +1,4 @@
-import sys,re,json
+import sys,re,json,glob
 import rank as R
 from rank import *
 from net import page
@@ -6,7 +6,17 @@ from bs4 import BeautifulSoup
 X=lambda p:("List of countries by "+p[1:]) if p[0]=="~" else ("List of "+p[1:]) if p[0]=="^" else p
 _T,_C,_M=R.T,R.C,R.M
 T=lambda p,*a,**k:_T(X(p),*a,**k); C=lambda p,i,least=1:pick({c:n for c,n in _C(X(p),i)[0] if n>=least},top=250); M=lambda p,*a,**k:_M(X(p),*a,**k)
+import ment
+def P(p): return [],[]
 def H(codes,p=None): return [(c,1) for c in codes.split()],[]
+def TN():
+    b=BeautifulSoup(page("Instant noodles"),"lxml").select("table.wikitable")[0]; v={}
+    for t in b.select("tr")[1:]:
+        c=[re.sub(r"\s+"," ",x.get_text(" ")).strip() for x in t.select("th,td")]
+        k=[a for a,r in ment.RXC.items() if r.search(c[0])]; n=R.num(c[-1])
+        if c[0]=="South Korea": k=["KR"]
+        if n and k: v[k[0]]=n*1e6
+    return pick(v,top=14)
 USED=set()
 MAJOR=set("US CN IN RU JP DE FR GB IT ES CA AU BR MX KR".split())
 TX={}
@@ -24,7 +34,7 @@ def read(f):
             if rec: yield rec
             h=[x.strip() for x in l[2:].split("|")]; rec={"h":h,"!":{},"p":["",""]}
         elif l.startswith("! "): c,_,w=l[2:].partition("="); rec["!"][c.strip()]=w.strip()
-        elif l[:2] in("= ","L ","w ","r ","s ","f ","p "): rec[l[0]]=l[2:].strip()
+        elif l[:2] in("= ","L ","w ","k ","r ","s ","f ","p ","d "): rec[l[0]]=l[2:].strip()
         elif l.strip(): print("??",l[:80])
     if rec: yield rec
 def sv(n):
@@ -34,11 +44,15 @@ def make(r):
     bad=[]; id,name,q,tag=r["h"]; e=r["="]
     rows_,near=eval(e); d=dict(rows_)
     for p in re.findall(r"[TCM]\(\"([^\"]+)\"",e): USED.add(X(p))
-    lv={}
+    lv={}; al=dict(x.split("=") for x in r.get("k","").split("; ") if x)
     for part in re.findall(r"(\w|\?|\+)=([A-Z ]+)",r.get("L","")):
         for c in part[1].split():
             if part[0]=="+": d[c]=0; continue
             if c not in L.NAME: bad.append("code "+c)
+            if e.startswith("P(") and part[0] in "1234":
+                if c in d: bad.append("twice "+c)
+                d[c]=1
+                if not any((re.compile(al[c]) if c in al else ment.RXC[c]).search(ment.text(p.strip())) for p in re.search(r'P\("([^"]+)"',e)[1].split(";")): bad.append("NOT IN PAGE "+c)
             if part[0]!="+" and c not in d and part[0] not in"x?": bad.append(f"{c} not in list")
             lv[c]=part[0]
     C_=[];Dq=[c for c,k in lv.items() if k=="?"]
@@ -52,7 +66,7 @@ def make(r):
         C_.append(o)
     for c,w in r["!"].items():
         if c not in d and lv.get(c)!="?": bad.append(f"! {c} not in list")
-    ds=[{"code":c,"why":r["!"].get(c) or "Sources disagree on this one."} for c in Dq]
+    ds=[{"code":c,"why":r["!"].get(c) or r.get("d") or "Sources disagree on this one."} for c in Dq]
     if near and re.search(r"top=|,\d+\)$|,\d+,rev",e) and "nonear" not in r.get("L",""):
         cut=rows_[-1][1]
         for c,n in near[:2]:
@@ -87,7 +101,7 @@ if __name__=="__main__":
         for r in R_:
             try: o,n,bad=make(r)
             except Exception as ex: print(r["h"][0],"FAIL",repr(ex)[:150]); nb+=1; continue
-            if o["id"] in ids: bad.append("dup")
+            if o["id"] in ids or glob.glob(f"../../../content/specimens/*/{o['id']}.json") and "-new" in sys.argv: bad.append("dup")
             ids.add(o["id"]); res.append(o); tot=[a+b for a,b in zip(tot,n)]
             if bad: nb+=1; print(o["id"],n,"; ".join(bad))
             elif "-v" in sys.argv: print(o["id"],n)

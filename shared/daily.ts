@@ -4,8 +4,8 @@ import { NATURE, WORLD, type Specimen, type Wing } from "./schema";
 
 /** What makes up a day: this many questions from each group, never two from the same wing. */
 export const MIX: { wings: readonly Wing[]; a_day: number }[] = [
-  { wings: NATURE, a_day: 3 },
-  { wings: WORLD, a_day: 2 },
+  { wings: NATURE, a_day: 2 },
+  { wings: WORLD, a_day: 3 },
 ];
 
 /** An endless row of numbers from 0 to 1 that nobody can guess without the secret. */

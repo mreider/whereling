@@ -1,0 +1,190 @@
+{
+  "id": "new-letters",
+  "specimen": "new-letters",
+  "wing": "language",
+  "name": "The switch to Latin letters",
+  "question": "Which countries changed their language to Latin letters since 1850?",
+  "tag": "Only a switch counts",
+  "rule": "Countries the source names as having moved their main language to Latin letters since the mid-1800s.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "why": "Atatürk himself went around with a blackboard and taught it.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 1,
+      "why": "Before, it was written with signs much like Chinese ones.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 2,
+      "why": "It used Cyrillic letters until the 1860s.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 3,
+      "why": "A new government wanted a new alphabet.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "A new government wanted a new alphabet.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "A new government wanted a new alphabet.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "A new government wanted a new alphabet.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 4,
+      "why": "It chose Latin letters in 1972.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "A new government wanted a new alphabet.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "The change is not finished, or it was undone.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "The change is not finished, or it was undone.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "The change is not finished, or it was undone.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "KG",
+      "why": "The change is not finished, or it was undone.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "TJ",
+      "why": "The change is not finished, or it was undone.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "The change is not finished, or it was undone.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "An old man there may not be able to read his grandfather's letters.",
+  "fact": {
+    "text": "Turkey changed its alphabet in 1928. Until then, it used Arabic letters.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Spread of the Latin script",
+      "url": "https://en.wikipedia.org/wiki/Spread_of_the_Latin_script",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Latin script",
+      "url": "https://en.wikipedia.org/wiki/Latin_script",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Romanization",
+      "url": "https://en.wikipedia.org/wiki/Romanization",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "new-letters",
+    "alt": "A letter turning into another letter on a blackboard",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

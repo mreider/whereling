@@ -1,0 +1,130 @@
+{
+  "id": "rakia",
+  "specimen": "plums",
+  "wing": "food",
+  "name": "Fruit brandy of the Balkans",
+  "question": "Where is rakia, a strong fruit brandy, the drink of the house?",
+  "tag": "Only the Balkans count",
+  "rule": "Balkan countries the source names as homes of rakia.",
+  "countries": [
+    {
+      "code": "RS",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "Families there make their own, mostly from plums or grapes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 3,
+      "why": "Families there make their own, mostly from plums or grapes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "Families there make their own, mostly from plums or grapes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "XK",
+      "level": 4,
+      "why": "Families there make their own, mostly from plums or grapes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 4,
+      "why": "There tsipouro and tsikoudia are close relatives.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "TR",
+      "why": "Something close to it is drunk there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "Something close to it is drunk there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "Something close to it is drunk there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "You toast with it, wash wounds with it and offer it to guests at breakfast.",
+  "fact": {
+    "text": "In 2022, UNESCO added Serbia's plum brandy, šljivovica, to its list of living traditions.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Rakia",
+      "url": "https://en.wikipedia.org/wiki/Rakia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: Slivovitz",
+      "url": "https://en.wikipedia.org/wiki/Slivovitz",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rakia",
+    "alt": "Dark red plums",
+    "credit": "SMcGarnigle, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mcbarnicle/5925107418"
+  },
+  "review": "draft"
+}

@@ -3,7 +3,7 @@
 A daily browser game about where things on Earth are found. Read this first, then `docs/design.md` for why the game is the way it is and what comes next. `README.md` has the commands.
 
 ## The game in a minute
-- Five rounds a day, the same for everyone. Each question belongs to a **wing**. Three come from the older wings (animals, plants, earth, gone, invaders) and two from the newer ones (extremes, made, power, people), never two from one wing, in any order. A new set starts at midnight in New York, for the whole world. Days are counted from Day 1, 2026-12-28. With 900 questions in play, 180 days pass before any returns, and then they come in new combinations.
+- Five rounds a day, the same for everyone. Each question belongs to a **wing**. Two come from the nature wings (animals, plants, earth, gone, invaders) and three from the world wings (extremes, made, power, people, food, culture, language), never two from one wing, in any order. A new set starts at midnight in New York, for the whole world. Days are counted from Day 1, 2026-12-28. With 900 questions in play, 180 days pass before any returns, and then they come in new combinations.
 - A wallet plays each day once. Opening the same wallet elsewhere brings that day's game with it.
 - A round shows a picture and a question ("Where do Atlantic puffins nest?"). The player types three countries.
 - Until they submit, any **pick** can be changed, and nothing says whether it is right. Pressing a numbered place opens it for typing, and the old answer stays until a new one replaces it.
@@ -23,7 +23,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `shared/engine.ts` | The rules, points and what a player may see. Pure functions, used by server and browser |
 | `shared/schema.ts` | The shape of a record, and most content rules |
 | `shared/daily.ts` | Picks each day's set. `MIX` at the top says how many come from each group |
-| `shared/resting.ts` | 60 questions that are kept but never picked, because few players know the thing |
+| `shared/resting.ts` | 260 questions that are kept but never picked, because few players know the thing or it is too close to another |
 | `shared/countries.ts` | Country names, aliases, territories, search |
 | `shared/wallet.ts`, `shared/wherelings.ts` | Codes, names, and the rules for buying and sending. The list of wherelings, with prices |
 | `tools/wherelings_art.py` | The drawings, as text. `python3 tools/wherelings.py look.png` makes `web/wherelings.png` and a big picture to check |
@@ -37,7 +37,7 @@ A daily browser game about where things on Earth are found. Read this first, the
 | `content/specimens/<wing>/<id>.json` | The questions and answers |
 | `content/plates`, `content/art.json`, `tools/art.py` | Source pictures, and how they become the pixel art in `web/public/art` |
 | `tools/research`, `content/pictures.json` | Notes and proofs behind 590 of the questions, and their picture credits. `build.py` turns them into records, and `draw.py` draws the maps and scenes that are our own |
-| `tools/research/world` | How the 360 questions of the newer wings were made. `draw_world.py` beside it draws their own pictures |
+| `tools/research/world` | How the 560 questions of the world wings were made. `draw_world.py` and `draw_words.py` beside it draw our own pictures |
 | `tools/validate.ts`, `tools/simulate.ts` | Content checks, and a simulation for tuning points |
 | `content/SOURCES.md` | Which sources may be used and why. Read it before adding content |
 
@@ -57,11 +57,11 @@ A daily browser game about where things on Earth are found. Read this first, the
 - `npm run check` (types, content, tests) and `npm run test:browser` (plays full days at six screen sizes) must pass before a push.
 - Look at screenshots after any visual change, on a phone, a phone with the keyboard open (about 390x508), and a desktop.
 - To try it without a server, `npm run build:solo` and serve `dist-solo`.
-- To change one of the 590 questions listed in `tools/research/records`, change it there and run `build.py`, not the JSON. For the newer wings, see `tools/research/world/README.md`.
+- To change one of the 590 questions listed in `tools/research/records`, change it there and run `build.py`, not the JSON. For the world wings, see `tools/research/world/README.md`.
 - A new question needs: a record, a plate in `content/plates`, an entry in `content/art.json`, then `python3 tools/art.py <name>` and `npm run validate`.
 - Adding or removing questions changes the order of all coming days, so a recent question may return sooner than usual.
 - Never remove a whereling or change its id: people own them. Prices can change.
-- `web/public/pets` holds one character per wing: 18 by 18 pixels, each with `-waiting` and `-lost` versions. `tools/pets.py` draws the four of the newer wings.
+- `web/public/pets` holds one character per wing: 18 by 18 pixels, each with `-waiting` and `-lost` versions. `tools/pets.py` draws the seven of the world wings.
 - The repo and local folder may still be called `geopets`, the first working name. The browser storage key `geopets-solo` keeps it on purpose.
 
 ## Releasing

@@ -1,0 +1,128 @@
+{
+  "id": "no-mcdonalds",
+  "specimen": "no-mcdonalds",
+  "wing": "food",
+  "name": "No McDonald's",
+  "question": "Which countries had McDonald's and lost it?",
+  "tag": "Short closures don't count",
+  "rule": "Countries where McDonald's opened and later closed, in the source's latest list.",
+  "countries": [
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IS",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 3,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JM",
+      "level": 3,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "level": 4,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 4,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SM",
+      "level": 4,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 4,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 4,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 4,
+      "why": "It once had McDonald's, and now has none.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "Iceland's last burger was sold in 2009. Someone kept it, and it hardly changed.",
+  "fact": {
+    "text": "McDonald's left Iceland in 2009, when the crash made meat and cheese from abroad too dear.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of countries with McDonald's restaurants",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_with_McDonald's_restaurants",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "no-mcdonalds",
+    "alt": "A burger with cheese and tomato",
+    "credit": "Sprogz, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/sprogz/10755769965"
+  },
+  "review": "draft"
+}

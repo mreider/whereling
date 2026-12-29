@@ -1,0 +1,176 @@
+{
+  "id": "filled-dumplings",
+  "specimen": "filled-dumplings",
+  "wing": "food",
+  "name": "Pierogi and varenyky",
+  "question": "Where are half-moon dumplings like pierogi a tradition?",
+  "tag": "Only Europe counts",
+  "rule": "European countries the source names as homes of these dumplings.",
+  "countries": [
+    {
+      "code": "PL",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SK",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BY",
+      "level": 3,
+      "why": "They have their own name for them there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 3,
+      "why": "They have their own name for them there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 3,
+      "why": "They have their own name for them there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "They have their own name for them there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HU",
+      "level": 3,
+      "why": "They have their own name for them there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 4,
+      "why": "There they are called ajdovi krapi, and are made with buckwheat.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 4,
+      "why": "In Carinthia they are called Kärntner Kasnudeln.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GR",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "Something like it is eaten there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Boil them, fry them, fill them with potato, cheese, cabbage or cherries. Everyone's grandmother makes the best.",
+  "fact": {
+    "text": "Pierogi have a patron saint in Poland: Saint Hyacinth.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pierogi",
+      "url": "https://en.wikipedia.org/wiki/Pierogi",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Varenyky",
+      "url": "https://en.wikipedia.org/wiki/Varenyky",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "filled-dumplings",
+    "alt": "Pinched dumplings on a wooden tray",
+    "credit": "Chloe Lim, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/kfoodaddict/6779015132"
+  },
+  "review": "draft"
+}

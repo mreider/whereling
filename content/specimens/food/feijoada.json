@@ -1,0 +1,114 @@
+{
+  "id": "feijoada",
+  "specimen": "feijoada",
+  "wing": "food",
+  "name": "Feijoada",
+  "question": "Where is feijoada, a bean and meat stew, a local dish?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as having their own feijoada.",
+  "countries": [
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "level": 3,
+      "why": "Portuguese ships took the recipe along.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TL",
+      "level": 4,
+      "why": "Portuguese ships took the recipe along.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CV",
+      "why": "The source does not name it as a local dish there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "why": "The source does not name it as a local dish there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ST",
+      "why": "The source does not name it as a local dish there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "The source does not name it as a local dish there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "why": "The source does not name it as a local dish there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "The source does not name it as a local dish there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Black beans with pork is the national dish of Brazil, but the Portuguese already cooked beans this way.",
+  "fact": {
+    "text": "The name comes from feijão, the Portuguese word for bean.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Feijoada",
+      "url": "https://en.wikipedia.org/wiki/Feijoada",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "feijoada",
+    "alt": "Black bean stew with rice, greens and orange",
+    "credit": "PortoBay Hotels &amp; Resorts, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/portobaytrade/15472161919"
+  },
+  "review": "draft"
+}

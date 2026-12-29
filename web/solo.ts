@@ -21,12 +21,12 @@ const deal = (wings: readonly Wing[], step: number) => {
   return (n: number, w: number) => all[w]![(n * step + w * 7) % all[w]!.length]!;
 };
 const nature = deal(NATURE, 101), world = deal(WORLD, 37);
-/** Three of the older wings and two of the newer ones, as in the real game. */
+/** Two of the older wings and three of the newer ones, as in the real game. */
 const SETS = [
   ...PILOT,
   ...Array.from({ length: 178 }, (_, n) => {
-    const a = [0, 1, 2].map((i) => nature(n, (n + i * 2) % 5)), b = [0, 1].map((i) => world(n, (n + i) % 4));
-    return [b[0]!, a[0]!, a[1]!, b[1]!, a[2]!];
+    const a = [0, 1].map((i) => nature(n, (n + i * 2) % 5)), b = [0, 1, 2].map((i) => world(n, (n + i * 2) % 7));
+    return [b[0]!, a[0]!, b[1]!, a[1]!, b[2]!];
   }),
 ];
 

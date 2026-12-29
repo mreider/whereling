@@ -22,7 +22,7 @@ export function About({ onClose }: { onClose: () => void }) {
       <div>
         <button class="info close" aria-label="Close" onClick={() => box.current!.close()}>×</button>
         <h2 id="about-title">About Whereling</h2>
-        <p>A daily game about where things on Earth are found. Each day brings five questions. Three are about nature: animals, plants, the earth, things that are gone, and invaders. Two are about the world we built and live in: extremes, what is made where, power, and people.</p>
+        <p>A daily game about where things on Earth are found. Each day brings five questions. Two are about nature: animals, plants, the earth, things that are gone, and invaders. Three are about the world we live in: extremes, what is made where, power, people, food, culture, and language.</p>
         <p>Name three countries for each one. The more surprising a right answer is, the more it scores. Wrong answers cost nothing.</p>
         <Key />
         <p>Everyone gets the same five. New ones come at midnight in New York. When you finish, see the high scores and what everyone else answered.</p>

@@ -1,0 +1,169 @@
+{
+  "id": "turkish",
+  "specimen": "turkish",
+  "wing": "language",
+  "name": "Turkish",
+  "question": "Where is Turkish official, or spoken at home for generations?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source lists as places where Turkish is native or official.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 1,
+      "why": "It is official there, next to Greek.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 2,
+      "why": "Its Turkish minority is one of the largest in Europe.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 3,
+      "why": "Families stayed there when the Ottoman Empire fell apart.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "XK",
+      "level": 3,
+      "why": "Families stayed there when the Ottoman Empire fell apart.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "Families stayed there when the Ottoman Empire fell apart.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "Families stayed there when the Ottoman Empire fell apart.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "Families stayed there when the Ottoman Empire fell apart.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "Families stayed there when the Ottoman Empire fell apart.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 4,
+      "why": "Families stayed there when the Ottoman Empire fell apart.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "DE",
+      "why": "Many people moved there more recently.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "Many people moved there more recently.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "why": "Many people moved there more recently.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "Many people moved there more recently.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "why": "Many people moved there more recently.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "why": "Many people moved there more recently.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Many people moved there more recently.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In 1928 the country changed from Arabic letters to Latin ones, in a matter of months.",
+  "fact": {
+    "text": "Turkish was written in Arabic letters until 1928.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Turkish language",
+      "url": "https://en.wikipedia.org/wiki/Turkish_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "turkish",
+    "alt": "A speech bubble that says \"Merhaba\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

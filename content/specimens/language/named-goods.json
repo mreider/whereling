@@ -1,0 +1,160 @@
+{
+  "id": "named-goods",
+  "specimen": "named-goods",
+  "wing": "language",
+  "name": "Named after a thing",
+  "question": "Which countries are named after an animal, a plant, a metal or goods?",
+  "tag": "People and places don't count",
+  "rule": "Countries whose name, by the source, comes from an animal, plant, metal or something traded.",
+  "countries": [
+    {
+      "code": "CI",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 1,
+      "why": "It comes from argentum, Latin for silver.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "why": "It comes from brazilwood, a tree that gives red dye.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "why": "It means lion city, though no lions ever lived there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SL",
+      "level": 2,
+      "why": "It means lion mountains.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "It comes from the Portuguese word for shrimp.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 4,
+      "why": "It may come from old words for land of rabbits.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BB",
+      "level": 4,
+      "why": "It means the bearded ones, perhaps for its fig trees with hanging roots.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CY",
+      "why": "Some say so, but it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "Some say so, but it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "why": "Some say so, but it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PA",
+      "why": "Some say so, but it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "Some say so, but it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MT",
+      "why": "Some say so, but it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "why": "Some say so, but it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AG",
+      "why": "Some say so, but it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BS",
+      "why": "Some say so, but it is not certain.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "There was no silver in Argentina, and there were no lions in Singapore.",
+  "fact": {
+    "text": "Brazil is named after a tree. Its wood gave a red dye that Europe paid well for.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of country-name etymologies",
+      "url": "https://en.wikipedia.org/wiki/List_of_country-name_etymologies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "named-goods",
+    "alt": "The chemical sign for silver",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

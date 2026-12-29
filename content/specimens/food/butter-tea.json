@@ -1,0 +1,116 @@
+{
+  "id": "butter-tea",
+  "specimen": "tea",
+  "wing": "food",
+  "name": "Butter tea",
+  "question": "Where do people drink tea with yak butter and salt?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as places where butter tea is drunk.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "In Ladakh and Sikkim, high in the Himalaya, it is drunk all day.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 4,
+      "why": "It is drunk in the far north, high in the mountains.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "level": 4,
+      "why": "It is drunk in the high valleys of the east.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 4,
+      "why": "It is drunk high in the Pamir mountains.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MN",
+      "why": "Tea with butter or milk and salt is drunk there, but not quite this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Tea with butter or milk and salt is drunk there, but not quite this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "why": "Tea with butter or milk and salt is drunk there, but not quite this one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "Tea with butter or milk and salt is drunk there, but not quite this one.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "At 4,000 meters you need the fat. The butter also keeps lips from cracking in the wind.",
+  "fact": {
+    "text": "A guest's cup is filled again after each sip, so the cup is never empty.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Butter tea",
+      "url": "https://en.wikipedia.org/wiki/Butter_tea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "butter-tea",
+    "alt": "Black yaks under a tree",
+    "credit": "Arian Zwegers, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/azwegers/15842044051"
+  },
+  "review": "draft"
+}

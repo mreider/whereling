@@ -1,0 +1,178 @@
+{
+  "id": "cha-or-tea",
+  "specimen": "tea",
+  "wing": "language",
+  "name": "Cha or tea",
+  "question": "Where do people call tea something like cha or chai?",
+  "tag": "Only the main word counts",
+  "rule": "Countries whose main language the source names as using a word like cha.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NP",
+      "level": 3,
+      "why": "Tea came there by land, and brought its Chinese name along.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "Tea came along the Silk Road.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "level": 4,
+      "why": "It is the odd one out in Western Europe. Its traders bought tea in Macau, where people said cha.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ID",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AF",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "why": "Both words are used there, or the source does not say.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Both words are Chinese. Tea by sea was called te. Tea by land was called cha.",
+  "fact": {
+    "text": "Dutch ships gave most of Western Europe the word tea. They bought it where people said te.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Etymology of tea",
+      "url": "https://en.wikipedia.org/wiki/Etymology_of_tea",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "cha-or-tea",
+    "alt": "A cup of tea on a table",
+    "credit": "Feeling My Age, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/feelingmyage/8234413508"
+  },
+  "review": "draft"
+}

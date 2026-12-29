@@ -60,14 +60,14 @@ test("country matching", () => {
 });
 const dateOf = (n: number) => new Date(Date.UTC(2026, 11, 28 + n)).toISOString().slice(0, 10);
 const group = (s: Specimen) => ((NATURE as readonly string[]).includes(s.wing) ? "nature" : "world");
-test("a day has three questions about nature and two about the world, and depends on the secret", async () => {
+test("a day has two questions about nature and three about the world, and depends on the secret", async () => {
   const all = load();
   for (let d = 0; d < 28; d++) {
     const ids = await pickDay(all, dateOf(d * 13), "a");
     const set = ids.map((id) => all.find((s) => s.id === id)!);
     assert.equal(new Set(set.map((s) => s.wing)).size, 5);
     assert.equal(new Set(set.map((s) => s.specimen)).size, 5);
-    assert.equal(set.filter((s) => group(s) === "nature").length, 3);
+    assert.equal(set.filter((s) => group(s) === "nature").length, 2);
   }
   assert.deepEqual(await pickDay(all, "2027-02-01", "a"), await pickDay(all, "2027-02-01", "a"));
   const seeds = await Promise.all(["a", "b", "c", "d", "e", "f"].map((s) => pickDay(all, "2027-02-01", s)));
@@ -75,7 +75,7 @@ test("a day has three questions about nature and two about the world, and depend
 });
 test("sets do not repeat, and every question rests before it returns", async () => {
   // Uneven on purpose, and with things that two wings share.
-  const size: Record<string, number> = { animals: 30, plants: 24, earth: 18, gone: 26, invaders: 22, extremes: 14, made: 24, power: 20, people: 22 };
+  const size: Record<string, number> = { animals: 20, plants: 16, earth: 12, gone: 18, invaders: 14, extremes: 14, made: 24, power: 12, people: 16, food: 22, culture: 14, language: 18 };
   const all = WINGS.flatMap((wing) => Array.from({ length: size[wing]! }, (_, i) => ({ id: `${wing}-${i}`, specimen: i < 3 ? `shared-${i}` : `${wing}-${i}`, wing }) as Specimen));
   const seen = new Map<string, number>(), times = new Map<string, number>();
   const sets = new Set<string>();

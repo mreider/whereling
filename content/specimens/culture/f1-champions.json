@@ -1,0 +1,183 @@
+{
+  "id": "f1-champions",
+  "specimen": "grand-prix",
+  "wing": "culture",
+  "name": "Racing champions",
+  "question": "Which countries have had a Formula One world champion?",
+  "tag": "Only champions count",
+  "rule": "Countries the source lists as having a Formula One world champion.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 2,
+      "why": "Three champions come from there. Children learn to drive on ice.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 2,
+      "why": "Max Verstappen won four times in a row.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "Juan Manuel Fangio won five times in the 1950s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "One of its drivers won it all.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 3,
+      "why": "One of its drivers won it all.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 3,
+      "why": "Jacques Villeneuve won in 1997.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "level": 3,
+      "why": "Denny Hulme won in 1967.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 3,
+      "why": "Jody Scheckter won in 1979, for Ferrari.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PL",
+      "why": "It has had fast drivers, but no champion.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It has had fast drivers, but no champion.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It has had fast drivers, but no champion.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It has had fast drivers, but no champion.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MC",
+      "why": "It has had fast drivers, but no champion.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Drivers lose up to three kilos of sweat in one hot race.",
+  "fact": {
+    "text": "The youngest champion was 20 years old.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of Formula One World Drivers' Champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "f1-champions",
+    "alt": "A race car on a track",
+    "credit": "Ricky Wright, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/opt1mus76/6265024710"
+  },
+  "review": "draft"
+}

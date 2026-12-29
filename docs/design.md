@@ -9,7 +9,8 @@
 - **For curious adults, safe for kids.** No accounts, email or ads. A cookie remembers the player's wallet, and a secret code opens it on another device. The only free text is a name of up to 16 letters and numbers. It starts as two random words, and rude ones are refused.
 - **Accepted weakness.** Clearing cookies allows another try, and answers can be looked up. The owner wanted a high score list anyway, like an old arcade machine. It lasts one day and is for fun. A false score is gone the next day.
 
-- **Three from nature, two from the world.** Animals, plants, earth, gone and invaders were joined by extremes, made here, power and people. A day takes three of the first five and two of the last four, never two from one wing, in any order. So the days differ, and nobody has to like one subject.
+- **Two from nature, three from the world.** Animals, plants, earth, gone and invaders were joined by extremes, made here, power and people, and then by food, culture and language. A day takes two of the first five and three of the last seven, never two from one wing, in any order. So the days differ, and nobody has to like one subject.
+- **Things people have heard of.** A question about something nobody knows is only a guess. The least known things rest: 48 in each nature wing, and 20 power questions that were too alike. Food, culture and language took their place, because everyone has met those.
 - **Rankings are fine.** "Who grows the most apples?" sounds like a list to learn by heart, but the obvious answers earn 5 and the country nobody thinks of earns 100.
 - **Some questions rest.** Twelve per older wing, about things few players know at all, are in `shared/resting.ts`.
 
@@ -28,7 +29,7 @@ A bright pixel world at night. Each wing has its own colors, in flat bands of sk
 | Map | The picture is sharp, the character tells a fact, and the other countries light up from west to east |
 
 ## Now: pilot
-960 draft records in nine wings, 900 of them in play. Each comes up once in 180 days, and later in a different set. Many countries rest on one source.
+1,160 draft records in twelve wings, 900 of them in play. Each comes up once in 180 days, and later in a different set. Many countries rest on one source.
 
 **Designed but not built:** sounds (a rising chime for Astonishing, a soft thud for wrong, off by default until tapped), a slide between rounds.
 
@@ -36,7 +37,7 @@ A bright pixel world at night. Each wing has its own colors, in flat bands of sk
 1. **Feedback on the pilot.** The owner plays it before more is built.
 2. **Full game.** Wallets, wherebucks and wherelings to buy, wear and send are in. Still to come: a collection of everything found, with ranges that fill in over time. Themed sets. Past days, playable but unscored. A short review question on something already collected. Private boards joined by code. A recovery code to move devices. Delete my data. A credits page. A "this looks wrong" form with fixed choices.
 3. **A year of days.** The owner asked for about six months, and has it: 900 questions make 180 days. A year without a repeat would take 1,825.
-4. **A person reads the drafts** before `review` becomes `checked`. Start with the newer wings, where a wrong row in a table becomes a wrong answer.
+4. **A person reads the drafts** before `review` becomes `checked`. Start with food, culture and language, where the lists were picked by hand, then the other world wings, where a wrong row in a table becomes a wrong answer.
 5. **Launch.** The list below.
 
 ## Before a real launch

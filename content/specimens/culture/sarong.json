@@ -1,0 +1,218 @@
+{
+  "id": "sarong",
+  "specimen": "sarong",
+  "wing": "culture",
+  "name": "Sarong",
+  "question": "Where do men and women wear a sarong, a cloth wrapped at the waist?",
+  "tag": "Beach wear doesn't count",
+  "rule": "Countries the source names as places where it is everyday wear.",
+  "countries": [
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 2,
+      "why": "In the south it is called lungi or mundu.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 2,
+      "why": "There it is called longyi. Everyone from student to minister wears it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "It is the coolest thing to wear in the heat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "It is the coolest thing to wear in the heat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "YE",
+      "level": 3,
+      "why": "There it is called futa, and men wear it with a dagger.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SO",
+      "level": 3,
+      "why": "There it is called macawis, and men put it on after work.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 3,
+      "why": "It is the coolest thing to wear in the heat.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "level": 3,
+      "why": "It is the coolest thing to wear in the heat.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "SG",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "OM",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SA",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DJ",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KE",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TZ",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FJ",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "WS",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TO",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "Something like it is worn there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is a skirt, a blanket, a bag and a baby's bed.",
+  "fact": {
+    "text": "The word sarong comes from Malay.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Sarong",
+      "url": "https://en.wikipedia.org/wiki/Sarong",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "sarong",
+    "alt": "A stone statue wrapped in checked cloth",
+    "credit": "Naotake Murayama, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/naotakem/7812689592"
+  },
+  "review": "draft"
+}

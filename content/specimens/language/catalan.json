@@ -1,0 +1,64 @@
+{
+  "id": "catalan",
+  "specimen": "catalan",
+  "wing": "language",
+  "name": "Catalan",
+  "question": "Where has Catalan been spoken at home for generations?",
+  "tag": "Recent migrants don't count",
+  "rule": "Countries the source lists as places where Catalan is native.",
+  "countries": [
+    {
+      "code": "ES",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AD",
+      "level": 2,
+      "why": "It is the only country where Catalan alone is official.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 3,
+      "why": "It is spoken around Perpignan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 4,
+      "why": "The town of Alghero in Sardinia was settled from Catalonia in the 1300s.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [],
+  "ruledOut": [],
+  "story": "It is not a kind of Spanish. It grew out of Latin on its own.",
+  "fact": {
+    "text": "It is the official language of tiny Andorra.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Catalan language",
+      "url": "https://en.wikipedia.org/wiki/Catalan_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "catalan",
+    "alt": "A speech bubble that says \"Bon dia\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

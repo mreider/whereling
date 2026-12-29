@@ -1,0 +1,189 @@
+{
+  "id": "yodel",
+  "specimen": "yodel",
+  "wing": "culture",
+  "name": "Yodeling",
+  "question": "Where is yodeling an old folk tradition?",
+  "tag": "Modern imports don't count",
+  "rule": "Countries the source names as having a yodeling tradition.",
+  "countries": [
+    {
+      "code": "CH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 2,
+      "why": "Cowboy singers made it their own in the 1920s.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 3,
+      "why": "People there call from hill to hill with a voice that jumps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "level": 3,
+      "why": "People there call from hill to hill with a voice that jumps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GE",
+      "level": 3,
+      "why": "Some men's songs there have a high yodel on top.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RO",
+      "level": 3,
+      "why": "People there call from hill to hill with a voice that jumps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZW",
+      "level": 4,
+      "why": "People there call from hill to hill with a voice that jumps.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "level": 4,
+      "why": "People there call from hill to hill with a voice that jumps.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CD",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NO",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "why": "It came there as show music, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The voice flips from low to high and back. In the mountains, it carries far.",
+  "fact": {
+    "text": "Tarzan's famous yell is a kind of yodel.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Yodeling",
+      "url": "https://en.wikipedia.org/wiki/Yodeling",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "yodel",
+    "alt": "A brown cow on a mountain meadow",
+    "credit": "John Mason, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/91451979@N00/9300976577/"
+  },
+  "review": "draft"
+}

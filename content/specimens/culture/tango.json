@@ -1,0 +1,139 @@
+{
+  "id": "tango",
+  "specimen": "tango",
+  "wing": "culture",
+  "name": "Tango",
+  "question": "Where is tango a local passion, and not just a dance class?",
+  "tag": "Dance classes don't count",
+  "rule": "Countries the source names as homes of a tango tradition.",
+  "countries": [
+    {
+      "code": "AR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 2,
+      "why": "Montevideo and Buenos Aires both say tango was born with them.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 4,
+      "why": "Finns sing it slow and sad, and crown a tango king and queen each summer.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CL",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BR",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CO",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PL",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "It is danced there, but the source does not count it as a home.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It grew up in the port bars of the River Plate, among sailors, workers and people just off the boat.",
+  "fact": {
+    "text": "Finland has held a tango festival in the town of Seinäjoki since 1985.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tango",
+      "url": "https://en.wikipedia.org/wiki/Tango",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Finnish tango",
+      "url": "https://en.wikipedia.org/wiki/Finnish_tango",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tango",
+    "alt": "Two people dancing tango",
+    "credit": "Calil Souza, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/calilsouza/4075351138"
+  },
+  "review": "draft"
+}

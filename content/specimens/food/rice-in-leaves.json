@@ -1,0 +1,147 @@
+{
+  "id": "rice-in-leaves",
+  "specimen": "rice-in-leaves",
+  "wing": "food",
+  "name": "Rice in a leaf",
+  "question": "Where are leaf-wrapped rice dumplings like zongzi a tradition?",
+  "tag": "Only Asia counts",
+  "rule": "Asian countries the source names as having zongzi or a close relative.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Families there tie sticky rice into leaves too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "Families there tie sticky rice into leaves too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Families there tie sticky rice into leaves too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 3,
+      "why": "Families there tie sticky rice into leaves too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 4,
+      "why": "There it is called machang.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 4,
+      "why": "There it is called nom chang.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 4,
+      "why": "Families there tie sticky rice into leaves too.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 4,
+      "why": "There it is called hpet htoke.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KR",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A legend says people threw rice into a river to keep the fish from eating a drowned poet.",
+  "fact": {
+    "text": "The rice dumplings honor the poet Qu Yuan, who drowned himself in a river over 2,000 years ago.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Zongzi",
+      "url": "https://en.wikipedia.org/wiki/Zongzi",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "rice-in-leaves",
+    "alt": "Rice tied up in green leaves, one open",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

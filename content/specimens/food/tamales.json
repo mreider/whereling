@@ -1,0 +1,243 @@
+{
+  "id": "tamales",
+  "specimen": "tamales",
+  "wing": "food",
+  "name": "Tamales",
+  "question": "Where are tamales a traditional food?",
+  "tag": "Restaurants abroad don't count",
+  "rule": "Countries the source names as having tamales, or their own dish of the same kind.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "GT",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NI",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SV",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BZ",
+      "level": 3,
+      "why": "Corn dough in a leaf is an old tradition there too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CR",
+      "level": 3,
+      "why": "Corn dough in a leaf is an old tradition there too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PA",
+      "level": 3,
+      "why": "Corn dough in a leaf is an old tradition there too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "Corn dough in a leaf is an old tradition there too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EC",
+      "level": 3,
+      "why": "Corn dough in a leaf is an old tradition there too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BO",
+      "level": 3,
+      "why": "Corn dough in a leaf is an old tradition there too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "There a sweet kind called pamonha is made from fresh corn.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DO",
+      "level": 3,
+      "why": "Corn dough in a leaf is an old tradition there too.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 4,
+      "why": "They came with the Spanish galleons from Mexico, and are made with rice.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TT",
+      "level": 4,
+      "why": "There they are called pastelles, and are eaten at Christmas.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "HN",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "AR",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "HT",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "JM",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LC",
+      "why": "They are eaten there, but the source does not say much about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Corn dough and a filling, steamed in a corn husk or a banana leaf. It is a meal in its own wrapper.",
+  "fact": {
+    "text": "People in Mesoamerica made tamales thousands of years ago, long before the Aztecs.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tamale",
+      "url": "https://en.wikipedia.org/wiki/Tamale",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Nacatamal",
+      "url": "https://en.wikipedia.org/wiki/Nacatamal",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "tamales",
+    "alt": "Two tamales, wrapped and steamed",
+    "credit": "Southern Foodways Alliance, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/southernfoodwaysalliance/9718677994"
+  },
+  "review": "draft"
+}

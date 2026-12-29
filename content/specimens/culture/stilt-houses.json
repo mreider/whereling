@@ -1,0 +1,292 @@
+{
+  "id": "stilt-houses",
+  "specimen": "stilt-houses",
+  "wing": "culture",
+  "name": "Houses on stilts",
+  "question": "Where do people live in houses on stilts?",
+  "tag": "Holiday homes don't count",
+  "rule": "Countries the source names as places where stilt houses are a living tradition.",
+  "countries": [
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 2,
+      "why": "In the Amazon, the river can rise by ten meters.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "Water or wet ground lies under the floor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PG",
+      "level": 3,
+      "why": "Water or wet ground lies under the floor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "Water or wet ground lies under the floor.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "level": 3,
+      "why": "Sailors saw such houses and called the land little Venice.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "level": 3,
+      "why": "On Chiloé, bright wooden houses stand above the tide.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "LA",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GN",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SB",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MV",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CH",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SI",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PW",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FM",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MZ",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "They were built there long ago, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "They stay dry, cool and free of snakes. The space below is for boats, pigs and naps.",
+  "fact": {
+    "text": "Venezuela means little Venice.",
+    "source": "fact"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Stilt house",
+      "url": "https://en.wikipedia.org/wiki/Stilt_house",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "fact",
+      "title": "Wikipedia: List of country-name etymologies",
+      "url": "https://en.wikipedia.org/wiki/List_of_country-name_etymologies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "stilt-houses",
+    "alt": "Colorful houses on stilts by the water",
+    "credit": "Christian Córdova, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/ccordova/2278359385"
+  },
+  "review": "draft"
+}

@@ -1,0 +1,175 @@
+{
+  "id": "lunar-new-year",
+  "specimen": "lunar-new-year",
+  "wing": "culture",
+  "name": "Lunar New Year",
+  "question": "Where is the Lunar New Year a big public holiday?",
+  "tag": "Only Asia counts",
+  "rule": "Countries in Asia the source names as celebrating the Lunar New Year with a public holiday.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 1,
+      "why": "There it is called Seollal. Eat rice cake soup and you are one year older.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "Chinese New Year was banned there for over 30 years. Now it is a day off.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MN",
+      "level": 3,
+      "why": "There it is called Tsagaan Sar, White Moon, and has mountains of dumplings.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 3,
+      "why": "Families there travel home and eat together.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BN",
+      "level": 3,
+      "why": "Families there travel home and eat together.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KP",
+      "level": 3,
+      "why": "Families there travel home and eat together.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "JP",
+      "why": "The day is not a national holiday there, or falls at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "The day is not a national holiday there, or falls at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "KH",
+      "why": "The day is not a national holiday there, or falls at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "MM",
+      "why": "The day is not a national holiday there, or falls at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "The day is not a national holiday there, or falls at another time.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It starts with a new moon in January or February. In China, it sets hundreds of millions of people moving.",
+  "fact": {
+    "text": "In Vietnam the holiday is called Tết.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Lunar New Year",
+      "url": "https://en.wikipedia.org/wiki/Lunar_New_Year",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Chinese New Year",
+      "url": "https://en.wikipedia.org/wiki/Chinese_New_Year",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "lunar-new-year",
+    "alt": "Red and gold lanterns",
+    "credit": "David Barrie, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/addictive_picasso/507335655"
+  },
+  "review": "draft"
+}

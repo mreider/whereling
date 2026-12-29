@@ -110,14 +110,6 @@ r The 14 countries with the most births in a year, in the source's latest table.
 s Nigeria now has almost as many babies a year as China, with a sixth of the people.
 f About four babies are born in the world every second. | Birth rate | 4\.3 births per second
 p Infant;Birth | A sleeping baby
-# languages | Many languages | Where are the most languages spoken? | Only the top 16 count
-= T("~number of languages",0,1,16)
-L 1=PG IN 2=ID NG CN US BR CM 3=CD PH MX AU 4=TD NP TZ MY
-w {v:.0f} languages are spoken there.
-r The 16 countries with the most living languages, in the source's latest table.
-s Mountains keep people apart. In Papua New Guinea, the next valley may speak another language.
-f On the Canary island of La Gomera, people talk across valleys in a language of whistles. | Silbo Gomero | whistl
-p Silbo Gomero;Writing system | A person whistling with two fingers
 # holidays | Most days off | Where are there the most public holidays? | Only the top 14 count
 = T("~number of public holidays",0,1,14)
 L 1=IN 2=NP LK CO IR KH 3=BD MM PH 4=LI BT LB MV TL
@@ -150,62 +142,6 @@ r The 14 countries with the most doctors per person, in the source's latest tabl
 s Cuba sends doctors to work in dozens of other countries.
 f The first stethoscope was a rolled-up tube of paper, made by René Laennec in France in 1816. | René Laennec | rolled a quire of paper ++ 1816
 p Stethoscope;Physician | A stethoscope
-# beer | Beer drinkers | Who drinks the most beer per person? | Only the top 14 count
-= T("~beer consumption per capita",0,1,14)
-L 1=DE CZ 2=IE AT PL NL ES 3=RO BG SI HR EE LV 4=NA
-w Each person drinks {v:.0f} liters a year.
-r The 14 countries that drink the most beer per person, in the source's latest table.
-s Namibia was once a German colony, and its beer still follows the German rules of 1516.
-f Pilsner beer is named after the Czech city of Plzeň. | Pilsner | Plzeň
-p Beer | A glass of beer with foam
-# tea-drinkers | Tea drinkers | Who drinks the most tea per person? | Only the top 14 count
-= T("~tea consumption per capita",0,2,14)
-L 1=GB TR 2=IE IR MA RU PK JP 3=EG SA AZ PL 4=CL NZ
-w Each person uses {v:.1f} kilograms of tea leaves a year.
-r The 14 countries that use the most tea per person, in the source's latest table.
-s The Irish drink more tea than the British. Chileans have a tea-time meal called once.
-f In Turkey, tea is served in small glasses shaped like a tulip. | Turkish tea | glass
-p Turkish tea;Teapot | Tea in a small curved glass
-# milk-drinkers | Milk drinkers | Who uses the most milk per person, with cheese and yogurt? | Only the top 14 count
-= T("~milk consumption per capita",0,3,14)
-L 1=NL CH 2=FI SE DK NO DE IE AT 3=EE LT 4=AL ME KZ
-w Each person uses {v:.0f} kilograms a year.
-r The 14 countries that use the most milk per person, with cheese and yogurt counted, in the source's latest table.
-s In Kazakhstan, people also drink horse milk, a little sour and fizzy.
-f Kumis is a fizzy drink made from horse milk in Central Asia. | Kumis | mare
-p Milk;Yogurt | A bottle of milk
-# meat-eaters | Meat eaters | Who eats the most meat per person? | Only the top 14 count
-= T("~meat consumption",0,4,14)
-L 1=US AR 2=AU NZ ES PT CA 3=IL IS PL MN 4=WS VC LC
-w There is {v:.0f} kilograms for each person a year.
-r The 14 countries with the most meat per person, in the source's latest table.
-s Samoans buy much of theirs from New Zealand, in tins and frozen boxes.
-f An Argentine asado is slow barbecue. It usually takes about two hours to cook. | Asado | around two hours
-p Asado;Barbecue | Meat on an open fire
-# less-meat | Least meat | Who eats the least meat per person? | Only the bottom 14 count
-= T("~meat consumption",0,4,14,rev=True)
-L 1=IN 2=BD ET LK NG 3=RW ID UG MZ 4=GM SL SB CM BF
-w There is only {v:.0f} kilograms for each person a year.
-r The 14 countries with the least meat per person, in the source's latest table.
-s In India, over a quarter of people eat no meat at all. Ethiopians skip it on about 200 fasting days a year.
-f Food sold in India must carry a mark: green for vegetarian, and another for food with meat. | Vegetarian and non-vegetarian marks | green
-p Dal;Thali | A plate of rice, lentils and vegetables
-# fish-eaters | Fish eaters | Who eats the most fish per person? | Only the top 14 count
-= T("~seafood consumption",0,2,14)
-L 1=JP IS 2=NO PT KR MV 3=MY KI SC 4=KH MM AG FM NR
-w There is {v:.0f} kilograms for each person a year.
-r The 14 countries with the most fish and seafood per person, in the source's latest table.
-s Portugal loves dried cod most of all, a fish that does not live in its own waters.
-f The Portuguese are said to have a cod recipe for every day of the year, and more. | Bacalhau | (1,?000|365|1001)
-p Bacalhau;Fish market | Fish on ice at a market
-# most-food | Most food | Where is there the most food energy per person? | Only the top 14 count
-= T("~food energy intake",0,2,14)
-L 1=US 2=IE BE DE IT CA FR AT TR 3=RO PL 4=IS ME IL
-w Shops and farms supply about {v:,.0f} kilojoules a person each day.
-r The 14 countries with the most food energy per person, in the source's latest table. Wasted food is counted too.
-s This counts what is sold, not what is eaten. About a third may be thrown away.
-f About a third of all food in the world is lost or thrown away. | Food loss and waste | third
-p Food loss and waste;Supermarket | Shelves full of food
 # car-owners | Cars per person | Where are there the most cars and trucks per person? | Only the top 14 count
 = T("~vehicles per capita",0,1,14)
 L 1=US 2=IT AU CA NZ FI LU 3=TW MY LI 4=SM AD BN EE
@@ -287,14 +223,6 @@ r The 14 countries where women marry latest, in the source's latest table.
 s Many couples in these places live together for years first, or never marry.
 f In China, brides traditionally wore red, not white. | Wedding dress | red
 p Wedding;Wedding cake | A wedding cake
-# english-speakers | English speakers | Where do the most people speak English? | Only the top 14 count
-= T("~English-speaking population",0,2,14)
-L 1=US GB 2=IN CA AU NG PH ZA 3=PK KE DE 4=ID EG JP
-w About {m:.0f} million people there speak it.
-r The 14 countries with the most people who speak English, well or a little, in the source's latest table.
-s India has more English speakers than Britain has people.
-f Pilots on international flights must speak English. | Aviation English | ICAO
-p Dictionary;English language | An open dictionary
 # nobel | Nobel prizes | Whose people have won the most Nobel prizes? | Only the top 16 count
 = T("^Nobel laureates by country",0,1,16)
 L 1=US GB DE 2=FR JP SE RU CA CH 3=NL IT AT PL 4=HU AU IL
@@ -351,63 +279,6 @@ r Countries that use at least four time zones, with lands overseas counted.
 s France has the most of all, because of its islands around the globe.
 f China is as wide as the United States, but has just one official time. | Time in China | one|single
 p Time zone;Clock | Clocks showing different times
-# french | French | Where is French an official language? | Only official status counts
-= M("^official languages by country and territory",0,2,"French")
-L 1=FR CA 2=BE CH SN CI CM CD MC LU HT 3=MG 4=VU GQ BI KM RW SC DJ
-w French is one of its official languages.
-r Countries where French is an official language, in the source's latest list.
-s More people speak French in Africa than in Europe.
-f Until 1980, Britain and France ran Vanuatu together, with two police forces and two sets of laws. | New Hebrides | 1980
-p French language;Café | A street café
-# spanish | Spanish | Where is Spanish an official language? | Only official status counts
-= M("^official languages by country and territory",0,2,"Spanish")
-L 1=ES MX 2=AR CO PE CU CL VE EC BO x=AG 4=GQ + ?=PH
-w Spanish is one of its official languages.
-! GQ=It was a Spanish colony in Africa until 1968.
-r Countries where Spanish is an official or main language, in the source's latest list.
-s Mexico has more Spanish speakers than Spain and Argentina together.
-f Equatorial Guinea is the only country in Africa with Spanish as an official language. | Equatorial Guinea | Spanish
-p Spanish language;Don Quixote | A windmill on a dry hill
-# portuguese | Portuguese | Where is Portuguese an official language? | Only official status counts
-= M("^official languages by country and territory",0,2,"Portuguese")
-L 1=PT BR 2=AO MZ 3=CV 4=TL GQ GW ST
-w Portuguese is one of its official languages.
-r Countries where Portuguese is an official language, in the source's latest list.
-s Angola's capital Luanda has more Portuguese speakers than Lisbon.
-f The Japanese word tempura probably comes from Portuguese. | Tempura | Portuguese
-p Azulejo;Portuguese language | Blue and white tiles
-# arabic | Arabic | Where is Arabic an official language? | Only official status counts
-= M("^official languages by country and territory",0,2,"Arabic")
-L 1=SA EG 2=MA DZ IQ AE SY LB JO TN KW QA 3=SD LY 4=TD KM SO DJ MR
-w Arabic is one of its official languages.
-r Countries where Arabic is an official language, in the source's latest list.
-s Israel gives Arabic a special status, but not an official one since 2018.
-f The word algebra comes from Arabic, from the title of a book written around the year 820. | Algebra | Arabic
-p Arabic calligraphy;Arabic alphabet | Arabic writing in ink
-# german | German | Where is German an official language? | Only official status counts
-= M("^official languages by country and territory",0,2,"German")
-L 1=DE AT 2=CH 3=BE LU 4=LI
-w German is one of its official languages.
-r Countries where German is an official language of the state, in the source's latest list.
-s Namibia has a German newspaper, but German is not official there.
-f The Allgemeine Zeitung in Namibia is the oldest daily paper in the country, and it is in German. | Allgemeine Zeitung (Namibia) | German
-p Brothers Grimm;Gingerbread house | A gingerbread house
-# english-official | English | Which countries outside Europe have English as an official language? | Only official status counts
-= M("^official languages by country and territory",0,2,"English")
-L 1=CA NG 2=IN ZA GH KE SG JM NZ AU US PH PK x=IE MT GB 3=UG 4=RW BI CM SS SD VU PW NA
-w English is one of its official languages.
-r Countries outside Europe where English is an official language or the main one in use, in the source's latest list.
-s Rwanda added English in 1996. Namibia chose it in 1990, though almost nobody spoke it at home.
-f South Africa has 12 official languages. The newest is sign language, added in 2023. | South African Sign Language | 12th|twelfth|2023
-p Alphabet;Scrabble | Letter tiles from a word game
-# sign-language | Sign language | Where is sign language an official language? | Only official status counts
-= M("^official languages by country and territory",0,2,"Sign")
-L 1=NZ 2=ZA IS KR 3=UY 4=PG ZW AR
-w A sign language is one of its official languages.
-r Countries where a sign language is an official language of the state, in the source's latest list.
-s Each country has its own sign language. British and American signers cannot understand each other.
-f In Nicaragua, deaf children invented a new sign language in the 1980s. | Nicaraguan Sign Language | 1980s
-p Sign language | Hands making signs
 # dollars | Dollars | Whose money is called the dollar? | Only dollars count
 = M("^circulating currencies",0,1,"[Dd]ollar")
 L 1=US CA AU 2=NZ SG JM BS TT FJ 3=TW EC PA 4=LR SR NA SV TL BN
@@ -538,22 +409,6 @@ r Countries on Wikipedia's list of capitals built for the purpose.
 s Myanmar's new capital has a road 20 lanes wide, and hardly any cars.
 f Seen from above, the center of Brasília looks like an airplane or a bird. | Brasília | airplane|bird|aeroplane
 p Brasília;National Congress of Brazil | White modern government buildings
-# no-mcdonalds | No McDonald's | Which countries had McDonald's and lost it? | Only closed for good counts
-= M("^countries with McDonald's restaurants",1)
-L 1=RU 2=IS 3=BB BO JM 4=ME KZ BY MK SM LK BA
-w It once had McDonald's, and now has none.
-r Countries where McDonald's opened and later closed, in the source's latest list.
-s Iceland's last burger was sold in 2009. Someone kept it, and it hardly changed.
-f McDonald's left Iceland in 2009, when the crash made meat and cheese from abroad too dear. | List of countries with McDonald's restaurants | Iceland
-p Hamburger;French fries | A burger and fries
-# most-mcdonalds | Most McDonald's | Where are there the most McDonald's? | Only the top 14 count
-= T("^countries with McDonald's restaurants",0,4,14)
-L 1=US CN 2=JP FR DE CA AU BR 3=IN ES 4=PH IT PL SA
-w It has about {v:,.0f} of them.
-r The 14 countries with the most McDonald's restaurants, in the source's latest table.
-s France loves them, for a country so proud of its food. Some sell beer and macarons.
-f In India, McDonald's sells no beef. It makes a burger from spiced potato instead. | McDonald's | India
-p French fries;Fast food | A box of fries
 # tallest-people | Tall people | Where are young men tallest, on average? | Only the top 14 count
 = H("NL BE EE LV DK BA HR RS IS CZ ME SI NO UA DE SE","Average human height by country")
 L 1=NL 2=DK NO SE DE 3=BE EE LV IS CZ HR RS 4=BA ME SI UA
@@ -586,32 +441,6 @@ r The 14 countries that host the most refugees, in the source's latest table.
 s Most people who flee go only as far as the country next door. Uganda gives them land to farm.
 f The refugee team at the Olympics began in Rio de Janeiro in 2016, with ten athletes. | Refugee Olympic Team at the 2016 Summer Olympics | ten
 p Tent;Refugee camp | Rows of white tents
-# olympics | Olympic hosts | Which countries have hosted, or are due to host, the Olympics? | Only chosen hosts count
-= M("^Olympic Games host cities",2)
-L 1=US GB FR GR 2=CN JP AU IT BR CA ES RU DE KR 3=NO MX CH AT 4=FI BE NL SE BA
-w It has hosted the Games.
-r Countries that have hosted the Summer or Winter Olympics, or have been picked to, in the source's latest list.
-s Sarajevo held the Winter Games in 1984. Its bobsled track still winds through the forest.
-f The 1956 horse riding events were held in Sweden, because Australia would not let foreign horses in. | 1956 Summer Olympics | Stockholm
-p Olympic flame;Sarajevo Olympic Bobsleigh and Luge Track | A burning torch
-# eurovision | Eurovision winners | Which countries have won the Eurovision Song Contest? | Only winners count
-= M("^Eurovision Song Contest winners",2)
-L 1=SE IT 2=GB UA IE FR DE ES NO CH IL AT 3=GR TR DK FI PT NL RU 4=AZ LV EE MC BG LU BE RS
-w It has won at least once.
-r Countries that have won the Eurovision Song Contest, in the source's latest list. Yugoslavia also won once.
-s Australia takes part, but has never won.
-f In 1969 four countries won Eurovision together, because nobody had made a rule for ties. | Eurovision Song Contest 1969 | four
-p Microphone;Eurovision Song Contest | A microphone in stage lights
-# world-cup-hosts | World Cup hosts | Which countries have hosted, or are due to host, the men's soccer World Cup? | Only chosen hosts count
-= M("^FIFA World Cup hosts",0)
-L 1=BR QA 2=US MX DE FR IT ES ZA RU KR AR 3=UY 4=CH SE CL CA MA SA +=JP GB 2=JP GB
-! JP=It shared the 2002 cup with South Korea.
-! GB=England hosted in 1966.
-w It has hosted, or was picked to.
-r Countries that have hosted the men's World Cup, or were picked to host one, in the source's latest list. Portugal and Paraguay share 2030.
-s The first one was in Uruguay in 1930, and Uruguay won it.
-f A dog named Pickles found the stolen World Cup trophy in 1966, wrapped in newspaper under a hedge. | Pickles (dog) | 1966
-p Football (ball);Stadium | A soccer ball on grass
 # space-people | People in space | Which countries have had a citizen go to space? | Only real spaceflight counts
 = M("Timeline of space travel by nationality",0)
 L 1=US RU 2=CN JP CA FR GB IT IN ES AU BR AE 3=UA KZ SA NL PL TR KR IL 4=MN CU VN AF SY KN AG BS PA NG MY SK BG EG MT +=DE 2=DE
@@ -628,14 +457,6 @@ r Countries with a museum on Wikipedia's list of the most visited.
 s China has more on the list than any other country. Entry is often free.
 f The Mona Lisa became world famous after it was stolen from the Louvre in 1911. | Mona Lisa | 1911
 p Louvre;Museum | A glass pyramid outside a palace
-# michelin | Three-star kitchens | Where are the restaurants with three Michelin stars? | Only three stars counts
-= C("^Michelin 3-star restaurants",0)
-L 1=FR JP 2=IT ES US DE GB CN CH BE 3=DK SG TW AT NL SE KR 4=SI NO BR TH AE
-w It has at least one restaurant with three stars.
-r Countries with a restaurant that holds three Michelin stars, in the source's latest list.
-s A tire company gives the stars. It wanted people to drive farther for dinner.
-f The Michelin tire company printed its first guide in 1900, when France had fewer than 3,000 cars. | Michelin Guide | 1900
-p Haute cuisine;Michelin Guide | A tiny dish on a big plate
 # bike-share | Shared bikes | Who has the most cities with shared bikes? | Only the top 14 count
 = pick(dict(C("^bicycle-sharing systems",0)[0]),top=14)
 L 1=NL CN 2=DE US FR IT ES 3=TW PT PL CH 4=FI SK GR
@@ -644,28 +465,6 @@ r The 14 countries with the most bike sharing systems on Wikipedia's list.
 s In China, failed companies left behind huge piles of shared bikes, like colorful hills.
 f In 1965 a group in Amsterdam painted 50 bikes white and left them for anyone to use. | Bicycle-sharing system | 1965
 p Bicycle-sharing system;Bicycle | A row of shared bikes
-# rugby | Rugby's best eight | Whose team has reached the last eight of the Rugby World Cup? | Only the last eight count
-= M("Rugby World Cup",2)
-L 1=NZ ZA 2=AU FR IE AR 3=FJ WS 4=CA JP +=JP GB 2=GB
-! GB=England, Wales and Scotland have all done it.
-! JP=It did so at home in 2019.
-w Its team got that far.
-r Countries whose men's team has reached the quarter-finals of the Rugby World Cup, in the source's latest table.
-s Fiji's players are famous for wild running and flying passes.
-f The game is said to have begun in 1823, when a schoolboy at Rugby picked up the ball and ran. | William Webb Ellis | 1823
-p Rugby ball;Rugby union | A rugby ball on grass
-# test-cricket | Five-day cricket | Whose team plays Test cricket, the game that lasts five days? | Only full Test teams count
-= H("AU GB IN PK NZ ZA LK BD ZW IE AF","Test cricket")
-L 1=IN AU GB 2=PK NZ ZA LK 3=BD 4=ZW IE AF ?=JM BB TT GY
-! JM=Its players join the West Indies, one team for many countries.
-! BB=Its players join the West Indies, one team for many countries.
-! TT=Its players join the West Indies, one team for many countries.
-! GY=Its players join the West Indies, one team for many countries.
-w It has a full Test team.
-r Countries with their own full Test cricket team. The West Indies is one team for many countries.
-s A game can last five days and still end with no winner.
-f One Test in 1939 went on for nine days of play, until England had to catch its ship home. | Timeless Test | 1939
-p Cricket ball;Cricket | A red cricket ball
 # left-uk | Once British | Which countries in the Americas became independent from Britain? | Only the Americas count
 = H("US CA JM TT BB GY BS GD DM LC VC AG BZ KN","List of countries that have gained independence from the United Kingdom")
 L 1=US CA 2=JM TT BB BS 3=GY BZ 4=GD DM LC VC AG KN
@@ -799,17 +598,6 @@ r Countries outside Europe that change their clocks for summer, at least in part
 s Egypt gave it up, then brought it back in 2023 to save power.
 f Lord Howe Island in Australia moves its clocks by only half an hour. | Time in Australia | Lord Howe
 p Daylight saving time;Alarm clock | An old alarm clock
-# cyrillic | Cyrillic letters | Which countries write with the Cyrillic alphabet? | Only official use counts
-= H("RU UA BY BG RS MK KZ KG TJ MN BA ME","Cyrillic script")
-L 1=RU UA 2=BG BY RS 3=MK KZ MN 4=KG TJ BA ME ?=UZ
-! UZ=It is moving to Latin letters, but Cyrillic is still common.
-! BA=It uses both alphabets.
-! ME=It uses both alphabets.
-w It writes with Cyrillic letters.
-r Countries where Cyrillic is an official or everyday national alphabet.
-s Mongolia changed from its own tall script to Cyrillic in the 1940s.
-f The alphabet is named after Saint Cyril, a monk born over 1,100 years ago in Thessaloniki. | Saints Cyril and Methodius | Thessalonica
-p Cyrillic script;Birch bark manuscript | Letters scratched on birch bark
 # national-lion | Lions far from home | Which countries have a lion as a national animal? | Only listed lions count
 = H("ET KE MA IR SG TG BE BG CZ NL GB NO LU IL","List of national animals")
 L 1=KE GB 2=ET NL SG MA BE 3=BG CZ NO IR 4=TG LU IL ?=LK LR

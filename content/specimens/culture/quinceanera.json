@@ -1,0 +1,165 @@
+{
+  "id": "quinceanera",
+  "specimen": "quinceanera",
+  "wing": "culture",
+  "name": "A girl's fifteenth birthday",
+  "question": "Where is a girl's 15th birthday a huge party?",
+  "tag": "Only Latin America counts",
+  "rule": "Countries in Latin America the source describes as having this party.",
+  "countries": [
+    {
+      "code": "MX",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CU",
+      "level": 2,
+      "why": "Families save for years for the dress and the photos.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AR",
+      "level": 3,
+      "why": "She dances a waltz with her father, in a gown like a bride's.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CO",
+      "level": 3,
+      "why": "She dances a waltz with her father, in a gown like a bride's.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BR",
+      "level": 3,
+      "why": "There it is called festa de debutantes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "PE",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EC",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VE",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SV",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GT",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HN",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CL",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DO",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "why": "It is held there too, but the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "A big dress, a waltz and 14 friends. Some families spend as much as on a wedding.",
+  "fact": {
+    "text": "In many parties, the father changes the girl's flat shoes for high heels.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Quinceañera",
+      "url": "https://en.wikipedia.org/wiki/Quincea%C3%B1era",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "quinceanera",
+    "alt": "A pink cake with candles",
+    "credit": "Helena Jacoba, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/69302634@N02/12257427923"
+  },
+  "review": "draft"
+}

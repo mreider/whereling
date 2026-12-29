@@ -1,0 +1,139 @@
+{
+  "id": "fish-sauce",
+  "specimen": "fish-sauce",
+  "wing": "food",
+  "name": "Fish sauce",
+  "question": "Where is fish sauce a basic of the kitchen?",
+  "tag": "Only East Asia counts",
+  "rule": "Countries in East and Southeast Asia the source names as users of fish sauce.",
+  "countries": [
+    {
+      "code": "VN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MM",
+      "level": 3,
+      "why": "It has its own kind, with its own name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 3,
+      "why": "It goes into kimchi.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 3,
+      "why": "There are only a few kinds, such as shottsuru, made from sandfish.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "It has its own kind, with its own name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 4,
+      "why": "There the paste is more common than the sauce.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 4,
+      "why": "It has its own kind, with its own name.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KP",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BD",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Fish and salt, a year in a barrel. It smells strong in the bottle and vanishes in the pan.",
+  "fact": {
+    "text": "The Romans made fish sauce too, and called it garum.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fish sauce",
+      "url": "https://en.wikipedia.org/wiki/Fish_sauce",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fish-sauce",
+    "alt": "Bowls full of small silver fish",
+    "credit": "Christopher, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/qilin/129264818"
+  },
+  "review": "draft"
+}

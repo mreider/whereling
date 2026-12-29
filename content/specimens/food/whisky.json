@@ -1,0 +1,199 @@
+{
+  "id": "whisky",
+  "specimen": "whisky",
+  "wing": "food",
+  "name": "Whisky",
+  "question": "Which countries are known for making their own whisky?",
+  "tag": "Only makers count",
+  "rule": "Countries the source has a section on, or names as whisky makers.",
+  "countries": [
+    {
+      "code": "GB",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CA",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 3,
+      "why": "It drinks more whisky than any other land, and makes most of it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AU",
+      "level": 3,
+      "why": "Tasmania's whisky has been named the best in the world.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 3,
+      "why": "Its Kavalan whisky has beaten Scotch in blind tests.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 3,
+      "why": "It has its own distilleries now, and some win prizes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 4,
+      "why": "It has its own distilleries now, and some win prizes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 4,
+      "why": "It has its own distilleries now, and some win prizes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 4,
+      "why": "It has its own distilleries now, and some win prizes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 4,
+      "why": "It has its own distilleries now, and some win prizes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "level": 4,
+      "why": "It has its own distilleries now, and some win prizes.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NL",
+      "level": 4,
+      "why": "It has its own distilleries now, and some win prizes.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IT",
+      "why": "It has a few makers, but the source says little about them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ES",
+      "why": "It has a few makers, but the source says little about them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MX",
+      "why": "It has a few makers, but the source says little about them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NZ",
+      "why": "It has a few makers, but the source says little about them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It has a few makers, but the source says little about them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "It has a few makers, but the source says little about them.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It has a few makers, but the source says little about them.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Ireland and Scotland still argue over who made it first. The name comes from their word for water of life.",
+  "fact": {
+    "text": "The word whisky comes from Gaelic words that mean water of life.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Whisky",
+      "url": "https://en.wikipedia.org/wiki/Whisky",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "whisky",
+    "alt": "A glass of whisky with ice",
+    "credit": "Jonas Birmé, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/birme/15860502471"
+  },
+  "review": "draft"
+}

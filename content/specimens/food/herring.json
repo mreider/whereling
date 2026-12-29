@@ -1,0 +1,191 @@
+{
+  "id": "herring",
+  "specimen": "herring",
+  "wing": "food",
+  "name": "Pickled herring",
+  "question": "Where is pickled or salted herring a tradition?",
+  "tag": "Only Europe counts",
+  "rule": "European countries the source names as herring lands.",
+  "countries": [
+    {
+      "code": "NL",
+      "level": 1,
+      "why": "There you hold it by the tail and let it slide in.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "SE",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DE",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "DK",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "NO",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "PL",
+      "level": 3,
+      "why": "It is eaten on Christmas Eve, one of twelve dishes.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FI",
+      "level": 3,
+      "why": "A plate of herring is on every feast table there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "RU",
+      "level": 3,
+      "why": "A plate of herring is on every feast table there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "UA",
+      "level": 4,
+      "why": "There it hides in a salad under beets.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LT",
+      "level": 4,
+      "why": "A plate of herring is on every feast table there.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "GB",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IE",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "FR",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "IS",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "EE",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "LV",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "CZ",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "code": "BE",
+      "why": "It is eaten there, but the source says little about it.",
+      "sources": [
+        "w1",
+        "w2"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "One little fish made the Dutch rich. Amsterdam, they say, is built on herring bones.",
+  "fact": {
+    "text": "The Dutch eat new herring young, before it breeds, because it is fattest then.",
+    "source": "w2"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Pickled herring",
+      "url": "https://en.wikipedia.org/wiki/Pickled_herring",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Soused herring",
+      "url": "https://en.wikipedia.org/wiki/Soused_herring",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "herring",
+    "alt": "Silver herring in a row",
+    "credit": "Andrea Nguyen, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/andrea_nguyen/5741616162"
+  },
+  "review": "draft"
+}

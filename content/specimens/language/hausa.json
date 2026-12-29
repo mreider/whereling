@@ -1,0 +1,137 @@
+{
+  "id": "hausa",
+  "specimen": "hausa",
+  "wing": "language",
+  "name": "Hausa",
+  "question": "Where do many people speak Hausa, the market language of West Africa?",
+  "tag": "Only Africa counts",
+  "rule": "African countries the source names as places with many speakers of Hausa.",
+  "countries": [
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GH",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 3,
+      "why": "Traders brought it to the markets there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TD",
+      "level": 3,
+      "why": "Traders brought it to the markets there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BJ",
+      "level": 3,
+      "why": "Traders brought it to the markets there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TG",
+      "level": 3,
+      "why": "Traders brought it to the markets there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SD",
+      "level": 4,
+      "why": "Pilgrims on the long road to Mecca stopped there and stayed.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "CI",
+      "why": "Some traders speak it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ML",
+      "why": "Some traders speak it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "Some traders speak it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CF",
+      "why": "Some traders speak it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GA",
+      "why": "Some traders speak it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "Some traders speak it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Tens of millions learn it as a second language, to buy and sell across West Africa.",
+  "fact": {
+    "text": "Hausa has long been written in two ways, with Latin and with Arabic letters.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Hausa language",
+      "url": "https://en.wikipedia.org/wiki/Hausa_language",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "hausa",
+    "alt": "A speech bubble that says \"Sannu\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

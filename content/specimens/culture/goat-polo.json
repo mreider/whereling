@@ -1,0 +1,110 @@
+{
+  "id": "goat-polo",
+  "specimen": "goat-polo",
+  "wing": "culture",
+  "name": "Goat polo",
+  "question": "Where do riders fight over a goat in a game called buzkashi or kokpar?",
+  "tag": "Only Central Asia counts",
+  "rule": "Countries in Central Asia and nearby the source names as places where the game is played.",
+  "countries": [
+    {
+      "code": "AF",
+      "level": 1,
+      "why": "It is the national sport. Rich men own the best horses.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TJ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 3,
+      "why": "Teams of riders there drag a goat to the goal.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "level": 3,
+      "why": "Teams of riders there drag a goat to the goal.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "level": 3,
+      "why": "Kazakhs and Tajiks play it in the far west.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "Teams of riders there drag a goat to the goal.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "MN",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "The source does not name it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The goat weighs as much as a child. Riders hold their whip in the teeth to free both hands.",
+  "fact": {
+    "text": "Buzkashi means goat pulling in Persian.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Buzkashi",
+      "url": "https://en.wikipedia.org/wiki/Buzkashi",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "goat-polo",
+    "alt": "A rider on a fast horse",
+    "credit": "Paulo Philippidis, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/canorus/4918730890"
+  },
+  "review": "draft"
+}

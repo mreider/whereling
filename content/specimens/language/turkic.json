@@ -1,0 +1,113 @@
+{
+  "id": "turkic",
+  "specimen": "turkic",
+  "wing": "language",
+  "name": "Cousins of Turkish",
+  "question": "Where is the main language a close cousin of Turkish?",
+  "tag": "Only national languages count",
+  "rule": "Countries whose national language belongs to the Turkic family.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UZ",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TM",
+      "level": 3,
+      "why": "Its people share old roots with the Turks.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KG",
+      "level": 3,
+      "why": "Its people share old roots with the Turks.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "RU",
+      "why": "Some regions speak one, but it is not the main language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CN",
+      "why": "Some regions speak one, but it is not the main language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "Some regions speak one, but it is not the main language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "Some regions speak one, but it is not the main language.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MN",
+      "why": "Some regions speak one, but it is not the main language.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Speakers rode out of the grasslands near Mongolia over a thousand years ago.",
+  "fact": {
+    "text": "The oldest known Turkic writing is carved on stones in Mongolia.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Turkic languages",
+      "url": "https://en.wikipedia.org/wiki/Turkic_languages",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "turkic",
+    "alt": "A speech bubble that says \"Salom\"",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

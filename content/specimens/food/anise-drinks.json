@@ -1,0 +1,262 @@
+{
+  "id": "anise-drinks",
+  "specimen": "anise-drinks",
+  "wing": "food",
+  "name": "Anise drinks",
+  "question": "Which countries have a famous drink that turns milky with water?",
+  "tag": "Only anise drinks count",
+  "rule": "Countries the source names as homes of arak, raki, ouzo, pastis or a close relative.",
+  "countries": [
+    {
+      "code": "GR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "FR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "TR",
+      "level": 1,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "IT",
+      "level": 2,
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "It has its own strong drink with the taste of anise.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "It has its own strong drink with the taste of anise.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "IL",
+      "level": 3,
+      "why": "It has its own strong drink with the taste of anise.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 3,
+      "why": "It has its own strong drink with the taste of anise.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "It is one of the old homes of arak.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "MK",
+      "level": 4,
+      "why": "There it is called mastika.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "BG",
+      "level": 4,
+      "why": "There it is called mastika.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "CY",
+      "level": 4,
+      "why": "Ouzo may only be made there and in Greece.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "ES",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "IR",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "AM",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "EG",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "SD",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "MA",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "DE",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "RU",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "UA",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Something like it is made there.",
+      "sources": [
+        "w1",
+        "w2",
+        "w3"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "The oil in anise melts in alcohol, but not in water. Add water, and it turns to a white cloud.",
+  "fact": {
+    "text": "The milky look has a name: the ouzo effect.",
+    "source": "w3"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Arak (drink)",
+      "url": "https://en.wikipedia.org/wiki/Arak_(drink)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w2",
+      "title": "Wikipedia: Pastis",
+      "url": "https://en.wikipedia.org/wiki/Pastis",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    },
+    {
+      "id": "w3",
+      "title": "Wikipedia: Ouzo",
+      "url": "https://en.wikipedia.org/wiki/Ouzo",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "anise-drinks",
+    "alt": "A glass of cloudy white drink",
+    "credit": "muffinn, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/mwf2005/17230722306"
+  },
+  "review": "draft"
+}

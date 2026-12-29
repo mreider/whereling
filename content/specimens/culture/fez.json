@@ -1,0 +1,236 @@
+{
+  "id": "fez",
+  "specimen": "fez",
+  "wing": "culture",
+  "name": "Fez",
+  "question": "Where was the fez, the red hat with a tassel, a common sight?",
+  "tag": "Costumes don't count",
+  "rule": "Countries the source names as places where the fez was common wear.",
+  "countries": [
+    {
+      "code": "TR",
+      "level": 1,
+      "why": "Atatürk banned it in 1925. A man could go to jail for wearing one.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MA",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "EG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TN",
+      "level": 2,
+      "why": "There it is called chechia, and is still made by hand.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GR",
+      "level": 2,
+      "why": "Guards in Athens still wear a red cap with a long tassel.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 3,
+      "why": "The Ottoman Empire took it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "level": 3,
+      "why": "There a black kind became the peci, the hat of presidents.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "RS",
+      "level": 3,
+      "why": "The Ottoman Empire took it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SY",
+      "level": 3,
+      "why": "The Ottoman Empire took it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AL",
+      "level": 3,
+      "why": "The Ottoman Empire took it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LB",
+      "level": 3,
+      "why": "The Ottoman Empire took it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 3,
+      "why": "The Ottoman Empire took it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PS",
+      "level": 3,
+      "why": "The Ottoman Empire took it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IQ",
+      "level": 3,
+      "why": "The Ottoman Empire took it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LY",
+      "level": 3,
+      "why": "The Ottoman Empire took it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "IN",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GB",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "US",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PK",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LK",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PH",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IT",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "AT",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CY",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZA",
+      "why": "Soldiers or clubs wore it there, or the source says little.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "It is named after the city of Fez, where people made the red dye.",
+  "fact": {
+    "text": "Turkey banned the fez in 1925.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Fez (hat)",
+      "url": "https://en.wikipedia.org/wiki/Fez_(hat)",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "fez",
+    "alt": "A red hat with a black tassel",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

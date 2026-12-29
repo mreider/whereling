@@ -1,0 +1,107 @@
+{
+  "id": "number-four",
+  "specimen": "number-four",
+  "wing": "culture",
+  "name": "The unlucky number four",
+  "question": "Where do many people avoid the number four?",
+  "tag": "Only East Asia counts",
+  "rule": "Countries in East and Southeast Asia the source names as places where four is unlucky.",
+  "countries": [
+    {
+      "code": "CN",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JP",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "KR",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TW",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "VN",
+      "level": 3,
+      "why": "It sounds bad only in the old Chinese reading of the word.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SG",
+      "level": 3,
+      "why": "Car plates and trains were numbered around it.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MY",
+      "level": 3,
+      "why": "Lifts there may jump from the third floor to the fifth.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "KP",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ID",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "TH",
+      "why": "The source says little about it there.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "In Chinese, four sounds almost like death. Some buildings leave out every floor with a four.",
+  "fact": {
+    "text": "In Chinese, the word for four sounds like the word for death.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: Tetraphobia",
+      "url": "https://en.wikipedia.org/wiki/Tetraphobia",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "number-four",
+    "alt": "Lift buttons with no four",
+    "credit": "Whereling",
+    "license": "Original"
+  },
+  "review": "draft"
+}

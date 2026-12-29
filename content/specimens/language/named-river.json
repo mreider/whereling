@@ -1,0 +1,205 @@
+{
+  "id": "named-river",
+  "specimen": "named-river",
+  "wing": "language",
+  "name": "Named after a river",
+  "question": "Which countries are named after a river?",
+  "tag": "Only rivers count",
+  "rule": "Countries the source says took their name from a river.",
+  "countries": [
+    {
+      "code": "NG",
+      "level": 1,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "IN",
+      "level": 1,
+      "why": "The river is the Indus. Today most of it is in Pakistan.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "NE",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CD",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CG",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "JO",
+      "level": 2,
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "SN",
+      "level": 3,
+      "why": "A river runs through it, and gave it its name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GM",
+      "level": 3,
+      "why": "A river runs through it, and gave it its name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ZM",
+      "level": 3,
+      "why": "The river is the Zambezi.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PY",
+      "level": 3,
+      "why": "A river runs through it, and gave it its name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "UY",
+      "level": 3,
+      "why": "A river runs through it, and gave it its name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "MD",
+      "level": 4,
+      "why": "The river itself is now in Romania.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BA",
+      "level": 4,
+      "why": "The Bosna rises from springs near Sarajevo.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "CM",
+      "level": 4,
+      "why": "Sailors called it River of Shrimp, Rio dos Camarões.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "disputed": [
+    {
+      "code": "BZ",
+      "why": "Some say so, but it is not certain, or it was the old name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "LT",
+      "why": "Some say so, but it is not certain, or it was the old name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PE",
+      "why": "Some say so, but it is not certain, or it was the old name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "GW",
+      "why": "Some say so, but it is not certain, or it was the old name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BF",
+      "why": "Some say so, but it is not certain, or it was the old name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "HR",
+      "why": "Some say so, but it is not certain, or it was the old name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "BN",
+      "why": "Some say so, but it is not certain, or it was the old name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "PT",
+      "why": "Some say so, but it is not certain, or it was the old name.",
+      "sources": [
+        "w1"
+      ]
+    },
+    {
+      "code": "ME",
+      "why": "Some say so, but it is not certain, or it was the old name.",
+      "sources": [
+        "w1"
+      ]
+    }
+  ],
+  "ruledOut": [],
+  "story": "Two countries share the Congo, and two share the Niger. Maps came with rivers first.",
+  "fact": {
+    "text": "Cameroon got its name from shrimp. Portuguese sailors saw many of them in a river.",
+    "source": "w1"
+  },
+  "sources": [
+    {
+      "id": "w1",
+      "title": "Wikipedia: List of country-name etymologies",
+      "url": "https://en.wikipedia.org/wiki/List_of_country-name_etymologies",
+      "license": "CC BY-SA 4.0 (facts only, no text copied)"
+    }
+  ],
+  "image": {
+    "file": "named-river",
+    "alt": "A wide, slow river",
+    "credit": "Cynthinee, Flickr",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/cynthinee/14601980803"
+  },
+  "review": "draft"
+}
